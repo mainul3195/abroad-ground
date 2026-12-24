@@ -3,10 +3,7 @@
   "tier": 1,
   "summary": "Research-focused public universities. Students from outside the EU/EEA now pay tuition, which varies widely by university.",
   "portal": "https://studyinnorway.no/",
-  "gaps": [
-    "Permit fee",
-    "Post-study rules"
-  ],
+  "gaps": [],
   "sources": [
     {
       "url": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/?c=bgd",
@@ -25,6 +22,18 @@
       "title": "University of Bergen tuition fees",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.udi.no/en/word-definitions/fees/",
+      "title": "UDI: application fees",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.udi.no/en/want-to-apply/work-immigration/job-seekers/",
+      "title": "UDI: job seekers",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -45,5 +54,12 @@
     "per": "year",
     "note": "NOK 15,488 a month; tuition is extra"
   },
-  "workRights": "Up to 20 hours a week during studies and full-time in holidays."
+  "workRights": "Up to 20 hours a week during studies and full-time in holidays.",
+  "visaFee": {
+    "min": 5400,
+    "currency": "NOK",
+    "per": "once",
+    "note": "Study permit for people over 18"
+  },
+  "postStudy": "You can apply for a permit of up to one year to look for skilled work. Apply at least a month before your study permit ends."
 }

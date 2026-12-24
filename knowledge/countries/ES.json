@@ -5,8 +5,7 @@
   "portal": "https://www.universidades.gob.es/",
   "gaps": [
     "Living costs",
-    "Funds you must show",
-    "Work rights"
+    "Funds you must show"
   ],
   "sources": [
     {
@@ -14,6 +13,18 @@
       "title": "Study.eu: tuition fees in Europe",
       "kind": "secondary",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-spain_en",
+      "title": "EU Immigration Portal: student in Spain",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://ajuntament.barcelona.cat/novaciutadania/sites/default/files/documents/altres-permisos-residencia-faqs-es.pdf",
+      "title": "Barcelona City Council: work on a study permit (in Spanish)",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -28,5 +39,7 @@
       }
     }
   ],
-  "language": "Spanish, with regional languages and some degrees in English"
+  "language": "Spanish, with regional languages and some degrees in English",
+  "workRights": "Up to 30 hours a week for students in higher education, if it does not stop your studies.",
+  "postStudy": "You can apply for a 12-month permit to look for a job after your studies."
 }

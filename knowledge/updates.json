@@ -173,6 +173,13 @@
   ],
   "state": "by hand"
  },
+ "https://ajuntament.barcelona.cat/novaciutadania/sites/default/files/documents/altres-permisos-residencia-faqs-es.pdf": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "ES"
+  ]
+ },
  "https://alexu.edu.eg/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -372,6 +379,13 @@
    "2027-05-21"
   ]
  },
+ "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "city-university-of-hong-kong"
+  ]
+ },
  "https://cmb.ac.lk/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -546,6 +560,13 @@
    "amount 2700"
   ]
  },
+ "https://econ.fudan.edu.cn/uipe/Prospective_Students1/Tuition_and_Expenses.htm": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "fudan-university"
+  ]
+ },
  "https://edinburgh-global.ed.ac.uk/stories/202728-mastercard-foundation-scholars-program-application-process-change": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -656,6 +677,13 @@
    "nagoya-university"
   ],
   "state": "read"
+ },
+ "https://en.nagoya-u.ac.jp/academics/tuition/index.html": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "nagoya-university"
+  ]
  },
  "https://en.sjtu.edu.cn/": {
   "last": "2026-12-24",
@@ -1163,6 +1191,27 @@
   ],
   "state": "read"
  },
+ "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-belgium_en": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "BE"
+  ]
+ },
+ "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-croatia_en": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "HR"
+  ]
+ },
+ "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-greece_en": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "GR"
+  ]
+ },
  "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en": {
   "last": "2026-12-24",
   "kind": "country",
@@ -1188,6 +1237,27 @@
    "amount 7000"
   ]
  },
+ "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-italy_en": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "IT"
+  ]
+ },
+ "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-latvia_en": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "LV"
+  ]
+ },
+ "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-luxembourg_en": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "LU"
+  ]
+ },
  "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-poland_en": {
   "last": "2026-12-24",
   "kind": "country",
@@ -1203,6 +1273,20 @@
    "amount 500",
    "amount 600",
    "amount 776"
+  ]
+ },
+ "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-slovenia_en": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "SI"
+  ]
+ },
+ "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-spain_en": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "ES"
   ]
  },
  "https://home.dartmouth.edu/": {
@@ -1395,6 +1479,13 @@
    "CA"
   ]
  },
+ "https://ircc.canada.ca/english/information/fees/fees.asp": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "CA"
+  ]
+ },
  "https://iro.sabanciuniv.edu/en/scholarships": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -1573,6 +1664,13 @@
   ],
   "state": "read",
   "facts": []
+ },
+ "https://masters.au.dk/student-residence-permit": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "DK"
+  ]
  },
  "https://mbzuai.ac.ae/": {
   "last": "2026-12-24",
@@ -2298,6 +2396,13 @@
   "state": "read",
   "facts": []
  },
+ "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "universiti-malaya"
+  ]
+ },
  "https://study.uq.edu.au/study-options/programs/bachelor-arts-2000?studentType=international": {
   "last": "2026-12-25",
   "kind": "tuition",
@@ -2365,6 +2470,13 @@
    "amount 450",
    "amount 500",
    "amount 7700"
+  ]
+ },
+ "https://studyindenmark.dk/live-in-denmark/bank-budget": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "DK"
   ]
  },
  "https://studyindenmark.dk/study-options/scholarships": {
@@ -2826,6 +2938,13 @@
    "university-of-waterloo"
   ],
   "state": "read"
+ },
+ "https://uwaterloo.ca/future-students/financing/tuition": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-waterloo"
+  ]
  },
  "https://vancouver.calendar.ubc.ca/fees/tuition-fees/undergraduate": {
   "last": "2026-12-25",
@@ -4854,6 +4973,20 @@
   "state": "read",
   "facts": []
  },
+ "https://www.ica.gov.sg/reside/STP/apply/ihl": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "SG"
+  ]
+ },
+ "https://www.ice.gov/sevis/i901": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "US"
+  ]
+ },
  "https://www.iitb.ac.in/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -4913,6 +5046,13 @@
    "imperial-college-london"
   ],
   "state": "read"
+ },
+ "https://www.imperial.ac.uk/students/fees-and-funding/tuition-fees/undergraduate-tuition-fees/2026-27/": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "imperial-college-london"
+  ]
  },
  "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php": {
   "last": "2026-12-24",
@@ -5075,6 +5215,20 @@
    "king-s-college-london"
   ],
   "state": "read"
+ },
+ "https://www.kcl.ac.uk/study/postgraduate-taught/courses/ai-for-health/fees": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "king-s-college-london"
+  ]
+ },
+ "https://www.kcl.ac.uk/study/postgraduate-taught/courses/culture-politics-society/fees": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "king-s-college-london"
+  ]
  },
  "https://www.ke.emb-japan.go.jp/itpr_en/MonicaKahumburu.html": {
   "last": "2026-12-24",
@@ -5323,6 +5477,13 @@
    "lmu-munich"
   ],
   "state": "read"
+ },
+ "https://www.lmu.de/en/workspace-for-students/abc-study-guide/fees-and-tuition-fees/": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "lmu-munich"
+  ]
  },
  "https://www.lse.ac.uk/": {
   "last": "2026-12-24",
@@ -6947,6 +7108,13 @@
   ],
   "state": "read"
  },
+ "https://www.sle.kit.edu/english/imstudium/703.php": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "karlsruhe-institute-of-technology"
+  ]
+ },
  "https://www.smu.edu.sg/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -7342,6 +7510,20 @@
    "amount 20000",
    "amount 900",
    "amount 9000"
+  ]
+ },
+ "https://www.studyinflanders.be/practical-information/cost-of-living": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "BE"
+  ]
+ },
+ "https://www.studyinjapan.go.jp/en/life/cost-of-living/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "JP"
   ]
  },
  "https://www.studyinjapan.go.jp/en/planning/academic-fees/": {
@@ -7755,6 +7937,13 @@
    "ranking-the"
   ],
   "state": "read"
+ },
+ "https://www.titech.ac.jp/english/student/students/tuition/tuition.html": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "institute-of-science-tokyo"
+  ]
  },
  "https://www.tohoku.ac.jp/": {
   "last": "2026-12-24",
@@ -8216,6 +8405,13 @@
   ],
   "state": "read"
  },
+ "https://www.ucd.ie/global/studentexperience/thirdlevelgraduateprogramme-stamp1gpermission/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "IE"
+  ]
+ },
  "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/globalexcellencescholarships/": {
   "last": "2026-12-24",
   "kind": "soon",
@@ -8361,6 +8557,20 @@
    "amount 170368",
    "amount 77440",
    "amount 92928"
+  ]
+ },
+ "https://www.udi.no/en/want-to-apply/work-immigration/job-seekers/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "NO"
+  ]
+ },
+ "https://www.udi.no/en/word-definitions/fees/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "NO"
   ]
  },
  "https://www.udsm.ac.tz/": {
@@ -8749,6 +8959,13 @@
   ],
   "state": "read"
  },
+ "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/reduced-fixed-fee-for-citizens-of-particularly-poor-and-developing-countries-or-non-eu-non-oecd-countries": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-bologna"
+  ]
+ },
  "https://www.unibocconi.it/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -8879,6 +9096,13 @@
    "sapienza-university-of-rome"
   ],
   "state": "read"
+ },
+ "https://www.uniroma1.it/en/node/256794": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "sapienza-university-of-rome"
+  ]
  },
  "https://www.unist.ac.kr/": {
   "last": "2026-12-24",

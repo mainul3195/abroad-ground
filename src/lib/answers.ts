@@ -1,4 +1,4 @@
-import { formatDate, formatMoney } from "./format";
+import { formatDate, formatMoney, isFree } from "./format";
 import { hostsOf } from "./match";
 import { inPlace, placeName } from "./places";
 import { REGION_LABEL } from "./regions";
@@ -57,7 +57,7 @@ export function universityAnswer(u: University, awards: Opportunity[], rank?: { 
   const where = u.city === placeName(u.country) ? inPlace(u.country) : `${u.city}, ${placeName(u.country)}`;
   return join(
     `${u.name} is in ${where}.`,
-    u.tuition && `Tuition for international students is, for example, ${formatMoney(u.tuition)}.`,
+    u.tuition && (isFree(u.tuition) ? "It charges no tuition to international students." : `Tuition for international students is, for example, ${formatMoney(u.tuition)}.`),
     rank && `It is ranked ${String(rank.rank).replace("=", "joint ")} in the ${rank.name} ${rank.edition} world ranking.`,
     awards.length > 0 && `Scholarships there include ${and.format(awards.slice(0, 3).map((o) => o.name))}.`,
   );

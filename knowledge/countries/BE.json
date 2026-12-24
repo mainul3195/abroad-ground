@@ -4,8 +4,7 @@
   "summary": "Dutch-, French- and English-taught degrees, with development scholarships for selected countries.",
   "portal": "https://www.studyinflanders.be/",
   "gaps": [
-    "National tuition range",
-    "Work-hour limit"
+    "National tuition range"
   ],
   "sources": [
     {
@@ -19,6 +18,18 @@
       "title": "Ghent master's tuition 2027-28",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-belgium_en",
+      "title": "EU Immigration Portal: student in Belgium",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.studyinflanders.be/practical-information/cost-of-living",
+      "title": "Study in Flanders: cost of living",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "proofOfFunds": {
@@ -37,5 +48,14 @@
         "note": "Master's, 2027-28, non-EEA. Reduced for citizens of some countries"
       }
     }
-  ]
+  ],
+  "workRights": "Up to 20 hours a week in term, with no limit in school holidays.",
+  "postStudy": "You can ask for up to 12 more months to look for work or start a company.",
+  "living": {
+    "min": 800,
+    "max": 1000,
+    "currency": "EUR",
+    "per": "month",
+    "note": "Flanders and Brussels, with a room"
+  }
 }

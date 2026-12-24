@@ -4,8 +4,7 @@
   "summary": "English-taught master's degrees and a major scholarship open to 34 countries.",
   "portal": "https://studyinsweden.se/",
   "gaps": [
-    "National tuition range",
-    "Permit fee"
+    "National tuition range"
   ],
   "sources": [
     {
@@ -56,5 +55,11 @@
         "note": "Master's, 2027/28, non-EU. The higher fee is architecture and design"
       }
     }
-  ]
+  ],
+  "visaFee": {
+    "min": 1500,
+    "currency": "SEK",
+    "per": "once",
+    "note": "Residence permit; some scholarship holders pay nothing"
+  }
 }

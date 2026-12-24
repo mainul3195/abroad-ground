@@ -32,7 +32,19 @@
       "title": "IRCC Help Centre: How long is a post-graduation work permit valid?",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://ircc.canada.ca/english/information/fees/fees.asp",
+      "title": "Government of Canada: fee list",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
-  "postStudy": "A post-graduation work permit is valid from 8 months to 3 years, depending on your programme."
+  "postStudy": "A post-graduation work permit is valid from 8 months to 3 years, depending on your programme.",
+  "visaFee": {
+    "min": 150,
+    "currency": "CAD",
+    "per": "once",
+    "note": "Study permit; fingerprints and photo cost CAD 85 more"
+  }
 }

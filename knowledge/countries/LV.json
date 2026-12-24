@@ -22,8 +22,7 @@
   },
   "postStudy": "Four months after graduation. Master's and doctoral graduates can ask for nine more to look for work.",
   "gaps": [
-    "Living costs: official pages disagree",
-    "Work rights"
+    "Living costs: official pages disagree"
   ],
   "sources": [
     {
@@ -43,7 +42,14 @@
       "title": "Study in Latvia: living",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-latvia_en",
+      "title": "EU Immigration Portal: student in Latvia",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
-  "intakes": []
+  "intakes": [],
+  "workRights": "Up to 20 hours a week in term and 40 in the holidays. Master's and PhD students can work up to 40."
 }

@@ -32,6 +32,12 @@
       "title": "Bocconi bachelor's fees",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-italy_en",
+      "title": "EU Immigration Portal: student in Italy",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "proofOfFunds": {
@@ -40,7 +46,7 @@
     "per": "year",
     "note": "From the 2026/2027 academic year, excluding tuition"
   },
-  "workRights": "Up to 20 hours a week, according to a secondary source.",
+  "workRights": "Up to 20 hours a week, and no more than 1,040 hours in a year.",
   "tuition": [
     {
       "label": "Politecnico di Milano, depends on family income",
@@ -61,5 +67,6 @@
         "note": "Bachelor's, 2027-28"
       }
     }
-  ]
+  ],
+  "postStudy": "After a bachelor's or master's degree, a study permit can become a one-year permit to look for work."
 }

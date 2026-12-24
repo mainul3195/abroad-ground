@@ -30,8 +30,7 @@
     "per": "month"
   },
   "gaps": [
-    "Funds you must show",
-    "Work rights"
+    "Funds you must show"
   ],
   "sources": [
     {
@@ -45,7 +44,15 @@
       "title": "Study in Croatia: living costs",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-croatia_en",
+      "title": "EU Immigration Portal: student in Croatia",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
-  "intakes": []
+  "intakes": [],
+  "workRights": "Up to 20 hours a week outside study time.",
+  "postStudy": "One year to look for a job or start a business. It can be renewed for one more year."
 }

@@ -4,8 +4,7 @@
   "summary": "English-taught degrees with fees for non-EU/EEA students.",
   "portal": "https://studyindenmark.dk/",
   "gaps": [
-    "National tuition range",
-    "Work rights: official pages differ by programme and application date"
+    "National tuition range"
   ],
   "sources": [
     {
@@ -19,6 +18,18 @@
       "title": "DTU tuition fees",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://studyindenmark.dk/live-in-denmark/bank-budget",
+      "title": "Study in Denmark: bank and budget",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://masters.au.dk/student-residence-permit",
+      "title": "Aarhus University: student residence permit",
+      "kind": "secondary",
+      "checked": "2026-12-25"
     }
   ],
   "visaFee": {
@@ -43,5 +54,14 @@
         "note": "Master's, non-EU"
       }
     }
-  ]
+  ],
+  "workRights": "Up to 90 hours a month from September to May, and full-time in June, July and August.",
+  "postStudy": "One year to look for a job, if you apply for your study permit after 1 October 2026. Earlier applicants usually got three years.",
+  "living": {
+    "min": 8450,
+    "max": 13700,
+    "currency": "DKK",
+    "per": "month",
+    "note": "Added up from the official list of rent, food, transport and other costs"
+  }
 }

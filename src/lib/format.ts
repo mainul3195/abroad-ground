@@ -13,7 +13,10 @@ const PER = { month: "a month", year: "a year", semester: "a semester", programm
 
 const number = (n: number) => n.toLocaleString("en", { maximumFractionDigits: 0 });
 
+export const isFree = (m: Money) => m.min === 0 && !m.max;
+
 export function formatMoney(m: Money) {
+  if (isFree(m)) return "Free";
   const range = m.max && m.max !== m.min ? `${number(m.min)} to ${number(m.max)}` : number(m.min);
   return `${m.currency} ${range} ${PER[m.per]}`.trim();
 }
@@ -29,7 +32,7 @@ export const convert = (n: number, from: string, to: string, rates: Record<strin
   rates[from] && rates[to] ? (n / rates[from]) * rates[to] : null;
 
 export function formatConverted(m: Money, to: string, rates: Record<string, number>) {
-  if (m.currency === to) return null;
+  if (m.currency === to || isFree(m)) return null;
   const min = convert(m.min, m.currency, to, rates);
   if (min === null) return null;
   const max = m.max && m.max !== m.min ? convert(m.max, m.currency, to, rates) : null;

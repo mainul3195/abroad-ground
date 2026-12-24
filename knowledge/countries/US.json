@@ -7,7 +7,7 @@
   "language": "English",
   "gaps": [
     "Typical tuition range",
-    "Visa fee"
+    "Visa fee: official pages did not load. The separate SEVIS fee is USD 350"
   ],
   "sources": [
     {
@@ -19,6 +19,12 @@
     {
       "url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students",
       "title": "USCIS: Optional Practical Training for F-1 students",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.ice.gov/sevis/i901",
+      "title": "ICE: I-901 SEVIS fee",
       "kind": "official",
       "checked": "2026-12-25"
     }

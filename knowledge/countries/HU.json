@@ -32,7 +32,7 @@
     "per": "month",
     "note": "Approximate, from a secondary guide"
   },
-  "workRights": "Up to 30 hours a week.",
+  "workRights": "Up to 30 hours a week in term, and full-time for up to 90 days a year outside it.",
   "tuition": [
     {
       "label": "University of Szeged, business bachelor's",
@@ -43,5 +43,6 @@
         "note": "Business bachelor's, non-EU, 2026/27. Medicine costs more"
       }
     }
-  ]
+  ],
+  "postStudy": "You can apply for a permit to look for a job or start a business."
 }

@@ -24,6 +24,12 @@
       "title": "Ministry of Manpower: Work pass exemption for foreign students",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.ica.gov.sg/reside/STP/apply/ihl",
+      "title": "Immigration and Checkpoints Authority: Student's Pass",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "postStudy": "International students who take the MOE Tuition Grant must work for a Singapore entity for three years after graduating.",
@@ -39,5 +45,11 @@
       }
     }
   ],
-  "workRights": "Up to 16 hours a week in term for students of approved institutions. Full-time students there can also work in the vacation without a work pass."
+  "workRights": "Up to 16 hours a week in term for students of approved institutions. Full-time students there can also work in the vacation without a work pass.",
+  "visaFee": {
+    "min": 45,
+    "currency": "SGD",
+    "per": "once",
+    "note": "Student's Pass processing fee; other charges follow when it is issued"
+  }
 }

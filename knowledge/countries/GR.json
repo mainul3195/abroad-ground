@@ -13,8 +13,7 @@
   "gaps": [
     "Tuition",
     "Funds you must show: official pages disagree",
-    "Living costs",
-    "Work rights"
+    "Living costs"
   ],
   "sources": [
     {
@@ -22,7 +21,14 @@
       "title": "Visa and residence permit guide for students",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-greece_en",
+      "title": "EU Immigration Portal: student in Greece",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
-  "intakes": []
+  "intakes": [],
+  "workRights": "Part-time work is allowed. The EU portal gives no hour limit."
 }

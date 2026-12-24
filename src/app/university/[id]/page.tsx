@@ -13,7 +13,7 @@ import { Sources } from "@/components/Sources";
 import { Support } from "@/components/Support";
 import { universityAnswer } from "@/lib/answers";
 import { awardLists, countryFacts, hasPage, opportunities, rankings, universities } from "@/lib/data";
-import { formatMoney } from "@/lib/format";
+import { formatMoney, isFree } from "@/lib/format";
 import { after } from "@/lib/lists";
 import { isHostedBy } from "@/lib/match";
 import { flag, inPlace, placeByCode, placeName } from "@/lib/places";
@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: pageTitle(long.length <= 65 ? long : u.name),
     description: describe(
       `${u.name} in ${where(u)}, for international students.`,
-      u.tuition && `Tuition, for example ${formatMoney(u.tuition)}.`,
+      u.tuition && (isFree(u.tuition) ? "No tuition fees." : `Tuition, for example ${formatMoney(u.tuition)}.`),
       awards > 0 && `${plural(awards, "scholarship")}.`,
       ranks[0] && `${ranks[0].name} rank ${ranks[0].rank}.`,
       "With official sources and professors by topic.",

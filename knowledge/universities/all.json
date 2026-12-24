@@ -429,9 +429,22 @@
         "title": "University of Waterloo website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://uwaterloo.ca/future-students/financing/tuition",
+        "title": "Waterloo: tuition estimates",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I151746483"
+    "openalex": "I151746483",
+    "tuition": {
+      "min": 51000,
+      "max": 75000,
+      "currency": "CAD",
+      "per": "year",
+      "note": "Bachelor's, two terms from September 2026, with student fees"
+    }
   },
   {
     "id": "university-of-melbourne",
@@ -792,9 +805,21 @@
         "title": "LMU Munich website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.lmu.de/en/workspace-for-students/abc-study-guide/fees-and-tuition-fees/",
+        "title": "LMU: fees and tuition fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I8204097"
+    "openalex": "I8204097",
+    "tuition": {
+      "min": 0,
+      "currency": "EUR",
+      "per": "semester",
+      "note": "No tuition. Everyone pays a small semester fee to the student union"
+    }
   },
   {
     "id": "rwth-aachen-university",
@@ -1523,9 +1548,22 @@
         "title": "University of Bologna website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/reduced-fixed-fee-for-citizens-of-particularly-poor-and-developing-countries-or-non-eu-non-oecd-countries",
+        "title": "Bologna: reduced fixed fee",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I9360294"
+    "openalex": "I9360294",
+    "tuition": {
+      "min": 1000,
+      "max": 1200,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Fixed fee for citizens of most non-OECD countries, plus EUR 157. The poorest countries pay EUR 500 to 600. Others pay by income"
+    }
   },
   {
     "id": "politecnico-di-milano",
@@ -1584,9 +1622,22 @@
         "title": "Sapienza University of Rome website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.uniroma1.it/en/node/256794",
+        "title": "Sapienza: international admissions",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I861853513"
+    "openalex": "I861853513",
+    "tuition": {
+      "min": 300,
+      "max": 1500,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Depends on your country of residence"
+    }
   },
   {
     "id": "eotvos-lorand-university",
@@ -2237,9 +2288,21 @@
         "title": "Fudan University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://econ.fudan.edu.cn/uipe/Prospective_Students1/Tuition_and_Expenses.htm",
+        "title": "Fudan School of Economics: tuition",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I24943067"
+    "openalex": "I24943067",
+    "tuition": {
+      "min": 100000,
+      "currency": "CNY",
+      "per": "year",
+      "note": "English-taught economics bachelor's, from the 2027 intake. Other courses differ"
+    }
   },
   {
     "id": "university-of-hong-kong",
@@ -2428,9 +2491,22 @@
         "title": "Universiti Malaya website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+        "title": "Universiti Malaya: international bachelor's fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I33849332"
+    "openalex": "I33849332",
+    "tuition": {
+      "min": 65000,
+      "max": 673200,
+      "currency": "MYR",
+      "per": "programme",
+      "note": "Whole bachelor's degree. Engineering is MYR 132,100 and medicine is the highest"
+    }
   },
   {
     "id": "universiti-putra-malaysia",
@@ -3571,9 +3647,22 @@
         "title": "Imperial College London website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.imperial.ac.uk/students/fees-and-funding/tuition-fees/undergraduate-tuition-fees/2026-27/",
+        "title": "Imperial: undergraduate tuition fees 2026-27",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I47508984"
+    "openalex": "I47508984",
+    "tuition": {
+      "min": 42700,
+      "max": 58600,
+      "currency": "GBP",
+      "per": "year",
+      "note": "Bachelor's, started in 2026/27. The highest fee is for medicine"
+    }
   },
   {
     "id": "university-of-warwick",
@@ -3757,9 +3846,28 @@
         "title": "King's College London website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/culture-politics-society/fees",
+        "title": "King's: Culture, Politics and Society MA fees",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/ai-for-health/fees",
+        "title": "King's: AI for Health MSc fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I183935753"
+    "openalex": "I183935753",
+    "tuition": {
+      "min": 34000,
+      "max": 54200,
+      "currency": "GBP",
+      "per": "year",
+      "note": "Examples of taught master's fees, 2027/28"
+    }
   },
   {
     "id": "london-school-of-economics-and-political-science",
@@ -4840,9 +4948,21 @@
         "title": "Karlsruhe Institute of Technology website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.sle.kit.edu/english/imstudium/703.php",
+        "title": "KIT: tuition fee and charges",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I102335020"
+    "openalex": "I102335020",
+    "tuition": {
+      "min": 1500,
+      "currency": "EUR",
+      "per": "semester",
+      "note": "For students from outside the EU. Everyone also pays charges of about EUR 190"
+    }
   },
   {
     "id": "university-of-bonn",
@@ -5619,9 +5739,21 @@
         "title": "Nagoya University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://en.nagoya-u.ac.jp/academics/tuition/index.html",
+        "title": "Nagoya University: tuition fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I60134161"
+    "openalex": "I60134161",
+    "tuition": {
+      "min": 267900,
+      "currency": "JPY",
+      "per": "semester",
+      "note": "Bachelor's and graduate degrees, apart from law school"
+    }
   },
   {
     "id": "kyushu-university",
@@ -5776,9 +5908,22 @@
         "title": "City University of Hong Kong website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+        "title": "CityUHK: international admission 2027",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I168719708"
+    "openalex": "I168719708",
+    "tuition": {
+      "min": 240000,
+      "max": 400000,
+      "currency": "HKD",
+      "per": "year",
+      "note": "Bachelor's, 2027 entry. The highest fee is for veterinary medicine"
+    }
   },
   {
     "id": "hong-kong-polytechnic-university",
@@ -6926,9 +7071,21 @@
         "title": "Institute of Science Tokyo website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.titech.ac.jp/english/student/students/tuition/tuition.html",
+        "title": "Science Tokyo: tuition and other fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I4400009020"
+    "openalex": "I4400009020",
+    "tuition": {
+      "min": 635400,
+      "currency": "JPY",
+      "per": "year",
+      "note": "All degrees in science and engineering. The enrolment fee is JPY 282,000"
+    }
   },
   {
     "id": "sungkyunkwan-university",

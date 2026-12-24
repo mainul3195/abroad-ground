@@ -13,7 +13,6 @@
   "gaps": [
     "Tuition",
     "Living costs",
-    "Work rights",
     "Visa fee"
   ],
   "sources": [
@@ -22,7 +21,15 @@
       "title": "University of Luxembourg: admission criteria",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-luxembourg_en",
+      "title": "EU Immigration Portal: student in Luxembourg",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
-  "intakes": []
+  "intakes": [],
+  "workRights": "Up to 15 hours a week in term and 40 in the holidays. Bachelor's students must wait until they finish two semesters.",
+  "postStudy": "You can apply to stay and look for a job or start a business before your student permit ends."
 }

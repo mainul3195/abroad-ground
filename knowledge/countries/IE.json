@@ -36,6 +36,12 @@
       "title": "Citizens Information: student visas",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.ucd.ie/global/studentexperience/thirdlevelgraduateprogramme-stamp1gpermission/",
+      "title": "University College Dublin: Stamp 1G",
+      "kind": "secondary",
+      "checked": "2026-12-25"
     }
   ],
   "workRights": "Stamp 2 students: 20 hours a week in term. 40 hours a week from June to September and 15 December to 15 January.",
@@ -66,5 +72,6 @@
     "currency": "EUR",
     "per": "year",
     "note": "Courses of one year or longer, plus course fees. €833 a month for stays of 6 to 8 months"
-  }
+  },
+  "postStudy": "One year after a bachelor's with honours. Up to two years after a master's or PhD. You can work 40 hours a week."
 }

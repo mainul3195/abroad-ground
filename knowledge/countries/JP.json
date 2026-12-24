@@ -25,9 +25,7 @@
       }
     }
   ],
-  "gaps": [
-    "Living costs"
-  ],
+  "gaps": [],
   "sources": [
     {
       "url": "https://www.studyinjapan.go.jp/en/planning/academic-fees/",
@@ -40,7 +38,19 @@
       "title": "Study in Japan: Part-time work",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.studyinjapan.go.jp/en/life/cost-of-living/",
+      "title": "Study in Japan: living costs",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
-  "workRights": "Up to 28 hours a week, and up to 8 hours a day in the long school holidays. You need permission first."
+  "workRights": "Up to 28 hours a week, and up to 8 hours a day in the long school holidays. You need permission first.",
+  "living": {
+    "min": 105000,
+    "currency": "JPY",
+    "per": "month",
+    "note": "National average without tuition, from a 2023 survey. Rent is higher in Tokyo"
+  }
 }
