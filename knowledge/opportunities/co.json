@@ -1,0 +1,40 @@
+[
+  {
+    "id": "beca-colombia",
+    "name": "Beca Colombia",
+    "provider": "ICETEX and the Colombian foreign ministry",
+    "type": "government",
+    "hosts": [
+      "CO"
+    ],
+    "levels": [
+      "master",
+      "short"
+    ],
+    "funding": "varies",
+    "covers": [
+      "Monthly allowance"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CO"
+      ],
+      "note": "For foreigners aged 18 to 50 living outside Colombia."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The last call closed on 5 June 2026. Expect a similar date in 2027."
+    },
+    "url": "https://cancilleria.gov.co/sala-de-prensa/noticias/colombia-abre-convocatoria-de-hasta-70-becas-para-que-extranjeros-realicen-estudios-de-posgrado-y-espanol-en-nuestro-pais",
+    "summary": "Up to 70 awards for postgraduate study or Spanish courses.",
+    "sources": [
+      {
+        "url": "https://cancilleria.gov.co/sala-de-prensa/noticias/colombia-abre-convocatoria-de-hasta-70-becas-para-que-extranjeros-realicen-estudios-de-posgrado-y-espanol-en-nuestro-pais",
+        "title": "Colombian foreign ministry: call",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

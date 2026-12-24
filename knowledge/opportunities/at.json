@@ -41,5 +41,102 @@
       "per": "month",
       "note": "2025/26 rate"
     }
+  },
+  {
+    "id": "ista-phd",
+    "name": "ISTA PhD Programme",
+    "provider": "Institute of Science and Technology Austria",
+    "type": "university",
+    "hosts": [
+      "AT"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "No tuition",
+      "Employment contract with salary",
+      "Social security"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-08",
+      "text": "8 January 2027, 3pm CET."
+    },
+    "url": "https://phd.ista.ac.at/phd-application-admission/",
+    "summary": "A funded, English-language science PhD near Vienna. You can apply with a bachelor's or a master's degree.",
+    "sources": [
+      {
+        "url": "https://phd.ista.ac.at/phd-application-admission/",
+        "title": "ISTA: PhD application and admissions",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 3053,
+      "currency": "EUR",
+      "per": "month",
+      "max": 3673,
+      "note": "Before tax, 2026 rates, paid 14 times a year"
+    },
+    "fields": [
+      "Biology",
+      "Physics",
+      "Mathematics",
+      "Computer science",
+      "Chemistry",
+      "Neuroscience"
+    ]
+  },
+  {
+    "id": "ernst-mach-asea-phd",
+    "name": "Ernst Mach Grant ASEA-UNINET: Full PhD",
+    "provider": "OeAD",
+    "type": "government",
+    "hosts": [
+      "AT"
+    ],
+    "levels": [
+      "phd",
+      "research"
+    ],
+    "funding": "full",
+    "covers": [
+      "Monthly grant for up to 36 months"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "ID",
+        "MY",
+        "PH",
+        "TH",
+        "VN"
+      ]
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-03-01",
+      "text": "1 March 2027."
+    },
+    "url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant/faq-ernst-mach-grant-asea-uninet",
+    "summary": "A full doctorate in Austria, or a shorter postdoctoral stay, for people from five Southeast Asian countries.",
+    "sources": [
+      {
+        "url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant/faq-ernst-mach-grant-asea-uninet",
+        "title": "OeAD: Ernst Mach Grant ASEA-UNINET",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "requirements": [
+      "Usually 35 or younger for the PhD grant",
+      "Agreement from an Austrian host university"
+    ]
   }
 ]

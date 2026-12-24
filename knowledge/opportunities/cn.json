@@ -86,5 +86,178 @@
       "max": 3000,
       "note": "Undergraduate to master's level"
     }
+  },
+  {
+    "id": "anso-cas-twas-unesco",
+    "name": "ANSO-CAS-TWAS/UNESCO PhD Scholarship",
+    "provider": "TWAS, UNESCO and the Chinese Academy of Sciences",
+    "type": "multilateral",
+    "hosts": [
+      "CN"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Living allowance"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "regions": [
+        "DEVELOPING"
+      ],
+      "exclude": [
+        "CN"
+      ],
+      "note": "For citizens of developing countries other than China."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-02-28",
+      "text": "28 February 2027."
+    },
+    "url": "https://twas.org/opportunities/fellowships/phd",
+    "summary": "Up to four years of doctoral study at Chinese Academy of Sciences institutions.",
+    "sources": [
+      {
+        "url": "https://twas.org/opportunities/fellowships/phd",
+        "title": "TWAS: PhD fellowships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "fields": [
+      "Science",
+      "Engineering",
+      "Environment"
+    ]
+  },
+  {
+    "id": "schwarzman-scholars",
+    "name": "Schwarzman Scholars",
+    "provider": "Tsinghua University",
+    "type": "foundation",
+    "hosts": [
+      "CN"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Room and board",
+      "Travel",
+      "Living allowance"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "Aged 18 to 28. Applicants with a Chinese passport use a separate route."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Applications for 2028-29 run from April to September 2027."
+    },
+    "url": "https://www.schwarzmanscholars.org/admissions/",
+    "summary": "A one-year master's in global affairs in Beijing.",
+    "sources": [
+      {
+        "url": "https://www.schwarzmanscholars.org/admissions/",
+        "title": "Schwarzman Scholars: admissions",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "tsinghua-university",
+    "fields": [
+      "Global affairs",
+      "Public policy",
+      "Economics"
+    ]
+  },
+  {
+    "id": "yenching-academy",
+    "name": "Yenching Academy Fellowship",
+    "provider": "Peking University",
+    "type": "university",
+    "hosts": [
+      "CN"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Accommodation",
+      "Monthly allowance",
+      "One return trip"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "Applicants from the Chinese mainland, Hong Kong, Macao and Taiwan have separate routes."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "International applications for 2027 closed on 30 November 2026. Expect a similar date in 2027.",
+      "date": "2027-11-30"
+    },
+    "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+    "summary": "An interdisciplinary master's in China studies, taught in English.",
+    "sources": [
+      {
+        "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+        "title": "Yenching Academy: admissions",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "peking-university",
+    "fields": [
+      "China studies",
+      "Humanities",
+      "Social sciences"
+    ]
+  },
+  {
+    "id": "sjtu-shanghai-government",
+    "name": "Shanghai Government and SJTU Scholarships",
+    "provider": "Shanghai Jiao Tong University",
+    "type": "university",
+    "hosts": [
+      "CN"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "varies",
+    "covers": [],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CN"
+      ],
+      "note": "For international students. Master's applicants must be under 35 and doctoral applicants under 40."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-03-31",
+      "text": "31 March 2027. The Chinese Government Scholarship round at SJTU closes on 15 February 2027."
+    },
+    "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/846",
+    "summary": "City and university funding for international students in Shanghai.",
+    "sources": [
+      {
+        "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/846",
+        "title": "SJTU: scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "shanghai-jiao-tong-university"
   }
 ]

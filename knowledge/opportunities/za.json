@@ -1,0 +1,43 @@
+[
+  {
+    "id": "mandela-rhodes",
+    "name": "Mandela Rhodes Scholarship",
+    "provider": "Mandela Rhodes Foundation",
+    "type": "foundation",
+    "hosts": [
+      "ZA"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Study materials",
+      "Medical aid",
+      "Accommodation and meals",
+      "Travel"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "regions": [
+        "AFRICA"
+      ],
+      "note": "For citizens of any African country aged 19 to 29 in the year they apply."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Applications for 2028 open on 9 March 2027."
+    },
+    "url": "https://www.mandelarhodes.org/scholarship/apply/",
+    "summary": "An honours or master's degree in South Africa with a leadership programme.",
+    "sources": [
+      {
+        "url": "https://www.mandelarhodes.org/scholarship/apply/",
+        "title": "Mandela Rhodes Foundation: apply",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

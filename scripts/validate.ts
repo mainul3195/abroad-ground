@@ -7,6 +7,7 @@ const root = path.join(import.meta.dirname, "..", "knowledge");
 let failures = 0;
 const counts: Record<string, number> = {};
 const ids = new Set<string>();
+const links: [string, string][] = [];
 
 function check(dir: string, schema: z.ZodType, many: boolean) {
   const folder = path.join(root, dir);
@@ -25,6 +26,7 @@ function check(dir: string, schema: z.ZodType, many: boolean) {
         console.error(`✗ duplicate id ${label}`);
       }
       ids.add(key);
+      if (item.universityId) links.push([label, item.universityId]);
       counts[dir] = (counts[dir] ?? 0) + 1;
     }
   }
@@ -34,5 +36,11 @@ check("countries", Country, false);
 check("opportunities", Opportunity, true);
 check("universities", University, true);
 check("comments", Comment, true);
+for (const [label, id] of links) {
+  if (!ids.has(`universities:${id}`)) {
+    failures++;
+    console.error(`✗ ${label} points to an unknown university: ${id}`);
+  }
+}
 console.log(counts, failures ? `${failures} problem(s)` : "all valid");
 process.exit(failures ? 1 : 0);

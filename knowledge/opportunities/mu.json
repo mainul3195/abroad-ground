@@ -1,0 +1,62 @@
+[
+  {
+    "id": "mauritius-africa",
+    "name": "Mauritius-Africa Scholarship Scheme",
+    "provider": "Government of Mauritius",
+    "type": "government",
+    "hosts": [
+      "MU"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition up to MUR 100,000 or MUR 160,000 a year",
+      "Monthly allowance"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "regions": [
+        "AFRICA"
+      ],
+      "exclude": [
+        "MU"
+      ],
+      "note": "For citizens of African Union or African Commonwealth countries. An agency in your country must nominate you."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Reported as 31 March 2027. Your nominating agency closes earlier.",
+      "date": "2027-03-31"
+    },
+    "url": "https://tertiaryeducation.govmu.org/te/wp-content/uploads/2026/10/Guidelines-MASS-2027.pdf",
+    "summary": "Full-time study at public universities in Mauritius.",
+    "sources": [
+      {
+        "url": "https://tertiaryeducation.govmu.org/te/wp-content/uploads/2026/10/Guidelines-MASS-2027.pdf",
+        "title": "Mauritius-Africa Scholarship guidelines 2027",
+        "kind": "official",
+        "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.opportunitiesforafricans.com/",
+        "title": "Opportunities for Africans",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 16500,
+      "currency": "MUR",
+      "per": "month",
+      "note": "Up to this amount"
+    },
+    "requirements": [
+      "Over 18 and under 26 for undergraduate study",
+      "Under 40 for research degrees"
+    ]
+  }
+]

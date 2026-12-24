@@ -1,0 +1,47 @@
+[
+  {
+    "id": "iceland-government",
+    "name": "Icelandic Government Scholarships",
+    "provider": "Árni Magnússon Institute for Icelandic Studies",
+    "type": "government",
+    "hosts": [
+      "IS"
+    ],
+    "levels": [
+      "bachelor",
+      "short"
+    ],
+    "funding": "full",
+    "covers": [
+      "Registration fees",
+      "Monthly allowance from September to April"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "IS"
+      ],
+      "note": "Students from the United States apply through Fulbright."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "1 December every year.",
+      "date": "2027-12-01"
+    },
+    "url": "https://www.arnastofnun.is/en/about-scholarship",
+    "summary": "A year of Icelandic as a second language at the University of Iceland.",
+    "sources": [
+      {
+        "url": "https://www.arnastofnun.is/en/about-scholarship",
+        "title": "Árni Magnússon Institute: about the scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-iceland",
+    "fields": [
+      "Icelandic language",
+      "Humanities"
+    ]
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "mexico-excellence",
+    "name": "Mexican Government Scholarships of Excellence",
+    "provider": "Mexican Ministry of Foreign Affairs",
+    "type": "government",
+    "hosts": [
+      "MX"
+    ],
+    "levels": [
+      "master",
+      "phd",
+      "research",
+      "short"
+    ],
+    "funding": "full",
+    "covers": [
+      "Monthly allowance",
+      "International flights",
+      "Health insurance from the seventh month",
+      "Mexican visa fee"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "exclude": [
+        "MX"
+      ],
+      "note": "More than 170 countries took part in 2026. The call's annex has the list."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2026 call ran from 21 May to 22 June. Expect similar dates in 2027.",
+      "date": "2027-06-22"
+    },
+    "url": "https://www.gob.mx/amexcid/acciones-y-programas/becas-para-extranjeros-29785",
+    "summary": "Study and research stays at about 90 Mexican institutions.",
+    "sources": [
+      {
+        "url": "https://www.gob.mx/amexcid/acciones-y-programas/becas-para-extranjeros-29785",
+        "title": "AMEXCID: Becas de Excelencia 2026",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

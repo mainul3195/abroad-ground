@@ -47,5 +47,84 @@
       "per": "month",
       "note": "Paid every four months after a progress report"
     }
+  },
+  {
+    "id": "monash-malaysia-gems",
+    "name": "Global Excellence and Mobility Scholarship (GEMS)",
+    "provider": "Monash University Malaysia",
+    "type": "university",
+    "hosts": [
+      "MY"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Full tuition for up to four years",
+      "Monthly allowance for 42 months",
+      "MYR 9,000 travel grant"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "The 2027 intake is open. You must enrol by 31 December 2027."
+    },
+    "url": "https://www.monash.edu.my/research/support-and-scholarships/gems-scholarship",
+    "summary": "Fifteen PhD awards a year, with time in Australia, Indonesia or India.",
+    "sources": [
+      {
+        "url": "https://www.monash.edu.my/research/support-and-scholarships/gems-scholarship",
+        "title": "Monash University Malaysia: GEMS",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 2950,
+      "currency": "MYR",
+      "per": "month",
+      "note": "In Malaysia. MYR 8,500 a month while in Australia"
+    }
+  },
+  {
+    "id": "upm-igss",
+    "name": "International Graduate Student Scholarship",
+    "provider": "Universiti Putra Malaysia",
+    "type": "university",
+    "hosts": [
+      "MY"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "funding": "partial",
+    "covers": [
+      "30% to 50% off tuition"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "MY"
+      ],
+      "note": "For international PhD students."
+    },
+    "deadline": {
+      "status": "unknown",
+      "text": "The last round opened in August 2026. We could not confirm the next one."
+    },
+    "url": "https://sgs.upm.edu.my/financial_assistance_scholarships/scholarship_financial_assistance_upm/international_graduate_student_scholarship_igss-1402",
+    "summary": "A tuition discount for new and early-stage doctoral students.",
+    "sources": [
+      {
+        "url": "https://sgs.upm.edu.my/financial_assistance_scholarships/scholarship_financial_assistance_upm/international_graduate_student_scholarship_igss-1402",
+        "title": "UPM School of Graduate Studies: IGSS",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "universiti-putra-malaysia"
   }
 ]

@@ -1,0 +1,43 @@
+[
+  {
+    "id": "guillaume-dupaix",
+    "name": "Guillaume Dupaix International Master's Scholarship",
+    "provider": "University of Luxembourg",
+    "type": "university",
+    "hosts": [
+      "LU"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "About EUR 11,000 a year for up to two years"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "For EU and non-EU students."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The last deadline was 31 March 2026. Expect a similar date in 2027.",
+      "date": "2027-03-31"
+    },
+    "url": "https://www.uni.lu/life-en/financial-support/scholarships/guillaume-dupaix-international-masters-scholarship/",
+    "summary": "Living support for strong students starting a master's in Luxembourg.",
+    "sources": [
+      {
+        "url": "https://www.uni.lu/life-en/financial-support/scholarships/guillaume-dupaix-international-masters-scholarship/",
+        "title": "University of Luxembourg: Guillaume Dupaix",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-luxembourg",
+    "stipend": {
+      "min": 11000,
+      "currency": "EUR",
+      "per": "year"
+    }
+  }
+]

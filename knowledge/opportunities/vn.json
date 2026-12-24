@@ -1,0 +1,37 @@
+[
+  {
+    "id": "vinuni-undergraduate",
+    "name": "VinUniversity Undergraduate Scholarships",
+    "provider": "VinUniversity",
+    "type": "university",
+    "hosts": [
+      "VN"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "varies",
+    "covers": [
+      "50% to 100% of tuition",
+      "Living costs on the top award"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Depends on the admission round. Check the key dates page."
+    },
+    "url": "https://admissions.vinuni.edu.vn/scholarship-and-financial-aid/undergraduate-programs/scholarships/",
+    "summary": "Merit scholarships at a private university in Hanoi, with extra aid for students in need.",
+    "sources": [
+      {
+        "url": "https://admissions.vinuni.edu.vn/scholarship-and-financial-aid/undergraduate-programs/scholarships/",
+        "title": "VinUniversity: scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "vinuniversity"
+  }
+]

@@ -1,4 +1,4 @@
-"""Builds knowledge/universities/all.json from the list below. Keeps only sites that answer. Some refuse scripts (403), which still shows the address is right."""
+"""Builds knowledge/universities/all.json from the list below. Keeps only sites that answer. Some refuse scripts (403, 405, 429), which still shows the address is right."""
 import concurrent.futures as cf, datetime, json, pathlib, re, ssl, subprocess, unicodedata
 LIST = """
 GB|University of Oxford|Oxford|www.ox.ac.uk
@@ -177,10 +177,158 @@ RS|University of Belgrade|Belgrade|bg.ac.rs
 UA|Taras Shevchenko National University of Kyiv|Kyiv|knu.ua
 FJ|University of the South Pacific|Suva|www.usp.ac.fj
 JM|University of the West Indies, Mona|Kingston|www.mona.uwi.edu
+GB|Imperial College London|London|www.imperial.ac.uk
+GB|University of Warwick|Coventry|warwick.ac.uk
+GB|University of Bristol|Bristol|www.bristol.ac.uk
+GB|University of Leeds|Leeds|www.leeds.ac.uk
+GB|University of Sussex|Brighton|www.sussex.ac.uk
+GB|University of Nottingham|Nottingham|www.nottingham.ac.uk
+GB|University of Westminster|London|www.westminster.ac.uk
+GB|King's College London|London|www.kcl.ac.uk
+GB|London School of Economics and Political Science|London|www.lse.ac.uk
+GB|University of Sheffield|Sheffield|www.sheffield.ac.uk
+GB|University of Birmingham|Birmingham|www.birmingham.ac.uk
+GB|University of Southampton|Southampton|www.southampton.ac.uk
+GB|Durham University|Durham|www.durham.ac.uk
+GB|University of St Andrews|St Andrews|www.st-andrews.ac.uk
+GB|Cardiff University|Cardiff|www.cardiff.ac.uk
+GB|Queen's University Belfast|Belfast|www.qub.ac.uk
+US|Harvard University|Cambridge, Massachusetts|www.harvard.edu
+US|Yale University|New Haven, Connecticut|www.yale.edu
+US|Princeton University|Princeton, New Jersey|www.princeton.edu
+US|Columbia University|New York|www.columbia.edu
+US|University of Notre Dame|Notre Dame, Indiana|www.nd.edu
+US|Brown University|Providence, Rhode Island|www.brown.edu
+US|Washington and Lee University|Lexington, Virginia|www.wlu.edu
+US|Duke University|Durham, North Carolina|duke.edu
+US|Bowdoin College|Brunswick, Maine|www.bowdoin.edu
+US|Amherst College|Amherst, Massachusetts|www.amherst.edu
+US|Clark University|Worcester, Massachusetts|www.clarku.edu
+US|Berea College|Berea, Kentucky|www.berea.edu
+US|Carnegie Mellon University|Pittsburgh, Pennsylvania|www.cmu.edu
+US|University of Illinois Urbana-Champaign|Urbana, Illinois|illinois.edu
+US|University of Texas at Austin|Austin, Texas|www.utexas.edu
+US|University of Washington|Seattle, Washington|www.washington.edu
+US|Purdue University|West Lafayette, Indiana|www.purdue.edu
+CA|York University|Toronto|www.yorku.ca
+CA|University of Manitoba|Winnipeg|umanitoba.ca
+CA|McMaster University|Hamilton|www.mcmaster.ca
+CA|University of Calgary|Calgary|www.ucalgary.ca
+CA|University of Ottawa|Ottawa|www.uottawa.ca
+CA|Université de Montréal|Montreal|www.umontreal.ca
+CA|Dalhousie University|Halifax|www.dal.ca
+CA|Simon Fraser University|Burnaby|www.sfu.ca
+AU|UNSW Sydney|Sydney|www.unsw.edu.au
+AU|University of Western Australia|Perth|www.uwa.edu.au
+AU|University of Adelaide|Adelaide|www.adelaide.edu.au
+AU|Macquarie University|Sydney|www.mq.edu.au
+AU|Deakin University|Melbourne|www.deakin.edu.au
+NZ|Victoria University of Wellington|Wellington|www.wgtn.ac.nz
+NZ|Massey University|Palmerston North|www.massey.ac.nz
+IE|University College Cork|Cork|www.ucc.ie
+DE|Humboldt University of Berlin|Berlin|www.hu-berlin.de
+DE|Technical University of Berlin|Berlin|www.tu.berlin
+DE|Karlsruhe Institute of Technology|Karlsruhe|www.kit.edu
+DE|University of Bonn|Bonn|www.uni-bonn.de
+DE|University of Göttingen|Göttingen|www.uni-goettingen.de
+DE|TU Dresden|Dresden|tu-dresden.de
+FR|École normale supérieure - PSL|Paris|www.ens.psl.eu
+FR|ENS de Lyon|Lyon|www.ens-lyon.fr
+FR|Institut Polytechnique de Paris|Palaiseau|www.ip-paris.fr
+FR|Université Grenoble Alpes|Grenoble|www.univ-grenoble-alpes.fr
+FR|University of Bordeaux|Bordeaux|www.u-bordeaux.fr
+NL|Radboud University|Nijmegen|www.ru.nl
+NL|University of Twente|Enschede|www.utwente.nl
+NL|University of Groningen|Groningen|www.rug.nl
+NL|Eindhoven University of Technology|Eindhoven|www.tue.nl
+NL|Utrecht University|Utrecht|www.uu.nl
+NL|Maastricht University|Maastricht|www.maastrichtuniversity.nl
+BE|University of Liège|Liège|www.uliege.be
+CH|University of Lausanne|Lausanne|www.unil.ch
+AT|University of Graz|Graz|www.uni-graz.at
+IT|Bocconi University|Milan|www.unibocconi.it
+IT|Politecnico di Torino|Turin|www.polito.it
+IT|University of Trento|Trento|www.unitn.it
+ES|Pompeu Fabra University|Barcelona|www.upf.edu
+ES|Complutense University of Madrid|Madrid|www.ucm.es
+ES|University of Valencia|Valencia|www.uv.es
+PT|NOVA University Lisbon|Lisbon|www.unl.pt
+SE|Chalmers University of Technology|Gothenburg|www.chalmers.se
+SE|Linköping University|Linköping|liu.se
+SE|Umeå University|Umeå|www.umu.se
+SE|University of Gothenburg|Gothenburg|www.gu.se
+SE|Stockholm University|Stockholm|www.su.se
+FI|Tampere University|Tampere|www.tuni.fi
+FI|University of Oulu|Oulu|www.oulu.fi
+DK|Aalborg University|Aalborg|www.aau.dk
+DK|University of Southern Denmark|Odense|www.sdu.dk
+PL|AGH University of Krakow|Kraków|www.agh.edu.pl
+PL|Warsaw University of Technology|Warsaw|www.pw.edu.pl
+CZ|Czech Technical University in Prague|Prague|www.cvut.cz
+RO|University of Bucharest|Bucharest|unibuc.ro
+LT|Kaunas University of Technology|Kaunas|ktu.edu
+GR|Aristotle University of Thessaloniki|Thessaloniki|www.auth.gr
+JP|Okinawa Institute of Science and Technology|Onna, Okinawa|www.oist.jp
+JP|Nagoya University|Nagoya|en.nagoya-u.ac.jp
+JP|Kyushu University|Fukuoka|www.kyushu-u.ac.jp
+JP|Waseda University|Tokyo|www.waseda.jp
+KR|POSTECH|Pohang|www.postech.ac.kr
+KR|UNIST|Ulsan|www.unist.ac.kr
+KR|Korea University|Seoul|www.korea.ac.kr
+CN|Shanghai Jiao Tong University|Shanghai|en.sjtu.edu.cn
+CN|Nanjing University|Nanjing|www.nju.edu.cn
+CN|University of Science and Technology of China|Hefei|en.ustc.edu.cn
+HK|City University of Hong Kong|Hong Kong|www.cityu.edu.hk
+HK|Hong Kong Polytechnic University|Hong Kong|www.polyu.edu.hk
+SG|Singapore Management University|Singapore|www.smu.edu.sg
+MY|Universiti Kebangsaan Malaysia|Bangi|www.ukm.my
+MY|Universiti Teknologi Malaysia|Johor Bahru|www.utm.my
+ID|Bandung Institute of Technology|Bandung|www.itb.ac.id
+VN|VinUniversity|Hanoi|vinuni.edu.vn
+TH|Chiang Mai University|Chiang Mai|www.cmu.ac.th
+PH|Ateneo de Manila University|Quezon City|www.ateneo.edu
+IN|Indian Institute of Technology Delhi|New Delhi|home.iitd.ac.in
+IN|Indian Institute of Technology Madras|Chennai|www.iitm.ac.in
+PK|National University of Sciences and Technology|Islamabad|nust.edu.pk
+PK|Quaid-i-Azam University|Islamabad|qau.edu.pk
+LK|University of Peradeniya|Peradeniya|www.pdn.ac.lk
+TR|Koç University|Istanbul|www.ku.edu.tr
+TR|Bilkent University|Ankara|w3.bilkent.edu.tr
+TR|Sabancı University|Istanbul|www.sabanciuniv.edu
+AE|American University of Sharjah|Sharjah|www.aus.edu
+IL|Technion - Israel Institute of Technology|Haifa|www.technion.ac.il
+IL|Tel Aviv University|Tel Aviv|english.tau.ac.il
+ZA|University of Pretoria|Pretoria|www.up.ac.za
+ZA|University of Johannesburg|Johannesburg|www.uj.ac.za
+ZA|University of KwaZulu-Natal|Durban|ukzn.ac.za
+KE|Kenyatta University|Nairobi|www.ku.ac.ke
+NG|University of Lagos|Lagos|unilag.edu.ng
+GH|Kwame Nkrumah University of Science and Technology|Kumasi|www.knust.edu.gh
+TZ|University of Dar es Salaam|Dar es Salaam|www.udsm.ac.tz
+MU|University of Mauritius|Moka|www.uom.ac.mu
+SN|Cheikh Anta Diop University|Dakar|www.ucad.sn
+TN|University of Tunis El Manar|Tunis|utm.rnu.tn
+ZM|University of Zambia|Lusaka|www.unza.zm
+BW|University of Botswana|Gaborone|www.ub.bw
+NA|University of Namibia|Windhoek|www.unam.edu.na
+AR|National University of La Plata|La Plata|unlp.edu.ar
+AR|National University of Córdoba|Córdoba|www.unc.edu.ar
+BR|Federal University of Rio de Janeiro|Rio de Janeiro|ufrj.br
+CO|National University of Colombia|Bogotá|unal.edu.co
+CR|University of Costa Rica|San José|www.ucr.ac.cr
+UY|University of the Republic|Montevideo|udelar.edu.uy
+EC|San Francisco University of Quito|Quito|www.usfq.edu.ec
+TT|University of the West Indies, St Augustine|St Augustine|sta.uwi.edu
+GE|Tbilisi State University|Tbilisi|www.tsu.ge
+UZ|National University of Uzbekistan|Tashkent|nuu.uz
+KG|American University of Central Asia|Bishkek|auca.kg
+MN|National University of Mongolia|Ulaanbaatar|www.num.edu.mn
+KH|Royal University of Phnom Penh|Phnom Penh|www.rupp.edu.kh
+RS|University of Novi Sad|Novi Sad|www.uns.ac.rs
 """
 rows = [line.split("|") for line in LIST.strip().splitlines()]
-def answers(host):
-    r = subprocess.run(["curl", "-sSL", "-m", "9", "-o", "/dev/null", "-w", "%{http_code}", "-A", "Mozilla/5.0 (link check)", f"https://{host}/"], capture_output=True, text=True)
+def answers(host, wait=9):
+    r = subprocess.run(["curl", "-sSL", "-m", str(wait), "-o", "/dev/null", "-w", "%{http_code}", "-A", "Mozilla/5.0 (link check)", f"https://{host}/"], capture_output=True, text=True)
     return r.stdout.strip()[-3:]
 def slug(s):
     s = unicodedata.normalize("NFD", s.lower().replace("ı", "i")).encode("ascii", "ignore").decode()
@@ -188,13 +336,22 @@ def slug(s):
 today = datetime.date.today().isoformat()
 with cf.ThreadPoolExecutor(24) as pool:
     codes = list(pool.map(answers, [r[3] for r in rows]))
+# A slow site is not a dead site, so try the failures again with fewer at once and more time.
+failed = [i for i, code in enumerate(codes) if code == "000" or code[0] == "5"]
+with cf.ThreadPoolExecutor(8) as pool:
+    for i, code in zip(failed, pool.map(lambda i: answers(rows[i][3], 20), failed)):
+        codes[i] = code
+path = pathlib.Path(__file__).parent.parent / "knowledge/universities/all.json"
+before = {u["id"]: u for u in json.loads(path.read_text())} if path.exists() else {}
 out, dropped = [], []
 for (country, name, city, host), code in zip(rows, codes):
-    if code not in ("200", "202", "301", "403"):
+    if code == "000" and slug(name) in before:  # no answer today: keep the old record and its old check date
+        out.append(before[slug(name)])
+        continue
+    if code not in ("200", "202", "301", "403", "405", "429"):
         dropped.append(f"{name} ({code})")
         continue
     url = f"https://{host}/"
     out.append(dict(id=slug(name), name=name, country=country, city=city, url=url, sources=[dict(url=url, title=f"{name} website", kind="official", checked=today)]))
-path = pathlib.Path(__file__).parent.parent / "knowledge/universities/all.json"
 path.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n")
 print(len(out), "kept;", len(dropped), "dropped:", "; ".join(dropped))

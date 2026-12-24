@@ -230,5 +230,264 @@
       "per": "year",
       "note": "2027 rate"
     }
+  },
+  {
+    "id": "sydney-international-stipend",
+    "name": "Sydney International Research Scholarships",
+    "provider": "University of Sydney",
+    "type": "university",
+    "hosts": [
+      "AU"
+    ],
+    "levels": [
+      "phd",
+      "research"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Living allowance",
+      "Relocation and thesis allowance"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "AU",
+        "NZ"
+      ]
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "10 September 2027 for research periods one and two of 2028.",
+      "date": "2027-09-10"
+    },
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "summary": "Funding for international research students.",
+    "sources": [
+      {
+        "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+        "title": "University of Sydney: RTP international",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-sydney",
+    "stipend": {
+      "min": 44293,
+      "currency": "AUD",
+      "per": "year",
+      "note": "2027 rate"
+    }
+  },
+  {
+    "id": "sydney-vice-chancellor",
+    "name": "Vice-Chancellor's International Scholarships Scheme",
+    "provider": "University of Sydney",
+    "type": "university",
+    "hosts": [
+      "AU"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "AUD 5,000 to AUD 60,000 in the first year"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "AU",
+        "NZ"
+      ],
+      "note": "You are considered automatically with an unconditional offer."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-02-15",
+      "text": "For semester 2, 2027: rounds on 15 February, 22 March and 3 May 2027."
+    },
+    "url": "https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-scholarships-scheme.html",
+    "summary": "Merit awards for international students on coursework degrees.",
+    "sources": [
+      {
+        "url": "https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-scholarships-scheme.html",
+        "title": "University of Sydney: VCIS",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-sydney",
+    "stipend": {
+      "min": 5000,
+      "currency": "AUD",
+      "per": "once",
+      "max": 60000
+    }
+  },
+  {
+    "id": "queensland-graduate-school",
+    "name": "UQ Graduate School Scholarships",
+    "provider": "University of Queensland",
+    "type": "university",
+    "hosts": [
+      "AU"
+    ],
+    "levels": [
+      "phd",
+      "research"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Living allowance",
+      "Single overseas health cover"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-05-31",
+      "text": "Rounds close on 31 May and 4 October 2027. A January round also runs; check whether it takes international applicants."
+    },
+    "url": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+    "summary": "Funding for research degrees, for about three and a half years.",
+    "sources": [
+      {
+        "url": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+        "title": "UQ Graduate School Scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-queensland",
+    "stipend": {
+      "min": 40600,
+      "currency": "AUD",
+      "per": "year",
+      "note": "2027 rate"
+    }
+  },
+  {
+    "id": "anu-chancellors",
+    "name": "ANU Chancellor's International Scholarship",
+    "provider": "Australian National University",
+    "type": "university",
+    "hosts": [
+      "AU"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "tuition",
+    "covers": [
+      "25% or 50% off tuition"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "AU",
+        "NZ"
+      ],
+      "note": "Considered automatically. The size depends on your country and level."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Follows the admission rounds. We could not confirm the terms for the second half of 2027."
+    },
+    "url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-chancellors-international-scholarship",
+    "summary": "A tuition discount for the whole degree.",
+    "sources": [
+      {
+        "url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-chancellors-international-scholarship",
+        "title": "ANU Chancellor's International Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "australian-national-university"
+  },
+  {
+    "id": "unsw-international-award",
+    "name": "UNSW International Student Award",
+    "provider": "UNSW Sydney",
+    "type": "university",
+    "hosts": [
+      "AU"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "20% off tuition every year"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "exclude": [
+        "AU",
+        "NZ"
+      ],
+      "note": "For citizens of the countries UNSW lists."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Applied to your offer when you start in 2027."
+    },
+    "url": "https://www.scholarships.unsw.edu.au/international-student-award",
+    "summary": "A tuition discount for the whole programme, which you can combine with other UNSW awards.",
+    "sources": [
+      {
+        "url": "https://www.scholarships.unsw.edu.au/international-student-award",
+        "title": "UNSW: International Student Award",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "unsw-sydney"
+  },
+  {
+    "id": "adelaide-merit",
+    "name": "Adelaide Merit Scholarships",
+    "provider": "Adelaide University",
+    "type": "university",
+    "hosts": [
+      "AU"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "15% off tuition",
+      "Higher tiers of 25% and 50%"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "AU",
+        "NZ"
+      ],
+      "note": "For new international students."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Follows the admission rounds."
+    },
+    "url": "https://adelaide.edu.au/study/scholarships/int/adelaide-merit-scholarship-15/",
+    "summary": "A tuition discount for the normal length of your degree. Top tiers need high grades and places are limited.",
+    "sources": [
+      {
+        "url": "https://adelaide.edu.au/study/scholarships/int/adelaide-merit-scholarship-15/",
+        "title": "Adelaide University: Merit Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
   }
 ]

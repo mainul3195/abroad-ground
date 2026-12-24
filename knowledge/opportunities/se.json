@@ -216,5 +216,177 @@
         "checked": "2026-12-24"
       }
     ]
+  },
+  {
+    "id": "chalmers-scholarships",
+    "name": "Chalmers Scholarships for Fee-Paying Students",
+    "provider": "Chalmers University of Technology",
+    "type": "university",
+    "hosts": [
+      "SE"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "Part of the tuition fee. Avancez and IPOET cover 75%"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CH"
+      ],
+      "excludeRegions": [
+        "EEA"
+      ],
+      "note": "For students from outside the EU, EEA and Switzerland who pay tuition."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-02-01",
+      "text": "Open from mid-December 2026 to 1 February 2027."
+    },
+    "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+    "summary": "One application covers several funds, including Avancez, IPOET and Adlerbert.",
+    "sources": [
+      {
+        "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+        "title": "Chalmers: scholarships for fee-paying students",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "chalmers-university-of-technology",
+    "fields": [
+      "Engineering",
+      "Architecture",
+      "Technology"
+    ]
+  },
+  {
+    "id": "linkoping-international",
+    "name": "LiU International Scholarship",
+    "provider": "Linköping University",
+    "type": "university",
+    "hosts": [
+      "SE"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "50% off tuition"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CH"
+      ],
+      "excludeRegions": [
+        "EEA"
+      ],
+      "note": "For students from outside the EU, EEA and Switzerland who pay tuition."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-04-05",
+      "text": "Open from 1 to 5 April 2027."
+    },
+    "url": "https://liu.se/en/article/scholarships",
+    "summary": "A tuition discount for strong master's students.",
+    "sources": [
+      {
+        "url": "https://liu.se/en/article/scholarships",
+        "title": "Linköping University: scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "linkoping-university"
+  },
+  {
+    "id": "umea-scholarship",
+    "name": "Umeå University Scholarship",
+    "provider": "Umeå University",
+    "type": "university",
+    "hosts": [
+      "SE"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "tuition",
+    "covers": [
+      "Tuition waiver"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CH"
+      ],
+      "excludeRegions": [
+        "EEA"
+      ],
+      "note": "For students from outside the EU, EEA and Switzerland who pay tuition."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-03-05",
+      "text": "Register your interest by 5 March 2027. Invitations go out in early February."
+    },
+    "url": "https://www.umu.se/en/education/application-and-admission/scholarships/",
+    "summary": "Tuition waivers for admitted fee-paying students.",
+    "sources": [
+      {
+        "url": "https://www.umu.se/en/education/application-and-admission/scholarships/",
+        "title": "Umeå University: scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "umea-university"
+  },
+  {
+    "id": "gothenburg-axel-adler",
+    "name": "Axel Adler Scholarship",
+    "provider": "University of Gothenburg",
+    "type": "university",
+    "hosts": [
+      "SE"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "tuition",
+    "covers": [
+      "Tuition waiver"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CH"
+      ],
+      "excludeRegions": [
+        "EEA"
+      ],
+      "note": "For students from outside the EU, EEA and Switzerland who pay tuition."
+    },
+    "deadline": {
+      "status": "unknown",
+      "text": "We could not confirm the 2027 dates."
+    },
+    "url": "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students",
+    "summary": "A tuition waiver for fee-paying master's students.",
+    "sources": [
+      {
+        "url": "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students",
+        "title": "University of Gothenburg: scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
   }
 ]

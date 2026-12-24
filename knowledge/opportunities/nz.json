@@ -60,5 +60,129 @@
         "checked": "2026-12-24"
       }
     ]
+  },
+  {
+    "id": "auckland-doctoral",
+    "name": "University of Auckland Doctoral Scholarship",
+    "provider": "University of Auckland",
+    "type": "university",
+    "hosts": [
+      "NZ"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Living allowance for up to 42 months",
+      "Health insurance"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-02-01",
+      "text": "Apply by 1 February, 1 May, 1 August or 1 November 2027."
+    },
+    "url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/scholarship-types/postgraduate-scholarships/doctoral-scholarships.html",
+    "summary": "Four rounds a year for doctoral students of any nationality.",
+    "sources": [
+      {
+        "url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/scholarship-types/postgraduate-scholarships/doctoral-scholarships.html",
+        "title": "University of Auckland: doctoral scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-auckland",
+    "stipend": {
+      "min": 36887,
+      "currency": "NZD",
+      "per": "year",
+      "note": "2027 rate"
+    }
+  },
+  {
+    "id": "otago-doctoral",
+    "name": "University of Otago Doctoral Scholarship",
+    "provider": "University of Otago",
+    "type": "university",
+    "hosts": [
+      "NZ"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition at the domestic rate",
+      "Living allowance for 36 months"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Check the scholarship page for the next round."
+    },
+    "url": "https://www.otago.ac.nz/international/future-students/fees-scholarships/international-scholarships",
+    "summary": "Merit funding for doctoral students in any subject.",
+    "sources": [
+      {
+        "url": "https://www.otago.ac.nz/international/future-students/fees-scholarships/international-scholarships",
+        "title": "University of Otago: international scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-otago",
+    "stipend": {
+      "min": 34128,
+      "currency": "NZD",
+      "per": "year"
+    }
+  },
+  {
+    "id": "wellington-doctoral",
+    "name": "Wellington Doctoral Scholarships",
+    "provider": "Victoria University of Wellington",
+    "type": "university",
+    "hosts": [
+      "NZ"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition at the domestic rate",
+      "Living allowance for up to three years"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-03-01",
+      "text": "Rounds close on 1 March, 1 July and 1 November each year."
+    },
+    "url": "https://www.wgtn.ac.nz/scholarships/current/wellington-doctoral-scholarships",
+    "summary": "About 110 awards a year.",
+    "sources": [
+      {
+        "url": "https://www.wgtn.ac.nz/scholarships/current/wellington-doctoral-scholarships",
+        "title": "Wellington Doctoral Scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "victoria-university-of-wellington",
+    "stipend": {
+      "min": 32000,
+      "currency": "NZD",
+      "per": "year"
+    }
   }
 ]

@@ -36,5 +36,102 @@
         "checked": "2026-12-24"
       }
     ]
+  },
+  {
+    "id": "kaist-graduate",
+    "name": "KAIST International Student Scholarship",
+    "provider": "KAIST",
+    "type": "university",
+    "hosts": [
+      "KR"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Full tuition",
+      "National health insurance",
+      "Monthly allowance"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "KR"
+      ],
+      "note": "For international applicants to graduate programmes."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "One college gives 7 January to 5 February 2027 for autumn entry. The main calendar was not out when we checked."
+    },
+    "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship",
+    "summary": "Chosen in the admission form. KAIST says 94% of its international students receive it.",
+    "sources": [
+      {
+        "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship",
+        "title": "KAIST Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "kaist",
+    "fields": [
+      "Science",
+      "Engineering",
+      "Technology"
+    ]
+  },
+  {
+    "id": "dgist-graduate",
+    "name": "DGIST Graduate Scholarship",
+    "provider": "DGIST",
+    "type": "university",
+    "hosts": [
+      "KR"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Full tuition",
+      "Living allowance",
+      "Campus housing available"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "KR"
+      ]
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Check the admission guide for each intake."
+    },
+    "url": "https://www.dgist.ac.kr/iadm/sub02_01_02.do",
+    "summary": "Funding for international students at a science institute in Daegu.",
+    "sources": [
+      {
+        "url": "https://www.dgist.ac.kr/iadm/sub02_01_02.do",
+        "title": "DGIST: graduate scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 9600000,
+      "currency": "KRW",
+      "per": "year",
+      "max": 14040000,
+      "note": "Minimum for master's and PhD"
+    },
+    "fields": [
+      "Science",
+      "Engineering",
+      "Technology"
+    ]
   }
 ]

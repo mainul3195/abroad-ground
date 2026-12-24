@@ -161,5 +161,289 @@
         "checked": "2026-12-24"
       }
     ]
+  },
+  {
+    "id": "aga-khan-isp",
+    "name": "Aga Khan Foundation International Scholarship Programme",
+    "provider": "Aga Khan Foundation",
+    "type": "foundation",
+    "hosts": "ANY",
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "partial",
+    "covers": [
+      "Tuition",
+      "Living costs"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "countries": [
+        "AF",
+        "AU",
+        "BD",
+        "EG",
+        "IN",
+        "KE",
+        "KG",
+        "MG",
+        "MZ",
+        "NZ",
+        "PK",
+        "SY",
+        "TJ",
+        "TZ",
+        "UG"
+      ],
+      "note": "For applicants in, or originally from, countries where the foundation runs the programme. It does not fund study in the UK or Russia."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The next cycle opens in early 2027. The closing date is usually around the end of March."
+    },
+    "url": "https://the.akdn/en/international-scholarships",
+    "summary": "Half grant and half loan for graduates with no other way to pay.",
+    "sources": [
+      {
+        "url": "https://the.akdn/en/international-scholarships",
+        "title": "AKDN: International Scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "requirements": [
+      "Admission to a strong university",
+      "Genuine financial need",
+      "Usually under 30"
+    ]
+  },
+  {
+    "id": "isdb-scholarships",
+    "name": "Islamic Development Bank Scholarships",
+    "provider": "Islamic Development Bank",
+    "type": "multilateral",
+    "hosts": "ANY",
+    "levels": [
+      "bachelor",
+      "master",
+      "phd",
+      "research"
+    ],
+    "funding": "varies",
+    "covers": [],
+    "eligibility": {
+      "mode": "check",
+      "regions": [
+        "OIC"
+      ],
+      "note": "For citizens of member countries, and for Muslim communities in non-member countries. Each programme has its own country list."
+    },
+    "deadline": {
+      "status": "unknown",
+      "text": "Applications for 2027-2028 are open. The page does not show the closing date in the part we could read."
+    },
+    "url": "https://www.isdb.org/scholarships",
+    "summary": "Four programmes, from technical diplomas to postdoctoral research.",
+    "sources": [
+      {
+        "url": "https://www.isdb.org/scholarships",
+        "title": "IsDB Scholarship Programs 2027-2028",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "rotary-peace",
+    "name": "Rotary Peace Fellowship",
+    "provider": "The Rotary Foundation",
+    "type": "foundation",
+    "hosts": [
+      "US",
+      "GB",
+      "JP",
+      "AU",
+      "SE",
+      "UG",
+      "TR",
+      "IN"
+    ],
+    "levels": [
+      "master",
+      "short"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Room and board",
+      "Travel"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "Active Rotary members and their close family cannot apply."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2028-29 application opens in February 2027 and usually closes on 15 May.",
+      "date": "2027-05-15"
+    },
+    "url": "https://my.rotary.org/en/peace-fellowship-application",
+    "summary": "A master's degree or a one-year certificate in peace and development.",
+    "sources": [
+      {
+        "url": "https://my.rotary.org/en/peace-fellowship-application",
+        "title": "Rotary: Peace Fellowship Application",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "fields": [
+      "Peace studies",
+      "International relations",
+      "Development"
+    ],
+    "requirements": [
+      "Three years of relevant work for the master's, five for the certificate",
+      "A bachelor's degree"
+    ]
+  },
+  {
+    "id": "queen-elizabeth-commonwealth",
+    "name": "Queen Elizabeth Commonwealth Scholarships",
+    "provider": "Association of Commonwealth Universities",
+    "type": "multilateral",
+    "hosts": [
+      "SZ",
+      "GH",
+      "JM",
+      "KE",
+      "LS",
+      "LK",
+      "UG"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Living allowance",
+      "Return flights",
+      "Arrival allowance"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "regions": [
+        "COMMONWEALTH"
+      ],
+      "note": "For citizens of Commonwealth countries, studying in a different Commonwealth country. Hosts change each round."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Wits University in South Africa gives 13 January 2027 for this scheme. Check the page for your host.",
+      "date": "2027-01-13"
+    },
+    "url": "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships/",
+    "summary": "A two-year master's at a university in a low or middle-income Commonwealth country.",
+    "sources": [
+      {
+        "url": "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships/",
+        "title": "ACU: Queen Elizabeth Commonwealth Scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "inlaks-scholarship",
+    "name": "Inlaks Scholarship",
+    "provider": "Inlaks Shivdasani Foundation",
+    "type": "foundation",
+    "hosts": "ANY",
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Living costs",
+      "One-way travel",
+      "Health cover"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "IN"
+      ],
+      "note": "For Indian passport holders who live in India and are about 30 or younger."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-03-31",
+      "text": "31 March 2027, noon in India."
+    },
+    "url": "https://inlaksfoundation.org/opportunities/scholarship/",
+    "summary": "Up to USD 120,000 for young Indians admitted to leading universities abroad.",
+    "sources": [
+      {
+        "url": "https://inlaksfoundation.org/opportunities/scholarship/",
+        "title": "Inlaks Foundation: scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "requirements": [
+      "Proof of admission",
+      "A strong first degree"
+    ],
+    "stipend": {
+      "min": 120000,
+      "currency": "USD",
+      "per": "programme",
+      "note": "Maximum total award"
+    }
+  },
+  {
+    "id": "faculty-for-the-future",
+    "name": "Faculty for the Future Fellowships",
+    "provider": "Schlumberger Foundation",
+    "type": "foundation",
+    "hosts": "ANY",
+    "levels": [
+      "phd",
+      "research"
+    ],
+    "funding": "varies",
+    "covers": [],
+    "eligibility": {
+      "mode": "check",
+      "regions": [
+        "DEVELOPING"
+      ],
+      "note": "For women from low and middle-income countries."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2027 window ran from 1 September to early November 2026. Expect similar dates in 2027.",
+      "date": "2027-11-07"
+    },
+    "url": "https://www.facultyforthefuture.net/apply-now/",
+    "summary": "PhD and postdoctoral grants for women in science and engineering who plan to return home.",
+    "sources": [
+      {
+        "url": "https://www.facultyforthefuture.net/apply-now/",
+        "title": "Schlumberger Foundation: apply",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "fields": [
+      "Engineering",
+      "Physics",
+      "Computer science",
+      "Mathematics"
+    ]
   }
 ]

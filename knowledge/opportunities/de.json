@@ -34,5 +34,340 @@
         "checked": "2026-12-24"
       }
     ]
+  },
+  {
+    "id": "helmut-schmidt",
+    "name": "Helmut Schmidt Programme",
+    "provider": "DAAD",
+    "type": "government",
+    "hosts": [
+      "DE"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "Monthly allowance",
+      "Health insurance",
+      "Travel allowance",
+      "Study allowance"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "regions": [
+        "DEVELOPING"
+      ],
+      "note": "For citizens of developing and emerging countries on the DAC list."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Open every year from 1 June to 31 July. The round for 2027 entry has closed.",
+      "date": "2027-07-31"
+    },
+    "url": "https://www.daad.de/en/studying-in-germany/scholarships/daad-funding-programmes/helmut-schmidt-programme/",
+    "summary": "Master's courses in public policy and good governance for future leaders.",
+    "sources": [
+      {
+        "url": "https://www.daad.de/en/studying-in-germany/scholarships/daad-funding-programmes/helmut-schmidt-programme/",
+        "title": "DAAD: Helmut Schmidt Programme",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 992,
+      "currency": "EUR",
+      "per": "month"
+    },
+    "fields": [
+      "Public policy",
+      "Governance",
+      "Development",
+      "Law",
+      "Economics"
+    ],
+    "requirements": [
+      "A bachelor's degree with above-average results",
+      "Last degree no more than six years old"
+    ]
+  },
+  {
+    "id": "kas-international",
+    "name": "Konrad Adenauer Foundation Scholarships",
+    "provider": "Konrad-Adenauer-Stiftung",
+    "type": "foundation",
+    "hosts": [
+      "DE"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Monthly allowance"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "excludeRegions": [
+        "EU"
+      ],
+      "note": "For students from outside the EU."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "15 July every year if you already live in Germany. Elsewhere, ask the foundation's local office.",
+      "date": "2027-07-15"
+    },
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "summary": "Support for international students and PhD candidates with strong results and civic involvement.",
+    "sources": [
+      {
+        "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+        "title": "KAS: international talent development",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 992,
+      "currency": "EUR",
+      "per": "month",
+      "max": 1400,
+      "note": "Up to these amounts for master's and PhD"
+    }
+  },
+  {
+    "id": "boell-foundation",
+    "name": "Heinrich Böll Foundation Scholarships",
+    "provider": "Heinrich-Böll-Stiftung",
+    "type": "foundation",
+    "hosts": [
+      "DE"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "varies",
+    "covers": [
+      "Monthly allowance"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "DE"
+      ],
+      "note": "Priority goes to applicants from DAC countries who do not yet live in Germany."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-03-01",
+      "text": "Open from 15 January to 1 March 2027. A second window runs from 15 July to 1 September 2027."
+    },
+    "url": "https://www.boell.de/en/scholarships",
+    "summary": "Support for master's and PhD students who share the foundation's green and democratic values.",
+    "sources": [
+      {
+        "url": "https://www.boell.de/en/scholarships",
+        "title": "Heinrich Böll Foundation: scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "rosa-luxemburg",
+    "name": "Rosa Luxemburg Foundation Scholarships",
+    "provider": "Rosa-Luxemburg-Stiftung",
+    "type": "foundation",
+    "hosts": [
+      "DE"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "varies",
+    "covers": [
+      "Monthly allowance"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "Check the foundation's page for the rules that apply to students from abroad."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "There are two rounds a year. One closes on 1 October for the summer semester."
+    },
+    "url": "https://www.rosalux.de/en/foundation/studienwerk",
+    "summary": "Support for students with strong results and social or political engagement.",
+    "sources": [
+      {
+        "url": "https://www.rosalux.de/en/foundation/studienwerk",
+        "title": "Rosa Luxemburg Foundation: scholarship department",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "friedrich-naumann",
+    "name": "Friedrich Naumann Foundation Scholarships",
+    "provider": "Friedrich-Naumann-Stiftung für die Freiheit",
+    "type": "foundation",
+    "hosts": [
+      "DE"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "varies",
+    "covers": [
+      "Monthly allowance"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "Open to German and international students at universities in Germany."
+    },
+    "deadline": {
+      "status": "unknown",
+      "text": "We could not confirm the 2027 dates."
+    },
+    "url": "https://www.freiheit.org/scholarships",
+    "summary": "Support for students committed to liberal ideas.",
+    "sources": [
+      {
+        "url": "https://www.freiheit.org/scholarships",
+        "title": "Friedrich Naumann Foundation: scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "kaad",
+    "name": "KAAD Scholarships",
+    "provider": "Katholischer Akademischer Ausländer-Dienst",
+    "type": "foundation",
+    "hosts": [
+      "DE"
+    ],
+    "levels": [
+      "master",
+      "phd",
+      "research"
+    ],
+    "funding": "varies",
+    "covers": [],
+    "eligibility": {
+      "mode": "check",
+      "regions": [
+        "DEVELOPING"
+      ],
+      "note": "For graduates from Africa, Asia, the Middle East and Latin America, with a separate programme for Eastern Europe. Most awards go to Catholics."
+    },
+    "deadline": {
+      "status": "unknown",
+      "text": "We could not confirm the 2027 dates."
+    },
+    "url": "https://www.kaad.de/en/stipendien/",
+    "summary": "Postgraduate study in Germany, or a master's in your own region.",
+    "sources": [
+      {
+        "url": "https://www.kaad.de/en/stipendien/",
+        "title": "KAAD: scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "humboldt-fellowship",
+    "name": "Humboldt Research Fellowship",
+    "provider": "Alexander von Humboldt Foundation",
+    "type": "foundation",
+    "hosts": [
+      "DE"
+    ],
+    "levels": [
+      "research"
+    ],
+    "funding": "full",
+    "covers": [
+      "Monthly fellowship"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "Any nationality. Check the rules on time already spent in Germany."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The next call opens on 15 March 2027."
+    },
+    "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
+    "summary": "Research stays of 6 to 24 months in Germany for postdocs and experienced researchers.",
+    "sources": [
+      {
+        "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
+        "title": "Humboldt Research Fellowship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 3000,
+      "currency": "EUR",
+      "per": "month",
+      "note": "Postdoctoral rate"
+    },
+    "requirements": [
+      "A finished doctorate",
+      "A research host in Germany"
+    ]
+  },
+  {
+    "id": "deutschlandstipendium",
+    "name": "Deutschlandstipendium",
+    "provider": "German Federal Government and private sponsors",
+    "type": "government",
+    "hosts": [
+      "DE"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "EUR 300 a month"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "All nationalities, once enrolled or admitted at a university in Germany that takes part."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Each university sets its dates. KIT opens every April, and TUM plans its next round for summer 2027."
+    },
+    "url": "https://www.careerservice.kit.edu/en/studierende/foerderprogramme/deutschlandstipendium/",
+    "summary": "Merit support at hundreds of German universities. You apply to your own university.",
+    "sources": [
+      {
+        "url": "https://www.careerservice.kit.edu/en/studierende/foerderprogramme/deutschlandstipendium/",
+        "title": "KIT: Deutschlandstipendium",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 300,
+      "currency": "EUR",
+      "per": "month"
+    }
   }
 ]

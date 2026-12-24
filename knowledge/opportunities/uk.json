@@ -409,5 +409,1052 @@
         "checked": "2026-12-24"
       }
     ]
+  },
+  {
+    "id": "weidenfeld-hoffmann",
+    "name": "Weidenfeld-Hoffmann Scholarships and Leadership Programme",
+    "provider": "University of Oxford",
+    "type": "university",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "Course fees",
+      "Living grant of at least GBP 21,805"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "AF",
+        "AG",
+        "AL",
+        "AM",
+        "AO",
+        "AR",
+        "AT",
+        "AZ",
+        "BA",
+        "BB",
+        "BD",
+        "BE",
+        "BF",
+        "BG",
+        "BH",
+        "BI",
+        "BJ",
+        "BN",
+        "BO",
+        "BR",
+        "BS",
+        "BT",
+        "BW",
+        "BY",
+        "BZ",
+        "CD",
+        "CF",
+        "CG",
+        "CI",
+        "CL",
+        "CM",
+        "CN",
+        "CO",
+        "CR",
+        "CU",
+        "CV",
+        "CY",
+        "CZ",
+        "DE",
+        "DJ",
+        "DK",
+        "DM",
+        "DO",
+        "DZ",
+        "EC",
+        "EE",
+        "EG",
+        "EH",
+        "ER",
+        "ES",
+        "ET",
+        "FI",
+        "FJ",
+        "FM",
+        "FR",
+        "GA",
+        "GD",
+        "GE",
+        "GH",
+        "GM",
+        "GN",
+        "GQ",
+        "GR",
+        "GT",
+        "GW",
+        "GY",
+        "HK",
+        "HN",
+        "HR",
+        "HT",
+        "HU",
+        "ID",
+        "IE",
+        "IL",
+        "IN",
+        "IQ",
+        "IR",
+        "IT",
+        "JM",
+        "JO",
+        "JP",
+        "KE",
+        "KG",
+        "KH",
+        "KI",
+        "KM",
+        "KN",
+        "KP",
+        "KR",
+        "KW",
+        "KZ",
+        "LA",
+        "LB",
+        "LC",
+        "LK",
+        "LR",
+        "LS",
+        "LT",
+        "LU",
+        "LV",
+        "LY",
+        "MA",
+        "MD",
+        "ME",
+        "MG",
+        "MH",
+        "MK",
+        "ML",
+        "MM",
+        "MN",
+        "MO",
+        "MR",
+        "MT",
+        "MU",
+        "MV",
+        "MW",
+        "MX",
+        "MY",
+        "MZ",
+        "NA",
+        "NE",
+        "NG",
+        "NI",
+        "NL",
+        "NP",
+        "NR",
+        "OM",
+        "PA",
+        "PE",
+        "PG",
+        "PH",
+        "PK",
+        "PL",
+        "PS",
+        "PT",
+        "PW",
+        "PY",
+        "RO",
+        "RS",
+        "RU",
+        "RW",
+        "SB",
+        "SC",
+        "SD",
+        "SE",
+        "SG",
+        "SI",
+        "SK",
+        "SL",
+        "SN",
+        "SO",
+        "SR",
+        "SS",
+        "ST",
+        "SV",
+        "SY",
+        "SZ",
+        "TD",
+        "TG",
+        "TH",
+        "TJ",
+        "TL",
+        "TM",
+        "TN",
+        "TO",
+        "TR",
+        "TT",
+        "TV",
+        "TW",
+        "TZ",
+        "UA",
+        "UG",
+        "UY",
+        "UZ",
+        "VC",
+        "VE",
+        "VN",
+        "VU",
+        "WS",
+        "XK",
+        "YE",
+        "ZA",
+        "ZM",
+        "ZW"
+      ],
+      "note": "For people ordinarily resident in one of the countries Oxford lists. Refugees count under their nationality."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Apply by the December or January deadline of your Oxford course for 2027-28."
+    },
+    "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme",
+    "summary": "Fully funded study on selected Oxford graduate courses, with a leadership programme.",
+    "sources": [
+      {
+        "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme",
+        "title": "University of Oxford: Weidenfeld-Hoffmann",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-oxford",
+    "stipend": {
+      "min": 21805,
+      "currency": "GBP",
+      "per": "year",
+      "note": "Minimum living grant"
+    },
+    "requirements": [
+      "An application for one of the eligible Oxford courses",
+      "A scholarship statement uploaded with your course application"
+    ]
+  },
+  {
+    "id": "reach-oxford",
+    "name": "Reach Oxford Scholarship",
+    "provider": "University of Oxford",
+    "type": "university",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "full",
+    "covers": [
+      "Course fees",
+      "Living grant",
+      "One return flight a year"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "regions": [
+        "DEVELOPING"
+      ],
+      "note": "For nationals of countries that receive official development assistance. Oxford lists them on its page."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-26",
+      "text": "26 January 2027 for students starting in 2027. Application details appear in January 2027."
+    },
+    "url": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-support/reach-oxford-scholarship",
+    "summary": "Two or three awards a year for students who cannot study for a degree in their own country.",
+    "sources": [
+      {
+        "url": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-support/reach-oxford-scholarship",
+        "title": "University of Oxford: Reach Oxford",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-oxford",
+    "requirements": [
+      "An offer to study a first undergraduate degree at Oxford"
+    ]
+  },
+  {
+    "id": "ucl-global-masters",
+    "name": "UCL Global Masters Scholarship",
+    "provider": "University College London",
+    "type": "university",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "GBP 15,000 once"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "GB"
+      ],
+      "note": "For overseas students from low-income backgrounds. Some awards are set aside for India and Japan."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-05-06",
+      "text": "6 May 2027. You need an offer from UCL before you apply."
+    },
+    "url": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+    "summary": "Up to 85 awards for students from low-income households starting a master's.",
+    "sources": [
+      {
+        "url": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+        "title": "UCL Global Masters Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-college-london",
+    "stipend": {
+      "min": 15000,
+      "currency": "GBP",
+      "per": "once"
+    }
+  },
+  {
+    "id": "warwick-chancellors",
+    "name": "Warwick Postgraduate Research Scholarships",
+    "provider": "University of Warwick",
+    "type": "university",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Full fees",
+      "Living allowance at the UK research council rate for 3.5 years",
+      "GBP 5,000 for research costs"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The call for October 2027 has closed. Expect the next one in autumn 2027."
+    },
+    "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int/",
+    "summary": "Funding for PhD students of any nationality in any subject.",
+    "sources": [
+      {
+        "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int/",
+        "title": "Warwick: Postgraduate Research Scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-warwick"
+  },
+  {
+    "id": "imperial-presidents-phd",
+    "name": "Imperial President's PhD Scholarships",
+    "provider": "Imperial College London",
+    "type": "university",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Full tuition fees",
+      "Living allowance for 3.5 years",
+      "GBP 2,000 a year for research costs"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-11",
+      "text": "Remaining rounds for 2027-28 close on 11 January and 1 March 2027. The first closed on 2 November 2026."
+    },
+    "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+    "summary": "Funding for strong students who want to start a PhD at Imperial.",
+    "sources": [
+      {
+        "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+        "title": "Imperial: President's PhD Scholarships 2027-2028",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "imperial-college-london",
+    "stipend": {
+      "min": 27036,
+      "currency": "GBP",
+      "per": "year"
+    }
+  },
+  {
+    "id": "bristol-think-big",
+    "name": "Think Big Scholarships",
+    "provider": "University of Bristol",
+    "type": "university",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "Tuition discount of GBP 6,500 or GBP 13,000",
+      "Some master's awards of GBP 3,000 or GBP 26,000"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "GB"
+      ],
+      "note": "For students who pay the overseas tuition fee."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-03-19",
+      "text": "19 March 2027, 1pm UK time."
+    },
+    "url": "https://www.bristol.ac.uk/international/fees-finance/scholarships/",
+    "summary": "Fee discounts for international students. Undergraduate awards can last up to four years.",
+    "sources": [
+      {
+        "url": "https://www.bristol.ac.uk/international/fees-finance/scholarships/",
+        "title": "Bristol: international scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-bristol"
+  },
+  {
+    "id": "glasgow-world-changers-india",
+    "name": "World Changers India Excellence Award",
+    "provider": "University of Glasgow",
+    "type": "university",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "GBP 12,500 off tuition"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "IN"
+      ],
+      "note": "For applicants who live in India."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-03-31",
+      "text": "31 March 2027, 11:45am UK time."
+    },
+    "url": "https://www.gla.ac.uk/scholarships/worldchangersindiaexcellenceaward/",
+    "summary": "A one-year fee discount for strong graduates from India.",
+    "sources": [
+      {
+        "url": "https://www.gla.ac.uk/scholarships/worldchangersindiaexcellenceaward/",
+        "title": "Glasgow: World Changers India",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-glasgow"
+  },
+  {
+    "id": "glasgow-entrepreneurial-leaders",
+    "name": "ASBS Entrepreneurial Leaders Award",
+    "provider": "University of Glasgow",
+    "type": "university",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "GBP 25,000 off tuition"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "Check the university's page for fee status rules."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-03-31",
+      "text": "31 March 2027, 11:45am UK time."
+    },
+    "url": "https://www.gla.ac.uk/scholarships/asbsentrepreneurialleadersaward/",
+    "summary": "A fee discount at the Adam Smith Business School for people with a record of enterprise.",
+    "sources": [
+      {
+        "url": "https://www.gla.ac.uk/scholarships/asbsentrepreneurialleadersaward/",
+        "title": "Glasgow: ASBS Entrepreneurial Leaders",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-glasgow",
+    "fields": [
+      "Business",
+      "Management",
+      "Economics",
+      "Finance"
+    ]
+  },
+  {
+    "id": "nottingham-developing-solutions",
+    "name": "Developing Solutions Masters Scholarship",
+    "provider": "University of Nottingham",
+    "type": "university",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "tuition",
+    "covers": [
+      "50% or 100% of tuition for one year"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "AG",
+        "BD",
+        "BB",
+        "BZ",
+        "BN",
+        "DM",
+        "FJ",
+        "GD",
+        "GY",
+        "IN",
+        "JM",
+        "KI",
+        "MY",
+        "MV",
+        "NR",
+        "NP",
+        "PK",
+        "PG",
+        "WS",
+        "SB",
+        "LK",
+        "KN",
+        "LC",
+        "VC",
+        "TO",
+        "TT",
+        "TV",
+        "VU"
+      ],
+      "regions": [
+        "AFRICA"
+      ],
+      "note": "For people who live in Africa, India or a listed Commonwealth country. Some UK overseas territories also qualify."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-04-14",
+      "text": "14 April 2027. You need an offer first."
+    },
+    "url": "https://www.nottingham.ac.uk/pgstudy/funding/developing-solutions-masters-scholarship",
+    "summary": "Tuition awards for students with a plan to help their home country.",
+    "sources": [
+      {
+        "url": "https://www.nottingham.ac.uk/pgstudy/funding/developing-solutions-masters-scholarship",
+        "title": "Nottingham: Developing Solutions",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-nottingham",
+    "fields": [
+      "Engineering",
+      "Medicine and health",
+      "Science",
+      "Social sciences"
+    ],
+    "requirements": [
+      "No earlier degree from outside your home country, with some exceptions",
+      "Not already studying in the UK"
+    ]
+  },
+  {
+    "id": "leeds-masters-excellence",
+    "name": "Masters International Excellence Scholarships",
+    "provider": "University of Leeds",
+    "type": "university",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "GBP 3,000, GBP 6,000 or GBP 16,000 off tuition"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "GB"
+      ],
+      "note": "For students who pay the overseas tuition fee."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-02-28",
+      "text": "Round one closes on 28 February 2027 and round two on 16 May 2027."
+    },
+    "url": "https://www.leeds.ac.uk/scholarship/12/masters-international-excellence-scholarships-2027",
+    "summary": "Fee discounts for international students on taught master's courses.",
+    "sources": [
+      {
+        "url": "https://www.leeds.ac.uk/scholarship/12/masters-international-excellence-scholarships-2027",
+        "title": "Leeds: Masters International Excellence 2027",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-leeds"
+  },
+  {
+    "id": "leeds-undergraduate-excellence",
+    "name": "Undergraduate International Excellence Scholarships",
+    "provider": "University of Leeds",
+    "type": "university",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "partial",
+    "covers": [
+      "GBP 3,000, GBP 6,000 or GBP 16,000 off the first year",
+      "Or up to GBP 8,000 a year for three years"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "GB"
+      ],
+      "note": "For students who pay the overseas tuition fee."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-04-11",
+      "text": "11 April 2027."
+    },
+    "url": "https://www.leeds.ac.uk/scholarship/15/undergraduate-international-excellence-scholarships-2027",
+    "summary": "Fee discounts for international undergraduates.",
+    "sources": [
+      {
+        "url": "https://www.leeds.ac.uk/scholarship/15/undergraduate-international-excellence-scholarships-2027",
+        "title": "Leeds: Undergraduate International Excellence 2027",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-leeds"
+  },
+  {
+    "id": "sussex-chancellors-international",
+    "name": "Chancellor's International Scholarship",
+    "provider": "University of Sussex",
+    "type": "university",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "partial",
+    "covers": [
+      "GBP 5,000 off the first year"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "GB"
+      ],
+      "note": "For students who pay the overseas tuition fee."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-04-30",
+      "text": "Open from 15 to 30 April 2027."
+    },
+    "url": "https://www.sussex.ac.uk/study/fees-funding/undergraduate-scholarships/view/1968-Chancellor-s-International-Scholarship",
+    "summary": "A first-year fee discount for self-funded international undergraduates.",
+    "sources": [
+      {
+        "url": "https://www.sussex.ac.uk/study/fees-funding/undergraduate-scholarships/view/1968-Chancellor-s-International-Scholarship",
+        "title": "Sussex: Chancellor's International Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-sussex"
+  },
+  {
+    "id": "westminster-great",
+    "name": "GREAT Scholarships at Westminster",
+    "provider": "University of Westminster and the British Council",
+    "type": "university",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "GBP 10,000 off tuition"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "IN",
+        "VN"
+      ]
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-06-28",
+      "text": "28 June 2027."
+    },
+    "url": "https://www.westminster.ac.uk/study/fees-and-funding/scholarships",
+    "summary": "One example of the GREAT scheme, which many UK universities run for different countries.",
+    "sources": [
+      {
+        "url": "https://www.westminster.ac.uk/study/fees-and-funding/scholarships",
+        "title": "Westminster: scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-westminster"
+  },
+  {
+    "id": "westminster-sanctuary",
+    "name": "Westminster Sanctuary Scholarship",
+    "provider": "University of Westminster",
+    "type": "university",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "Full tuition",
+      "GBP 1,000 a month"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "For people seeking asylum who are already in the UK. Check the page for the immigration statuses it accepts."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-07-02",
+      "text": "2 July 2027."
+    },
+    "url": "https://www.westminster.ac.uk/study/fees-and-funding/scholarships",
+    "summary": "Study funding for people who sought safety in the UK.",
+    "sources": [
+      {
+        "url": "https://www.westminster.ac.uk/study/fees-and-funding/scholarships",
+        "title": "Westminster: scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-westminster",
+    "stipend": {
+      "min": 1000,
+      "currency": "GBP",
+      "per": "month"
+    }
+  },
+  {
+    "id": "marshall",
+    "name": "Marshall Scholarships",
+    "provider": "Marshall Aid Commemoration Commission",
+    "type": "government",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Living costs",
+      "Travel"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "US"
+      ]
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2027 round has closed. Expect the next deadline in early autumn 2027."
+    },
+    "url": "https://www.marshallscholarship.org/apply/",
+    "summary": "Graduate study at any UK university for American students.",
+    "sources": [
+      {
+        "url": "https://www.marshallscholarship.org/apply/",
+        "title": "Marshall Scholarship: apply",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "manchester-global-futures",
+    "name": "Global Futures Scholarships",
+    "provider": "University of Manchester",
+    "type": "university",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "GBP 12,000 off a master's",
+      "GBP 12,000 a year for three years on a bachelor's"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "countries": [
+        "ID",
+        "MY",
+        "SG",
+        "TH",
+        "VN",
+        "SA",
+        "AE",
+        "BD",
+        "PK",
+        "LK",
+        "IN",
+        "TW",
+        "CA",
+        "US"
+      ],
+      "note": "By where you live, not only citizenship. Each region has its own page. Some other countries may also qualify."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-05-14",
+      "text": "14 May 2027 for Southeast Asia. Other regions close between 11 March and 20 May 2027, so check your country's page."
+    },
+    "url": "https://www.manchester.ac.uk/study/international/country-specific-information/indonesia/scholarships/",
+    "summary": "More than 350 awards for international students starting in September 2027.",
+    "sources": [
+      {
+        "url": "https://www.manchester.ac.uk/study/international/country-specific-information/indonesia/scholarships/",
+        "title": "University of Manchester: scholarships for Indonesia",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-manchester"
+  },
+  {
+    "id": "british-council-women-stem",
+    "name": "British Council Scholarships for Women in STEM",
+    "provider": "British Council",
+    "type": "government",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Living allowance",
+      "Travel",
+      "Visa and health cover"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "BD",
+        "BR",
+        "BN",
+        "KH",
+        "EG",
+        "HK",
+        "IN",
+        "ID",
+        "KZ",
+        "LA",
+        "MY",
+        "NP",
+        "PK",
+        "PH",
+        "SG",
+        "ZA",
+        "LK",
+        "TH",
+        "TL",
+        "TR",
+        "UZ",
+        "VN"
+      ],
+      "note": "For women. The list comes from the 2027-28 call to universities, so confirm your country when applications open."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Applications for 2027-28 are planned for January to April 2027. Each university sets its date."
+    },
+    "url": "https://www.britishcouncil.org/study-work-abroad/in-uk/scholarship-women-stem",
+    "summary": "A one-year master's in science, technology, engineering or mathematics at a UK university.",
+    "sources": [
+      {
+        "url": "https://www.britishcouncil.org/study-work-abroad/in-uk/scholarship-women-stem",
+        "title": "British Council: Women in STEM",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "fields": [
+      "Science",
+      "Technology",
+      "Engineering",
+      "Mathematics"
+    ]
+  },
+  {
+    "id": "st-andrews-st-leonards",
+    "name": "St Leonard's Masters Scholarship",
+    "provider": "University of St Andrews",
+    "type": "university",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "varies",
+    "covers": [
+      "Full tuition and GBP 18,000 on the top award",
+      "Or 25% to 75% off tuition"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "GB"
+      ],
+      "note": "For international applicants."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-02-03",
+      "text": "3 February 2027."
+    },
+    "url": "https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/st-leonards-masters-scholarship-international/",
+    "summary": "Three levels of award for taught master's students, from fee discounts to full funding.",
+    "sources": [
+      {
+        "url": "https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/st-leonards-masters-scholarship-international/",
+        "title": "St Andrews: St Leonard's Masters Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-st-andrews"
+  },
+  {
+    "id": "lse-graduate-support",
+    "name": "LSE Graduate Support Scheme",
+    "provider": "London School of Economics and Political Science",
+    "type": "university",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "GBP 5,000 to GBP 20,000"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "For offer applicants of any nationality, based on financial need."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-04-22",
+      "text": "22 April 2027. Apply for your place at LSE first."
+    },
+    "url": "https://www.lse.ac.uk/study-at-lse/Assets/PDF/Prospectus-and-Brochures/pg-funding-guide.pdf",
+    "summary": "Need-based support for taught master's students.",
+    "sources": [
+      {
+        "url": "https://www.lse.ac.uk/study-at-lse/Assets/PDF/Prospectus-and-Brochures/pg-funding-guide.pdf",
+        "title": "LSE Graduate Student Funding Guide 2027/28",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 5000,
+      "currency": "GBP",
+      "per": "once",
+      "max": 20000
+    },
+    "fields": [
+      "Economics",
+      "Social sciences",
+      "Law",
+      "Politics"
+    ],
+    "universityId": "london-school-of-economics-and-political-science"
   }
 ]

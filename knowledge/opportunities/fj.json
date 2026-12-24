@@ -1,0 +1,60 @@
+[
+  {
+    "id": "usp-pseri",
+    "name": "Pacific Scholarship for Excellence in Research and Innovation",
+    "provider": "University of the South Pacific",
+    "type": "university",
+    "hosts": [
+      "FJ",
+      "VU",
+      "SB",
+      "WS",
+      "TO",
+      "KI"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "varies",
+    "covers": [],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "CK",
+        "FJ",
+        "KI",
+        "MH",
+        "NR",
+        "NU",
+        "WS",
+        "SB",
+        "TK",
+        "TO",
+        "TV",
+        "VU"
+      ],
+      "note": "For citizens of the university's member countries."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-05",
+      "text": "5 January 2027, midnight."
+    },
+    "url": "https://www.usp.ac.fj/research/pg-affairs/post-graduate-scholarships/pacific-scholarship-for-excellence-in-research-innovation-pseri/",
+    "summary": "Research degrees for Pacific Islanders at the region's shared university.",
+    "sources": [
+      {
+        "url": "https://www.usp.ac.fj/research/pg-affairs/post-graduate-scholarships/pacific-scholarship-for-excellence-in-research-innovation-pseri/",
+        "title": "University of the South Pacific: PSERI",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "requirements": [
+      "35 or younger for a master's, 45 or younger for a PhD",
+      "GPA of at least 3.5 for a master's"
+    ],
+    "universityId": "university-of-the-south-pacific"
+  }
+]

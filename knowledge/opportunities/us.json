@@ -86,5 +86,524 @@
     "requirements": [
       "A first degree from the last few years; check the exact cut-off for your cohort"
     ]
+  },
+  {
+    "id": "princeton-aid",
+    "name": "Princeton Financial Aid",
+    "provider": "Princeton University",
+    "type": "university",
+    "hosts": [
+      "US"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "full",
+    "covers": [
+      "Grants up to your full demonstrated need"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "US"
+      ],
+      "note": "International applicants. Aid depends on what your family can pay."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Follows the college's admission deadlines. Apply for aid at the same time."
+    },
+    "url": "https://admission.princeton.edu/cost-aid",
+    "summary": "Your request for aid does not affect the admission decision. Aid comes as grants, not loans.",
+    "sources": [
+      {
+        "url": "https://admission.princeton.edu/cost-aid",
+        "title": "Princeton University: financial aid",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "princeton-university"
+  },
+  {
+    "id": "yale-aid",
+    "name": "Yale Financial Aid",
+    "provider": "Yale University",
+    "type": "university",
+    "hosts": [
+      "US"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "full",
+    "covers": [
+      "Grants up to your full demonstrated need"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "US"
+      ],
+      "note": "International applicants. Aid depends on what your family can pay."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Follows the college's admission deadlines. Apply for aid at the same time."
+    },
+    "url": "https://admissions.yale.edu/affordability",
+    "summary": "Aid meets full demonstrated need whatever your citizenship, without loans.",
+    "sources": [
+      {
+        "url": "https://admissions.yale.edu/affordability",
+        "title": "Yale University: financial aid",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "yale-university"
+  },
+  {
+    "id": "mit-aid",
+    "name": "MIT Financial Aid",
+    "provider": "Massachusetts Institute of Technology",
+    "type": "university",
+    "hosts": [
+      "US"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "full",
+    "covers": [
+      "Grants up to your full demonstrated need"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "US"
+      ],
+      "note": "International applicants. Aid depends on what your family can pay."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Follows the college's admission deadlines. Apply for aid at the same time."
+    },
+    "url": "https://catalog.mit.edu/mit/undergraduate-education/financial-aid/",
+    "summary": "Aid meets full need for all undergraduates, whatever their citizenship.",
+    "sources": [
+      {
+        "url": "https://catalog.mit.edu/mit/undergraduate-education/financial-aid/",
+        "title": "Massachusetts Institute of Technology: financial aid",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "massachusetts-institute-of-technology"
+  },
+  {
+    "id": "notre-dame-aid",
+    "name": "Notre Dame International Financial Aid",
+    "provider": "University of Notre Dame",
+    "type": "university",
+    "hosts": [
+      "US"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "full",
+    "covers": [
+      "Grants up to your full demonstrated need"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "US"
+      ],
+      "note": "International applicants. Aid depends on what your family can pay."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-15",
+      "text": "CSS Profile by 15 January 2027. The priority date for admission is 1 January 2027."
+    },
+    "url": "https://financialaid.nd.edu/apply-or-renew/international-students/",
+    "summary": "Admission does not look at your ability to pay, including for international applicants.",
+    "sources": [
+      {
+        "url": "https://financialaid.nd.edu/apply-or-renew/international-students/",
+        "title": "University of Notre Dame: financial aid",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-notre-dame"
+  },
+  {
+    "id": "washington-lee-aid",
+    "name": "Washington and Lee International Aid",
+    "provider": "Washington and Lee University",
+    "type": "university",
+    "hosts": [
+      "US"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "full",
+    "covers": [
+      "Grants up to your full demonstrated need"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "US"
+      ],
+      "note": "International applicants. Aid depends on what your family can pay."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-15",
+      "text": "15 January 2027 for Early Decision II and 15 February 2027 for Regular Decision."
+    },
+    "url": "https://www.wlu.edu/admissions/financial-aid/types-of-aid/international-student-aid",
+    "summary": "Aid meets full need without loans. Merit awards come through the Johnson Scholarship.",
+    "sources": [
+      {
+        "url": "https://www.wlu.edu/admissions/financial-aid/types-of-aid/international-student-aid",
+        "title": "Washington and Lee University: financial aid",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "washington-and-lee-university"
+  },
+  {
+    "id": "bowdoin-aid",
+    "name": "Bowdoin International Student Aid",
+    "provider": "Bowdoin College",
+    "type": "university",
+    "hosts": [
+      "US"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "full",
+    "covers": [
+      "Grants up to your full demonstrated need"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "US"
+      ],
+      "note": "International applicants. Aid depends on what your family can pay."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-05",
+      "text": "5 January 2027 for Early Decision II and Regular Decision."
+    },
+    "url": "https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html",
+    "summary": "Aid meets the full need of every admitted international student through scholarships and a small campus job.",
+    "sources": [
+      {
+        "url": "https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html",
+        "title": "Bowdoin College: financial aid",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "bowdoin-college"
+  },
+  {
+    "id": "amherst-aid",
+    "name": "Amherst Financial Aid",
+    "provider": "Amherst College",
+    "type": "university",
+    "hosts": [
+      "US"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "full",
+    "covers": [
+      "Grants up to your full demonstrated need"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "US"
+      ],
+      "note": "International applicants. Aid depends on what your family can pay."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Follows the college's admission deadlines. Apply for aid at the same time."
+    },
+    "url": "https://www.amherst.edu/offices/financialaid/frequently-asked-questions",
+    "summary": "Admission is need-blind for everyone, and aid meets full calculated need.",
+    "sources": [
+      {
+        "url": "https://www.amherst.edu/offices/financialaid/frequently-asked-questions",
+        "title": "Amherst College: financial aid",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "amherst-college"
+  },
+  {
+    "id": "berea-tuition-promise",
+    "name": "Berea College Funding",
+    "provider": "Berea College",
+    "type": "university",
+    "hosts": [
+      "US"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Housing",
+      "Food and fees"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "US"
+      ],
+      "note": "For applicants with financial need. Confirm with admissions how the funding applies to international students."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "30 November every year, for the autumn intake.",
+      "date": "2027-11-30"
+    },
+    "url": "https://www.berea.edu/admissions/admission-information/apply/checklist-items/international-faqs",
+    "summary": "A work college with no tuition bill. Accepted international students pay a deposit of about USD 2,200.",
+    "sources": [
+      {
+        "url": "https://www.berea.edu/admissions/admission-information/apply/checklist-items/international-faqs",
+        "title": "Berea College: financial aid",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "berea-college"
+  },
+  {
+    "id": "duke-karsh",
+    "name": "Karsh International Scholars Program",
+    "provider": "Duke University",
+    "type": "university",
+    "hosts": [
+      "US"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Room and board",
+      "Fees",
+      "Three funded summers"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "US"
+      ],
+      "note": "For citizens of any country outside the US who show financial need."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Apply to Duke by its normal deadlines and ask for financial aid."
+    },
+    "url": "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
+    "summary": "No separate application. Duke chooses scholars from international applicants who ask for aid.",
+    "sources": [
+      {
+        "url": "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
+        "title": "Duke University: financial aid",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "duke-university"
+  },
+  {
+    "id": "clark-presidential",
+    "name": "Clark Presidential Scholarship",
+    "provider": "Clark University",
+    "type": "university",
+    "hosts": [
+      "US"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Room",
+      "Board"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Follows Clark's admission deadlines."
+    },
+    "url": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+    "summary": "Three to five awards a year. Every admitted student is considered.",
+    "sources": [
+      {
+        "url": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+        "title": "Clark University: financial aid",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "clark-university"
+  },
+  {
+    "id": "robertson-scholars",
+    "name": "Robertson Scholars Leadership Program",
+    "provider": "Duke University and UNC-Chapel Hill",
+    "type": "foundation",
+    "hosts": [
+      "US"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Living costs",
+      "Funded summers"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "International students can apply if they can get a US student visa."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The final deadline for 2027 was 15 November 2026. Expect the same date in 2027.",
+      "date": "2027-11-15"
+    },
+    "url": "https://robertsonscholars.org/domestic-students/",
+    "summary": "Undergraduate leadership programme shared by two neighbouring universities.",
+    "sources": [
+      {
+        "url": "https://robertsonscholars.org/domestic-students/",
+        "title": "Robertson Scholars: apply",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "aauw-international",
+    "name": "AAUW International Fellowships",
+    "provider": "American Association of University Women",
+    "type": "foundation",
+    "hosts": [
+      "US"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "partial",
+    "covers": [
+      "USD 20,000 for a master's",
+      "USD 25,000 for a PhD"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "US"
+      ],
+      "note": "For women who are not US citizens or permanent residents."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The last window ran from 17 August to 17 September 2026. Expect similar dates in 2027.",
+      "date": "2027-09-17"
+    },
+    "url": "https://www.aauw.org/resources/programs/fellowships-grants/aauw-international-fellowships/",
+    "summary": "Support for women in graduate science, technology, engineering and mathematics in the US.",
+    "sources": [
+      {
+        "url": "https://www.aauw.org/resources/programs/fellowships-grants/aauw-international-fellowships/",
+        "title": "AAUW International Fellowships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 20000,
+      "currency": "USD",
+      "per": "once",
+      "max": 25000
+    },
+    "fields": [
+      "Science",
+      "Technology",
+      "Engineering",
+      "Mathematics"
+    ]
+  },
+  {
+    "id": "humphrey-fellowship",
+    "name": "Hubert H. Humphrey Fellowship",
+    "provider": "US Department of State",
+    "type": "government",
+    "hosts": [
+      "US"
+    ],
+    "levels": [
+      "short"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Living costs",
+      "Travel"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "exclude": [
+        "US"
+      ],
+      "note": "For citizens of eligible countries. Ask the US embassy or Fulbright commission in your country."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Each embassy or Fulbright commission sets its own date."
+    },
+    "url": "https://www.humphreyfellowship.org/how-to-apply/eligibility/",
+    "summary": "A year of study and work experience for mid-career professionals. It does not lead to a degree.",
+    "sources": [
+      {
+        "url": "https://www.humphreyfellowship.org/how-to-apply/eligibility/",
+        "title": "Humphrey Fellowship: eligibility",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "requirements": [
+      "A bachelor's degree",
+      "At least five years of full-time professional experience"
+    ]
   }
 ]

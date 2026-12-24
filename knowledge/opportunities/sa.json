@@ -74,5 +74,51 @@
         "checked": "2026-12-24"
       }
     ]
+  },
+  {
+    "id": "kfupm-graduate",
+    "name": "KFUPM Graduate Scholarships",
+    "provider": "King Fahd University of Petroleum and Minerals",
+    "type": "university",
+    "hosts": [
+      "SA"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Monthly allowance",
+      "Free furnished housing",
+      "Textbooks",
+      "Medical care"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "For PhD students and selected master's programmes."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Check the admission calendar."
+    },
+    "url": "https://www.kfupm.edu.sa/study/international-students/fees-and-scholarships",
+    "summary": "Fully funded research study in Dhahran.",
+    "sources": [
+      {
+        "url": "https://www.kfupm.edu.sa/study/international-students/fees-and-scholarships",
+        "title": "KFUPM: fees and scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "king-fahd-university-of-petroleum-and-minerals",
+    "fields": [
+      "Engineering",
+      "Science",
+      "Computer science",
+      "Business"
+    ]
   }
 ]

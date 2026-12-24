@@ -38,5 +38,42 @@
         "checked": "2026-12-24"
       }
     ]
+  },
+  {
+    "id": "ada-topchubashov",
+    "name": "Alimardan bay Topchubashov Fellowship",
+    "provider": "ADA University",
+    "type": "university",
+    "hosts": [
+      "AZ"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "varies",
+    "covers": [],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "AZ"
+      ],
+      "note": "For international applicants."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-04-01",
+      "text": "1 April 2027, the early deadline for admission."
+    },
+    "url": "https://www.ada.edu.az/en/admission/undergraduate",
+    "summary": "Aid for international undergraduates in Baku. Your admission form is the application.",
+    "sources": [
+      {
+        "url": "https://www.ada.edu.az/en/admission/undergraduate",
+        "title": "ADA University: undergraduate admission",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "ada-university"
   }
 ]

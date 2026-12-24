@@ -1,0 +1,45 @@
+[
+  {
+    "id": "aub-mastercard-graduate",
+    "name": "Mastercard Foundation Scholars at AUB",
+    "provider": "American University of Beirut",
+    "type": "foundation",
+    "hosts": [
+      "LB"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Full scholarship"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "LB"
+      ],
+      "regions": [
+        "AFRICA"
+      ],
+      "note": "Also for refugees living in Lebanon or Africa. PhD places are only for Africans and refugees in Africa. You must be 35 or younger."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-03-15",
+      "text": "15 March 2027 for autumn 2027."
+    },
+    "url": "https://www.aub.edu.lb/mcf/Pages/Graduate.aspx",
+    "summary": "Funded graduate study in Beirut. Check your government's travel advice first.",
+    "sources": [
+      {
+        "url": "https://www.aub.edu.lb/mcf/Pages/Graduate.aspx",
+        "title": "AUB: On-Campus Graduate Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "american-university-of-beirut"
+  }
+]

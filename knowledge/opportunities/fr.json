@@ -77,5 +77,219 @@
       "currency": "EUR",
       "per": "year"
     }
+  },
+  {
+    "id": "ens-psl-international",
+    "name": "ENS-PSL International Selection",
+    "provider": "École normale supérieure - PSL",
+    "type": "university",
+    "hosts": [
+      "FR"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "EUR 1,000 a month for three years",
+      "A room on campus"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "For students who have done their university study outside France."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2027 selection closed on 15 December 2026. It usually opens in mid-October."
+    },
+    "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+    "summary": "A three-year place at ENS in Paris, chosen by file and examination.",
+    "sources": [
+      {
+        "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+        "title": "ENS-PSL: international selection",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "ecole-normale-superieure-psl",
+    "stipend": {
+      "min": 1000,
+      "currency": "EUR",
+      "per": "month"
+    }
+  },
+  {
+    "id": "emile-boutmy",
+    "name": "Émile Boutmy Scholarship",
+    "provider": "Sciences Po",
+    "type": "university",
+    "hosts": [
+      "FR"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "tuition",
+    "covers": [
+      "All tuition, or EUR 9,500 off for bachelor's students"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CH",
+        "NO"
+      ],
+      "excludeRegions": [
+        "EU"
+      ],
+      "note": "For first-time applicants from outside the EU. Swiss and Norwegian students cannot apply."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Apply with your admission application. Dates depend on the programme."
+    },
+    "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship",
+    "summary": "Fee exemptions for non-European students joining Sciences Po.",
+    "sources": [
+      {
+        "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship",
+        "title": "Sciences Po: Émile Boutmy",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "sciences-po"
+  },
+  {
+    "id": "ens-lyon-merit",
+    "name": "ENS de Lyon Merit Scholarships",
+    "provider": "ENS de Lyon and partners",
+    "type": "university",
+    "hosts": [
+      "FR"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "EUR 1,000 a month for 10 months, or 12 months in quantum science"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "For international students. Not every master's programme takes part."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-22",
+      "text": "Open from 30 November 2026 to 22 January 2027."
+    },
+    "url": "https://www.ens-lyon.fr/en/article/studies/international-students-application-merit-scholarships-2027-2028",
+    "summary": "Awards for international students on selected master's programmes in Lyon.",
+    "sources": [
+      {
+        "url": "https://www.ens-lyon.fr/en/article/studies/international-students-application-merit-scholarships-2027-2028",
+        "title": "ENS de Lyon: Merit Scholarships 2027-2028",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "ens-de-lyon",
+    "stipend": {
+      "min": 1000,
+      "currency": "EUR",
+      "per": "month"
+    }
+  },
+  {
+    "id": "ip-paris-excellence",
+    "name": "IP Paris Excellence Scholarships",
+    "provider": "Institut Polytechnique de Paris",
+    "type": "university",
+    "hosts": [
+      "FR"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "partial",
+    "covers": [
+      "EUR 10,000 a year during the master's",
+      "A funding commitment for the PhD on some tracks"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Considered with your admission application for 2027-28."
+    },
+    "url": "https://www.ip-paris.fr/en/education/scholarships",
+    "summary": "Awards for strong students on master's and PhD tracks. There is no separate form.",
+    "sources": [
+      {
+        "url": "https://www.ip-paris.fr/en/education/scholarships",
+        "title": "IP Paris: scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 10000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Master's phase"
+    },
+    "fields": [
+      "Engineering",
+      "Mathematics",
+      "Computer science",
+      "Physics",
+      "Economics"
+    ],
+    "universityId": "institut-polytechnique-de-paris"
+  },
+  {
+    "id": "smarts-up-paris-cite",
+    "name": "SMARTS-UP Scholarships",
+    "provider": "Université Paris Cité",
+    "type": "university",
+    "hosts": [
+      "FR"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "EUR 10,000 for one year"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "For international students joining a Graduate School. Check the page for who counts."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-15",
+      "text": "15 January 2027, noon Paris time."
+    },
+    "url": "https://u-paris.fr/language/en/smarts-up-call-for-applications-apply-for-an-incoming-mobility-scholarship/",
+    "summary": "Support for international master's students in research-based programmes. You still pay tuition.",
+    "sources": [
+      {
+        "url": "https://u-paris.fr/language/en/smarts-up-call-for-applications-apply-for-an-incoming-mobility-scholarship/",
+        "title": "Université Paris Cité: SMARTS-UP 2027-2028",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 10000,
+      "currency": "EUR",
+      "per": "year"
+    }
   }
 ]

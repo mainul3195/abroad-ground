@@ -49,5 +49,52 @@
       "Robotics",
       "Computational biology"
     ]
+  },
+  {
+    "id": "khalifa-graduate",
+    "name": "Khalifa University Graduate Scholarship",
+    "provider": "Khalifa University",
+    "type": "university",
+    "hosts": [
+      "AE"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "varies",
+    "covers": [
+      "50% to 100% of tuition",
+      "Textbooks",
+      "Medical insurance",
+      "Visa fees",
+      "Monthly allowance on some tiers"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "AE"
+      ]
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Follows the graduate admission dates."
+    },
+    "url": "https://www.ku.ac.ae/scholarship/graduate-research-teaching-scholarship-for-international-students",
+    "summary": "Three levels of support for research and teaching students in Abu Dhabi.",
+    "sources": [
+      {
+        "url": "https://www.ku.ac.ae/scholarship/graduate-research-teaching-scholarship-for-international-students",
+        "title": "Khalifa University: scholarship for international students",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "khalifa-university",
+    "fields": [
+      "Engineering",
+      "Science",
+      "Medicine"
+    ]
   }
 ]

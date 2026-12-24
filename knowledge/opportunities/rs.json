@@ -1,0 +1,51 @@
+[
+  {
+    "id": "world-in-serbia",
+    "name": "World in Serbia",
+    "provider": "Government of Serbia",
+    "type": "government",
+    "hosts": [
+      "RS"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Dormitory and meals",
+      "Monthly allowance",
+      "Health insurance",
+      "A year of Serbian language study"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "regions": [
+        "DEVELOPING"
+      ],
+      "note": "For citizens of member and observer states of the Non-Aligned Movement. Your government must nominate you."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The last deadline was 1 June 2026. Expect a similar date in 2027.",
+      "date": "2027-06-01"
+    },
+    "url": "https://prosveta.gov.rs/wp-content/uploads/2026/05/WORLD-IN-SERBIA-PROJECT-DESCRIPTION-2026-2027-2028.pdf",
+    "summary": "Full degrees at Serbian universities after a language year.",
+    "sources": [
+      {
+        "url": "https://prosveta.gov.rs/wp-content/uploads/2026/05/WORLD-IN-SERBIA-PROJECT-DESCRIPTION-2026-2027-2028.pdf",
+        "title": "Ministry of Education of Serbia: World in Serbia",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 18000,
+      "currency": "RSD",
+      "per": "month"
+    }
+  }
+]

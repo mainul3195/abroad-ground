@@ -39,5 +39,84 @@
         "checked": "2026-12-24"
       }
     ]
+  },
+  {
+    "id": "inphinit-incoming",
+    "name": "INPhINIT Incoming Doctoral Fellowships",
+    "provider": "\"la Caixa\" Foundation",
+    "type": "foundation",
+    "hosts": [
+      "ES",
+      "PT"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Up to four years of funding"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "Any nationality. You must not have lived in the host country for more than 12 of the last 36 months."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-12",
+      "text": "12 January 2027, 2pm in mainland Spain."
+    },
+    "url": "https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-incoming-call",
+    "summary": "30 PhD fellowships in science and technology at leading research centres.",
+    "sources": [
+      {
+        "url": "https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-incoming-call",
+        "title": "la Caixa: INPhINIT Incoming",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "fields": [
+      "Science",
+      "Technology",
+      "Engineering",
+      "Mathematics",
+      "Health"
+    ]
+  },
+  {
+    "id": "inphinit-retaining",
+    "name": "INPhINIT Retaining Doctoral Fellowships",
+    "provider": "\"la Caixa\" Foundation",
+    "type": "foundation",
+    "hosts": [
+      "ES",
+      "PT"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Up to four years of funding"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "Any nationality, for people already living in Spain or Portugal. Read the residence rule on the page."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-03-02",
+      "text": "2 March 2027, 2pm in mainland Spain."
+    },
+    "url": "https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-retaining-call",
+    "summary": "30 PhD fellowships in any subject at universities in Spain and Portugal.",
+    "sources": [
+      {
+        "url": "https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-retaining-call",
+        "title": "la Caixa: INPhINIT Retaining",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
   }
 ]

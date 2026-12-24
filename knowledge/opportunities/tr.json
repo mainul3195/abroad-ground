@@ -41,5 +41,90 @@
         "checked": "2026-12-24"
       }
     ]
+  },
+  {
+    "id": "koc-gsse",
+    "name": "Koç University Science and Engineering Funding",
+    "provider": "Koç University",
+    "type": "university",
+    "hosts": [
+      "TR"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition waiver",
+      "Monthly allowance",
+      "Housing support"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Check the graduate school's calendar."
+    },
+    "url": "https://gsse.ku.edu.tr/en/application/financial-aid-packages/",
+    "summary": "Support for research students in science and engineering in Istanbul.",
+    "sources": [
+      {
+        "url": "https://gsse.ku.edu.tr/en/application/financial-aid-packages/",
+        "title": "Koç University: financial aid packages",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "koc-university",
+    "stipend": {
+      "min": 57500,
+      "currency": "TRY",
+      "per": "month",
+      "max": 83000,
+      "note": "Presidential awards for master's and PhD from October 2026. Other awards pay less"
+    },
+    "fields": [
+      "Science",
+      "Engineering"
+    ]
+  },
+  {
+    "id": "sabanci-undergraduate",
+    "name": "Sabancı University Admission Scholarships",
+    "provider": "Sabancı University",
+    "type": "university",
+    "hosts": [
+      "TR"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "varies",
+    "covers": [
+      "Part or all of tuition"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "Every international applicant is considered automatically."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Follows the admission dates."
+    },
+    "url": "https://iro.sabanciuniv.edu/en/scholarships",
+    "summary": "Merit scholarships at a private university in Istanbul. Funded research students also get a monthly allowance.",
+    "sources": [
+      {
+        "url": "https://iro.sabanciuniv.edu/en/scholarships",
+        "title": "Sabancı University: scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "sabanci-university"
   }
 ]

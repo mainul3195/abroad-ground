@@ -1,0 +1,55 @@
+[
+  {
+    "id": "slovenia-bilateral",
+    "name": "Slovenian Bilateral Scholarships",
+    "provider": "CMEPIUS",
+    "type": "government",
+    "hosts": [
+      "SI"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd",
+      "short"
+    ],
+    "funding": "partial",
+    "covers": [],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "BG",
+        "BA",
+        "HU",
+        "IN",
+        "IT",
+        "JP",
+        "XK",
+        "MX",
+        "ME",
+        "PL",
+        "CN",
+        "MK",
+        "RS",
+        "SK",
+        "CH",
+        "TR"
+      ],
+      "note": "The list is from the 2026/27 call. Your country's authority nominates you."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Your home authority sets the date."
+    },
+    "url": "https://studyinslovenia.si/wp-content/uploads/Invitation-Slovenia-Bilateral-scholarships-2026-27.pdf",
+    "summary": "Part-degree stays of about 3 to 10 months at Slovenian universities.",
+    "sources": [
+      {
+        "url": "https://studyinslovenia.si/wp-content/uploads/Invitation-Slovenia-Bilateral-scholarships-2026-27.pdf",
+        "title": "CMEPIUS: bilateral scholarships 2026/27",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

@@ -9,6 +9,7 @@ import { opportunities, opportunityById } from "@/lib/data";
 import { FUNDING_LABEL, LEVEL_LABEL, TYPE_LABEL } from "@/lib/format";
 import { hostsOf } from "@/lib/match";
 import { flag, placeByCode, placeName } from "@/lib/places";
+import { REGION_LABEL } from "@/lib/regions";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => opportunities.map(({ id }) => ({ id }));
@@ -25,6 +26,7 @@ export default async function OpportunityPage({ params }: Props) {
   const hosts = hostsOf(o);
   const official = o.sources.some((s) => s.kind === "official");
   const { eligibility: e } = o;
+  const barred = [...e.excludeRegions.map((r) => REGION_LABEL[r]), ...e.exclude.map(placeName)];
 
   return (
     <article className="arrive wrap pt-8">
@@ -48,6 +50,8 @@ export default async function OpportunityPage({ params }: Props) {
           <section>
             <h2 className="text-2xl">Who can apply</h2>
             {e.note && <p className="mt-2 max-w-[65ch]">{e.note}</p>}
+            {!e.note && e.mode === "open" && !barred.length && <p className="mt-2">Open to any nationality.</p>}
+            {barred.length > 0 && <p className="mt-2 max-w-[65ch]">Not open to citizens of {barred.join(", ")}.</p>}
             {e.countries.length > 0 && (
               <details className="mt-3" open={e.countries.length <= 12}>
                 <summary className="min-h-9 font-semibold">{e.mode === "listed" ? "Published country list" : "Countries we know are included"} ({e.countries.length})</summary>

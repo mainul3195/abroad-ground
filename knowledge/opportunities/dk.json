@@ -1,0 +1,141 @@
+[
+  {
+    "id": "danish-government-aalborg",
+    "name": "Danish Government Scholarships at Aalborg",
+    "provider": "Aalborg University",
+    "type": "university",
+    "hosts": [
+      "DK"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition waiver",
+      "Monthly allowance for up to two years"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CH"
+      ],
+      "excludeRegions": [
+        "EEA"
+      ],
+      "note": "For students from outside the EU, EEA and Switzerland who pay tuition."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "You are considered automatically when you apply for a master's. Results come by early July."
+    },
+    "url": "https://www.en.aau.dk/education/apply/master/non-eu-applicants",
+    "summary": "About 15 awards a year for students starting in September.",
+    "sources": [
+      {
+        "url": "https://www.en.aau.dk/education/apply/master/non-eu-applicants",
+        "title": "Aalborg University: non-EU applicants",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "aalborg-university",
+    "stipend": {
+      "min": 11500,
+      "currency": "DKK",
+      "per": "month",
+      "note": "2027 rate, before tax"
+    }
+  },
+  {
+    "id": "danish-government-copenhagen",
+    "name": "Danish Government Scholarships at Copenhagen",
+    "provider": "University of Copenhagen",
+    "type": "university",
+    "hosts": [
+      "DK"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "varies",
+    "covers": [
+      "Tuition waiver",
+      "Living allowance"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CH"
+      ],
+      "excludeRegions": [
+        "EEA"
+      ],
+      "note": "For students from outside the EU, EEA and Switzerland who pay tuition."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "You are considered automatically with your master's application."
+    },
+    "url": "https://studies.ku.dk/masters/tuition-fees--scholarships/scholarships--loans-at-ucph/danish-government-scholarships/",
+    "summary": "A small number of state-funded awards for master's students.",
+    "sources": [
+      {
+        "url": "https://studies.ku.dk/masters/tuition-fees--scholarships/scholarships--loans-at-ucph/danish-government-scholarships/",
+        "title": "University of Copenhagen: Danish government scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-copenhagen"
+  },
+  {
+    "id": "danish-government-aarhus",
+    "name": "Danish Government Scholarships at Aarhus",
+    "provider": "Aarhus University",
+    "type": "university",
+    "hosts": [
+      "DK"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "varies",
+    "covers": [
+      "Tuition waiver",
+      "Living allowance"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CH"
+      ],
+      "excludeRegions": [
+        "EEA"
+      ],
+      "note": "For students from outside the EU, EEA and Switzerland who pay tuition."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Apply for your master's by 15 January 2027.",
+      "date": "2027-01-15"
+    },
+    "url": "https://masters.au.dk/scholarships-and-grants",
+    "summary": "State-funded awards for a few strong non-European students.",
+    "sources": [
+      {
+        "url": "https://masters.au.dk/scholarships-and-grants",
+        "title": "Aarhus University: scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      },
+      {
+        "url": "https://studyindenmark.dk/study-options/scholarships",
+        "title": "Study in Denmark: scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "aarhus-university"
+  }
+]

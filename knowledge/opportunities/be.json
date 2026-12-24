@@ -143,5 +143,81 @@
         "checked": "2026-12-24"
       }
     ]
+  },
+  {
+    "id": "ares-belgium",
+    "name": "ARES International Training Scholarships",
+    "provider": "ARES",
+    "type": "government",
+    "hosts": [
+      "BE"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "short"
+    ],
+    "funding": "full",
+    "covers": [
+      "International travel",
+      "Living allowance",
+      "Visa costs on degree courses"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "BJ",
+        "BF",
+        "BI",
+        "CM",
+        "ET",
+        "GN",
+        "CI",
+        "KE",
+        "MG",
+        "ML",
+        "MA",
+        "MZ",
+        "NE",
+        "CD",
+        "RW",
+        "SN",
+        "ZA",
+        "TZ",
+        "TN",
+        "UG",
+        "ZW",
+        "BO",
+        "CU",
+        "EC",
+        "HT",
+        "PE",
+        "KH",
+        "ID",
+        "NP",
+        "PH",
+        "VN",
+        "PS"
+      ],
+      "note": "You must live and work in one of these countries. Palestinians can live elsewhere."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2027-2028 call closed on 18 September 2026. The next is expected in August 2027."
+    },
+    "url": "https://www.ares-ac.be/en/international-training-scholarships-2027-2028",
+    "summary": "Specialised one-year degrees and training in French-speaking Belgium.",
+    "sources": [
+      {
+        "url": "https://www.ares-ac.be/en/international-training-scholarships-2027-2028",
+        "title": "ARES: International Training Scholarships 2027-2028",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "requirements": [
+      "At least two years of relevant work in an eligible country",
+      "A higher education degree"
+    ]
   }
 ]

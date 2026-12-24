@@ -1,0 +1,67 @@
+[
+  {
+    "id": "ait-royal-thai",
+    "name": "Royal Thai Government Scholarships at AIT",
+    "provider": "Asian Institute of Technology",
+    "type": "government",
+    "hosts": [
+      "TH"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Accommodation",
+      "Living allowance"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "countries": [
+        "BT",
+        "LA",
+        "TL",
+        "KH",
+        "MM",
+        "VN",
+        "CN",
+        "BD",
+        "IN",
+        "NP",
+        "LK"
+      ],
+      "regions": [
+        "ASEAN"
+      ],
+      "note": "For citizens of Asian countries. ASEAN, BIMSTEC and Mekong countries have priority in some schemes."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-03-31",
+      "text": "31 March 2027 for the August 2027 intake."
+    },
+    "url": "https://ait.ac.th/financial/royal-thai-government-scholarships/",
+    "summary": "King's and Queen's scholarships and Mekong awards at an international institute near Bangkok.",
+    "sources": [
+      {
+        "url": "https://ait.ac.th/financial/royal-thai-government-scholarships/",
+        "title": "AIT: Royal Thai Government Scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "asian-institute-of-technology",
+    "requirements": [
+      "GPA of at least 3.5",
+      "IELTS 6.0 or the AIT English test"
+    ],
+    "fields": [
+      "Engineering",
+      "Environment",
+      "Agriculture",
+      "Management"
+    ]
+  }
+]

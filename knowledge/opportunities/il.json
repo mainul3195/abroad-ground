@@ -1,0 +1,85 @@
+[
+  {
+    "id": "israel-mfa",
+    "name": "Israeli Government Scholarships",
+    "provider": "Israel Ministry of Foreign Affairs",
+    "type": "government",
+    "hosts": [
+      "IL"
+    ],
+    "levels": [
+      "master",
+      "phd",
+      "research",
+      "short"
+    ],
+    "funding": "partial",
+    "covers": [
+      "50% of tuition, up to USD 6,000",
+      "Monthly allowance for eight months",
+      "Basic health insurance"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "AR",
+        "AT",
+        "AZ",
+        "BY",
+        "BE",
+        "BG",
+        "CA",
+        "CN",
+        "CO",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "GE",
+        "DE",
+        "GR",
+        "GB",
+        "HU",
+        "IN",
+        "IT",
+        "JP",
+        "LT",
+        "LV",
+        "MX",
+        "NO",
+        "PL",
+        "PT",
+        "KR",
+        "RS",
+        "RO",
+        "RU",
+        "SK",
+        "SI",
+        "ES",
+        "CH",
+        "NL",
+        "TW",
+        "UA"
+      ],
+      "note": "For Canada, only Quebec. You must be under 35 for most awards."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-15",
+      "text": "15 January 2027, through the Israeli embassy in your country."
+    },
+    "url": "https://www.gov.il/en/service/scholarships_application_for_academic_studies_in_israel",
+    "summary": "A year of graduate study or research, or a summer language course. Check your government's travel advice first.",
+    "sources": [
+      {
+        "url": "https://www.gov.il/en/service/scholarships_application_for_academic_studies_in_israel",
+        "title": "Government of Israel: scholarship service",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

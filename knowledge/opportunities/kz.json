@@ -44,5 +44,43 @@
       "Motivation essay",
       "Medical certificate"
     ]
+  },
+  {
+    "id": "nu-abay-kunanbayev",
+    "name": "Abay Kunanbayev Scholarship",
+    "provider": "Nazarbayev University",
+    "type": "university",
+    "hosts": [
+      "KZ"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "varies",
+    "covers": [],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "KZ"
+      ],
+      "note": "For international applicants."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Follows the admission rounds. The university's pages give different dates, so ask the admissions team."
+    },
+    "url": "https://apply.nu.edu.kz/international-students",
+    "summary": "Every international applicant is considered automatically.",
+    "sources": [
+      {
+        "url": "https://apply.nu.edu.kz/international-students",
+        "title": "Nazarbayev University: international students",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "nazarbayev-university"
   }
 ]

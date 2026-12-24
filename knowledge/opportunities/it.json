@@ -75,5 +75,205 @@
       "currency": "EUR",
       "per": "year"
     }
+  },
+  {
+    "id": "polimi-merit",
+    "name": "Politecnico di Milano Merit-Based Scholarships",
+    "provider": "Politecnico di Milano",
+    "type": "university",
+    "hosts": [
+      "IT"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "varies",
+    "covers": [
+      "Full tuition waiver",
+      "Up to EUR 10,000 a year on some awards"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "For international students applying to a master's taught in English."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "You had to apply for admission between 1 October and 1 December 2026. Expect the same window in 2027."
+    },
+    "url": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
+    "summary": "Considered automatically if you apply in the early period.",
+    "sources": [
+      {
+        "url": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
+        "title": "Politecnico di Milano: scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "politecnico-di-milano",
+    "fields": [
+      "Engineering",
+      "Architecture",
+      "Design"
+    ]
+  },
+  {
+    "id": "bocconi-merit",
+    "name": "Bocconi Graduate Merit Awards",
+    "provider": "Bocconi University",
+    "type": "university",
+    "hosts": [
+      "IT"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "tuition",
+    "covers": [
+      "Full tuition and fees waiver"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Depends on your admission round for 2027-28."
+    },
+    "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2027-28",
+    "summary": "Fee waivers for the strongest master's applicants, renewed if you pass enough credits.",
+    "sources": [
+      {
+        "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2027-28",
+        "title": "Bocconi Graduate Merit Awards 2027-28",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "bocconi-university",
+    "fields": [
+      "Business",
+      "Economics",
+      "Finance",
+      "Data science"
+    ]
+  },
+  {
+    "id": "bocconi-women",
+    "name": "Bocconi Women Awards",
+    "provider": "Bocconi University",
+    "type": "university",
+    "hosts": [
+      "IT"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "tuition",
+    "covers": [],
+    "eligibility": {
+      "mode": "open",
+      "note": "For women starting a STEM master's."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Depends on your admission round for 2027-28."
+    },
+    "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/graduate-women-award-ay-2027-28",
+    "summary": "Merit awards for women on Bocconi's science and technology master's programmes.",
+    "sources": [
+      {
+        "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/graduate-women-award-ay-2027-28",
+        "title": "Bocconi Women Awards 2027-28",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "bocconi-university",
+    "fields": [
+      "Data science",
+      "Artificial intelligence",
+      "Computer science"
+    ]
+  },
+  {
+    "id": "topolito",
+    "name": "TOPoliTO Scholarships",
+    "provider": "Politecnico di Torino",
+    "type": "university",
+    "hosts": [
+      "IT"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "EUR 8,000 a year before tax"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "For international students with a foreign qualification."
+    },
+    "deadline": {
+      "status": "unknown",
+      "text": "The 2027/28 call is not out yet. Past calls closed between July and September."
+    },
+    "url": "https://www.polito.it/en/education/international-students/financial-aid",
+    "summary": "Support for international students starting at Politecnico di Torino.",
+    "sources": [
+      {
+        "url": "https://www.polito.it/en/education/international-students/financial-aid",
+        "title": "Politecnico di Torino: financial aid",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "politecnico-di-torino",
+    "stipend": {
+      "min": 8000,
+      "currency": "EUR",
+      "per": "year"
+    },
+    "fields": [
+      "Engineering",
+      "Architecture"
+    ]
+  },
+  {
+    "id": "invest-your-talent",
+    "name": "Invest Your Talent in Italy",
+    "provider": "Italian Ministry of Foreign Affairs",
+    "type": "government",
+    "hosts": [
+      "IT"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "varies",
+    "covers": [
+      "Monthly allowance",
+      "Tuition waiver",
+      "Internship with an Italian company"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "note": "For citizens of the countries named in each call."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2027 call is due to open in 2027."
+    },
+    "url": "https://investyourtalent.esteri.it/",
+    "summary": "Master's study with an internship at an Italian company.",
+    "sources": [
+      {
+        "url": "https://investyourtalent.esteri.it/",
+        "title": "Invest Your Talent in Italy",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
   }
 ]

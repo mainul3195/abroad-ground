@@ -117,5 +117,333 @@
         "checked": "2026-12-24"
       }
     ]
+  },
+  {
+    "id": "radboud-scholarship",
+    "name": "Radboud Scholarship Programme",
+    "provider": "Radboud University",
+    "type": "university",
+    "hosts": [
+      "NL"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "Tuition cut to about EUR 2,771",
+      "Visa and insurance costs"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "excludeRegions": [
+        "EEA"
+      ],
+      "note": "For students from outside the EU and EEA."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-31",
+      "text": "31 January 2027, 23:59 CET."
+    },
+    "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+    "summary": "32 awards that bring the master's fee down to the European level.",
+    "sources": [
+      {
+        "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+        "title": "Radboud Scholarship Programme",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "radboud-university"
+  },
+  {
+    "id": "twente-uts",
+    "name": "University of Twente Scholarship",
+    "provider": "University of Twente",
+    "type": "university",
+    "hosts": [
+      "NL"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "EUR 3,000 to EUR 22,000 for one year"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "excludeRegions": [
+        "EEA"
+      ],
+      "note": "For students from outside the EU and EEA."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-04-01",
+      "text": "1 April 2027. You need an admission letter first."
+    },
+    "url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+    "summary": "Support for strong students on a master's at Twente.",
+    "sources": [
+      {
+        "url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+        "title": "University of Twente Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-twente",
+    "stipend": {
+      "min": 3000,
+      "currency": "EUR",
+      "per": "year",
+      "max": 22000
+    }
+  },
+  {
+    "id": "groningen-eric-bleumink",
+    "name": "Eric Bleumink Fund",
+    "provider": "University of Groningen",
+    "type": "university",
+    "hosts": [
+      "NL"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "International travel",
+      "Living costs",
+      "Books",
+      "Health insurance"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "regions": [
+        "DEVELOPING"
+      ],
+      "note": "For nationals of the developing countries listed in the fund's rules."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Applications for September 2027 had to be in before 1 December 2026. Expect the same date in 2027.",
+      "date": "2027-12-01"
+    },
+    "url": "https://www.rug.nl/education/scholarships/eric-bleumink-fund",
+    "summary": "Up to four full awards a year. The university nominates you; you do not apply to the fund.",
+    "sources": [
+      {
+        "url": "https://www.rug.nl/education/scholarships/eric-bleumink-fund",
+        "title": "University of Groningen: Eric Bleumink Fund",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-groningen"
+  },
+  {
+    "id": "tue-excellence",
+    "name": "TU/e Scholarship for Excellence",
+    "provider": "Eindhoven University of Technology",
+    "type": "university",
+    "hosts": [
+      "NL"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "varies",
+    "covers": [],
+    "eligibility": {
+      "mode": "open",
+      "note": "For international students on chip-related master's programmes."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Reported as an application for admission by 1 January 2027.",
+      "date": "2027-01-01"
+    },
+    "url": "https://www.tue.nl/en/education/become-a-tue-student/scholarships-and-grants/",
+    "summary": "Support for talented master's students in microchip fields.",
+    "sources": [
+      {
+        "url": "https://www.tue.nl/en/education/become-a-tue-student/scholarships-and-grants/",
+        "title": "TU/e: scholarships and grants",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "eindhoven-university-of-technology",
+    "fields": [
+      "Electrical engineering",
+      "Semiconductors",
+      "Engineering"
+    ]
+  },
+  {
+    "id": "delft-van-effen",
+    "name": "Justus and Louise van Effen Excellence Scholarships",
+    "provider": "Delft University of Technology",
+    "type": "university",
+    "hosts": [
+      "NL"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "Full tuition",
+      "Contribution to living costs"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "For strong international applicants. People with a Dutch bachelor's degree cannot apply."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The deadline for 2027 was 1 December 2026. Expect the same date in 2027.",
+      "date": "2027-12-01"
+    },
+    "url": "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/scholarships",
+    "summary": "Two-year awards for new master's students at TU Delft.",
+    "sources": [
+      {
+        "url": "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/scholarships",
+        "title": "TU Delft: scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "delft-university-of-technology"
+  },
+  {
+    "id": "amsterdam-merit",
+    "name": "Amsterdam Merit Scholarship",
+    "provider": "University of Amsterdam",
+    "type": "university",
+    "hosts": [
+      "NL"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "varies",
+    "covers": [
+      "Tuition support",
+      "A living allowance in some faculties"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "excludeRegions": [
+        "EEA"
+      ],
+      "note": "For students with a nationality outside the EU and EEA."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-15",
+      "text": "15 January 2027 for most faculties. Social Sciences gives 15 February 2027."
+    },
+    "url": "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/scholarships",
+    "summary": "Awards for outstanding master's students. Each faculty sets the amount.",
+    "sources": [
+      {
+        "url": "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/scholarships",
+        "title": "University of Amsterdam: scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-amsterdam"
+  },
+  {
+    "id": "llams-amsterdam",
+    "name": "Letje Lips Amsterdam Merit Scholarship",
+    "provider": "University of Amsterdam",
+    "type": "university",
+    "hosts": [
+      "NL"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "varies",
+    "covers": [
+      "Four awards of EUR 23,500",
+      "One full award of EUR 40,000"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "excludeRegions": [
+        "EEA"
+      ],
+      "note": "For students with a nationality outside the EU and EEA."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-15",
+      "text": "15 January 2027, 23:59 CET."
+    },
+    "url": "https://gsh.uva.nl/fees-funding/scholarships/amsterdam-merit-scholarship/ams-scholarships-for-students-humanities.html",
+    "summary": "Five awards for new master's students in the humanities.",
+    "sources": [
+      {
+        "url": "https://gsh.uva.nl/fees-funding/scholarships/amsterdam-merit-scholarship/ams-scholarships-for-students-humanities.html",
+        "title": "Graduate School of Humanities: LLAMS",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "fields": [
+      "Humanities"
+    ],
+    "requirements": [
+      "No earlier study at a Dutch university"
+    ],
+    "universityId": "university-of-amsterdam"
+  },
+  {
+    "id": "vu-fellowship",
+    "name": "VU Fellowship Programme",
+    "provider": "Vrije Universiteit Amsterdam",
+    "type": "university",
+    "hosts": [
+      "NL"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "tuition",
+    "covers": [
+      "Tuition waiver"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "excludeRegions": [
+        "EEA"
+      ],
+      "note": "For students with a nationality outside the EU and EEA."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-02-01",
+      "text": "1 February 2027, 23:59 CET."
+    },
+    "url": "https://vu.nl/en/education/more-about/incoming-master-scholarships",
+    "summary": "A merit-based waiver that you can combine with the NL Scholarship.",
+    "sources": [
+      {
+        "url": "https://vu.nl/en/education/more-about/incoming-master-scholarships",
+        "title": "VU Amsterdam: scholarships for incoming master's students",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
   }
 ]

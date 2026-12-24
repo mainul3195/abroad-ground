@@ -209,5 +209,48 @@
       "currency": "CHF",
       "per": "month"
     }
+  },
+  {
+    "id": "graduate-institute-geneva",
+    "name": "Geneva Graduate Institute Financial Aid",
+    "provider": "Geneva Graduate Institute",
+    "type": "university",
+    "hosts": [
+      "CH"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "varies",
+    "covers": [
+      "Tuition support",
+      "Living support for some students"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "Based on merit and financial need."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-14",
+      "text": "14 January 2027. Master's applicants must ask for aid by this date."
+    },
+    "url": "https://www.graduateinstitute.ch/fees-financial-aid",
+    "summary": "Aid for students of international affairs and development.",
+    "sources": [
+      {
+        "url": "https://www.graduateinstitute.ch/fees-financial-aid",
+        "title": "Geneva Graduate Institute: financing your studies",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "fields": [
+      "International relations",
+      "Development",
+      "Economics",
+      "International law"
+    ]
   }
 ]

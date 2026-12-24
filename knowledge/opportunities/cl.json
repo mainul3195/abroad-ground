@@ -1,0 +1,37 @@
+[
+  {
+    "id": "anid-doctorado",
+    "name": "ANID National Doctorate Scholarship",
+    "provider": "ANID Chile",
+    "type": "government",
+    "hosts": [
+      "CL"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Living allowance",
+      "Tuition support"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "Open to foreigners with or without permanent residence."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2027 call closed on 27 November 2026. Expect a similar date in 2027."
+    },
+    "url": "https://anid.cl/concursos/beca-de-doctorado-nacional-ano-academico-2027/",
+    "summary": "Doctoral study at accredited programmes in Chile.",
+    "sources": [
+      {
+        "url": "https://anid.cl/concursos/beca-de-doctorado-nacional-ano-academico-2027/",
+        "title": "ANID: Doctorado Nacional 2027",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

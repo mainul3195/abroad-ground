@@ -105,5 +105,156 @@
       "per": "month",
       "note": "2025 briefing: NT$18,000 for master's, NT$20,000 for PhD"
     }
+  },
+  {
+    "id": "mofa-taiwan",
+    "name": "MOFA Taiwan Scholarship",
+    "provider": "Taiwan Ministry of Foreign Affairs",
+    "type": "government",
+    "hosts": [
+      "TW"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "partial",
+    "covers": [
+      "Monthly allowance",
+      "One-way flights to and from Taiwan"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "exclude": [
+        "TW",
+        "CN",
+        "HK",
+        "MO"
+      ],
+      "note": "Mainly for citizens of countries with diplomatic relations with Taiwan. Others may be considered. Not open to students from mainland China, Hong Kong or Macau."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-03-31",
+      "text": "1 February to 31 March every year."
+    },
+    "url": "https://en.mofa.gov.tw/cp.aspx?n=1325",
+    "summary": "A degree in Taiwan, with an optional year of Mandarin first.",
+    "sources": [
+      {
+        "url": "https://en.mofa.gov.tw/cp.aspx?n=1325",
+        "title": "MOFA Taiwan Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 28000,
+      "currency": "TWD",
+      "per": "month",
+      "max": 33000,
+      "note": "Language year to degree study"
+    }
+  },
+  {
+    "id": "moe-taiwan",
+    "name": "MOE Taiwan Scholarship",
+    "provider": "Taiwan Ministry of Education",
+    "type": "government",
+    "hosts": [
+      "TW"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition support",
+      "Monthly allowance"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "exclude": [
+        "TW",
+        "CN",
+        "HK",
+        "MO"
+      ],
+      "note": "Places are shared out by country through Taiwan's offices abroad."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Usually 1 February to 31 March.",
+      "date": "2027-03-31"
+    },
+    "url": "https://taiwanscholarship.moe.gov.tw/",
+    "summary": "A degree at a Taiwanese university, applied for through your nearest Taiwan office.",
+    "sources": [
+      {
+        "url": "https://www.roc-taiwan.org/cz_cs/post/5500.html",
+        "title": "Taipei Economic and Cultural Office, Prague",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 15000,
+      "currency": "TWD",
+      "per": "month",
+      "max": 20000,
+      "note": "Undergraduate to graduate, 2026 rates"
+    }
+  },
+  {
+    "id": "huayu-enrichment",
+    "name": "Huayu Enrichment Scholarship",
+    "provider": "Taiwan Ministry of Education",
+    "type": "government",
+    "hosts": [
+      "TW"
+    ],
+    "levels": [
+      "short"
+    ],
+    "funding": "partial",
+    "covers": [
+      "Monthly allowance"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "exclude": [
+        "TW",
+        "CN",
+        "HK",
+        "MO"
+      ],
+      "note": "Places are shared out by country through Taiwan's offices abroad."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Usually 1 February to 31 March.",
+      "date": "2027-03-31"
+    },
+    "url": "https://www.roc-taiwan.org/cz_cs/post/5500.html",
+    "summary": "Mandarin courses at language centres in Taiwan.",
+    "sources": [
+      {
+        "url": "https://www.roc-taiwan.org/cz_cs/post/5500.html",
+        "title": "Taipei Economic and Cultural Office, Prague",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 28000,
+      "currency": "TWD",
+      "per": "month"
+    },
+    "fields": [
+      "Mandarin Chinese"
+    ]
   }
 ]

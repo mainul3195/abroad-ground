@@ -52,5 +52,93 @@
       "currency": "EUR",
       "per": "year"
     }
+  },
+  {
+    "id": "ucd-global-excellence",
+    "name": "UCD Global Excellence Scholarships",
+    "provider": "University College Dublin",
+    "type": "university",
+    "hosts": [
+      "IE"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "tuition",
+    "covers": [
+      "50% or 100% of tuition"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "excludeRegions": [
+        "EU"
+      ],
+      "note": "For students who pay the non-EU fee."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-02-01",
+      "text": "1 February 2027 for undergraduates from North America, 28 February for the Middle East, Africa and Pakistan and for South Asian graduates, and 31 March for everyone else."
+    },
+    "url": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/globalexcellencescholarships/",
+    "summary": "Tuition awards for new students on undergraduate and taught graduate courses.",
+    "sources": [
+      {
+        "url": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/globalexcellencescholarships/",
+        "title": "UCD Global Excellence Scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-college-dublin"
+  },
+  {
+    "id": "trinity-global-excellence",
+    "name": "Global Excellence Postgraduate Scholarships",
+    "provider": "Trinity College Dublin",
+    "type": "university",
+    "hosts": [
+      "IE"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "EUR 2,000 to EUR 5,000 off tuition"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CN"
+      ],
+      "excludeRegions": [
+        "EU"
+      ],
+      "note": "For students who pay the non-EU fee. Students from China use the separate Claddagh Scholarship."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-04-01",
+      "text": "1 April 2027 for the Americas, 1 May for Africa, 15 June for most other regions, and 15 July for Southeast Asia and Oceania."
+    },
+    "url": "https://www.tcd.ie/study/international/scholarships/postgraduate/gexpg.php",
+    "summary": "A fee reduction for taught master's students. Business, engineering, natural sciences and computer science have their own schemes.",
+    "sources": [
+      {
+        "url": "https://www.tcd.ie/study/international/scholarships/postgraduate/gexpg.php",
+        "title": "Trinity College Dublin: Global Excellence",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 2000,
+      "currency": "EUR",
+      "per": "once",
+      "max": 5000
+    },
+    "universityId": "trinity-college-dublin"
   }
 ]

@@ -39,5 +39,96 @@
       "per": "year",
       "note": "2026/27 rate"
     }
+  },
+  {
+    "id": "hk-belt-road",
+    "name": "Belt and Road Scholarship",
+    "provider": "Hong Kong SAR Government",
+    "type": "government",
+    "hosts": [
+      "HK"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "tuition",
+    "covers": [
+      "Up to full tuition"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "countries": [
+        "ID",
+        "MY",
+        "TH",
+        "MM",
+        "MN",
+        "KZ"
+      ],
+      "note": "For nationals of Belt and Road countries. Indonesia, Malaysia, Thailand, Myanmar, Mongolia and Kazakhstan have their own places."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-31",
+      "text": "31 January 2027 at the University of Hong Kong. Other universities set their own dates."
+    },
+    "url": "https://www.edb.gov.hk/en/edu-system/postsecondary/local-higher-edu/publicly-funded-programmes/scholarship.html",
+    "summary": "Up to 200 awards a year from 2027/28. Universities nominate students.",
+    "sources": [
+      {
+        "url": "https://www.edb.gov.hk/en/edu-system/postsecondary/local-higher-edu/publicly-funded-programmes/scholarship.html",
+        "title": "Hong Kong Education Bureau: Scholarship Fund",
+        "kind": "official",
+        "checked": "2026-12-24"
+      },
+      {
+        "url": "https://admissions.hku.hk/fees-and-scholarships/scholarships/belt-and-road-scholarship",
+        "title": "University of Hong Kong: Belt and Road Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "polyu-entry",
+    "name": "PolyU Entry Scholarships for Non-Local Students",
+    "provider": "Hong Kong Polytechnic University",
+    "type": "university",
+    "hosts": [
+      "HK"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "varies",
+    "covers": [
+      "Up to full tuition",
+      "Up to HKD 70,000 a year",
+      "HKD 30,000 for an exchange"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "HK"
+      ],
+      "note": "For school leavers from outside Hong Kong with IB or A-level results."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Considered automatically with your admission application."
+    },
+    "url": "https://www.polyu.edu.hk/study/ug/fees-and-scholarships/scholarships/non-local-gceal-ial",
+    "summary": "Merit awards for international undergraduates. The amounts shown are for 2026/27.",
+    "sources": [
+      {
+        "url": "https://www.polyu.edu.hk/study/ug/fees-and-scholarships/scholarships/non-local-gceal-ial",
+        "title": "PolyU: non-local entry scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "hong-kong-polytechnic-university"
   }
 ]

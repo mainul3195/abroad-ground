@@ -90,5 +90,137 @@
       "Engineering",
       "Biomedical sciences"
     ]
+  },
+  {
+    "id": "nus-research",
+    "name": "NUS Research Scholarship",
+    "provider": "National University of Singapore",
+    "type": "university",
+    "hosts": [
+      "SG"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Full tuition",
+      "Monthly allowance"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Each faculty sets its date for the August and January intakes."
+    },
+    "url": "https://nusgs.nus.edu.sg/scholarships/nus-research-scholarship",
+    "summary": "Funding for research degrees. Choose it in your admission form.",
+    "sources": [
+      {
+        "url": "https://nusgs.nus.edu.sg/scholarships/nus-research-scholarship",
+        "title": "NUS Research Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "national-university-of-singapore",
+    "stipend": {
+      "min": 2900,
+      "currency": "SGD",
+      "per": "month",
+      "max": 3000,
+      "note": "International master's to PhD"
+    },
+    "requirements": [
+      "At least second class upper honours or equivalent",
+      "Teaching or research duties"
+    ]
+  },
+  {
+    "id": "ntu-research",
+    "name": "NTU Research Scholarship",
+    "provider": "Nanyang Technological University",
+    "type": "university",
+    "hosts": [
+      "SG"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Monthly allowance"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Follows the graduate admission rounds."
+    },
+    "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/rss",
+    "summary": "Funding for full-time research students.",
+    "sources": [
+      {
+        "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/rss",
+        "title": "NTU Research Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "nanyang-technological-university",
+    "stipend": {
+      "min": 2900,
+      "currency": "SGD",
+      "per": "month",
+      "max": 3000,
+      "note": "International master's to PhD"
+    }
+  },
+  {
+    "id": "nanyang-president",
+    "name": "Nanyang President's Graduate Scholarship",
+    "provider": "Nanyang Technological University",
+    "type": "university",
+    "hosts": [
+      "SG"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Monthly allowance",
+      "Conference and book allowances"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Follows the graduate admission rounds."
+    },
+    "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+    "summary": "NTU's top award for doctoral students.",
+    "sources": [
+      {
+        "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+        "title": "Nanyang President's Graduate Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "nanyang-technological-university",
+    "stipend": {
+      "min": 4300,
+      "currency": "SGD",
+      "per": "month",
+      "note": "International students, higher after the qualifying exam in some cases"
+    }
   }
 ]

@@ -87,5 +87,376 @@
         "checked": "2026-12-24"
       }
     ]
+  },
+  {
+    "id": "study-in-canada",
+    "name": "Study in Canada Scholarships",
+    "provider": "Global Affairs Canada",
+    "type": "government",
+    "hosts": [
+      "CA"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd",
+      "short"
+    ],
+    "funding": "partial",
+    "covers": [],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "BD",
+        "NP",
+        "TW",
+        "TR",
+        "UA",
+        "DZ",
+        "EG",
+        "JO",
+        "MA",
+        "TN",
+        "BF",
+        "ET",
+        "GH",
+        "CI",
+        "KE",
+        "NG",
+        "RW",
+        "SN",
+        "TZ",
+        "UG"
+      ],
+      "note": "The list is from the 2026 call."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The last call closed on 31 March 2026. The next is expected in early 2027.",
+      "date": "2027-03-31"
+    },
+    "url": "https://www.educanada.ca/scholarships-bourses/can/institutions/study-in-canada-sep-etudes-au-canada-pct.aspx?lang=eng",
+    "summary": "Short exchanges at Canadian institutions. A Canadian college or university applies for you. Ask your own institution whether it has an exchange agreement.",
+    "sources": [
+      {
+        "url": "https://www.educanada.ca/scholarships-bourses/can/institutions/study-in-canada-sep-etudes-au-canada-pct.aspx?lang=eng",
+        "title": "EduCanada: Study in Canada Scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "elap-canada",
+    "name": "Emerging Leaders in the Americas Program (ELAP)",
+    "provider": "Global Affairs Canada",
+    "type": "government",
+    "hosts": [
+      "CA"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd",
+      "short"
+    ],
+    "funding": "partial",
+    "covers": [],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "AG",
+        "BS",
+        "BB",
+        "BZ",
+        "DM",
+        "GD",
+        "GY",
+        "HT",
+        "JM",
+        "KN",
+        "LC",
+        "VC",
+        "SR",
+        "TT"
+      ],
+      "regions": [
+        "LATIN_AMERICA"
+      ],
+      "note": "For citizens of Latin American and Caribbean countries."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The last call closed on 31 March 2026. Expect a similar date in 2027.",
+      "date": "2027-03-31"
+    },
+    "url": "https://www.educanada.ca/scholarships-bourses/can/institutions/elap-pfla.aspx?lang=eng",
+    "summary": "Short exchanges for study or research in Canada. A Canadian college or university applies for you. Ask your own institution whether it has an exchange agreement.",
+    "sources": [
+      {
+        "url": "https://www.educanada.ca/scholarships-bourses/can/institutions/elap-pfla.aspx?lang=eng",
+        "title": "EduCanada: ELAP",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "canada-asean-seed",
+    "name": "Canada-ASEAN SEED",
+    "provider": "Global Affairs Canada",
+    "type": "government",
+    "hosts": [
+      "CA"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd",
+      "short"
+    ],
+    "funding": "partial",
+    "covers": [],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "BN",
+        "KH",
+        "ID",
+        "LA",
+        "MY",
+        "MM",
+        "PH",
+        "SG",
+        "TH",
+        "VN"
+      ],
+      "note": "You must study full-time at an institution in an ASEAN country."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The last call closed on 24 March 2026. Expect a similar date in 2027.",
+      "date": "2027-03-24"
+    },
+    "url": "https://www.educanada.ca/scholarships-bourses/can/institutions/asean-anase.aspx?lang=eng",
+    "summary": "Short exchanges in Canada linked to development goals. A Canadian college or university applies for you. Ask your own institution whether it has an exchange agreement.",
+    "sources": [
+      {
+        "url": "https://www.educanada.ca/scholarships-bourses/can/institutions/asean-anase.aspx?lang=eng",
+        "title": "EduCanada: SEED",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "alberta-international-distinction",
+    "name": "President's International Distinction Scholarship",
+    "provider": "University of Alberta",
+    "type": "university",
+    "hosts": [
+      "CA"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "partial",
+    "covers": [
+      "Up to CAD 120,000 over four years"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CA"
+      ],
+      "note": "For first-year students who need a study permit."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-10",
+      "text": "10 January 2027 for scholarships that need an application. Apply to a programme first."
+    },
+    "url": "https://www.ualberta.ca/en/admissions/tuition-and-scholarships/international-entrance-scholarships/index.html",
+    "summary": "The university's top entrance award for international students. Smaller leader awards go up to CAD 15,000.",
+    "sources": [
+      {
+        "url": "https://www.ualberta.ca/en/admissions/tuition-and-scholarships/international-entrance-scholarships/index.html",
+        "title": "University of Alberta: International Entrance Scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-alberta",
+    "stipend": {
+      "min": 120000,
+      "currency": "CAD",
+      "per": "programme",
+      "note": "Maximum, over four years"
+    }
+  },
+  {
+    "id": "manitoba-international-excellence",
+    "name": "International Excellence Entrance Scholarship",
+    "provider": "University of Manitoba",
+    "type": "university",
+    "hosts": [
+      "CA"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "partial",
+    "covers": [
+      "One award of CAD 25,000",
+      "Two awards of CAD 10,000"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CA"
+      ],
+      "note": "For international students finishing high school."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Applications closed on 1 December 2026. Expect the same date in 2027.",
+      "date": "2027-12-01"
+    },
+    "url": "https://umanitoba.ca/financial-aid-and-awards/entrance-awards/international-excellence-entrance-scholarship",
+    "summary": "Three awards a year for school leavers with strong grades and leadership.",
+    "sources": [
+      {
+        "url": "https://umanitoba.ca/financial-aid-and-awards/entrance-awards/international-excellence-entrance-scholarship",
+        "title": "University of Manitoba: International Excellence",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-manitoba"
+  },
+  {
+    "id": "york-presidents-international",
+    "name": "President's International Scholarship of Excellence",
+    "provider": "York University",
+    "type": "university",
+    "hosts": [
+      "CA"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "partial",
+    "covers": [
+      "CAD 45,000 a year for up to four years"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CA"
+      ],
+      "note": "For international applicants from high school."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-26",
+      "text": "26 January 2027. York's page also shows 27 January in one place, so apply early."
+    },
+    "url": "https://futurestudents.yorku.ca/scholarships-incoming-students",
+    "summary": "A large renewable award for strong international school leavers.",
+    "sources": [
+      {
+        "url": "https://futurestudents.yorku.ca/scholarships-incoming-students",
+        "title": "York University: scholarships for incoming students",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "york-university",
+    "stipend": {
+      "min": 45000,
+      "currency": "CAD",
+      "per": "year"
+    }
+  },
+  {
+    "id": "quebec-pbeee",
+    "name": "Quebec Merit Scholarships for Foreign Students (PBEEE)",
+    "provider": "Fonds de recherche du Québec",
+    "type": "government",
+    "hosts": [
+      "CA"
+    ],
+    "levels": [
+      "phd",
+      "research"
+    ],
+    "funding": "partial",
+    "covers": [
+      "CAD 25,000 a year for PhD students, up to four years"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CA"
+      ],
+      "note": "For people who are not Canadian citizens or permanent residents. A Quebec university must select you first."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2027-2028 call closed on 2 December 2026. Expect a similar date in 2027.",
+      "date": "2027-12-02"
+    },
+    "url": "https://frq.gouv.qc.ca/programme/bourses-dexcellence-pour-etudiantes-etrangeres-et-etudiants-etrangers-pbeee-2027-2028/",
+    "summary": "Doctoral and postdoctoral research in Quebec.",
+    "sources": [
+      {
+        "url": "https://frq.gouv.qc.ca/programme/bourses-dexcellence-pour-etudiantes-etrangeres-et-etudiants-etrangers-pbeee-2027-2028/",
+        "title": "FRQ: PBEEE 2027-2028",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 25000,
+      "currency": "CAD",
+      "per": "year",
+      "note": "Doctoral rate"
+    }
+  },
+  {
+    "id": "mccall-macbain",
+    "name": "McCall MacBain Scholarships at McGill",
+    "provider": "McCall MacBain Foundation",
+    "type": "foundation",
+    "hosts": [
+      "CA"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Living allowance",
+      "Mentoring programme"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Applications for 2027 have closed. Expect the next round in summer 2027."
+    },
+    "url": "https://www.mccallmacbainscholars.org/apply/",
+    "summary": "Up to 30 full awards a year at McGill, ten of them for international students.",
+    "sources": [
+      {
+        "url": "https://www.mccallmacbainscholars.org/apply/",
+        "title": "McCall MacBain Scholarships: apply",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "mcgill-university"
   }
 ]

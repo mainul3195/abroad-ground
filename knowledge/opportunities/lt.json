@@ -1,0 +1,62 @@
+[
+  {
+    "id": "lithuania-state-master",
+    "name": "Lithuanian State Scholarships for Master's Study",
+    "provider": "Education Exchanges Support Foundation",
+    "type": "government",
+    "hosts": [
+      "LT"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "Monthly allowance",
+      "Study costs up to the national standard"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "AM",
+        "AZ",
+        "CN",
+        "TW",
+        "GE",
+        "ID",
+        "IL",
+        "JP",
+        "KZ",
+        "MD",
+        "NZ",
+        "PH",
+        "KR",
+        "UA",
+        "US",
+        "UZ",
+        "VN"
+      ],
+      "note": "Also for people of Lithuanian origin from outside the EU and EFTA. The list is from the 2026 call."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2026 call opened in February. Expect the same in 2027."
+    },
+    "url": "https://studyin.lt/scholarships/full-time-master-degree-studies/",
+    "summary": "70 grants in 2026 for full-time master's study in Lithuania.",
+    "sources": [
+      {
+        "url": "https://studyin.lt/scholarships/full-time-master-degree-studies/",
+        "title": "Study in Lithuania: master's scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 592,
+      "currency": "EUR",
+      "per": "month",
+      "note": "2026 rate"
+    }
+  }
+]

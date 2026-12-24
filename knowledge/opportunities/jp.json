@@ -96,5 +96,102 @@
     "requirements": [
       "Return home to work after the degree"
     ]
+  },
+  {
+    "id": "oist-phd",
+    "name": "OIST PhD Funding",
+    "provider": "Okinawa Institute of Science and Technology",
+    "type": "university",
+    "hosts": [
+      "JP"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Financial support that includes tuition"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The last window ran from 31 July to 15 November 2026. Expect similar dates in 2027.",
+      "date": "2027-11-15"
+    },
+    "url": "https://www.oist.jp/admissions",
+    "summary": "An English-language science PhD in Okinawa. Every student is funded.",
+    "sources": [
+      {
+        "url": "https://www.oist.jp/admissions",
+        "title": "OIST: admissions",
+        "kind": "official",
+        "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.oist.jp/education/student-support",
+        "title": "OIST: student support",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "okinawa-institute-of-science-and-technology",
+    "stipend": {
+      "min": 2600000,
+      "currency": "JPY",
+      "per": "year",
+      "max": 3600000,
+      "note": "Before tax, rising with progress"
+    },
+    "fields": [
+      "Science",
+      "Mathematics",
+      "Marine science",
+      "Computer science"
+    ]
+  },
+  {
+    "id": "utokyo-fellowship",
+    "name": "University of Tokyo Fellowship",
+    "provider": "University of Tokyo",
+    "type": "university",
+    "hosts": [
+      "JP"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "funding": "partial",
+    "covers": [
+      "JPY 200,000 a month for up to three years"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "JP"
+      ],
+      "note": "For privately funded international students nominated by their graduate school."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Each graduate school sets its date."
+    },
+    "url": "https://www.k.u-tokyo.ac.jp/en/exam/master/foreign_research_students/tokyo_fellowship/",
+    "summary": "Support for strong international doctoral students.",
+    "sources": [
+      {
+        "url": "https://www.k.u-tokyo.ac.jp/en/exam/master/foreign_research_students/tokyo_fellowship/",
+        "title": "UTokyo Frontier Sciences: UTokyo Fellowship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-tokyo",
+    "stipend": {
+      "min": 200000,
+      "currency": "JPY",
+      "per": "month"
+    }
   }
 ]

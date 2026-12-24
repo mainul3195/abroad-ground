@@ -41,5 +41,112 @@
       "Master's: up to 25 for men and 28 for women",
       "At least a second-class upper degree or equivalent"
     ]
+  },
+  {
+    "id": "ashinaga-africa",
+    "name": "Ashinaga Africa Initiative",
+    "provider": "Ashinaga Foundation",
+    "type": "foundation",
+    "hosts": [
+      "FR"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "BJ",
+        "BF",
+        "BI",
+        "CM",
+        "CF",
+        "KM",
+        "CG",
+        "CD",
+        "CI",
+        "DJ",
+        "GA",
+        "GN",
+        "GQ",
+        "MG",
+        "ML",
+        "NE",
+        "SN",
+        "SC",
+        "TD",
+        "TG"
+      ],
+      "note": "For people who have lost one or both parents. In English-speaking countries, Ashinaga now works only with partner schools."
+    },
+    "deadline": {
+      "status": "unknown",
+      "text": "We could not confirm the next window."
+    },
+    "url": "https://www.ashinaga.org/en/our-work/ashinaga-africa-initiative/apply-to-the-aai/",
+    "summary": "Funded master's study in France for French-speaking African orphans with strong results.",
+    "sources": [
+      {
+        "url": "https://www.ashinaga.org/en/our-work/ashinaga-africa-initiative/apply-to-the-aai/",
+        "title": "Ashinaga: Apply to the AAI",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "requirements": [
+      "Fluent French",
+      "Average above 14 out of 20 at school-leaving level",
+      "No means to pay for the degree"
+    ]
+  },
+  {
+    "id": "aims-ai-science",
+    "name": "AI for Science Master's",
+    "provider": "African Institute for Mathematical Sciences",
+    "type": "foundation",
+    "hosts": [
+      "ZA"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "Full scholarship"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "regions": [
+        "AFRICA"
+      ],
+      "note": "You must be a citizen of an African country and live in Africa when you apply. The programme makes an exception for people displaced by war."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-03-08",
+      "text": "8 March 2027 for the first round. Applications open in early January."
+    },
+    "url": "https://ai.aims.ac.za/apply",
+    "summary": "A funded master's in Cape Town, supported by Google DeepMind. AIMS says 2027-28 is the final cohort.",
+    "sources": [
+      {
+        "url": "https://ai.aims.ac.za/apply",
+        "title": "AIMS South Africa: apply",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "fields": [
+      "Artificial intelligence",
+      "Mathematics",
+      "Physics",
+      "Computer science"
+    ],
+    "requirements": [
+      "A four-year degree, or three years plus honours",
+      "Strong mathematics or computing"
+    ]
   }
 ]

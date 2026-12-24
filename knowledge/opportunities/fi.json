@@ -39,5 +39,130 @@
         "checked": "2026-12-24"
       }
     ]
+  },
+  {
+    "id": "helsinki-master",
+    "name": "University of Helsinki Master's Scholarships",
+    "provider": "University of Helsinki",
+    "type": "university",
+    "hosts": [
+      "FI"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "varies",
+    "covers": [],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CH"
+      ],
+      "excludeRegions": [
+        "EEA"
+      ],
+      "note": "For students from outside the EU, EEA and Switzerland who pay tuition."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-19",
+      "text": "Apply on the admission form between 5 and 19 January 2027."
+    },
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes",
+    "summary": "Support for fee-paying students, requested in your master's application.",
+    "sources": [
+      {
+        "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes",
+        "title": "University of Helsinki: international master's",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-helsinki"
+  },
+  {
+    "id": "tampere-scholarship",
+    "name": "Tampere University Tuition Fee Scholarships",
+    "provider": "Tampere University",
+    "type": "university",
+    "hosts": [
+      "FI"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "50% off tuition for the whole programme"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CH"
+      ],
+      "excludeRegions": [
+        "EEA"
+      ],
+      "note": "For students from outside the EU, EEA and Switzerland who pay tuition."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Considered with your 2027 admission application."
+    },
+    "url": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+    "summary": "A few awards for the top fee-paying applicants. Nine were given in 2026.",
+    "sources": [
+      {
+        "url": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+        "title": "Tampere University: fees and scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "tampere-university"
+  },
+  {
+    "id": "turku-scholarship",
+    "name": "University of Turku Scholarships",
+    "provider": "University of Turku",
+    "type": "university",
+    "hosts": [
+      "FI"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "50% off the second year for good progress",
+      "EUR 2,000 off for early payment"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CH"
+      ],
+      "excludeRegions": [
+        "EEA"
+      ],
+      "note": "For students from outside the EU, EEA and Switzerland who pay tuition."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Accept your place by 28 April 2027 for the early discount.",
+      "date": "2027-04-28"
+    },
+    "url": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
+    "summary": "Discounts for fee-paying students.",
+    "sources": [
+      {
+        "url": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
+        "title": "University of Turku: fees and scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "universityId": "university-of-turku"
   }
 ]
