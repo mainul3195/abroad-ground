@@ -12,19 +12,15 @@ import guide from "../../../knowledge/guide/preparation.json";
 import { Boundary } from "../Boundary";
 import { PlacePicker } from "../PlacePicker";
 import { FIRST_ITEM, LAST, LAST_ITEM } from "./case-poses";
+import { findHref, StartSearch } from "./Intro";
 
 const CaseScene = dynamic(() => import("./CaseScene"), { ssr: false });
-
-export function findHref(from: string | null, to: string[]) {
-  const q = new URLSearchParams();
-  if (from) q.set("from", from);
-  if (to.length) q.set("to", to.join(","));
-  return q.size ? `/find?${q}` : "/find";
-}
 
 const PAPERS = guide.documents.map((d) => d.split(",")[0]);
 /** Shorter headings for the 3D sheets, so every one can be read. */
 const HEADINGS = PAPERS.map((p) => p.replace(" or research proposal", "").replace("Language and admission test", "Test").replace(" in academic style", ""));
+/** Phones see the first stop as a page of its own, so their story starts at the empty case. */
+const firstStop = () => (matchMedia("(min-width: 64rem)").matches ? 0 : 1);
 const PAPER_STOP = 4;
 const ITEMS = ["Passport", "Degree", "Documents", "Money", "Deadline"];
 
@@ -38,6 +34,7 @@ export function Story({ opportunities, universities, countries }: { opportunitie
   const at = useRef(0);
   const wake = useRef<(() => void) | null>(null);
   const [stop, setStop] = useState(0);
+  const [near, setNear] = useState(false);
   const [paper, setPaper] = useState(0);
   const [chosePaper, setChosePaper] = useState(false);
   const pickPaper = (k: number) => { setPaper(k); setChosePaper(true); };
@@ -54,9 +51,12 @@ export function Story({ opportunities, universities, countries }: { opportunitie
       const box = section.current?.getBoundingClientRect();
       if (!box) return;
       const room = box.height - window.innerHeight;
-      at.current = room > 0 ? Math.min(1, Math.max(0, -box.top / room)) * LAST : 0;
+      const first = firstStop();
+      at.current = room > 0 ? first + Math.min(1, Math.max(0, -box.top / room)) * (LAST - first) : first;
       setStop(Math.round(at.current));
       if (box.bottom > 0) wake.current?.();
+      // The 3D scene is heavy. On phones it is further down, so it loads when someone gets close.
+      if (box.top < window.innerHeight * 2.5) setNear(true);
     };
     read();
     window.addEventListener("scroll", read, { passive: true });
@@ -71,7 +71,7 @@ export function Story({ opportunities, universities, countries }: { opportunitie
     const el = section.current;
     if (!el) return;
     const room = el.offsetHeight - window.innerHeight;
-    window.scrollTo({ top: el.offsetTop + (room * to) / LAST, behavior: still ? "auto" : "smooth" });
+    window.scrollTo({ top: el.offsetTop + (room * (to - firstStop())) / (LAST - firstStop()), behavior: still ? "auto" : "smooth" });
   };
 
   const open = useMemo(() => {
@@ -111,16 +111,11 @@ export function Story({ opportunities, universities, countries }: { opportunitie
   const panels: { key: string; className: string; body: ReactNode }[] = [
     {
       key: "intro",
-      className: "panel-side",
+      className: "panel-side max-lg:hidden",
       body: (
         <>
-          <h1 className="text-[clamp(2.1rem,min(4.9vw,8.2svh),4.4rem)]">Find where you can study, and who will pay for it</h1>
-          <p className="mt-4 max-w-[42ch] text-lg text-muted">Tell us your nationality and we show the funding you could apply for.</p>
-          <div className="mt-5 grid max-w-[27rem] gap-3">
-            <PlacePicker label="Your nationality" placeholder="Type a country" value={passport ? [passport] : []} onChange={([code]) => update({ passport: code ?? null })} />
-            <PlacePicker multiple max={8} label="Where you want to go" placeholder="Anywhere, or add countries" value={targets} onChange={(codes) => update({ targets: codes })} />
-            <Link href={findHref(passport, targets)} className="btn btn-main mt-1 justify-self-start text-lg">Show my opportunities</Link>
-          </div>
+          <p role="heading" aria-level={1} className="text-[clamp(2.1rem,min(4.9vw,8.2svh),4.4rem)] font-[720] leading-[1.08] tracking-[-0.02em] [font-stretch:118%] [text-wrap:balance]">Find where you can study, and who will pay for it</p>
+          <StartSearch />
         </>
       ),
     },
@@ -263,14 +258,14 @@ export function Story({ opportunities, universities, countries }: { opportunitie
   ];
 
   if (!webgl) {
-    return <section className="wrap grid gap-16 py-10">{panels.filter((p) => !["empty", "packed", "flight", "away"].includes(p.key)).map((p) => <div key={p.key} className="panel-plain">{p.body}</div>)}</section>;
+    return <section className="wrap grid gap-16 py-10">{panels.filter((p) => !["empty", "packed", "flight", "away"].includes(p.key)).map((p) => <div key={p.key} className={`panel-plain ${p.key === "intro" ? "max-lg:hidden" : ""}`}>{p.body}</div>)}</section>;
   }
   return (
-    <section ref={section} aria-label="What you need to study abroad" className="relative -mt-14" style={{ height: `${(LAST + 1) * 105}svh` }}>
+    <section ref={section} aria-label="What you need to study abroad" className="story-track relative lg:-mt-14" style={{ "--stops": LAST } as React.CSSProperties}>
       <div className="story-stage sticky top-0 h-svh overflow-clip" data-stop={panels[stop].key}>
         <div className="absolute inset-0">
           <Boundary fallback={null}>
-            <CaseScene atRef={at} wakeRef={wake} still={still} traveller={passport ? placeName(passport) : null} places={names} ticket={ticket} papers={HEADINGS} paper={paper} onPaper={pickPaper} onPick={go} />
+            {near && <CaseScene atRef={at} wakeRef={wake} still={still} traveller={passport ? placeName(passport) : null} places={names} ticket={ticket} papers={HEADINGS} paper={paper} onPaper={pickPaper} onPick={go} />}
           </Boundary>
         </div>
         <div className="wrap pointer-events-none relative h-full">

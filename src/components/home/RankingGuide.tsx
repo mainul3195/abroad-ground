@@ -3,7 +3,7 @@ import type { Rankings } from "@/lib/schema";
 
 export function RankingGuide({ sources }: { sources: Rankings["sources"] }) {
   return (
-    <section className="py-20 sm:py-28">
+    <section className="py-14 sm:py-28">
       <div className="wrap grid gap-x-16 gap-y-8 lg:grid-cols-[1fr_1.4fr]">
         <div>
           <h2 className="display max-w-[14ch]">Which ranking fits you?</h2>

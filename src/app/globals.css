@@ -75,6 +75,11 @@
 .pop { animation: pop 160ms var(--ease); transform-origin: top; }
 @keyframes pop { from { opacity: 0; transform: scale(0.98) translateY(-4px); } }
 
+/* How far the packing story scrolls. Phones start one stop later and need less scrolling per stop. */
+.story-track { height: calc((var(--stops) - 1) * 58svh + 100svh); }
+@media (min-width: 64rem) { .story-track { height: calc((var(--stops) + 1) * 105svh); } }
+.menu-line { transform-origin: center; transform-box: fill-box; transition: transform 240ms var(--ease); }
+
 /* The backdrop takes the colour of the object on show. */
 .story-stage { background: var(--paper); transition: background-color 700ms ease; }
 .story-stage[data-stop="passport"] { background: #dfe9f6; }

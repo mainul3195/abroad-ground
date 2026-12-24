@@ -9,7 +9,7 @@ export function Postcards({ comments }: { comments: Comment[] }) {
   const rail = useRef<HTMLUListElement>(null);
   const move = (way: number) => rail.current?.scrollBy({ left: way * Math.min(rail.current.clientWidth * 0.8, 860), behavior: "smooth" });
   return (
-    <section className="overflow-clip py-20 sm:py-28">
+    <section className="overflow-clip py-14 sm:py-28">
       <div className="wrap flex flex-wrap items-end justify-between gap-6">
         <div>
           <h2 className="display">Postcards from students</h2>

@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { DeadlineText, SaveButton } from "@/components/OpportunityCard";
 import { PersonalMatch } from "@/components/PersonalMatch";
 import { CurrencySelect, MoneyText } from "@/components/RatesProvider";
+import { RelatedGuides } from "@/components/RelatedGuides";
 import { Sources } from "@/components/Sources";
 import { Support } from "@/components/Support";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -33,6 +34,8 @@ export default async function OpportunityPage({ params }: Props) {
   const { eligibility: e } = o;
   const university = universities.find((u) => u.id === o.universityId && hasPage(u));
   const lists = awardLists.filter((l) => l.kind !== "nationality" && l.awards.includes(o)).slice(0, 9);
+  const research = o.levels.includes("phd") || o.levels.includes("research");
+  const professors = university?.openalex ? { href: `/professors?at=${university.openalex}`, label: `Find professors at ${university.name}` } : hosts?.length === 1 ? { href: `/professors?to=${hosts[0]}`, label: `Find professors in ${inPlace(hosts[0])}` } : { href: "/professors", label: "Find professors in your field" };
   const barred = [...e.excludeRegions.map((r) => REGION_LABEL[r]), ...e.exclude.map(inPlace)];
 
   return (
@@ -107,6 +110,11 @@ export default async function OpportunityPage({ params }: Props) {
         </aside>
       </div>
       {lists.length > 0 && <section className="mt-14"><h2 className="mb-4 text-2xl">See similar awards</h2><ListLinks lists={lists} /></section>}
+      <section className="mt-14">
+        <h2 className="mb-4 text-2xl">Before you apply</h2>
+        {research && <p className="mb-4"><Link className="link font-semibold" href={professors.href}>{professors.label}</Link></p>}
+        <RelatedGuides ids={research ? ["email-a-professor", "scholarships-without-ielts"] : ["cost-to-study-abroad", "scholarships-without-ielts"]} />
+      </section>
       <div className="mt-14"><Support /></div>
     </article>
   );

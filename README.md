@@ -114,3 +114,9 @@ Scholarship dates change every year. Review them at least every three months.
 - After it has been shown it stays quiet for 30 days. After a tap on any support link it never returns.
 - The counts stay in the visitor's browser. Nothing is sent to us.
 - Button text is cheerful. Do not add guilt lines, and always keep the close button.
+
+## Phones and links between pages
+
+- Below 64rem the header shows "Find" and a "Menu" button (`src/components/Nav.tsx`). Add new sections to `LINKS` or `MORE` there.
+- Below 64rem the homepage starts with `src/components/home/Intro.tsx`: search, next deadlines, then countries. The packing story comes after that and starts at its second stop. `public/suitcase.webp` is a picture of our own 3D case.
+- `RelatedGuides` links awards, universities and countries to the guides that fit them. `after()` in `src/lib/lists.ts` picks neighbours in turn, so every page gets links.

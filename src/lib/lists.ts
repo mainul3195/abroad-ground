@@ -21,6 +21,12 @@ const MIN_NATIONALITY = 9;
 /** Where two countries would get almost the same list, the one that sends more students abroad keeps the page. */
 const FIRST = "IN BD PK NP LK VN ID PH NG KE GH ET EG MA UG CM".split(" ");
 
+/** The next few after one item, going round to the start, so every page in a group is linked equally often. */
+export function after<T>(list: T[], item: T, count: number) {
+  const at = list.indexOf(item);
+  return [...list.slice(at + 1), ...list.slice(0, Math.max(0, at))].slice(0, count);
+}
+
 /** 1 when two lists hold the same awards, 0 when they share none. */
 export function overlap(a: Opportunity[], b: Opportunity[]) {
   const ids = new Set(b.map((o) => o.id));

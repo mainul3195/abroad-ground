@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 import { opportunities } from "./data";
-import { buildLists, overlap } from "./lists";
+import { after, buildLists, overlap } from "./lists";
 
 const lists = buildLists(opportunities);
 
@@ -18,5 +18,12 @@ describe("award list pages", () => {
       if (l.kind === "funding") expect(o.funding).toBe("full");
       if (l.kind === "country") expect(o.hosts).toContain(l.code);
     }
+  });
+});
+
+describe("after", () => {
+  it("goes round and never repeats the item itself", () => {
+    expect(after(["a", "b", "c", "d"], "c", 2)).toEqual(["d", "a"]);
+    expect(after(["a", "b"], "a", 9)).toEqual(["b"]);
   });
 });

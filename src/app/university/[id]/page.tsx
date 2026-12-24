@@ -6,10 +6,13 @@ import { AwardTable } from "@/components/AwardTable";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { CurrencySelect, MoneyText } from "@/components/RatesProvider";
+import { ListLinks } from "@/components/ListLinks";
+import { RelatedGuides } from "@/components/RelatedGuides";
 import { Sources } from "@/components/Sources";
 import { Support } from "@/components/Support";
-import { countryFacts, hasPage, opportunities, rankings, universities } from "@/lib/data";
+import { awardLists, countryFacts, hasPage, opportunities, rankings, universities } from "@/lib/data";
 import { formatMoney } from "@/lib/format";
+import { after } from "@/lib/lists";
 import { isHostedBy } from "@/lib/match";
 import { flag, inPlace, placeByCode, placeName } from "@/lib/places";
 import type { University } from "@/lib/schema";
@@ -56,7 +59,8 @@ export default async function UniversityPage({ params }: Props) {
   const awards = awardsAt(u);
   const ranks = ranksOf(u);
   const national = opportunities.filter((o) => o.status === "active" && o.hosts !== "ANY" && isHostedBy(o, u.country) && o.type !== "university" && !o.universityId).slice(0, 8);
-  const nearby = universities.filter((x) => x.country === u.country && x.id !== u.id && hasPage(x)).slice(0, 12);
+  const lists = awardLists.filter((l) => l.kind === "country" && l.code === u.country);
+  const nearby = after(universities.filter((x) => x.country === u.country && hasPage(x)), u, 12);
 
   return (
     <article className="wrap pt-6">
@@ -122,6 +126,8 @@ export default async function UniversityPage({ params }: Props) {
           <ul className="grid gap-x-8 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">{nearby.map((x) => <li key={x.id}><Link className="link" href={`/university/${x.id}`}>{x.name}</Link></li>)}</ul>
         </section>
       )}
+      {lists.length > 0 && <section className="mt-14"><h2 className="mb-4 text-2xl">Scholarship lists for {country}</h2><ListLinks lists={lists} /></section>}
+      <section className="mt-14"><h2 className="mb-4 text-2xl">Before you apply</h2><RelatedGuides ids={["email-a-professor", "cost-to-study-abroad"]} /></section>
       <div className="mt-14"><Support /></div>
     </article>
   );

@@ -12,7 +12,7 @@ export function HomeLists({ opportunities, withFacts }: { opportunities: Opportu
   const counts = useMemo(() => countByHost(opportunities, passport, placeName), [opportunities, passport]);
 
   return (
-      <section className="bg-surface py-20 sm:py-28"><div className="wrap">
+      <section className="bg-surface py-14 sm:py-28"><div className="wrap">
         <h2 className="display">Every country</h2>
         <p className="mt-2 max-w-[62ch] text-muted">
           The number shows opportunities{passport ? " you could apply for or should check" : " recorded so far"}. Countries in bold also have cost and visa facts.

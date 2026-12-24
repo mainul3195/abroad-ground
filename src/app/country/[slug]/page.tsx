@@ -8,10 +8,12 @@ import { CountryOutline } from "@/components/CountryOutline";
 import { ListLinks } from "@/components/ListLinks";
 import { CountryOpportunities } from "@/components/CountryOpportunities";
 import { CurrencySelect, MoneyText } from "@/components/RatesProvider";
+import { RelatedGuides } from "@/components/RelatedGuides";
 import { Sources } from "@/components/Sources";
 import { Support } from "@/components/Support";
 import { awardLists, comments, countryFacts, hasContent, hasPage, opportunities, universities } from "@/lib/data";
 import { formatMoney } from "@/lib/format";
+import { after } from "@/lib/lists";
 import { isHostedBy } from "@/lib/match";
 import { flag, inPlace, placeBySlug, PLACES } from "@/lib/places";
 import { describe, pageTitle, plural } from "@/lib/seo";
@@ -65,6 +67,7 @@ export default async function CountryPage({ params }: Props) {
   const voices = comments.filter((c) => c.country === code);
   const unis = universities.filter((u) => u.country === code);
   const lists = awardLists.filter((l) => l.kind !== "funding" && l.code === code);
+  const neighbours = after(PLACES.filter((p) => p.continent === place.continent && (hasContent(p.code) || p === place)), place, 12);
   const sections = [["#opportunities", "Opportunities"], ...(facts ? [["#facts", "Costs and visa"]] : []), ...(unis.length ? [["#universities", "Universities"]] : []), ...(voices.length ? [["#students", "Student experiences"]] : [])];
 
   return (
@@ -159,6 +162,12 @@ export default async function CountryPage({ params }: Props) {
           </ul>
         </section>
       )}
+      <section className="wrap [&>*]:max-w-[62rem] pt-14">
+        <h2 className="mb-4 text-2xl">Before you apply</h2>
+        <RelatedGuides ids={["cost-to-study-abroad", "scholarships-without-ielts", "email-a-professor"]} />
+        <h2 className="mb-4 mt-12 text-2xl">Also in {place.continent}</h2>
+        <ul className="grid grid-cols-2 gap-x-8 gap-y-2 sm:grid-cols-3 lg:grid-cols-4">{neighbours.map((p) => <li key={p.code}><Link className="link" href={`/country/${p.slug}`}>{p.name}</Link></li>)}</ul>
+      </section>
       {hasContent(code) && <div className="wrap py-12"><Support /></div>}
     </div>
   );

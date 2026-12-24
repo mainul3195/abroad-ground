@@ -68,7 +68,7 @@ export function Explorer({ opportunities }: { opportunities: Opportunity[] }) {
   const mapProps = map && { map, counts, from: passport, targets, hovered, onHover: setHovered, onPick: open };
 
   return (
-    <section ref={box} id="globe" className="overflow-clip py-20 sm:py-28">
+    <section ref={box} id="globe" className="overflow-clip py-14 sm:py-28">
       <div className="wrap">
         <div className="mx-auto max-w-[46rem] text-center">
           <h2 className="display">Turn the world. Pick a place</h2>

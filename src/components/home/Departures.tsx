@@ -20,7 +20,7 @@ function Flaps({ text, row }: { text: string; row: number }) {
   );
 }
 
-export function Departures({ opportunities }: { opportunities: Opportunity[] }) {
+export function Departures({ opportunities, rows: most = 7 }: { opportunities: Opportunity[]; rows?: number }) {
   const { prefs: { passport } } = usePrefs();
   const today = useToday();
   const [level, setLevel] = useState<Level | "all">("all");
@@ -40,12 +40,12 @@ export function Departures({ opportunities }: { opportunities: Opportunity[] }) 
         .filter((o) => level === "all" || o.levels.includes(level))
         .filter((o) => !passport || matchPassport(o, passport, placeName(passport)).verdict !== "no")
         .sort((a, b) => a.deadline.date!.localeCompare(b.deadline.date!))
-        .slice(0, 7),
-    [opportunities, passport, level, today],
+        .slice(0, most),
+    [opportunities, passport, level, today, most],
   );
 
   return (
-    <section className="py-20 sm:py-28">
+    <section className="py-14 sm:py-28">
       <div className="wrap">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <h2 className="display max-w-[16ch]">Closing next{passport ? ` for ${placeName(passport)}` : ""}</h2>
@@ -57,21 +57,21 @@ export function Departures({ opportunities }: { opportunities: Opportunity[] }) 
           {rows.map((o, i) => {
             const days = today ? daysBetween(today, o.deadline.date!) : null;
             return (
-              <li key={i} className="grid grid-cols-[auto_1fr] items-center gap-x-5 gap-y-2 border-b border-line px-4 py-4 last:border-0 sm:px-6 md:grid-cols-[auto_1fr_11rem_auto]">
+              <li key={i} className="grid grid-cols-[auto_1fr_auto] items-center gap-x-4 gap-y-2.5 border-b border-line px-4 py-4 last:border-0 sm:px-6 md:gap-x-5 md:grid-cols-[auto_1fr_11rem_auto]">
                 <Flaps text={shortDate(o.deadline.date!)} row={i} />
-                <div className="min-w-0">
+                <div className="min-w-0 max-md:order-last max-md:col-span-3">
                   <Link href={`/opportunity/${o.id}`} className="text-lg font-semibold leading-snug underline-offset-4 hover:underline">{o.name}</Link>
                   <p className="text-sm text-muted"><Hosts o={o} />{o.deadline.status !== "confirmed" && ". Date not confirmed"}</p>
                 </div>
-                <p className="col-start-2 md:col-start-auto">
+                <p>
                   {days !== null && (
                     <>
                       <span className={`font-semibold ${days <= 30 ? "text-pin" : ""}`}>{days === 0 ? "Closes today" : days === 1 ? "1 day left" : `${days} days left`}</span>
-                      <span aria-hidden className="mt-1 block h-1.5 rounded-full bg-sunk"><span className={`block h-full rounded-full ${days <= 30 ? "bg-pin" : "bg-accent"}`} style={{ width: `${Math.max(4, 100 - days / 1.2)}%` }} /></span>
+                      <span aria-hidden className="mt-1 block h-1.5 rounded-full bg-sunk max-md:hidden"><span className={`block h-full rounded-full ${days <= 30 ? "bg-pin" : "bg-accent"}`} style={{ width: `${Math.max(4, 100 - days / 1.2)}%` }} /></span>
                     </>
                   )}
                 </p>
-                <div className="col-start-2 md:col-start-auto"><SaveButton id={o.id} name={o.name} /></div>
+                <div><SaveButton id={o.id} name={o.name} /></div>
               </li>
             );
           })}

@@ -2,6 +2,7 @@ import { Explorer } from "@/components/Explorer";
 import { HomeLists } from "@/components/HomeLists";
 import { CostSlider, type MonthlyCost } from "@/components/home/CostSlider";
 import { Departures } from "@/components/home/Departures";
+import { PhoneIntro, TopCountries } from "@/components/home/Intro";
 import { Postcards } from "@/components/home/Postcards";
 import { RankingGuide } from "@/components/home/RankingGuide";
 import { StartPlanner } from "@/components/home/StartPlanner";
@@ -27,10 +28,13 @@ const mixed = (() => {
 export default function Home() {
   return (
     <>
+      <PhoneIntro />
+      <div className="lg:hidden"><Departures opportunities={listed} rows={4} /></div>
+      <TopCountries opportunities={listed} />
       <Story opportunities={listed} universities={universities.length} countries={new Set(universities.map((u) => u.country)).size} />
       <Explorer opportunities={listed} />
       <CostSlider costs={costs} />
-      <Departures opportunities={listed} />
+      <div className="max-lg:hidden"><Departures opportunities={listed} /></div>
       <RankingGuide sources={rankings.sources} />
       <StartPlanner />
       <div className="wrap py-10"><Support title="Enjoying the flight?" action="Tip the crew" /></div>

@@ -31,7 +31,7 @@ export function StartPlanner() {
   const late = STEPS.filter((s) => s.before > ahead).length;
 
   return (
-    <section className="bg-surface py-20 sm:py-28">
+    <section className="bg-surface py-14 sm:py-28">
       <div className="wrap">
         <div className="mx-auto max-w-[46rem] text-center">
           <h2 className="display">When do you want to start?</h2>
