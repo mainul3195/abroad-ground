@@ -8,6 +8,7 @@ import { CountryOutline } from "@/components/CountryOutline";
 import { CountryOpportunities } from "@/components/CountryOpportunities";
 import { CurrencySelect, MoneyText } from "@/components/RatesProvider";
 import { Sources } from "@/components/Sources";
+import { Support } from "@/components/Support";
 import { comments, countryFacts, hasContent, opportunities, universities } from "@/lib/data";
 import { formatMoney } from "@/lib/format";
 import { isHostedBy } from "@/lib/match";
@@ -155,6 +156,7 @@ export default async function CountryPage({ params }: Props) {
           </ul>
         </section>
       )}
+      {hasContent(code) && <div className="wrap py-12"><Support /></div>}
     </div>
   );
 }

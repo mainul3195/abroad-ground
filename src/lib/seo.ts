@@ -5,6 +5,7 @@ import { inPlace } from "./places";
 
 export const SITE = "https://abroadground.com";
 export const NAME = "Abroad Ground";
+export const SUPPORT_URL = "https://www.supportkori.com/ammelid";
 
 /** Results cut titles at about 60 characters, so the site name goes only where it fits. */
 export const pageTitle = (title: string) => ({ absolute: `${title} | ${NAME}`.length <= 62 ? `${title} | ${NAME}` : title });

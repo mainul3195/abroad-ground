@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ProfessorSearch } from "@/components/ProfessorSearch";
+import { Support } from "@/components/Support";
 import { universities } from "@/lib/data";
 
 export const metadata: Metadata = { title: "Find a professor by research interest", description: "Type your research interest or a paper title and see professors who work on it, their recent papers, and how to find their official email." };
@@ -20,6 +21,7 @@ export default function ProfessorsPage() {
           <li><strong>Don&apos;t guess an address.</strong> A guessed one may reach a stranger, or nobody at all.</li>
         </ol>
         <p className="mt-5">Then make the first email short: who you are, which of their papers you read, why your interest fits, and one clear question. <Link className="link" href="/prepare">More on emailing a professor</Link>.</p>
+        <div className="mt-12"><Support /></div>
       </section>
     </>
   );

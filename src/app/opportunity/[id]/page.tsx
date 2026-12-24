@@ -5,6 +5,7 @@ import { DeadlineText, SaveButton } from "@/components/OpportunityCard";
 import { PersonalMatch } from "@/components/PersonalMatch";
 import { CurrencySelect, MoneyText } from "@/components/RatesProvider";
 import { Sources } from "@/components/Sources";
+import { Support } from "@/components/Support";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { opportunities, opportunityById } from "@/lib/data";
@@ -88,6 +89,7 @@ export default async function OpportunityPage({ params }: Props) {
           </div>
         </aside>
       </div>
+      <div className="mt-14"><Support /></div>
     </article>
   );
 }

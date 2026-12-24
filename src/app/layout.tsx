@@ -6,7 +6,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { Nav } from "@/components/Nav";
 import { RatesProvider } from "@/components/RatesProvider";
 import { countryFacts, rates } from "@/lib/data";
-import { NAME, SITE, site } from "@/lib/seo";
+import { NAME, SITE, site, SUPPORT_URL } from "@/lib/seo";
 import "./globals.css";
 
 const mona = Mona_Sans({ variable: "--font-mona", subsets: ["latin", "latin-ext"], axes: ["wdth"] });
@@ -37,16 +37,20 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${mona.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col">
-        <a href="#main" className="btn btn-main fixed left-3 top-3 z-[60] -translate-y-20 focus:translate-y-0">Skip to content</a>
+        <a href="#main" className="btn btn-main print:hidden fixed left-3 top-3 z-[60] -translate-y-20 focus:translate-y-0">Skip to content</a>
         <RatesProvider value={rates}>
           <JsonLd data={site} />
           <Nav />
           <main id="main" className="flex-1">{children}</main>
         </RatesProvider>
-        <footer className="border-t border-line bg-paper py-10 text-sm text-muted">
+        <footer className="print:hidden border-t border-line bg-paper py-10 text-sm text-muted">
           <div className="wrap flex flex-wrap justify-between gap-4">
             <p className="max-w-[60ch]">Rules and dates change. Always confirm on the official page before you apply or pay.</p>
-            <Link className="link" href="/data">Where this data comes from</Link>
+            <p className="flex flex-wrap gap-x-6 gap-y-2">
+              <Link className="link" href="/checklist">Printable checklist</Link>
+              <Link className="link" href="/data">Where this data comes from</Link>
+              <a className="link" href={SUPPORT_URL} target="_blank" rel="noreferrer">Support this site</a>
+            </p>
           </div>
         </footer>
         {/* Cloudflare Web Analytics: visit counts without cookies. The token is public. */}

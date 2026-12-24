@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Checklist } from "@/components/Checklist";
+import { Support } from "@/components/Support";
 import guide from "../../../knowledge/guide/preparation.json";
 
 export const metadata: Metadata = { title: "How to apply to study abroad", description: "Step by step: choose universities, gather documents, write a statement of purpose and email professors. With a checklist you can tick off." };
@@ -10,7 +12,7 @@ export default function PreparePage() {
   return (
     <div className="wrap [&>*]:max-w-[66rem] pt-6">
       <h1 className="text-[clamp(1.9rem,4vw,3rem)]">How to apply to study abroad</h1>
-      <p className="mt-3 max-w-[60ch] text-lg text-muted">Practical advice for a first application, from choosing universities to pressing submit.</p>
+      <p className="mt-3 max-w-[60ch] text-lg text-muted">Practical advice for a first application, from choosing universities to pressing submit. <Link className="link" href="/checklist">Print the checklist</Link>.</p>
 
       <section className="mt-12">
         <h2 className="text-2xl">Judge each university on four things</h2>
@@ -47,6 +49,7 @@ export default function PreparePage() {
         <div><h2 className="text-2xl">Submitting, step by step</h2><ol className="mt-3 grid list-decimal gap-1.5 pl-5">{guide.steps.map((s) => <li key={s}>{s}</li>)}</ol></div>
         <div><h2 className="text-2xl">Keep a record of</h2><Bullets items={guide.track} /><p className="mt-3">Store passwords in a password manager, not in the same file.</p></div>
       </section>
+      <div className="mt-14"><Support /></div>
       <p className="mt-12 text-sm text-muted">Based on “{guide.source.title}” by {guide.source.author}. {guide.source.note}</p>
     </div>
   );

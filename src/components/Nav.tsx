@@ -10,7 +10,7 @@ export function Nav() {
   const { prefs } = usePrefs();
   const saved = Object.keys(prefs.saved).length;
   return (
-    <header className="sticky top-0 z-50 h-14 border-b border-black/5 bg-paper/75 backdrop-blur-xl backdrop-saturate-150 [@media(prefers-reduced-transparency:reduce)]:bg-paper">
+    <header className="print:hidden sticky top-0 z-50 h-14 border-b border-black/5 bg-paper/75 backdrop-blur-xl backdrop-saturate-150 [@media(prefers-reduced-transparency:reduce)]:bg-paper">
       <div className="wrap flex h-full items-center justify-between gap-x-4">
         <Link href="/" className="flex shrink-0 min-h-11 items-center gap-2.5 text-lg font-bold [font-stretch:118%]">
           {/* eslint-disable-next-line @next/next/no-img-element -- a small vector file, nothing to optimise */}

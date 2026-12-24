@@ -159,6 +159,12 @@
 .arrive { animation: arrive 480ms var(--ease); }
 @keyframes arrive { from { opacity: 0; transform: translateY(14px); } }
 
+@media print {
+  body { background: #fff; }
+  main > .wrap { padding: 0; }
+  section li label { min-height: 0; padding-block: 0.3rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 1ms !important; transition-duration: 1ms !important; }

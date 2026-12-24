@@ -13,7 +13,7 @@ const newest = (sources: { checked: Source["checked"] }[]) => sources.map((s) =>
 export default function sitemap(): MetadataRoute.Sitemap {
   const awards = newest(opportunities.flatMap((o) => o.sources));
   return [
-    ...["/", "/find/", "/professors/", "/rankings/", "/compare/", "/prepare/", "/data/"].map((path) => ({ url: SITE + path, lastModified: awards })),
+    ...["/", "/find/", "/professors/", "/rankings/", "/compare/", "/prepare/", "/checklist/", "/data/"].map((path) => ({ url: SITE + path, lastModified: awards })),
     ...PLACES.filter((p) => hasContent(p.code)).map((p) => ({
       url: `${SITE}/country/${p.slug}/`,
       lastModified: newest([

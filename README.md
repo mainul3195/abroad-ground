@@ -53,6 +53,10 @@ python3 -I scripts/links.py       # finds dead source links (about a minute)
 - A country with no facts, awards or universities of its own is marked `noindex` and left out of the sitemap. It joins by itself once it has data.
 - Components that read the address bar go through `src/components/WithSearchParams.tsx`, so their full content is in the HTML. Many AI crawlers do not run JavaScript.
 
+## Support links and the thank-you card
+
+`SUPPORT_URL` in `src/lib/seo.ts` is the SupportKori page behind every "Support this site" link. After a payment, supporters are sent to `/thank-you/`, where they make a card in their own browser (`src/lib/card.ts`); names and photos are never uploaded. The page is unlisted, not protected: a static site cannot check payments. The printable checklist at `/checklist/` is free for everyone.
+
 ## Keep the information current
 
 ```bash
