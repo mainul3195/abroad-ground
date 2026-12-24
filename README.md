@@ -12,7 +12,7 @@ npm run build && npm start   # http://localhost:3210
 
 ## Publish it
 
-The build writes a fully static site to `out/`, so any static host works. Pushing to `main` runs the checks, then builds and publishes to GitHub Pages (`.github/workflows/deploy.yml`). `BASE_PATH` holds the subfolder the site is served from. Leave it empty for a custom domain or a host that serves from the root.
+The build writes a fully static site to `out/`, so any static host works. Pushing to `main` runs the checks, then builds and publishes to GitHub Pages (`.github/workflows/deploy.yml`). The live site is https://abroadground.com, set as the custom domain in the repository's Pages settings. Set `BASE_PATH` only for a host that serves the site from a subfolder.
 
 ## Check it
 
