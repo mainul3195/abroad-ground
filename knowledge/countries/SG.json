@@ -4,8 +4,7 @@
   "summary": "Highly ranked universities, with subsidised fees in return for working in Singapore after graduation.",
   "portal": "https://www.moe.gov.sg/",
   "gaps": [
-    "National tuition range",
-    "Work rights during study"
+    "National tuition range"
   ],
   "sources": [
     {
@@ -19,6 +18,12 @@
       "title": "NTU tuition fees and grants",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.mom.gov.sg/passes-and-permits/work-pass-exemption-for-foreign-students",
+      "title": "Ministry of Manpower: Work pass exemption for foreign students",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "postStudy": "International students who take the MOE Tuition Grant must work for a Singapore entity for three years after graduating.",
@@ -33,5 +38,6 @@
         "note": "Bachelor's without the government tuition grant, 2026 entry"
       }
     }
-  ]
+  ],
+  "workRights": "Up to 16 hours a week in term for students of approved institutions. Full-time students there can also work in the vacation without a work pass."
 }

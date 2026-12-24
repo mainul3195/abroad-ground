@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CopyText } from "@/components/CopyText";
 import { Guide } from "@/components/Guide";
-import { pageTitle } from "@/lib/seo";
+import { pageTitle, sharePicture } from "@/lib/seo";
 
-export const metadata: Metadata = { title: pageTitle("How to email a professor: 3 templates"), description: "How to write a first email to a professor for a PhD or master's abroad. Three short templates to copy, a subject line that works, and mistakes to avoid." };
+export const metadata: Metadata = { title: pageTitle("How to email a professor: 3 templates"), description: "How to write a first email to a professor for a PhD or master's abroad. Three short templates to copy, a subject line that works, and mistakes to avoid.", ...sharePicture("guide-email-a-professor", "How to email a professor, with templates") };
 
 const TEMPLATES = [
   {

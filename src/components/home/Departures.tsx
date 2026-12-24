@@ -77,7 +77,7 @@ export function Departures({ opportunities, rows: most = 7 }: { opportunities: O
           })}
           {!rows.length && <li className="px-6 py-8">No dated deadlines ahead at this level. Many schemes open on dates set by each embassy.</li>}
         </ol>
-        <p className="mt-5"><Link className="link" href="/find">See every opportunity, with or without a date</Link></p>
+        <p className="mt-5 flex flex-wrap gap-x-6 gap-y-2"><Link className="link" href="/deadlines">See deadlines month by month</Link><Link className="link" href="/find">See every opportunity, with or without a date</Link></p>
       </div>
     </section>
   );

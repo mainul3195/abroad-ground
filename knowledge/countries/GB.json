@@ -18,8 +18,7 @@
   },
   "postStudy": "Graduate visa: 2 years if you apply by 31 December 2026, 18 months if you apply from 1 January 2027, 3 years after a doctorate. Fee £937 plus healthcare surcharge.",
   "gaps": [
-    "Typical tuition range",
-    "Weekly work-hour limit"
+    "Typical tuition range"
   ],
   "sources": [
     {
@@ -39,6 +38,13 @@
       "title": "Graduate visa",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.ukcisa.org.uk/student-advice/working/student-work/",
+      "title": "UKCISA: Student work",
+      "kind": "secondary",
+      "checked": "2026-12-25"
     }
-  ]
+  ],
+  "workRights": "Usually up to 20 hours a week in term time for degree-level courses and 10 hours below degree level, according to a student advice charity. Your visa states your own limit."
 }

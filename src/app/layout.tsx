@@ -51,6 +51,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <Link className="link" href="/help">Get help applying</Link>
               <Link className="link" href="/guides">Guides</Link>
               <Link className="link" href="/scholarships">Scholarship lists</Link>
+              <Link className="link" href="/deadlines">Deadlines by month</Link>
               <Link className="link" href="/checklist">Printable checklist</Link>
               <Link className="link" href="/about">About</Link>
               <Link className="link" href="/data">Where this data comes from</Link>

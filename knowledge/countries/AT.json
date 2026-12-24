@@ -4,8 +4,7 @@
   "summary": "Low flat tuition at public universities, with clear published funds rules.",
   "portal": "https://oead.at/en/",
   "gaps": [
-    "Permit fee",
-    "Post-study rules"
+    "Permit fee"
   ],
   "sources": [
     {
@@ -39,5 +38,6 @@
     "max": 1308.39,
     "note": "2026: €722.58 under 24, €1,308.39 from age 24"
   },
-  "workRights": "Up to 20 hours a week, according to a secondary source."
+  "workRights": "Up to 20 hours a week with a work permit.",
+  "postStudy": "Graduates can renew the student permit for 12 months to look for a job or start a business."
 }

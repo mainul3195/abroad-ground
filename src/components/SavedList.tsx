@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { toCalendar } from "@/lib/ics";
+import { saveCalendar } from "@/lib/ics";
 import { isPast } from "@/lib/match";
 import type { Opportunity } from "@/lib/schema";
 import { STAGES, usePrefs, useToday, type Stage } from "@/lib/store";
@@ -12,15 +12,6 @@ export function SavedList({ opportunities }: { opportunities: Opportunity[] }) {
   const items = opportunities.filter((o) => prefs.saved[o.id]).sort((a, b) => (a.deadline.date ?? "9999").localeCompare(b.deadline.date ?? "9999"));
   const dated = items.filter((o) => o.deadline.date && (!today || !isPast(o, today)));
   const change = (id: string, part: Partial<{ stage: Stage; note: string }>) => update({ saved: { ...prefs.saved, [id]: { ...prefs.saved[id], ...part } } });
-
-  function download() {
-    const url = URL.createObjectURL(new Blob([toCalendar(dated)], { type: "text/calendar" }));
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = "study-abroad-deadlines.ics";
-    a.click();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
-  }
 
   if (!items.length) {
     return (
@@ -34,7 +25,7 @@ export function SavedList({ opportunities }: { opportunities: Opportunity[] }) {
     <>
       <div className="mt-3 flex flex-wrap items-center justify-between gap-4">
         <p className="max-w-[60ch] text-muted">Kept in this browser only. Clearing your browser data removes the list.</p>
-        {dated.length > 0 && <button type="button" className="btn btn-main" onClick={download}>Add {dated.length} {dated.length === 1 ? "deadline" : "deadlines"} to calendar</button>}
+        {dated.length > 0 && <button type="button" className="btn btn-main" onClick={() => saveCalendar(dated, "study-abroad-deadlines.ics")}>Add {dated.length} {dated.length === 1 ? "deadline" : "deadlines"} to calendar</button>}
       </div>
       <ul className="mt-6">
         {items.map((o) => (

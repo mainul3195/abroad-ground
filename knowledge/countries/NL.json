@@ -3,9 +3,7 @@
   "tier": 1,
   "summary": "Many English-taught degrees at research universities and universities of applied sciences.",
   "portal": "https://www.studyinnl.org/",
-  "gaps": [
-    "Work-hour limit"
-  ],
+  "gaps": [],
   "sources": [
     {
       "url": "https://www.studyinnl.org/finances/tuition-fees",
@@ -24,6 +22,12 @@
       "title": "IND: required amounts",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://ind.nl/en/about-us/background-articles/international-students-and-the-ind",
+      "title": "IND: International students and the IND",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -58,5 +62,6 @@
     "per": "month",
     "note": "University level, 1 July to 31 December 2026; new amounts follow"
   },
-  "postStudy": "An orientation year permit lets graduates look for work. The application fee is €254."
+  "postStudy": "An orientation year permit lets graduates look for work. The application fee is €254.",
+  "workRights": "Up to 16 hours a week, or full-time in the summer months only."
 }

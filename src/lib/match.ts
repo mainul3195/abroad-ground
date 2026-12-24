@@ -97,3 +97,14 @@ export function countByHost(all: Opportunity[], from: string | null, nameOf: (co
   }
   return counts;
 }
+
+/** Awards someone reading about this one could also apply for: same level, not closed, nearest in place and funding. */
+export function similarTo(o: Opportunity, all: Opportunity[], today: string | null, most = 4) {
+  const hosts = hostsOf(o) ?? [];
+  const score = (x: Opportunity) =>
+    3 * Number(!!hostsOf(x)?.some((h) => hosts.includes(h))) + Number(x.funding === o.funding) + Number(x.fields.some((f) => o.fields.includes(f))) + Number(x.eligibility.mode === o.eligibility.mode);
+  return all
+    .filter((x) => x.id !== o.id && x.status === "active" && x.levels.some((l) => o.levels.includes(l)) && !(today && isPast(x, today)))
+    .sort((a, b) => score(b) - score(a) || (a.deadline.date ?? "9999").localeCompare(b.deadline.date ?? "9999") || a.name.localeCompare(b.name))
+    .slice(0, most);
+}

@@ -17,8 +17,7 @@
   },
   "workRights": "Up to 25 hours a week while studying and full-time in holidays, depending on visa conditions.",
   "gaps": [
-    "National tuition range",
-    "Post-study work visa length"
+    "National tuition range"
   ],
   "sources": [
     {
@@ -32,6 +31,12 @@
       "title": "Auckland international undergraduate fees",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.immigration.govt.nz/visas/post-study-work-visa/",
+      "title": "Immigration New Zealand: Post-Study Work Visa",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -45,5 +50,6 @@
         "note": "Bachelor's, 2027 estimate. Medicine costs more"
       }
     }
-  ]
+  ],
+  "postStudy": "Post-Study Work Visa for up to 3 years, depending on what you studied."
 }

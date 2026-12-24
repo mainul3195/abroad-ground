@@ -4,7 +4,6 @@
   "summary": "Eight publicly funded universities teaching largely in English, with a well-paid PhD fellowship.",
   "portal": "https://www.studyinhongkong.edu.hk/en/",
   "gaps": [
-    "Work rights during study",
     "Visa fee"
   ],
   "sources": [
@@ -25,6 +24,18 @@
       "title": "SCMP on 2027-28 fee rises",
       "kind": "secondary",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.immd.gov.hk/eng/services/visas/study.html",
+      "title": "Immigration Department: Study",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.immd.gov.hk/eng/services/visas/IANG.html",
+      "title": "Immigration Department: Arrangements for Non-local Graduates",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -45,5 +56,7 @@
     "per": "year",
     "max": 60000,
     "note": "University estimates; housing costs vary widely"
-  }
+  },
+  "workRights": "On campus up to 20 hours a week, and any job from 1 June to 31 August. For full-time locally accredited programmes of at least one academic year.",
+  "postStudy": "Recent graduates can apply to stay 24 months without a job offer first."
 }

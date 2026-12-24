@@ -4,9 +4,9 @@ import { Guide } from "@/components/Guide";
 import { CurrencySelect, MoneyText } from "@/components/RatesProvider";
 import { countryFacts } from "@/lib/data";
 import { flag, PLACES } from "@/lib/places";
-import { pageTitle } from "@/lib/seo";
+import { pageTitle, sharePicture } from "@/lib/seo";
 
-export const metadata: Metadata = { title: pageTitle("How much money do you need to study abroad?"), description: "Student visa proof of funds by country: the amount you must show for Germany, France, the UK, Canada, Australia and more, and where tuition is free or low." };
+export const metadata: Metadata = { title: pageTitle("How much money do you need to study abroad?"), description: "Student visa proof of funds by country: the amount you must show for Germany, France, the UK, Canada, Australia and more, and where tuition is free or low.", ...sharePicture("guide-cost-to-study-abroad", "How much money do you need to study abroad?") };
 
 const FREE = ["DE", "CZ", "SK", "BR"];
 const COSTS = [

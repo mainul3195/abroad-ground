@@ -2,6 +2,10 @@
 
 A website for finding study-abroad funding. Visitors pick a nationality and one or more destinations, on a 3D globe or in a list, and see scholarships, costs, visa facts, universities and student experiences. Every fact links to its source.
 
+## Support it
+
+The site is free, has no adverts and nobody pays to be listed. If it or this code helped you, you can [leave a tip on SupportKori](https://www.supportkori.com/ammelid). bKash, Nagad and cards work.
+
 ## Run it
 
 ```bash
@@ -132,3 +136,9 @@ Scholarship dates change every year. Review them at least every three months.
 ## Telling Bing about changes
 
 After each release the workflow runs `scripts/indexnow.mjs`, which sends new pages and pages with a new date in the sitemap to IndexNow. Bing and some others use it; Google does not. A failure there never stops a release. Run `node scripts/indexnow.mjs --all` only after a change to every page. The key file in `public/` is public by design.
+
+## Share pictures, deadlines and the nightly build
+
+- `src/lib/share-image.tsx` paints one picture per award, country, list, university, guide and month. They are served from `/share/<name>.png`. Pages point to theirs with `sharePicture()`.
+- `src/lib/deadlines.ts` groups awards by month. A month keeps its address every year, and stays out of search results while it has fewer than five awards.
+- The workflow also runs every night, so passed deadlines move down without anyone touching the site. GitHub pauses this after 60 days without a commit in a public repository.

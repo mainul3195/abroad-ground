@@ -12,8 +12,7 @@
   "workRights": "Up to 24 hours a week off campus in term, unlimited in scheduled breaks.",
   "language": "English or French",
   "gaps": [
-    "Typical tuition range",
-    "Post-graduation work permit details"
+    "Typical tuition range"
   ],
   "sources": [
     {
@@ -27,6 +26,13 @@
       "title": "Work off campus",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=509&top=15",
+      "title": "IRCC Help Centre: How long is a post-graduation work permit valid?",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
-  ]
+  ],
+  "postStudy": "A post-graduation work permit is valid from 8 months to 3 years, depending on your programme."
 }

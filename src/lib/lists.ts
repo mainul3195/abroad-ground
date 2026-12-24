@@ -7,6 +7,7 @@ export type AwardList = { slug: string; heading: string; awards: Opportunity[] }
   | { kind: "funding"; level: MainLevel }
   | { kind: "country"; level: MainLevel; code: string }
   | { kind: "nationality"; code: string }
+  | { kind: "subject"; subject: string }
 );
 export type MainLevel = Extract<Level, "bachelor" | "master" | "phd">;
 
@@ -16,6 +17,16 @@ export const LEVELS: { level: MainLevel; slug: string; label: string; noun: stri
   { level: "bachelor", slug: "bachelors", label: "Bachelor's", noun: "a bachelor's" },
 ];
 
+/** Words in an award's `fields` that put it on a subject page. Awards open to every subject are not repeated there. */
+const SUBJECTS: { slug: string; subject: string; fields: RegExp }[] = [
+  { slug: "engineering", subject: "engineering and technology", fields: /engineering|technology|robotics|semiconductor|architecture/i },
+  { slug: "science", subject: "science and mathematics", fields: /^science|mathematics|physics|biolog|biomedical|chemistry|environment|marine|agriculture/i },
+  { slug: "computer-science", subject: "computer science and AI", fields: /computer|artificial intelligence|data science|robotics|informatics|information tech/i },
+  { slug: "business", subject: "business and economics", fields: /business|economics|finance|management|entrepreneur/i },
+  { slug: "social-sciences", subject: "social sciences and public policy", fields: /social|polic|politic|development|international|governance|law|peace|global affairs|humanities/i },
+  { slug: "health", subject: "medicine and health", fields: /medicine|health|biomedical|nursing/i },
+];
+const MIN_SUBJECT = 6;
 const MIN_COUNTRY = 3;
 const MIN_NATIONALITY = 9;
 /** Where two countries would get almost the same list, the one that sends more students abroad keeps the page. */
@@ -54,6 +65,12 @@ export function buildLists(opportunities: Opportunity[]): AwardList[] {
       made.push(awards);
       lists.push({ kind: "country", level, code, slug: `${slug}-in-${place}`, heading: `${label} scholarships in ${inPlace(code)}`, awards });
     }
+  }
+
+  for (const { slug, subject, fields } of SUBJECTS) {
+    const awards = active.filter((o) => o.fields.some((f) => fields.test(f)));
+    if (awards.length < MIN_SUBJECT || lists.some((l) => l.kind === "subject" && overlap(awards, l.awards) >= 0.75)) continue;
+    lists.push({ kind: "subject", subject, slug, heading: `Scholarships for ${subject}`, awards });
   }
 
   const priority = (code: string) => (FIRST.includes(code) ? FIRST.indexOf(code) : FIRST.length);

@@ -18,7 +18,7 @@ import { after } from "@/lib/lists";
 import { isHostedBy } from "@/lib/match";
 import { flag, inPlace, placeByCode, placeName } from "@/lib/places";
 import type { University } from "@/lib/schema";
-import { describe, pageTitle, plural, SITE } from "@/lib/seo";
+import { describe, pageTitle, plural, SITE, sharePicture } from "@/lib/seo";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => universities.filter(hasPage).map(({ id }) => ({ id }));
@@ -47,6 +47,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       ranks[0] && `${ranks[0].name} rank ${ranks[0].rank}.`,
       "With official sources and professors by topic.",
     ),
+    ...(hasPage(u) && sharePicture(`university-${u.id}`, u.name)),
   };
 }
 

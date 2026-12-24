@@ -5,8 +5,8 @@ import { useEffect, useRef, useState } from "react";
 import { SUPPORT_URL } from "@/lib/seo";
 import { usePrefs } from "@/lib/store";
 
-const LINKS = [["/find", "Find", "Scholarships open to you"], ["/professors", "Professors", "People in your field"], ["/rankings", "Rankings", "World rankings compared"], ["/compare", "Compare", "Costs and visas by country"], ["/prepare", "Prepare", "Documents and steps, in order"], ["/saved", "Saved", "Your list and deadlines"]] as const;
-const MORE = [["/help", "Get help with your application"], ["/guides", "Guides"], ["/scholarships", "Scholarship lists"], ["/checklist", "Printable checklist"], ["/data", "Where this data comes from"], ["/about", "About"]] as const;
+const LINKS = [["/find", "Find", "Scholarships open to you"], ["/scholarships", "Scholarships", "Lists by level, country and subject"], ["/professors", "Professors", "People in your field"], ["/guides", "Guides", "Letters, money, work and tests"], ["/rankings", "Rankings", "World rankings compared"], ["/compare", "Compare", "Costs and visas by country"], ["/prepare", "Prepare", "Documents and steps, in order"], ["/saved", "Saved", "Your list and deadlines"]] as const;
+const MORE = [["/help", "Get help with your application"], ["/deadlines", "Deadlines by month"], ["/checklist", "Printable checklist"], ["/data", "Where this data comes from"], ["/about", "About"]] as const;
 
 export function Nav() {
   const path = usePathname().replace(/\/$/, "");
@@ -49,10 +49,10 @@ export function Nav() {
           <span className="max-[22rem]:sr-only">Abroad Ground</span>
         </Link>
         <nav aria-label="Main" className="max-lg:hidden">
-          <ul className="flex gap-2">
+          <ul className="flex xl:gap-2">
             {LINKS.map(([href, label]) => (
               <li key={href}>
-                <Link href={href} aria-current={path === href ? "page" : undefined} className="flex min-h-10 items-center rounded-full px-3.5 font-medium hover:bg-sunk aria-[current=page]:bg-sunk">
+                <Link href={href} aria-current={path === href ? "page" : undefined} className="flex min-h-10 items-center rounded-full px-2.5 font-medium xl:px-3.5 hover:bg-sunk aria-[current=page]:bg-sunk">
                   {label}
                   {href === "/saved" && saved > 0 && <span className="ml-1.5">({saved})</span>}
                 </Link>

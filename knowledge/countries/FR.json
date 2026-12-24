@@ -48,6 +48,18 @@
       "title": "Campus France: student visa changes from 1 August 2026",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2713?lang=en",
+      "title": "Service-Public: Work of a foreign student in France",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319?lang=en",
+      "title": "Service-Public: Job search or business creation card",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "proofOfFunds": {
@@ -55,5 +67,7 @@
     "currency": "EUR",
     "per": "month",
     "note": "€877.50 for visa applications from 1 August 2026. It was €615 before, and many sites still show that"
-  }
+  },
+  "workRights": "Up to 964 hours a year, which is 60% of a full-time year.",
+  "postStudy": "A residence card for job search or starting a business lets graduates of eligible degrees stay for one year."
 }

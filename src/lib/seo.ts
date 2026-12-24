@@ -11,6 +11,12 @@ export const SUPPORT_URL = "https://www.supportkori.com/ammelid";
 /** Results cut titles at about 60 characters, so the site name goes only where it fits. */
 export const pageTitle = (title: string) => ({ absolute: `${title} | ${NAME}`.length <= 62 ? `${title} | ${NAME}` : title });
 
+/** What chat apps show for a link: the page's own picture from /share instead of the general one. */
+export const sharePicture = (name: string, alt: string) => {
+  const images = [{ url: `${SITE}/share/${name}.png`, width: 1200, height: 630, alt }];
+  return { openGraph: { type: "website" as const, siteName: NAME, locale: "en_GB", url: "./", images }, twitter: { card: "summary_large_image" as const, images } };
+};
+
 /** Joins whole sentences until the length that results show. */
 export function describe(...sentences: (string | false | undefined)[]) {
   let text = "";

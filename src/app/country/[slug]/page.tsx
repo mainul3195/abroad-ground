@@ -18,7 +18,7 @@ import { formatMoney } from "@/lib/format";
 import { after } from "@/lib/lists";
 import { isHostedBy } from "@/lib/match";
 import { flag, inPlace, placeBySlug, PLACES } from "@/lib/places";
-import { describe, pageTitle, plural } from "@/lib/seo";
+import { describe, pageTitle, plural, sharePicture } from "@/lib/seo";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => PLACES.map(({ slug }) => ({ slug }));
@@ -40,6 +40,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       facts?.living && `Living costs ${formatMoney(facts.living)}.`,
       facts ? "Fees, visa and work rules, each with its source." : "See who could fund you, who can apply and where.",
     ),
+    ...(hasContent(code) && sharePicture(`country-${place.slug}`, `Study in ${where}`)),
     ...(!hasContent(code) && { robots: { index: false, follow: true } }),
   };
 }
@@ -69,7 +70,7 @@ export default async function CountryPage({ params }: Props) {
   const own = here.filter((o) => o.hosts !== "ANY" && o.status === "active");
   const voices = comments.filter((c) => c.country === code);
   const unis = universities.filter((u) => u.country === code);
-  const lists = awardLists.filter((l) => l.kind !== "funding" && l.code === code);
+  const lists = awardLists.filter((l) => "code" in l && l.code === code);
   const neighbours = after(PLACES.filter((p) => p.continent === place.continent && (hasContent(p.code) || p === place)), place, 12);
   const sections = [["#opportunities", "Opportunities"], ...(facts ? [["#facts", "Costs and visa"]] : []), ...(unis.length ? [["#universities", "Universities"]] : []), ...(voices.length ? [["#students", "Student experiences"]] : [])];
 
@@ -168,7 +169,7 @@ export default async function CountryPage({ params }: Props) {
       )}
       <section className="wrap [&>*]:max-w-[62rem] pt-14">
         <h2 className="mb-4 text-2xl">Before you apply</h2>
-        <RelatedGuides ids={["cost-to-study-abroad", "scholarships-without-ielts", "email-a-professor"]} />
+        <RelatedGuides ids={["work-while-studying", "cost-to-study-abroad", "scholarships-without-ielts", "email-a-professor"]} />
         <h2 className="mb-4 mt-12 text-2xl">Also in {place.continent}</h2>
         <ul className="grid grid-cols-2 gap-x-8 gap-y-2 sm:grid-cols-3 lg:grid-cols-4">{neighbours.map((p) => <li key={p.code}><Link className="link" href={`/country/${p.slug}`}>{p.name}</Link></li>)}</ul>
       </section>

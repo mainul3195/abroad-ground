@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { DeadlineText, SaveButton } from "@/components/OpportunityCard";
+import { AwardActions } from "@/components/AwardActions";
+import { DeadlineText, Hosts, SaveButton } from "@/components/OpportunityCard";
 import { PersonalMatch } from "@/components/PersonalMatch";
 import { CurrencySelect, MoneyText } from "@/components/RatesProvider";
 import { RelatedGuides } from "@/components/RelatedGuides";
@@ -14,10 +15,10 @@ import { ListLinks } from "@/components/ListLinks";
 import { awardAnswer } from "@/lib/answers";
 import { awardLists, hasPage, opportunities, opportunityById, universities } from "@/lib/data";
 import { FUNDING_LABEL, LEVEL_LABEL, TYPE_LABEL } from "@/lib/format";
-import { hostsOf } from "@/lib/match";
+import { hostsOf, similarTo } from "@/lib/match";
 import { flag, inPlace, placeByCode, placeName } from "@/lib/places";
 import { REGION_LABEL } from "@/lib/regions";
-import { grant, opportunityDescription, opportunityTitle } from "@/lib/seo";
+import { grant, opportunityDescription, opportunityTitle, sharePicture } from "@/lib/seo";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => opportunities.map(({ id }) => ({ id }));
@@ -25,7 +26,7 @@ type Props = { params: Promise<{ id: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const o = opportunityById((await params).id);
-  return o ? { title: opportunityTitle(o), description: opportunityDescription(o) } : {};
+  return o ? { title: opportunityTitle(o), description: opportunityDescription(o), ...sharePicture(`award-${o.id}`, o.name) } : {};
 }
 
 export default async function OpportunityPage({ params }: Props) {
@@ -38,6 +39,7 @@ export default async function OpportunityPage({ params }: Props) {
   const lists = awardLists.filter((l) => l.kind !== "nationality" && l.awards.includes(o)).slice(0, 9);
   const research = o.levels.includes("phd") || o.levels.includes("research");
   const professors = university?.openalex ? { href: `/professors?at=${university.openalex}`, label: `Find professors at ${university.name}` } : hosts?.length === 1 ? { href: `/professors?to=${hosts[0]}`, label: `Find professors in ${inPlace(hosts[0])}` } : { href: "/professors", label: "Find professors in your field" };
+  const similar = similarTo(o, opportunities, process.env.BUILD_DAY ?? null);
   const barred = [...e.excludeRegions.map((r) => REGION_LABEL[r]), ...e.exclude.map(inPlace)];
 
   return (
@@ -110,14 +112,29 @@ export default async function OpportunityPage({ params }: Props) {
             <a className="btn btn-main flex-1" href={o.url} target="_blank" rel="noreferrer">Open official page</a>
             <SaveButton id={o.id} name={o.name} />
           </div>
+          <AwardActions o={{ ...o, requirements: [], documents: [], steps: [] }} />
         </aside>
       </div>
-      {lists.length > 0 && <section className="mt-14"><h2 className="mb-4 text-2xl">See similar awards</h2><ListLinks lists={lists} /></section>}
+      {similar.length > 0 && (
+        <section className="mt-14">
+          <h2 className="mb-4 text-2xl">Similar awards</h2>
+          <ul className="grid gap-x-10 sm:grid-cols-2">
+            {similar.map((s) => (
+              <li key={s.id} className="border-t-[1.5px] border-line py-4">
+                <p className="text-sm text-muted"><Hosts o={s} /></p>
+                <Link href={`/opportunity/${s.id}`} className="text-lg font-semibold underline-offset-4 hover:underline">{s.name}</Link>
+                <p className="text-sm">{FUNDING_LABEL[s.funding]}. <DeadlineText o={{ ...s, requirements: [], documents: [], steps: [] }} /></p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {lists.length > 0 && <section className="mt-12"><h2 className="mb-4 text-2xl">Compare more in these lists</h2><ListLinks lists={lists} /></section>}
       <section className="mt-14">
         <h2 className="mb-4 text-2xl">Before you apply</h2>
         {o.status === "active" && <p className="mb-4">Stuck? <Link className="link font-semibold" href={`/help?award=${encodeURIComponent(o.name)}`}>Ask us for help with this application</Link></p>}
         {research && <p className="mb-4"><Link className="link font-semibold" href={professors.href}>{professors.label}</Link></p>}
-        <RelatedGuides ids={research ? ["email-a-professor", "scholarships-without-ielts"] : ["cost-to-study-abroad", "scholarships-without-ielts"]} />
+        <RelatedGuides ids={research ? ["email-a-professor", "motivation-letter", "recommendation-letter", "scholarships-without-ielts"] : ["motivation-letter", "recommendation-letter", "scholarships-without-ielts", "cost-to-study-abroad"]} />
       </section>
       <div className="mt-14"><Support /></div>
     </article>

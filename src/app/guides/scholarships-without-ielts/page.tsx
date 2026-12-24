@@ -5,11 +5,11 @@ import { Guide } from "@/components/Guide";
 import { Sources } from "@/components/Sources";
 import { opportunityById } from "@/lib/data";
 import { flag, placeName } from "@/lib/places";
-import { pageTitle } from "@/lib/seo";
+import { pageTitle, sharePicture } from "@/lib/seo";
 import type { Source } from "@/lib/schema";
 import data from "../../../../knowledge/guide/no-ielts.json";
 
-export const metadata: Metadata = { title: pageTitle("Scholarships without IELTS: official rules"), description: "Which scholarships do not require IELTS, in the words of their official pages: Commonwealth, MEXT, GKS, Sweden and Stipendium Hungaricum. And what proof they take." };
+export const metadata: Metadata = { title: pageTitle("Scholarships without IELTS: official rules"), description: "Which scholarships do not require IELTS, in the words of their official pages: Commonwealth, MEXT, GKS, Sweden and Stipendium Hungaricum. And what proof they take.", ...sharePicture("guide-scholarships-without-ielts", "Scholarships without IELTS") };
 
 const ASK = `Subject: Proof of English for [programme name], [year] entry
 

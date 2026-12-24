@@ -4,8 +4,7 @@
   "summary": "Lower-cost English-taught degrees, including branch campuses of foreign universities.",
   "portal": "https://educationmalaysia.gov.my/",
   "gaps": [
-    "Tuition range",
-    "Work rights during study"
+    "Tuition range"
   ],
   "sources": [
     {
@@ -13,7 +12,14 @@
       "title": "Education Malaysia",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://educationmalaysia.gov.my/get-in-touch/faq",
+      "title": "Education Malaysia: FAQ",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
-  "postStudy": "A Graduate Pass gives 12 more months to work without an employer sponsor. Check which nationalities qualify."
+  "postStudy": "A Graduate Pass gives 12 more months to work without an employer sponsor. Check which nationalities qualify.",
+  "workRights": "Up to 20 hours a week, only in semester breaks or holidays longer than 7 days, at approved places, and with permission from the Immigration Department."
 }

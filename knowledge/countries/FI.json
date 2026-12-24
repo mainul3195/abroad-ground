@@ -30,6 +30,13 @@
       "title": "Study in Finland: scholarships",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.studyinfinland.fi/life-in-finland/opportunities-after-graduation",
+      "title": "Study in Finland: Opportunities after graduation",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
-  ]
+  ],
+  "postStudy": "A two-year permit to look for work or start a business."
 }

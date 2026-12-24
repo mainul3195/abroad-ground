@@ -6,7 +6,7 @@ import { Support } from "@/components/Support";
 import { awardLists, opportunities } from "@/lib/data";
 import { LEVELS } from "@/lib/lists";
 
-export const metadata: Metadata = { title: "Scholarship lists by country and level", description: "Scholarships for international students in ready lists: fully funded, by country and level, and by nationality. Each award links to its official page." };
+export const metadata: Metadata = { title: "Scholarship lists by country and level", description: "Scholarships for international students in ready lists: fully funded, by country, level, subject and nationality. Each award links to its official page." };
 
 export default function ScholarshipsPage() {
   const nationalities = awardLists.filter((l) => l.kind === "nationality").sort((a, b) => a.heading.localeCompare(b.heading));
@@ -19,6 +19,8 @@ export default function ScholarshipsPage() {
       {LEVELS.map(({ level, label }) => (
         <section key={level} className="mt-10"><h2 className="mb-4 text-2xl">{label} scholarships by country</h2><ListLinks lists={awardLists.filter((l) => l.kind === "country" && l.level === level)} /></section>
       ))}
+      <section className="mt-10"><h2 className="mb-4 text-2xl">By subject</h2><ListLinks lists={awardLists.filter((l) => l.kind === "subject")} /></section>
+      <section className="mt-10"><h2 className="text-2xl">By deadline</h2><p className="mt-2"><Link className="link" href="/deadlines">See which scholarships close in each month</Link></p></section>
       <section className="mt-10">
         <h2 className="text-2xl">By nationality</h2>
         <p className="mb-4 mt-2 max-w-[65ch]">These cover awards kept for certain countries. If yours is missing, set your nationality in the search to see everything open to you.</p>

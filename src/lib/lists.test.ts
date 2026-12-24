@@ -14,7 +14,7 @@ describe("award list pages", () => {
   });
   it("lists only what the page promises", () => {
     for (const l of lists) for (const o of l.awards) {
-      if (l.kind !== "nationality") expect(o.levels).toContain(l.level);
+      if (l.kind === "country" || l.kind === "funding") expect(o.levels).toContain(l.level);
       if (l.kind === "funding") expect(o.funding).toBe("full");
       if (l.kind === "country") expect(o.hosts).toContain(l.code);
     }

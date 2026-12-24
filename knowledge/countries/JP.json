@@ -26,8 +26,7 @@
     }
   ],
   "gaps": [
-    "Living costs",
-    "Work-hour limit"
+    "Living costs"
   ],
   "sources": [
     {
@@ -35,6 +34,13 @@
       "title": "Academic fees",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.studyinjapan.go.jp/en/work-in-japan/part-time-jobs/",
+      "title": "Study in Japan: Part-time work",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
-  ]
+  ],
+  "workRights": "Up to 28 hours a week, and up to 8 hours a day in the long school holidays. You need permission first."
 }

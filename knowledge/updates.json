@@ -599,6 +599,13 @@
    "amount 39000"
   ]
  },
+ "https://educationmalaysia.gov.my/get-in-touch/faq": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "MY"
+  ]
+ },
  "https://en.huji.ac.il/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -1222,6 +1229,13 @@
    "AU"
   ]
  },
+ "https://ind.nl/en/about-us/background-articles/international-students-and-the-ind": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "NL"
+  ]
+ },
  "https://ind.nl/en/fees-costs-of-an-application": {
   "last": "2026-12-24",
   "kind": "country",
@@ -1366,6 +1380,13 @@
   ],
   "state": "read",
   "facts": []
+ },
+ "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=509&top=15": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "CA"
+  ]
  },
  "https://iro.sabanciuniv.edu/en/scholarships": {
   "last": "2026-12-24",
@@ -2282,6 +2303,13 @@
    "2027-07-26",
    "amount 15140",
    "amount 48080"
+  ]
+ },
+ "https://studyin.lt/about-lithuania/work-in-lithuania/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "LT"
   ]
  },
  "https://studyin.lt/how-to-apply/tuition-fees/": {
@@ -4821,6 +4849,20 @@
   ],
   "state": "read"
  },
+ "https://www.immd.gov.hk/eng/services/visas/IANG.html": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "HK"
+  ]
+ },
+ "https://www.immd.gov.hk/eng/services/visas/study.html": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "HK"
+  ]
+ },
  "https://www.immigration.govt.nz/visas/fee-paying-student-visa/": {
   "last": "2026-12-24",
   "kind": "country",
@@ -4834,6 +4876,13 @@
    "amount 17000",
    "amount 20000",
    "amount 850"
+  ]
+ },
+ "https://www.immigration.govt.nz/visas/post-study-work-visa/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "NZ"
   ]
  },
  "https://www.imperial.ac.uk/": {
@@ -5377,6 +5426,13 @@
   ],
   "state": "read"
  },
+ "https://www.make-it-in-germany.com/en/study-vocational-training/studying-in-germany/work": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "DE"
+  ]
+ },
  "https://www.manchester.ac.uk/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -5591,6 +5647,13 @@
   "facts": [
    "2027-01-01",
    "amount 300"
+  ]
+ },
+ "https://www.mom.gov.sg/passes-and-permits/work-pass-exemption-for-foreign-students": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "SG"
   ]
  },
  "https://www.mona.uwi.edu/": {
@@ -6782,6 +6845,20 @@
    "2027-05-31"
   ]
  },
+ "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319?lang=en": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "FR"
+  ]
+ },
+ "https://www.service-public.gouv.fr/particuliers/vosdroits/F2713?lang=en": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "FR"
+  ]
+ },
  "https://www.sfu.ca/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -7197,6 +7274,13 @@
    "amount 6000"
   ]
  },
+ "https://www.studyinfinland.fi/life-in-finland/opportunities-after-graduation": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "FI"
+  ]
+ },
  "https://www.studyinfinland.fi/scholarships": {
   "last": "2026-12-24",
   "kind": "country",
@@ -7230,6 +7314,13 @@
   "facts": [
    "amount 117000",
    "amount 143000"
+  ]
+ },
+ "https://www.studyinjapan.go.jp/en/work-in-japan/part-time-jobs/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "JP"
   ]
  },
  "https://www.studyinlatvia.lv/admission/fees-costs/tuition-fees": {
@@ -8329,6 +8420,13 @@
   ],
   "state": "read"
  },
+ "https://www.ukcisa.org.uk/student-advice/working/student-work/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "GB"
+  ]
+ },
  "https://www.ukm.my/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -9116,6 +9214,13 @@
    "university-of-southern-california"
   ],
   "state": "read"
+ },
+ "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "US"
+  ]
  },
  "https://www.usfq.edu.ec/": {
   "last": "2026-12-24",

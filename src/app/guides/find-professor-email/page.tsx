@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Guide } from "@/components/Guide";
-import { pageTitle } from "@/lib/seo";
+import { pageTitle, sharePicture } from "@/lib/seo";
 
-export const metadata: Metadata = { title: pageTitle("How to find a professor's email address"), description: "Where to find a professor's official email: the staff page, recent papers, lab website, ORCID and the department office. With search examples to copy." };
+export const metadata: Metadata = { title: pageTitle("How to find a professor's email address"), description: "Where to find a professor's official email: the staff page, recent papers, lab website, ORCID and the department office. With search examples to copy.", ...sharePicture("guide-find-professor-email", "How to find a professor's email address") };
 
 const PLACES = [
   ["University staff page", "The current official address", "The person moved, and the old page is still up"],
