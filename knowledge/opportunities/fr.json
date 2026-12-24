@@ -275,7 +275,7 @@
         "url": "https://www.ip-paris.fr/en/education/scholarships",
         "title": "IP Paris: scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "stipend": {
@@ -291,7 +291,11 @@
       "Physics",
       "Economics"
     ],
-    "universityId": "institut-polytechnique-de-paris"
+    "universityId": "institut-polytechnique-de-paris",
+    "steps": [
+      "Apply to the PhD Track. No extra form is needed.",
+      "If you are admitted, a jury reviews your file for funding."
+    ]
   },
   {
     "id": "smarts-up-paris-cite",

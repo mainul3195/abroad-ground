@@ -207,7 +207,7 @@
         "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/graduate-women-award-ay-2027-28",
         "title": "Bocconi Women Awards 2027-28",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "universityId": "bocconi-university",
@@ -215,6 +215,12 @@
       "Data science",
       "Artificial intelligence",
       "Computer science"
+    ],
+    "requirements": [
+      "At least 50 credits by 10 September of your first year to keep it for the second"
+    ],
+    "steps": [
+      "Apply for the master's. Watch the admission and acceptance dates of your round."
     ]
   },
   {
@@ -248,7 +254,7 @@
         "url": "https://www.polito.it/en/education/international-students/financial-aid",
         "title": "Politecnico di Torino: financial aid",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "universityId": "politecnico-di-torino",
@@ -260,6 +266,10 @@
     "fields": [
       "Engineering",
       "Architecture"
+    ],
+    "steps": [
+      "Apply for a bachelor's or master's at Politecnico di Torino.",
+      "Watch the financial aid page for the new call and send the form before it closes."
     ]
   },
   {

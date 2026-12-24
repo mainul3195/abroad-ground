@@ -1338,7 +1338,7 @@
         "url": "https://www.westminster.ac.uk/study/fees-and-funding/scholarships",
         "title": "Westminster: scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "universityId": "university-of-westminster",
@@ -1346,7 +1346,11 @@
       "min": 1000,
       "currency": "GBP",
       "per": "month"
-    }
+    },
+    "requirements": [
+      "Seeking asylum and living in the UK",
+      "Not able to get postgraduate money from Student Finance"
+    ]
   },
   {
     "id": "marshall",

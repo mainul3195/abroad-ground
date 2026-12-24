@@ -76,10 +76,14 @@
         "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes",
         "title": "University of Helsinki: international master's",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
-    "universityId": "university-of-helsinki"
+    "universityId": "university-of-helsinki",
+    "steps": [
+      "Pay the application fee on Studyinfo, unless you are exempt.",
+      "Apply for the master's and the scholarship in the same period."
+    ]
   },
   {
     "id": "tampere-scholarship",
@@ -165,9 +169,17 @@
         "url": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
         "title": "University of Turku: fees and scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
-    "universityId": "university-of-turku"
+    "universityId": "university-of-turku",
+    "requirements": [
+      "For the 50% award, one finished year at the University of Turku with good results",
+      "The award does not cover the first year"
+    ],
+    "steps": [
+      "Accept your place and pay within 28 days of the decision to get EUR 2,000 off.",
+      "Apply for the 50% award after your first year."
+    ]
   }
 ]

@@ -90,10 +90,18 @@
         "url": "https://studies.ku.dk/masters/tuition-fees--scholarships/scholarships--loans-at-ucph/danish-government-scholarships/",
         "title": "University of Copenhagen: Danish government scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
-    "universityId": "university-of-copenhagen"
+    "universityId": "university-of-copenhagen",
+    "requirements": [
+      "Citizen of a country outside the EU, EEA and Switzerland",
+      "You pay the DKK 1,120 application fee, unless you are exempt"
+    ],
+    "steps": [
+      "Apply for your master's and upload the fee receipt. Without it, the application is not read.",
+      "You are then considered automatically."
+    ]
   },
   {
     "id": "danish-government-aarhus",

@@ -268,8 +268,8 @@
       "note": "Open to German and international students at universities in Germany."
     },
     "deadline": {
-      "status": "unknown",
-      "text": "We could not confirm the 2027 dates."
+      "status": "estimated",
+      "text": "Student and PhD applications open twice a year, in April and October. The page does not give exact closing days."
     },
     "url": "https://www.freiheit.org/scholarships",
     "summary": "Support for students committed to liberal ideas.",
@@ -278,8 +278,15 @@
         "url": "https://www.freiheit.org/scholarships",
         "title": "Friedrich Naumann Foundation: scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
+    ],
+    "requirements": [
+      "Studying, or about to study, at a German university. For a PhD, already admitted to one",
+      "Active commitment to liberal values and an open society"
+    ],
+    "steps": [
+      "Apply in April or October, when the foundation takes student and PhD applications."
     ]
   },
   {

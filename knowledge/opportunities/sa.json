@@ -111,7 +111,7 @@
         "url": "https://www.kfupm.edu.sa/study/international-students/fees-and-scholarships",
         "title": "KFUPM: fees and scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "universityId": "king-fahd-university-of-petroleum-and-minerals",
@@ -120,6 +120,61 @@
       "Science",
       "Computer science",
       "Business"
+    ],
+    "requirements": [
+      "Place on a PhD, or on a master's that has no matching PhD track"
+    ],
+    "steps": [
+      "Apply for the degree. The funding level depends on your scholarship category."
+    ]
+  },
+  {
+    "id": "kfupm-undergraduate",
+    "name": "KFUPM Undergraduate Scholarship",
+    "provider": "King Fahd University of Petroleum and Minerals",
+    "type": "university",
+    "hosts": [
+      "SA"
+    ],
+    "universityId": "king-fahd-university-of-petroleum-and-minerals",
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Monthly stipend",
+      "Free housing on campus",
+      "Textbooks on loan",
+      "Medical care on campus"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "SA"
+      ],
+      "note": "For international students who live outside Saudi Arabia."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Check the undergraduate admission calendar."
+    },
+    "url": "https://www.kfupm.edu.sa/study/international-students/fees-and-scholarships",
+    "summary": "A bachelor's degree taught in English in Dhahran, with tuition waived for students from abroad.",
+    "sources": [
+      {
+        "url": "https://www.kfupm.edu.sa/study/international-students/fees-and-scholarships",
+        "title": "KFUPM: tuition costs and scholarships",
+        "kind": "official",
+        "checked": "2026-12-25"
+      }
+    ],
+    "requirements": [
+      "Living outside Saudi Arabia when you apply"
+    ],
+    "steps": [
+      "Apply for a bachelor's as an international student.",
+      "Ask the undergraduate admissions team which benefits your offer includes."
     ]
   }
 ]

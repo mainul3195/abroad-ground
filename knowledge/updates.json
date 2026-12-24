@@ -5269,7 +5269,8 @@
   "last": "2026-12-24",
   "kind": "opportunity",
   "for": [
-   "kfupm-graduate"
+   "kfupm-graduate",
+   "kfupm-undergraduate"
   ],
   "state": "read",
   "facts": [
