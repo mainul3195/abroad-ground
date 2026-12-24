@@ -15,12 +15,21 @@
     "covers": [],
     "eligibility": {
       "mode": "check",
-      "note": "Nationals and residents of 25 listed countries in Africa, Asia and Latin America. We could not confirm the full list, so check it before applying. Age limit 35, or 45 for advanced master's."
+      "note": "Nationals and residents of 25 listed countries in Africa, Asia and Latin America. We could not confirm the full list, so check it before applying."
     },
     "deadline": {
       "status": "varies",
       "text": "The 2027-2028 call is open. Each programme has its own deadline."
     },
+    "requirements": [
+      "Aged 35 or under for a bachelor's or first master's, 45 or under for an advanced master's",
+      "No earlier Belgian government scholarship or study in Belgium",
+      "People working in universities, government or civil society come first"
+    ],
+    "steps": [
+      "Choose one programme from the list. Applying for more than one excludes you.",
+      "Apply by that programme's own deadline."
+    ],
     "url": "https://www.vliruos.be/en/scholarships",
     "summary": "Scholarships for development-related programmes taught in English at Flemish universities. Only one application a year is allowed.",
     "sources": [
@@ -28,7 +37,7 @@
         "url": "https://www.vliruos.be/en/scholarships",
         "title": "VLIR-UOS scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   },
@@ -49,15 +58,24 @@
     "eligibility": {
       "mode": "open",
       "exclude": [
-        "BE"
+        "BE",
+        "RU"
       ],
-      "note": "For new international students admitted to an English-taught master's. Programme coordinators nominate candidates. Rules for 2027-2028 are still being finalised."
+      "note": "For students admitted to an English-taught master's. All nationalities except Russian."
     },
     "deadline": {
-      "status": "estimated",
-      "text": "Apply for admission before 1 April 2027.",
-      "date": "2027-04-01"
+      "status": "confirmed",
+      "date": "2027-02-28",
+      "text": "You need Ghent's letter of admission before 1 March 2027, so apply for admission well before that."
     },
+    "requirements": [
+      "Letter of admission from Ghent before 1 March 2027",
+      "No master's degree from Belgium already"
+    ],
+    "steps": [
+      "Apply for admission early. There is no separate grant form.",
+      "Each programme can nominate one admitted student."
+    ],
     "url": "https://www.ugent.be/en/research/funding/globalsouth/master-mind",
     "summary": "You cannot apply directly. Coordinators choose from admission applications.",
     "sources": [
@@ -65,7 +83,7 @@
         "url": "https://www.ugent.be/en/research/funding/globalsouth/master-mind",
         "title": "Ghent University: Master Mind",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   },

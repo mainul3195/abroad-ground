@@ -162,16 +162,6 @@
       "status": "varies",
       "text": "Follows the graduate admission rounds."
     },
-    "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/rss",
-    "summary": "Funding for full-time research students.",
-    "sources": [
-      {
-        "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/rss",
-        "title": "NTU Research Scholarship",
-        "kind": "official",
-        "checked": "2026-12-24"
-      }
-    ],
     "universityId": "nanyang-technological-university",
     "stipend": {
       "min": 2900,
@@ -179,7 +169,22 @@
       "per": "month",
       "max": 3000,
       "note": "International master's to PhD"
-    }
+    },
+    "requirements": [
+      "Honours (Distinction) or equal",
+      "Full-time research degree at NTU",
+      "International students do teaching or lab duties"
+    ],
+    "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/rss",
+    "summary": "Funding for full-time research students.",
+    "sources": [
+      {
+        "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/rss",
+        "title": "NTU Research Scholarship",
+        "kind": "official",
+        "checked": "2026-12-25"
+      }
+    ]
   },
   {
     "id": "nanyang-president",
@@ -202,9 +207,32 @@
       "mode": "open"
     },
     "deadline": {
-      "status": "varies",
-      "text": "Follows the graduate admission rounds."
+      "status": "confirmed",
+      "date": "2026-12-31",
+      "text": "1 November to 31 December 2026. The National Institute of Education closes on 30 December."
     },
+    "universityId": "nanyang-technological-university",
+    "stipend": {
+      "min": 4300,
+      "currency": "SGD",
+      "per": "month",
+      "note": "International students, higher after the qualifying exam in some cases"
+    },
+    "requirements": [
+      "Honours (Highest Distinction) or equal at bachelor's level",
+      "Final-year students need a letter saying they are on track for it",
+      "International students do teaching or lab duties"
+    ],
+    "documents": [
+      "ID and education certificates, with English translations",
+      "CV and any publications",
+      "Test scores such as IELTS, TOEFL or GRE, where they apply"
+    ],
+    "steps": [
+      "Apply in NTU's graduate admission system in the application period.",
+      "NTU nominates people from the applications.",
+      "Shortlisted people are interviewed."
+    ],
     "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
     "summary": "NTU's top award for doctoral students.",
     "sources": [
@@ -212,15 +240,8 @@
         "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
         "title": "Nanyang President's Graduate Scholarship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "nanyang-technological-university",
-    "stipend": {
-      "min": 4300,
-      "currency": "SGD",
-      "per": "month",
-      "note": "International students, higher after the qualifying exam in some cases"
-    }
+    ]
   }
 ]

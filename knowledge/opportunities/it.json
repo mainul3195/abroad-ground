@@ -54,13 +54,27 @@
     ],
     "eligibility": {
       "mode": "check",
-      "note": "For international applicants to degrees taught in English. Check who counts as international."
+      "note": "For applicants from abroad to degrees taught in English."
     },
     "deadline": {
       "status": "estimated",
       "text": "Most awards go to the first admission round, which closed on 15 November 2026. The second round closes on 1 March 2027.",
       "date": "2027-03-01"
     },
+    "stipend": {
+      "min": 8000,
+      "currency": "EUR",
+      "per": "year"
+    },
+    "requirements": [
+      "No Italian citizenship, unless you hold two",
+      "School diploma or degree from outside Italy",
+      "Not living in Italy already"
+    ],
+    "steps": [
+      "Apply for a degree taught in English. There is no extra form.",
+      "Use the first round. The second rarely gets an award."
+    ],
     "url": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
     "summary": "Up to 76 awards reported for 2027/28. You are considered when you apply for admission.",
     "sources": [
@@ -68,14 +82,9 @@
         "url": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
         "title": "University of Padua: excellence scholarship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "stipend": {
-      "min": 8000,
-      "currency": "EUR",
-      "per": "year"
-    }
+    ]
   },
   {
     "id": "polimi-merit",
@@ -140,6 +149,17 @@
       "status": "varies",
       "text": "Depends on your admission round for 2027-28."
     },
+    "universityId": "bocconi-university",
+    "fields": [
+      "Business",
+      "Economics",
+      "Finance",
+      "Data science"
+    ],
+    "steps": [
+      "Apply for a Master of Science. There is no separate form.",
+      "Apply in an early round, when most awards are given."
+    ],
     "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2027-28",
     "summary": "Fee waivers for the strongest master's applicants, renewed if you pass enough credits.",
     "sources": [
@@ -147,15 +167,8 @@
         "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2027-28",
         "title": "Bocconi Graduate Merit Awards 2027-28",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "bocconi-university",
-    "fields": [
-      "Business",
-      "Economics",
-      "Finance",
-      "Data science"
     ]
   },
   {

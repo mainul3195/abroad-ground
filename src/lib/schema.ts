@@ -70,6 +70,10 @@ export const Opportunity = z.object({
   stipend: Money.optional(),
   eligibility: Eligibility,
   requirements: z.array(z.string()).default([]),
+  /** What to send, only as the source lists it. */
+  documents: z.array(z.string()).default([]),
+  /** How to apply, in order. */
+  steps: z.array(z.string()).default([]),
   deadline: Deadline,
   url: z.url(),
   summary: z.string(),

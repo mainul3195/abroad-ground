@@ -67,16 +67,6 @@
       "date": "2027-01-08",
       "text": "8 January 2027, 3pm CET."
     },
-    "url": "https://phd.ista.ac.at/phd-application-admission/",
-    "summary": "A funded, English-language science PhD near Vienna. You can apply with a bachelor's or a master's degree.",
-    "sources": [
-      {
-        "url": "https://phd.ista.ac.at/phd-application-admission/",
-        "title": "ISTA: PhD application and admissions",
-        "kind": "official",
-        "checked": "2026-12-24"
-      }
-    ],
     "stipend": {
       "min": 3053,
       "currency": "EUR",
@@ -91,6 +81,31 @@
       "Computer science",
       "Chemistry",
       "Neuroscience"
+    ],
+    "requirements": [
+      "A bachelor's or a master's degree. Different subjects are welcome"
+    ],
+    "documents": [
+      "CV",
+      "Statement of purpose",
+      "Short answers about research groups, a paper you like and your own research",
+      "Transcripts and diplomas in the original language and English",
+      "Contact details of three referees"
+    ],
+    "steps": [
+      "Look at the research groups that take students this year.",
+      "Apply in the online portal before 8 January 2027, 3pm CET.",
+      "Your referees send their letters by 12 January 2027."
+    ],
+    "url": "https://phd.ista.ac.at/phd-application-admission/",
+    "summary": "A funded, English-language science PhD near Vienna. You can apply with a bachelor's or a master's degree.",
+    "sources": [
+      {
+        "url": "https://phd.ista.ac.at/phd-application-admission/",
+        "title": "ISTA: PhD application and admissions",
+        "kind": "official",
+        "checked": "2026-12-25"
+      }
     ]
   },
   {

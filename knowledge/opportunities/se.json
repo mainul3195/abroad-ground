@@ -121,6 +121,18 @@
       "text": "The 2026 round closed on 16 February. Apply for your programme by 15 January 2027 first.",
       "date": "2027-02-16"
     },
+    "requirements": [
+      "A Lund programme as your first choice",
+      "Able to pay your own living costs"
+    ],
+    "documents": [
+      "Motivation letter of up to 600 words, different from the one for your programme"
+    ],
+    "steps": [
+      "Apply for the programme on universityadmissions.se and pay the application fee.",
+      "Open Lund's separate scholarship portal in February.",
+      "Upload the motivation letter and send the form."
+    ],
     "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
     "summary": "Fee support for strong applicants to Lund programmes. Living costs are not covered.",
     "sources": [
@@ -128,7 +140,7 @@
         "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
         "title": "Lund University Global Scholarship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   },
@@ -163,6 +175,22 @@
       "date": "2027-01-15",
       "text": "15 January 2027, with documents by 1 February. Results come on 1 April."
     },
+    "fields": [
+      "Engineering",
+      "Technology"
+    ],
+    "requirements": [
+      "Pay tuition fees, and have paid the application fee",
+      "A KTH master's as your first priority"
+    ],
+    "documents": [
+      "No extra files. KTH reads what you sent to universityadmissions.se"
+    ],
+    "steps": [
+      "Apply for the master's on universityadmissions.se.",
+      "Fill in the scholarship form on KTH's page while it is open.",
+      "Say how you will use the degree for sustainable development."
+    ],
     "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
     "summary": "Full fee waiver at KTH in Stockholm. KTH must be your first choice.",
     "sources": [
@@ -170,12 +198,8 @@
         "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
         "title": "KTH Scholarship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "fields": [
-      "Engineering",
-      "Technology"
     ]
   },
   {
@@ -209,6 +233,15 @@
       "date": "2027-02-01",
       "text": "Open from 16 January to 1 February 2027."
     },
+    "requirements": [
+      "An Uppsala master's as your first priority",
+      "Application fee and documents received on time"
+    ],
+    "steps": [
+      "Apply for the master's on universityadmissions.se.",
+      "On 16 January, look for an email with the scholarship form.",
+      "Send the form by 1 February."
+    ],
     "url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
     "summary": "Full fee waiver for a master's at Uppsala. Uppsala must be your first choice.",
     "sources": [
@@ -216,7 +249,7 @@
         "url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
         "title": "Uppsala University scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   },
@@ -250,6 +283,20 @@
       "date": "2027-02-01",
       "text": "Open from mid-December 2026 to 1 February 2027."
     },
+    "universityId": "chalmers-university-of-technology",
+    "fields": [
+      "Engineering",
+      "Architecture",
+      "Technology"
+    ],
+    "requirements": [
+      "New master's students only",
+      "Your programme application must be sent first"
+    ],
+    "steps": [
+      "Apply for the master's on universityadmissions.se and note your application number.",
+      "Fill in the Chalmers scholarship form with that number."
+    ],
     "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
     "summary": "One application covers several funds, including Avancez, IPOET and Adlerbert.",
     "sources": [
@@ -257,14 +304,8 @@
         "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
         "title": "Chalmers: scholarships for fee-paying students",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "chalmers-university-of-technology",
-    "fields": [
-      "Engineering",
-      "Architecture",
-      "Technology"
     ]
   },
   {

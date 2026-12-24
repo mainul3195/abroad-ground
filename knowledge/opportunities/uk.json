@@ -404,6 +404,15 @@
       "date": "2027-02-02",
       "text": "Scholarship by 2 February 2027, after a PhD application by 19 January 2027. Schools may set earlier dates."
     },
+    "requirements": [
+      "UK first class or 2:1 degree, or equal abroad",
+      "No PhD already",
+      "Any nationality and any subject"
+    ],
+    "steps": [
+      "Send your PhD application first.",
+      "Then apply for the scholarship. Your English test can follow later."
+    ],
     "url": "https://www.eca.ed.ac.uk/scholarship/edinburgh-doctoral-college-scholarship",
     "summary": "PhD funding for UK and overseas applicants.",
     "sources": [
@@ -411,7 +420,7 @@
         "url": "https://www.eca.ed.ac.uk/scholarship/edinburgh-doctoral-college-scholarship",
         "title": "University of Edinburgh: Doctoral College Scholarship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   },
@@ -759,6 +768,16 @@
       "status": "estimated",
       "text": "The call for October 2027 has closed. Expect the next one in autumn 2027."
     },
+    "universityId": "university-of-warwick",
+    "requirements": [
+      "Applying for a PhD or similar research degree that starts in the scholarship year",
+      "New students only",
+      "Any nationality"
+    ],
+    "steps": [
+      "Apply for the research course.",
+      "Send one scholarship form. It covers several awards."
+    ],
     "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int/",
     "summary": "Funding for PhD students of any nationality in any subject.",
     "sources": [
@@ -766,10 +785,9 @@
         "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int/",
         "title": "Warwick: Postgraduate Research Scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "university-of-warwick"
+    ]
   },
   {
     "id": "imperial-presidents-phd",
@@ -796,6 +814,22 @@
       "date": "2027-01-11",
       "text": "Remaining rounds for 2027-28 close on 11 January and 1 March 2027. The first closed on 2 November 2026."
     },
+    "universityId": "imperial-college-london",
+    "stipend": {
+      "min": 27036,
+      "currency": "GBP",
+      "per": "year"
+    },
+    "requirements": [
+      "New PhD applicants only",
+      "Any nationality",
+      "A supervisor who supports you"
+    ],
+    "steps": [
+      "Find a supervisor whose work fits yours.",
+      "Apply for the PhD and choose this scholarship in the funding part.",
+      "Tell the department too. It decides who to nominate."
+    ],
     "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
     "summary": "Funding for strong students who want to start a PhD at Imperial.",
     "sources": [
@@ -803,15 +837,9 @@
         "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
         "title": "Imperial: President's PhD Scholarships 2027-2028",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "imperial-college-london",
-    "stipend": {
-      "min": 27036,
-      "currency": "GBP",
-      "per": "year"
-    }
+    ]
   },
   {
     "id": "bristol-think-big",
@@ -842,6 +870,14 @@
       "date": "2027-03-19",
       "text": "19 March 2027, 1pm UK time."
     },
+    "universityId": "university-of-bristol",
+    "requirements": [
+      "Applied for an eligible bachelor's or master's at Bristol"
+    ],
+    "steps": [
+      "Apply to Bristol and wait for your application ID.",
+      "Fill in one form. It covers every international scholarship you can get."
+    ],
     "url": "https://www.bristol.ac.uk/international/fees-finance/scholarships/",
     "summary": "Fee discounts for international students. Undergraduate awards can last up to four years.",
     "sources": [
@@ -849,10 +885,9 @@
         "url": "https://www.bristol.ac.uk/international/fees-finance/scholarships/",
         "title": "Bristol: international scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "university-of-bristol"
+    ]
   },
   {
     "id": "glasgow-world-changers-india",
@@ -1041,6 +1076,22 @@
       "date": "2027-02-28",
       "text": "Round one closes on 28 February 2027 and round two on 16 May 2027."
     },
+    "universityId": "university-of-leeds",
+    "requirements": [
+      "An offer, conditional or not, for a full-time taught master's starting in September 2027",
+      "A 2:1 or equal",
+      "Work experience or activities outside class",
+      "The MBA is not covered"
+    ],
+    "documents": [
+      "Student ID and application ID",
+      "A 100-word statement on why Leeds"
+    ],
+    "steps": [
+      "Get your offer first.",
+      "Fill in the form in one sitting. It cannot be saved.",
+      "Send one form for each course you have an offer for."
+    ],
     "url": "https://www.leeds.ac.uk/scholarship/12/masters-international-excellence-scholarships-2027",
     "summary": "Fee discounts for international students on taught master's courses.",
     "sources": [
@@ -1048,10 +1099,9 @@
         "url": "https://www.leeds.ac.uk/scholarship/12/masters-international-excellence-scholarships-2027",
         "title": "Leeds: Masters International Excellence 2027",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "university-of-leeds"
+    ]
   },
   {
     "id": "leeds-undergraduate-excellence",

@@ -28,6 +28,18 @@
       "date": "2027-02-26",
       "text": "Window 1: 18 January to 26 February 2027. Window 2: 29 March to 21 May 2027."
     },
+    "requirements": [
+      "Admitted without conditions, except funding, to a participating master's outside your own country and country of residence",
+      "Not working for the World Bank Group, and not a close relative of someone who does"
+    ],
+    "documents": [
+      "Letter of admission to a participating programme"
+    ],
+    "steps": [
+      "Apply for admission to one of the 44 participating programmes.",
+      "The university shortlists eligible people and sends them the scholarship link.",
+      "Send the scholarship form in the window your programme belongs to."
+    ],
     "url": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
     "summary": "Funds 44 participating master's programmes at 24 universities in the US, Europe, Africa, Oceania and Japan. You need admission to one of them first.",
     "sources": [
@@ -35,7 +47,7 @@
         "url": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
         "title": "JJ/WBGSP",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   },
@@ -92,6 +104,14 @@
       "status": "varies",
       "text": "Each programme sets its own deadline. Most for the 2027 intake close between October 2026 and January 2027, according to secondary guides."
     },
+    "requirements": [
+      "A bachelor's degree, or be in the last year of one and finish before the master's starts"
+    ],
+    "steps": [
+      "Choose a programme from the official catalogue.",
+      "Read its own website for documents and deadline.",
+      "Apply to the programme itself. There is no central form."
+    ],
     "url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters",
     "summary": "One- or two-year master's degrees delivered by at least three institutions in at least three countries. You apply straight to the programme, not to the EU.",
     "sources": [
@@ -99,7 +119,7 @@
         "url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters",
         "title": "Erasmus Mundus Joint Masters (students)",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       },
       {
         "url": "https://scholarships365.info/erasmus-mundus-scholarship-guide",
@@ -139,6 +159,13 @@
       "status": "varies",
       "text": "Each partner sets its own dates. Edinburgh and McGill have closed for 2027. There is no central application."
     },
+    "requirements": [
+      "School, bachelor's or master's level. There are no PhD awards"
+    ],
+    "steps": [
+      "Choose a partner university from the official list.",
+      "Apply to that university. It sets the dates, forms and fees."
+    ],
     "url": "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/",
     "summary": "Funded degrees for young Africans at partner universities in Africa, the UK and Canada. Apply to the university, not the foundation.",
     "sources": [
@@ -146,19 +173,19 @@
         "url": "https://edinburgh-global.ed.ac.uk/stories/202728-mastercard-foundation-scholars-program-application-process-change",
         "title": "University of Edinburgh: 2027/28 process",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       },
       {
         "url": "https://www.aucegypt.edu/admissions/fellowships/mastercard-foundation-scholars-program",
         "title": "American University in Cairo",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       },
       {
         "url": "https://uct.ac.za/node/648803",
         "title": "University of Cape Town",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   },

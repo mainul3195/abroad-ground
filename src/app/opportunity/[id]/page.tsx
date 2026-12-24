@@ -68,13 +68,26 @@ export default async function OpportunityPage({ params }: Props) {
             )}
             {o.requirements.length > 0 && <ul className="mt-3 grid list-disc gap-1.5 pl-5">{o.requirements.map((r) => <li key={r}>{r}</li>)}</ul>}
           </section>
+          {o.documents.length > 0 && (
+            <section>
+              <h2 className="text-2xl">Documents to prepare</h2>
+              <ul className="mt-3 grid list-disc gap-1.5 pl-5">{o.documents.map((d) => <li key={d}>{d}</li>)}</ul>
+              <p className="mt-3 text-muted">These are the ones our sources name. The application form has the full list.</p>
+            </section>
+          )}
+          {o.steps.length > 0 && (
+            <section>
+              <h2 className="text-2xl">How to apply</h2>
+              <ol className="mt-3 grid list-decimal gap-2 pl-5">{o.steps.map((s) => <li key={s}>{s}</li>)}</ol>
+            </section>
+          )}
           <section>
             <h2 className="mb-3 text-2xl">Sources</h2>
             <Sources sources={o.sources} />
           </section>
         </div>
 
-        <aside className="grid gap-5 rounded-xl bg-sunk p-5 lg:sticky lg:top-20">
+        <aside className="order-first grid gap-5 lg:order-none rounded-xl bg-sunk p-5 lg:sticky lg:top-20">
           <PersonalMatch o={o} />
           <dl className="grid gap-3 border-t-[1.5px] border-line pt-4">
             <div><dt className="text-sm text-muted">Deadline</dt><dd className="text-lg"><DeadlineText o={o} /></dd><dd className="text-sm">{o.deadline.text}</dd></div>

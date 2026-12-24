@@ -73,6 +73,22 @@
       "date": "2026-12-02",
       "text": "The latest listed deadline was 2 December 2026. The next round should open in autumn 2027."
     },
+    "requirements": [
+      "First bachelor's degree, straight from school",
+      "Top grades",
+      "Large financial need, shown with documents"
+    ],
+    "documents": [
+      "A nominator from your school and a different teacher as referee",
+      "Family income and expense documents",
+      "Student essays"
+    ],
+    "steps": [
+      "Apply for admission to UBC.",
+      "Ask your school to nominate you, around late September.",
+      "Gather the money documents and write the essays.",
+      "Some applicants are asked for a video interview."
+    ],
     "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
     "summary": "A group of awards for international undergraduates, considered together.",
     "sources": [
@@ -80,13 +96,13 @@
         "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
         "title": "UBC International Scholars",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       },
       {
         "url": "https://you.ubc.ca/applying-ubc/dates-deadlines/",
         "title": "UBC dates and deadlines",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   },

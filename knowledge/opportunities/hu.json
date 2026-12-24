@@ -29,6 +29,21 @@
       "date": "2027-01-15",
       "text": "15 January 2027, 14:00 CET, according to two secondary sites. We could not open the official call, so confirm it now. Your sending authority may have an earlier date."
     },
+    "requirements": [
+      "Meet the university's own entry and language rules"
+    ],
+    "documents": [
+      "School certificates and transcripts",
+      "Motivation letter",
+      "Proof of language level",
+      "Passport or ID"
+    ],
+    "steps": [
+      "Read what your country's sending partner asks for, and its own deadline.",
+      "Choose up to two programmes, in order.",
+      "Apply in the official online system, and to the sending partner if it has a separate form.",
+      "Nominated people then take the university's entrance exam."
+    ],
     "url": "https://stipendiumhungaricum.hu/",
     "summary": "One of Europe's largest government scholarships, covering every degree level at Hungarian universities.",
     "sources": [
@@ -36,13 +51,13 @@
         "url": "https://opportunitiescorners.com/stipendium-hungaricum-scholarship-2027/",
         "title": "Stipendium Hungaricum 2027/28",
         "kind": "secondary",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       },
       {
         "url": "https://opportunitiesforyouth.org/2026/12/15/stipendium-hungaricum-scholarship-2027-2028-in-hungary-fully-funded-bachelors-masters-and-phd-scholarships/",
         "title": "Stipendium Hungaricum 2027/2028",
         "kind": "secondary",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   }

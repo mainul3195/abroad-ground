@@ -25,6 +25,11 @@
       "status": "varies",
       "text": "Set per country. For Bangladesh, a secondary listing gave 11 July 2026 for the latest round."
     },
+    "steps": [
+      "Find your country in the list on the official page.",
+      "Apply to the Fulbright office or US embassy it names.",
+      "Ask how university placement works. In some countries you apply to universities yourself."
+    ],
     "url": "https://foreign.fulbrightonline.org/about/foreign-fulbright",
     "summary": "The US government's flagship exchange for graduate students, run separately in each country.",
     "sources": [
@@ -32,7 +37,7 @@
         "url": "https://foreign.fulbrightonline.org/about/foreign-fulbright",
         "title": "About Foreign Fulbright",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       },
       {
         "url": "https://www2.fundsforngos.org/individuals/fulbright-foreign-student-program-bangladesh/",

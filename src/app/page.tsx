@@ -6,7 +6,7 @@ import { Postcards } from "@/components/home/Postcards";
 import { RankingGuide } from "@/components/home/RankingGuide";
 import { StartPlanner } from "@/components/home/StartPlanner";
 import { Story } from "@/components/home/Story";
-import { comments, countryFacts, opportunities, rankings, universities } from "@/lib/data";
+import { comments, countryFacts, listed, rankings, universities } from "@/lib/data";
 
 /** Only amounts given by the month or year can be compared. One-off bank balances cannot. */
 const costs = [...countryFacts.values()].flatMap((c): MonthlyCost[] => {
@@ -26,14 +26,14 @@ const mixed = (() => {
 export default function Home() {
   return (
     <>
-      <Story opportunities={opportunities} universities={universities.length} countries={new Set(universities.map((u) => u.country)).size} />
-      <Explorer opportunities={opportunities} />
+      <Story opportunities={listed} universities={universities.length} countries={new Set(universities.map((u) => u.country)).size} />
+      <Explorer opportunities={listed} />
       <CostSlider costs={costs} />
-      <Departures opportunities={opportunities} />
+      <Departures opportunities={listed} />
       <RankingGuide sources={rankings.sources} />
       <StartPlanner />
       <Postcards comments={mixed} />
-      <HomeLists opportunities={opportunities} withFacts={[...countryFacts.keys()]} />
+      <HomeLists opportunities={listed} withFacts={[...countryFacts.keys()]} />
     </>
   );
 }

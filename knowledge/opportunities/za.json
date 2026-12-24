@@ -29,6 +29,13 @@
       "status": "estimated",
       "text": "Applications for 2028 open on 9 March 2027."
     },
+    "requirements": [
+      "Undergraduate degree finished before the scholarship year, with results above 70% or upper second class"
+    ],
+    "steps": [
+      "Take the short eligibility check on the official page.",
+      "If your degree is from outside South Africa, ask early about having it verified there."
+    ],
     "url": "https://www.mandelarhodes.org/scholarship/apply/",
     "summary": "An honours or master's degree in South Africa with a leadership programme.",
     "sources": [
@@ -36,7 +43,7 @@
         "url": "https://www.mandelarhodes.org/scholarship/apply/",
         "title": "Mandela Rhodes Foundation: apply",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   }

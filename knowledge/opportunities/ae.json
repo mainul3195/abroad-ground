@@ -27,16 +27,6 @@
       "date": "2026-12-15",
       "text": "15 December 2026 for most funded programmes. Computational Biology closes on 22 January 2027."
     },
-    "url": "https://mbzuai.ac.ae/study/graduate-admission-process/",
-    "summary": "Funded research degrees in artificial intelligence and computing in Abu Dhabi.",
-    "sources": [
-      {
-        "url": "https://opportunityinside.com/scholarships/mbzuai-graduate-scholarship-uae-2027.html",
-        "title": "MBZUAI Graduate Scholarship 2027 guide",
-        "kind": "secondary",
-        "checked": "2026-12-24"
-      }
-    ],
     "stipend": {
       "min": 15500,
       "currency": "AED",
@@ -49,6 +39,33 @@
       "Computer science",
       "Robotics",
       "Computational biology"
+    ],
+    "requirements": [
+      "A STEM degree with a CGPA of at least 3.0 or 3.5 out of 4.0, depending on the programme",
+      "Valid English certificate when you apply, not later",
+      "Final-year students may apply"
+    ],
+    "documents": [
+      "Bachelor's transcript and certificate, or an expected graduation letter",
+      "English certificate",
+      "Statement of purpose. PhD applicants add a research statement",
+      "At least two referees for a master's and three for a PhD",
+      "Passport copy and photo"
+    ],
+    "steps": [
+      "Choose one research programme. Only one application per cycle is read.",
+      "Upload everything in the admission portal before the deadline.",
+      "Prepare for the screening exam listed on the programme page."
+    ],
+    "url": "https://mbzuai.ac.ae/study/graduate-admission-process/",
+    "summary": "Funded research degrees in artificial intelligence and computing in Abu Dhabi.",
+    "sources": [
+      {
+        "url": "https://opportunityinside.com/scholarships/mbzuai-graduate-scholarship-uae-2027.html",
+        "title": "MBZUAI Graduate Scholarship 2027 guide",
+        "kind": "secondary",
+        "checked": "2026-12-25"
+      }
     ]
   },
   {

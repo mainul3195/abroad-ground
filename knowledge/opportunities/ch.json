@@ -23,6 +23,21 @@
       "status": "varies",
       "text": "Applications opened 20 August 2026. The deadline depends on your country."
     },
+    "stipend": {
+      "min": 2450,
+      "currency": "CHF",
+      "per": "month"
+    },
+    "requirements": [
+      "Research awards: postgraduate researchers in any subject",
+      "Art awards: a first master's in the arts, for a limited number of countries"
+    ],
+    "steps": [
+      "Look up the awards and deadline for your country on the official page.",
+      "Apply through the Swiss embassy or consulate for your country.",
+      "The Swiss commission judges your profile, your project and the chance of future cooperation.",
+      "Results come by the end of May."
+    ],
     "url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
     "summary": "Research scholarships for postgraduates at Swiss universities and federal research institutes.",
     "sources": [
@@ -30,14 +45,9 @@
         "url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
         "title": "Swiss Government Excellence Scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "stipend": {
-      "min": 2450,
-      "currency": "CHF",
-      "per": "month"
-    }
+    ]
   },
   {
     "id": "eth-excellence",
@@ -64,6 +74,27 @@
       "status": "estimated",
       "text": "Applications run 1 to 30 November each year, in the first application window."
     },
+    "stipend": {
+      "min": 12000,
+      "max": 13500,
+      "currency": "CHF",
+      "per": "semester",
+      "note": "CHF 13,500 from autumn semester 2027"
+    },
+    "requirements": [
+      "Apply in the first application window, 1 to 30 November"
+    ],
+    "documents": [
+      "The documents for master's admission",
+      "A pre-proposal for your master's thesis, written by you",
+      "Two reference letters from full professors, sent by them"
+    ],
+    "steps": [
+      "Apply for the master's at ETH in the November window.",
+      "Add the scholarship pre-proposal to the same application.",
+      "Your referees get an email and have two weeks to upload their letters.",
+      "Stay reachable in February, when some programmes interview by phone or video."
+    ],
     "url": "https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html",
     "summary": "Covers living and study costs plus a tuition waiver for the regular length of an ETH master's.",
     "sources": [
@@ -71,16 +102,9 @@
         "url": "https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html",
         "title": "Excellence Scholarship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "stipend": {
-      "min": 12000,
-      "max": 13500,
-      "currency": "CHF",
-      "per": "semester",
-      "note": "CHF 13,500 from autumn semester 2027"
-    }
+    ]
   },
   {
     "id": "epfl-excellence",
@@ -106,16 +130,6 @@
       "date": "2026-12-15",
       "text": "15 December for applications through IS-Academia. The page gives 31 January for its separate route."
     },
-    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
-    "summary": "Support for outstanding master's students in Lausanne.",
-    "sources": [
-      {
-        "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
-        "title": "EPFL excellence fellowships",
-        "kind": "official",
-        "checked": "2026-12-24"
-      }
-    ],
     "stipend": {
       "min": 10000,
       "currency": "CHF",
@@ -124,6 +138,24 @@
     "fields": [
       "Science",
       "Engineering"
+    ],
+    "requirements": [
+      "Strong grades. EPFL also looks at research, entrepreneurship and work for society",
+      "To renew for year two: at least 50 ECTS credits and an average of 5.0 out of 6"
+    ],
+    "steps": [
+      "Fill in the EPFL master's application in the first window.",
+      "Tick the fellowship box on the form and add the file it asks for."
+    ],
+    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+    "summary": "Support for outstanding master's students in Lausanne.",
+    "sources": [
+      {
+        "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+        "title": "EPFL excellence fellowships",
+        "kind": "official",
+        "checked": "2026-12-25"
+      }
     ]
   },
   {

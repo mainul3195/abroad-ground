@@ -154,12 +154,34 @@
     ],
     "eligibility": {
       "mode": "open",
-      "note": "Aged 18 to 28. Applicants with a Chinese passport use a separate route."
+      "note": "Aged 18 to 28 on 1 August of the year you start. Applicants with a Chinese passport use a separate route."
     },
     "deadline": {
       "status": "estimated",
       "text": "Applications for 2028-29 run from April to September 2027."
     },
+    "universityId": "tsinghua-university",
+    "fields": [
+      "Global affairs",
+      "Public policy",
+      "Economics"
+    ],
+    "requirements": [
+      "A bachelor's degree finished before 1 August of the year you start, in any subject",
+      "English test, unless your degree was taught in English"
+    ],
+    "documents": [
+      "CV of up to two pages",
+      "Leadership essay of 750 words and statement of purpose of 500 words",
+      "Official transcripts",
+      "Three recommendation letters",
+      "A video of up to one minute introducing yourself"
+    ],
+    "steps": [
+      "Apply online in English. The form opens in April and closes in September.",
+      "Selected people are interviewed in late October and early November.",
+      "The programme starts the next August. Chinese citizens have an earlier calendar."
+    ],
     "url": "https://www.schwarzmanscholars.org/admissions/",
     "summary": "A one-year master's in global affairs in Beijing.",
     "sources": [
@@ -167,14 +189,8 @@
         "url": "https://www.schwarzmanscholars.org/admissions/",
         "title": "Schwarzman Scholars: admissions",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "tsinghua-university",
-    "fields": [
-      "Global affairs",
-      "Public policy",
-      "Economics"
     ]
   },
   {
@@ -204,6 +220,26 @@
       "text": "International applications for 2027 closed on 30 November 2026. Expect a similar date in 2027.",
       "date": "2027-11-30"
     },
+    "universityId": "peking-university",
+    "fields": [
+      "China studies",
+      "Humanities",
+      "Social sciences"
+    ],
+    "requirements": [
+      "Academic IELTS 7.0 or an equal score, taken recently. Not needed if your degree was taught in English"
+    ],
+    "documents": [
+      "Personal statement of up to 750 words",
+      "Statement of research interest of up to 1,500 words",
+      "Transcripts, and diplomas or proof of enrolment",
+      "Two academic letters from full or associate professors in your field"
+    ],
+    "steps": [
+      "Open an account on the Yenching admissions portal.",
+      "Upload everything in English.",
+      "Have your test scores sent straight from the test provider."
+    ],
     "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
     "summary": "An interdisciplinary master's in China studies, taught in English.",
     "sources": [
@@ -211,14 +247,8 @@
         "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
         "title": "Yenching Academy: admissions",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "peking-university",
-    "fields": [
-      "China studies",
-      "Humanities",
-      "Social sciences"
     ]
   },
   {

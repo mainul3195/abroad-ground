@@ -354,6 +354,26 @@
       "date": "2027-05-31",
       "text": "Rounds close on 31 May and 4 October 2027. A January round also runs; check whether it takes international applicants."
     },
+    "universityId": "university-of-queensland",
+    "stipend": {
+      "min": 40600,
+      "currency": "AUD",
+      "per": "year",
+      "note": "2027 rate"
+    },
+    "requirements": [
+      "Meet UQ's rules for a PhD or MPhil",
+      "Nominated by a UQ school or institute"
+    ],
+    "documents": [
+      "Name of the advisor you propose",
+      "CV",
+      "Transcripts and degree certificates"
+    ],
+    "steps": [
+      "Send an expression of interest for your programme and fill in its scholarship part.",
+      "If an advisor supports you, UQ invites you to send the full application."
+    ],
     "url": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
     "summary": "Funding for research degrees, for about three and a half years.",
     "sources": [
@@ -361,16 +381,9 @@
         "url": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
         "title": "UQ Graduate School Scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "university-of-queensland",
-    "stipend": {
-      "min": 40600,
-      "currency": "AUD",
-      "per": "year",
-      "note": "2027 rate"
-    }
+    ]
   },
   {
     "id": "anu-chancellors",
@@ -440,6 +453,18 @@
       "status": "varies",
       "text": "Applied to your offer when you start in 2027."
     },
+    "universityId": "unsw-sydney",
+    "requirements": [
+      "An offer for a UNSW bachelor's or master's",
+      "Not already a UNSW student, unless moving from a UNSW bachelor's to postgraduate study"
+    ],
+    "documents": [
+      "Personal statement of up to 500 words"
+    ],
+    "steps": [
+      "Apply for your programme.",
+      "Upload the statement in the applicant portal. You can also add it after an offer."
+    ],
     "url": "https://www.scholarships.unsw.edu.au/international-student-award",
     "summary": "A tuition discount for the whole programme, which you can combine with other UNSW awards.",
     "sources": [
@@ -447,10 +472,9 @@
         "url": "https://www.scholarships.unsw.edu.au/international-student-award",
         "title": "UNSW: International Student Award",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "unsw-sydney"
+    ]
   },
   {
     "id": "adelaide-merit",
@@ -482,6 +506,11 @@
       "status": "varies",
       "text": "Follows the admission rounds."
     },
+    "requirements": [
+      "Postgraduates: a GPA of 5.0 out of 7.0 or comparable, or 4.5 from an Australian university",
+      "A bachelor's of at least 1.5 years or a master's of at least 1 year, after credit",
+      "Keep a GPA of 4.5 out of 7.0 to hold the award"
+    ],
     "url": "https://adelaide.edu.au/study/scholarships/int/adelaide-merit-scholarship-15/",
     "summary": "A tuition discount for the normal length of your degree. Top tiers need high grades and places are limited.",
     "sources": [
@@ -489,7 +518,7 @@
         "url": "https://adelaide.edu.au/study/scholarships/int/adelaide-merit-scholarship-15/",
         "title": "Adelaide University: Merit Scholarship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   }

@@ -15,6 +15,8 @@ function load<T>(dir: string, parse: (value: unknown) => T): T[] {
 }
 
 export const opportunities = load("opportunities", (v) => Opportunity.parse(v)).sort((a, b) => a.name.localeCompare(b.name));
+/** For lists in the browser: without the long text that only an award's own page shows. */
+export const listed: Opportunity[] = opportunities.map((o) => ({ ...o, requirements: [], documents: [], steps: [] }));
 export const countryFacts = new Map(load("countries", (v) => Country.parse(v)).map((c) => [c.code, c]));
 export const universities = load("universities", (v) => University.parse(v)).sort((a, b) => a.name.localeCompare(b.name));
 export const comments = load("comments", (v) => Comment.parse(v));

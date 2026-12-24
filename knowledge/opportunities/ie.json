@@ -81,6 +81,15 @@
       "date": "2027-02-01",
       "text": "1 February 2027 for undergraduates from North America, 28 February for the Middle East, Africa and Pakistan and for South Asian graduates, and 31 March for everyone else."
     },
+    "universityId": "university-college-dublin",
+    "requirements": [
+      "An offer, conditional or not, for a course on UCD's eligible list"
+    ],
+    "steps": [
+      "Apply for your course early, because offers take longer near the deadline.",
+      "Then send the scholarship form by the date for your region.",
+      "Results come about seven weeks later."
+    ],
     "url": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/globalexcellencescholarships/",
     "summary": "Tuition awards for new students on undergraduate and taught graduate courses.",
     "sources": [
@@ -88,10 +97,9 @@
         "url": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/globalexcellencescholarships/",
         "title": "UCD Global Excellence Scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "university-college-dublin"
+    ]
   },
   {
     "id": "trinity-global-excellence",

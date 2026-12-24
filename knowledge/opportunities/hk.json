@@ -74,6 +74,16 @@
       "date": "2027-01-31",
       "text": "31 January 2027 at the University of Hong Kong. Other universities set their own dates."
     },
+    "documents": [
+      "One page on why you should get it and your plans after graduation",
+      "CV with certificates",
+      "Four short paragraphs about yourself on the areas the university lists"
+    ],
+    "steps": [
+      "Apply for admission in the University of Hong Kong's system.",
+      "Mark your interest in this scholarship on the form.",
+      "Upload the documents in its section by 31 January 2027."
+    ],
     "url": "https://www.edb.gov.hk/en/edu-system/postsecondary/local-higher-edu/publicly-funded-programmes/scholarship.html",
     "summary": "Up to 200 awards a year from 2027/28. Universities nominate students.",
     "sources": [
@@ -81,13 +91,13 @@
         "url": "https://www.edb.gov.hk/en/edu-system/postsecondary/local-higher-edu/publicly-funded-programmes/scholarship.html",
         "title": "Hong Kong Education Bureau: Scholarship Fund",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       },
       {
         "url": "https://admissions.hku.hk/fees-and-scholarships/scholarships/belt-and-road-scholarship",
         "title": "University of Hong Kong: Belt and Road Scholarship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   },

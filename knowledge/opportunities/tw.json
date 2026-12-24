@@ -82,6 +82,22 @@
       "date": "2027-03-15",
       "text": "1 December 2026 to 15 March 2027 according to secondary sites. Your university may close earlier, and you apply to it separately."
     },
+    "stipend": {
+      "min": 18000,
+      "max": 20000,
+      "currency": "TWD",
+      "per": "month",
+      "note": "2025 briefing: NT$18,000 for master's, NT$20,000 for PhD"
+    },
+    "requirements": [
+      "Meet the partner university's admission rules",
+      "Able to get a resident visa"
+    ],
+    "steps": [
+      "Choose one programme. You can apply for only one at a time.",
+      "Fill in the TaiwanICDF online form and upload the documents.",
+      "Send a separate application to the university by its own deadline."
+    ],
     "url": "https://www.icdf.org.tw/",
     "summary": "English-taught degrees in Taiwan for partner countries.",
     "sources": [
@@ -95,16 +111,9 @@
         "url": "https://roc-taiwan.org/uploads/sites/93/2025/01/ICDF.pdf",
         "title": "TaiwanICDF briefing, 2025",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "stipend": {
-      "min": 18000,
-      "max": 20000,
-      "currency": "TWD",
-      "per": "month",
-      "note": "2025 briefing: NT$18,000 for master's, NT$20,000 for PhD"
-    }
+    ]
   },
   {
     "id": "mofa-taiwan",

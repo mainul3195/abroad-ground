@@ -24,6 +24,17 @@
       "status": "estimated",
       "text": "2027/28 applications ran to 15 October 2026 at the latest. Each course sets its own date, about a year ahead of the start."
     },
+    "requirements": [
+      "A degree no older than six years when you apply",
+      "At least two years of relevant work after your bachelor's. Internships do not count",
+      "Grades clearly above average",
+      "No more than 15 months already spent in Germany"
+    ],
+    "steps": [
+      "Pick a course from the DAAD EPOS list.",
+      "Apply to the course directly, about a year before it starts.",
+      "Meet both the course's admission rules and the DAAD rules."
+    ],
     "url": "https://www.daad.de/en/information-services-for-higher-education-institutions/further-information-on-daad-programmes/epos/",
     "summary": "Funds selected development-related courses at German universities. You apply to the course, and the university nominates you to DAAD.",
     "sources": [
@@ -31,7 +42,7 @@
         "url": "https://www.opportunitiesforafricans.com/daad-epos-scholarships-2027-2028-for-young-professionals-from-developing-countries/",
         "title": "DAAD EPOS 2027/28",
         "kind": "secondary",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   },

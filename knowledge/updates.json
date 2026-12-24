@@ -1215,6 +1215,13 @@
   ],
   "state": "by hand"
  },
+ "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "AU"
+  ]
+ },
  "https://ind.nl/en/fees-costs-of-an-application": {
   "last": "2026-12-24",
   "kind": "country",
@@ -3889,6 +3896,13 @@
   ],
   "state": "read"
  },
+ "https://www.citizensinformation.ie/en/moving-country/visas-for-ireland/student-visas/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "IE"
+  ]
+ },
  "https://www.cityu.edu.hk/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -5872,7 +5886,7 @@
  },
  "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs": {
   "last": "2026-12-24",
-  "kind": "opportunity",
+  "kind": "soon",
   "for": [
    "nanyang-president"
   ],
@@ -6791,6 +6805,13 @@
    "university-of-sheffield"
   ],
   "state": "read"
+ },
+ "https://www.singapour.campusfrance.org/student-visa-changes-effective-from-01-august-2026": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "FR"
+  ]
  },
  "https://www.skku.edu/": {
   "last": "2026-12-24",
