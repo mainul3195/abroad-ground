@@ -44,5 +44,14 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: scripts
+      - name: Keep the sitemap from before
+        continue-on-error: true
+        run: curl -sf https://abroadground.com/sitemap.xml -o before.xml
       - id: deployment
         uses: actions/deploy-pages@v5
+      - name: Tell search engines what changed
+        continue-on-error: true
+        run: sleep 15 && node scripts/indexnow.mjs before.xml

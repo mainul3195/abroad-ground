@@ -128,3 +128,7 @@ Scholarship dates change every year. Review them at least every three months.
 ## Help requests
 
 `/help` turns the answers into an email that the visitor sends from their own account. Nothing is stored or sent by the site, so there is no personal data to protect here. The address is `CONTACT` in `src/lib/seo.ts`. It forwards to the owner through the registrar.
+
+## Telling Bing about changes
+
+After each release the workflow runs `scripts/indexnow.mjs`, which sends new pages and pages with a new date in the sitemap to IndexNow. Bing and some others use it; Google does not. A failure there never stops a release. Run `node scripts/indexnow.mjs --all` only after a change to every page. The key file in `public/` is public by design.
