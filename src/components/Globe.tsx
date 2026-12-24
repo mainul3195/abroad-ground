@@ -27,11 +27,13 @@ function World({ map, counts, from, targets, hovered, onHover, onPick, focus, st
   const controls = useRef<React.ComponentRef<typeof OrbitControls>>(null);
   const goal = useRef<{ to: Vector3; then?: () => void } | null>(null);
   const down = useRef<[number, number]>([0, 0]);
+  const pieces = useRef<{ group: Object3D; reach: number }[]>([]);
+  const spread = useRef(1);
 
   const globe = useMemo(() => {
     const g = new ThreeGlobe({ animateIn: false })
       .showAtmosphere(true)
-      .atmosphereColor("#bfe3ef")
+      .atmosphereColor("#9ecfe4")
       .atmosphereAltitude(0.13)
       .globeMaterial(new MeshPhongMaterial({ color: "#2e86a8", specular: "#9fd3e6", shininess: 14 }))
       .showGraticules(true)
@@ -103,6 +105,30 @@ function World({ map, counts, from, targets, hovered, onHover, onPick, focus, st
     // Only a new focus should move the camera.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [focus]);
+
+  // Countries float apart while the globe is entering the page and settle into place as it reaches the middle.
+  useFrame((_, delta) => {
+    if (still) return;
+    if (!pieces.current.length) {
+      globe.traverse((o) => {
+        const tagged = o as Tagged;
+        if (tagged.__globeObjType !== "polygon") return;
+        const { code, name } = (tagged.__data as { data: Shape }).data.properties;
+        const seed = [...(code ?? name)].reduce((n, c) => n * 31 + c.charCodeAt(0), 7) % 97;
+        pieces.current.push({ group: o, reach: 0.12 + (seed / 97) * 0.6 });
+      });
+      if (!pieces.current.length) return;
+    }
+    const box = gl.domElement.getBoundingClientRect();
+    const offset = (box.top + box.height / 2) / window.innerHeight - 0.5;
+    const goal = Math.min(1, Math.max(0, (Math.abs(offset) - 0.22) / 0.6));
+    if (goal === 0 && spread.current === 0) return;
+    spread.current += (goal - spread.current) * (1 - Math.exp(-Math.min(delta, 0.05) * 7));
+    if (goal === 0 && spread.current < 0.001) spread.current = 0;
+    // Shrinks as it opens, so the loose countries stay inside the frame.
+    globe.scale.setScalar(1 / (1 + spread.current * 0.55));
+    for (const { group, reach } of pieces.current) group.scale.setScalar(1 + spread.current * reach);
+  });
 
   useFrame((_, delta) => {
     const g = goal.current;

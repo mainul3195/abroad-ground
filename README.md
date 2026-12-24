@@ -34,6 +34,8 @@ python3 -I scripts/links.py       # finds dead source links (about a minute)
 | `knowledge/comments` | Student experiences, summarised in our own words with links |
 | `knowledge/guide` | Application advice, based on a higher-study guide that is not included in this repository |
 | `knowledge/rates.json` | Exchange rates from exchangerate-api.com, with their date |
+| `DESIGN.md` | Look, motion rules and how the scroll scene works |
+| `src/components/home` | Homepage sections, including the 3D suitcase |
 | `src/lib/match.ts` | Decides who can apply |
 | `public/map` | Country shapes, built by `npm run map` |
 

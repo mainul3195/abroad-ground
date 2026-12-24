@@ -62,7 +62,7 @@ export default async function OpportunityPage({ params }: Props) {
           </section>
         </div>
 
-        <aside className="grid gap-5 rounded-xl bg-sunk p-5 lg:sticky lg:top-6">
+        <aside className="grid gap-5 rounded-xl bg-sunk p-5 lg:sticky lg:top-20">
           <PersonalMatch o={o} />
           <dl className="grid gap-3 border-t-[1.5px] border-line pt-4">
             <div><dt className="text-sm text-muted">Deadline</dt><dd className="text-lg"><DeadlineText o={o} /></dd><dd className="text-sm">{o.deadline.text}</dd></div>

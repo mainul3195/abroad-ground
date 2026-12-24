@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import { CostCalculator } from "@/components/CostCalculator";
+import { CountryOutline } from "@/components/CountryOutline";
 import { CountryOpportunities } from "@/components/CountryOpportunities";
 import { CurrencySelect, MoneyText } from "@/components/RatesProvider";
 import { Sources } from "@/components/Sources";
@@ -48,7 +49,8 @@ export default async function CountryPage({ params }: Props) {
 
   return (
     <div className="arrive">
-      <header className="wrap pb-8 pt-8">
+      <header className="wrap grid items-center gap-x-12 gap-y-6 pb-14 pt-8 lg:grid-cols-[1fr_26rem]">
+        <div>
         <p className="mb-4"><Link className="link" href="/">Back to the globe</Link></p>
         <h1 className="flex flex-wrap items-center gap-x-5 text-[clamp(2.3rem,6.5vw,5rem)]"><span aria-hidden className="text-[0.8em]">{flag(code)}</span>{name}</h1>
         <p className="mt-4 max-w-[58ch] text-lg">{facts?.summary ?? `We have not confirmed cost and visa facts for ${name} yet. Any opportunities we know of are below.`}</p>
@@ -57,9 +59,11 @@ export default async function CountryPage({ params }: Props) {
           {facts?.portal && <a href={facts.portal} target="_blank" rel="noreferrer" className="btn btn-quiet text-sm">Official website</a>}
           <Link href={`/compare?c=${code}`} className="btn btn-quiet text-sm">Compare with others</Link>
         </nav>
+        </div>
+        <div className="mx-auto w-full max-w-[17rem] max-lg:row-start-1 max-lg:max-w-[11rem] lg:max-w-none"><CountryOutline code={code} /></div>
       </header>
 
-      <section id="opportunities" className="scroll-mt-4 bg-surface py-12">
+      <section id="opportunities" className="scroll-mt-16 bg-surface py-16">
         <div className="wrap [&>*]:max-w-[62rem]">
           <h2 className="mb-6 text-3xl">Who could fund you</h2>
           <CountryOpportunities code={code} all={here} />
@@ -67,7 +71,7 @@ export default async function CountryPage({ params }: Props) {
       </section>
 
       {facts && (
-        <section id="facts" className="wrap [&>*]:max-w-[62rem] scroll-mt-4 py-12">
+        <section id="facts" className="wrap [&>*]:max-w-[62rem] scroll-mt-16 py-16">
           <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
             <h2 className="text-3xl">Costs and visa</h2>
             <CurrencySelect />
@@ -96,7 +100,7 @@ export default async function CountryPage({ params }: Props) {
       )}
 
       {unis.length > 0 && (
-        <section id="universities" className="scroll-mt-4 bg-surface py-12">
+        <section id="universities" className="scroll-mt-16 bg-surface py-16">
           <div className="wrap [&>*]:max-w-[62rem]">
             <h2 className="mb-5 text-3xl">Universities to look at</h2>
             <ul className="grid gap-x-10 sm:grid-cols-2">
@@ -114,7 +118,7 @@ export default async function CountryPage({ params }: Props) {
       )}
 
       {voices.length > 0 && (
-        <section id="students" className="wrap [&>*]:max-w-[62rem] scroll-mt-4 py-12">
+        <section id="students" className="wrap [&>*]:max-w-[62rem] scroll-mt-16 py-16">
           <h2 className="text-3xl">Student experiences</h2>
           <p className="mt-2 text-muted">Short summaries in our words. Follow the link to read what each student wrote.</p>
           <ul className="mt-6 grid gap-5 md:grid-cols-2">
