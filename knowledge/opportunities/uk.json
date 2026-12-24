@@ -368,6 +368,14 @@
       "date": "2027-03-31",
       "text": "31 March 2027, 23:59 UK time."
     },
+    "fields": [
+      "Mathematics"
+    ],
+    "steps": [
+      "Apply for admission to Edinburgh.",
+      "Wait up to five working days for access to the scholarship system.",
+      "Send the scholarship form through MyEd."
+    ],
     "url": "https://registryservices.ed.ac.uk/student-funding/undergraduate/international/mathematics",
     "summary": "For new mathematics undergraduates at Edinburgh.",
     "sources": [
@@ -375,11 +383,8 @@
         "url": "https://registryservices.ed.ac.uk/student-funding/undergraduate/international/mathematics",
         "title": "University of Edinburgh: mathematics scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "fields": [
-      "Mathematics"
     ]
   },
   {
@@ -916,6 +921,15 @@
       "date": "2027-03-31",
       "text": "31 March 2027, 11:45am UK time."
     },
+    "universityId": "university-of-glasgow",
+    "requirements": [
+      "Living in India, with an Indian passport",
+      "Grades equal to a UK first class, usually 85% or more",
+      "A one-year taught master's"
+    ],
+    "steps": [
+      "Register on the scholarship portal and send the form."
+    ],
     "url": "https://www.gla.ac.uk/scholarships/worldchangersindiaexcellenceaward/",
     "summary": "A one-year fee discount for strong graduates from India.",
     "sources": [
@@ -923,10 +937,9 @@
         "url": "https://www.gla.ac.uk/scholarships/worldchangersindiaexcellenceaward/",
         "title": "Glasgow: World Changers India",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "university-of-glasgow"
+    ]
   },
   {
     "id": "glasgow-entrepreneurial-leaders",
@@ -952,6 +965,22 @@
       "date": "2027-03-31",
       "text": "31 March 2027, 11:45am UK time."
     },
+    "universityId": "university-of-glasgow",
+    "fields": [
+      "Business",
+      "Management",
+      "Economics",
+      "Finance"
+    ],
+    "requirements": [
+      "Grades equal to a UK first class",
+      "An offer for an eligible one-year master's, accepted by the closing date"
+    ],
+    "steps": [
+      "Get and accept your course offer.",
+      "Apply on the scholarship portal.",
+      "If chosen for stage two, send a two-minute video by 9 April 2027."
+    ],
     "url": "https://www.gla.ac.uk/scholarships/asbsentrepreneurialleadersaward/",
     "summary": "A fee discount at the Adam Smith Business School for people with a record of enterprise.",
     "sources": [
@@ -959,15 +988,8 @@
         "url": "https://www.gla.ac.uk/scholarships/asbsentrepreneurialleadersaward/",
         "title": "Glasgow: ASBS Entrepreneurial Leaders",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "university-of-glasgow",
-    "fields": [
-      "Business",
-      "Management",
-      "Economics",
-      "Finance"
     ]
   },
   {
@@ -1131,6 +1153,16 @@
       "date": "2027-04-11",
       "text": "11 April 2027."
     },
+    "universityId": "university-of-leeds",
+    "requirements": [
+      "An offer, conditional or not, for a course starting in September 2027",
+      "Starting in year 1",
+      "Excellent school results"
+    ],
+    "steps": [
+      "Get your offer first.",
+      "Fill in one form. It covers the one-year and the three-year awards."
+    ],
     "url": "https://www.leeds.ac.uk/scholarship/15/undergraduate-international-excellence-scholarships-2027",
     "summary": "Fee discounts for international undergraduates.",
     "sources": [
@@ -1138,10 +1170,9 @@
         "url": "https://www.leeds.ac.uk/scholarship/15/undergraduate-international-excellence-scholarships-2027",
         "title": "Leeds: Undergraduate International Excellence 2027",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "university-of-leeds"
+    ]
   },
   {
     "id": "sussex-chancellors-international",
@@ -1170,6 +1201,12 @@
       "date": "2027-04-30",
       "text": "Open from 15 to 30 April 2027."
     },
+    "universityId": "university-of-sussex",
+    "requirements": [
+      "An offer, conditional or not, for a full-time bachelor's at Sussex",
+      "The minimum grades listed for your qualification on the page",
+      "Not a current Sussex student"
+    ],
     "url": "https://www.sussex.ac.uk/study/fees-funding/undergraduate-scholarships/view/1968-Chancellor-s-International-Scholarship",
     "summary": "A first-year fee discount for self-funded international undergraduates.",
     "sources": [
@@ -1177,10 +1214,9 @@
         "url": "https://www.sussex.ac.uk/study/fees-funding/undergraduate-scholarships/view/1968-Chancellor-s-International-Scholarship",
         "title": "Sussex: Chancellor's International Scholarship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "university-of-sussex"
+    ]
   },
   {
     "id": "westminster-great",
@@ -1452,6 +1488,13 @@
       "date": "2027-02-03",
       "text": "3 February 2027."
     },
+    "universityId": "university-of-st-andrews",
+    "requirements": [
+      "Meet at least one: strong studies, other achievements or financial need"
+    ],
+    "steps": [
+      "Send one application. It covers many other St Andrews awards too."
+    ],
     "url": "https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/st-leonards-masters-scholarship-international/",
     "summary": "Three levels of award for taught master's students, from fee discounts to full funding.",
     "sources": [
@@ -1459,10 +1502,9 @@
         "url": "https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/st-leonards-masters-scholarship-international/",
         "title": "St Andrews: St Leonard's Masters Scholarship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "university-of-st-andrews"
+    ]
   },
   {
     "id": "lse-graduate-support",

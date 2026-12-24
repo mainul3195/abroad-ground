@@ -71,6 +71,19 @@
       "date": "2027-01-15",
       "text": "15 January 2027, through the Israeli embassy in your country."
     },
+    "requirements": [
+      "A bachelor's degree or higher, with good grades",
+      "Accepted by an institution in Israel",
+      "Good enough English or Hebrew for your course"
+    ],
+    "documents": [
+      "The application pack",
+      "Health form signed and stamped by a doctor"
+    ],
+    "steps": [
+      "Ask the Israeli embassy in your country for its exact date.",
+      "Give it the pack and all documents."
+    ],
     "url": "https://www.gov.il/en/service/scholarships_application_for_academic_studies_in_israel",
     "summary": "A year of graduate study or research, or a summer language course. Check your government's travel advice first.",
     "sources": [
@@ -78,7 +91,7 @@
         "url": "https://www.gov.il/en/service/scholarships_application_for_academic_studies_in_israel",
         "title": "Government of Israel: scholarship service",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   }

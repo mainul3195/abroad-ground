@@ -86,6 +86,17 @@
       "date": "2027-02-01",
       "text": "Apply by 1 February, 1 May, 1 August or 1 November 2027."
     },
+    "universityId": "university-of-auckland",
+    "stipend": {
+      "min": 36887,
+      "currency": "NZD",
+      "per": "year",
+      "note": "2027 rate"
+    },
+    "steps": [
+      "Apply for a doctoral programme and say on the form that you want to be considered.",
+      "Do not enrol before the scholarship decision reaches you."
+    ],
     "url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/scholarship-types/postgraduate-scholarships/doctoral-scholarships.html",
     "summary": "Four rounds a year for doctoral students of any nationality.",
     "sources": [
@@ -93,16 +104,9 @@
         "url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/scholarship-types/postgraduate-scholarships/doctoral-scholarships.html",
         "title": "University of Auckland: doctoral scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "university-of-auckland",
-    "stipend": {
-      "min": 36887,
-      "currency": "NZD",
-      "per": "year",
-      "note": "2027 rate"
-    }
+    ]
   },
   {
     "id": "otago-doctoral",

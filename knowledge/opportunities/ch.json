@@ -230,6 +230,24 @@
       "date": "2026-11-01",
       "text": "Closed on 1 November 2026 for 2027/2028. The next window opens in September 2027."
     },
+    "stipend": {
+      "min": 1600,
+      "currency": "CHF",
+      "per": "month"
+    },
+    "requirements": [
+      "Not already enrolled at Lausanne",
+      "The language level your master's asks for"
+    ],
+    "documents": [
+      "One PDF with your whole file",
+      "Two recommendation letters, emailed by their authors from work addresses",
+      "Certified copies by post, for diplomas from countries outside the Lisbon Convention"
+    ],
+    "steps": [
+      "Send the online form and PDF by 1 November, and pay the CHF 200 fee.",
+      "The same file also counts as your application for the master's."
+    ],
     "url": "https://www.unil.ch/unil/en/home/menuinst/etudier/mobilite-et-echange/etudiantes-et-etudiants-internationaux/etudiantes-internationaux-reguliers/bourse-de-master.html",
     "summary": "About ten awards a year.",
     "sources": [
@@ -237,14 +255,9 @@
         "url": "https://www.unil.ch/unil/en/home/menuinst/etudier/mobilite-et-echange/etudiantes-et-etudiants-internationaux/etudiantes-internationaux-reguliers/bourse-de-master.html",
         "title": "UNIL Master's Scholarship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "stipend": {
-      "min": 1600,
-      "currency": "CHF",
-      "per": "month"
-    }
+    ]
   },
   {
     "id": "graduate-institute-geneva",

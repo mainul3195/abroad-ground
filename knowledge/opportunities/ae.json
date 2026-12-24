@@ -98,6 +98,20 @@
       "status": "varies",
       "text": "Follows the graduate admission dates."
     },
+    "universityId": "khalifa-university",
+    "fields": [
+      "Engineering",
+      "Science",
+      "Medicine"
+    ],
+    "requirements": [
+      "Full PhD funding is for full-time students and is reviewed every year",
+      "The research path asks you to work for the university or a partner afterwards, for as long as you studied"
+    ],
+    "steps": [
+      "Apply for the master's or PhD. There is no separate scholarship form.",
+      "Places are limited, and the university decides your scholarship level with admission."
+    ],
     "url": "https://www.ku.ac.ae/scholarship/graduate-research-teaching-scholarship-for-international-students",
     "summary": "Three levels of support for research and teaching students in Abu Dhabi.",
     "sources": [
@@ -105,14 +119,8 @@
         "url": "https://www.ku.ac.ae/scholarship/graduate-research-teaching-scholarship-for-international-students",
         "title": "Khalifa University: scholarship for international students",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "khalifa-university",
-    "fields": [
-      "Engineering",
-      "Science",
-      "Medicine"
     ]
   }
 ]

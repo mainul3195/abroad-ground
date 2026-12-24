@@ -26,9 +26,22 @@
       "note": "For students from outside the EU, EEA and Switzerland who pay tuition."
     },
     "deadline": {
-      "status": "varies",
-      "text": "You are considered automatically when you apply for a master's. Results come by early July."
+      "status": "confirmed",
+      "date": "2027-01-15",
+      "text": "15 January 2027, with your master's application. You are considered automatically, and results come by early July."
     },
+    "universityId": "aalborg-university",
+    "stipend": {
+      "min": 11500,
+      "currency": "DKK",
+      "per": "month",
+      "note": "2027 rate, before tax"
+    },
+    "steps": [
+      "Apply for the master's in Aalborg's portal by 15 January.",
+      "There is no separate scholarship form.",
+      "The answer about your place comes by 10 April."
+    ],
     "url": "https://www.en.aau.dk/education/apply/master/non-eu-applicants",
     "summary": "About 15 awards a year for students starting in September.",
     "sources": [
@@ -36,16 +49,9 @@
         "url": "https://www.en.aau.dk/education/apply/master/non-eu-applicants",
         "title": "Aalborg University: non-EU applicants",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "aalborg-university",
-    "stipend": {
-      "min": 11500,
-      "currency": "DKK",
-      "per": "month",
-      "note": "2027 rate, before tax"
-    }
+    ]
   },
   {
     "id": "danish-government-copenhagen",

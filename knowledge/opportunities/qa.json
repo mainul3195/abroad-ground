@@ -68,9 +68,18 @@
       "note": "International students can apply only for the full package, according to news reports."
     },
     "deadline": {
-      "status": "unknown",
-      "text": "Applications for Fall 2027 opened in December 2026. We could not confirm the closing date."
+      "status": "confirmed",
+      "date": "2027-02-28",
+      "text": "28 February 2027 for autumn 2027, on the university's admission portal."
     },
+    "requirements": [
+      "Pass the programme's interview",
+      "Full-time study for the full package"
+    ],
+    "steps": [
+      "Choose one of the programmes the scholarship covers.",
+      "Apply on the online admission portal by 28 February 2027."
+    ],
     "url": "https://www.qu.edu.qa/en-us/newsroom/newsdetails/33938",
     "summary": "Scholarships on selected master's and PhD programmes for 2027-2028.",
     "sources": [
@@ -78,7 +87,7 @@
         "url": "https://qna.org.qa/en/News-Area/News/2026-12/8/qu-opens-applications-for-fall-2027-graduate-scholarships-targeting-3-categories-of-outstanding-students",
         "title": "Qatar News Agency",
         "kind": "secondary",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   }

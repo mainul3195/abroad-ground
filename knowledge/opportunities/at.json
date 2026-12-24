@@ -25,6 +25,27 @@
       "date": "2027-03-01",
       "text": "1 March 2027 for the full PhD and postdoc grants, according to member universities."
     },
+    "stipend": {
+      "min": 1300,
+      "currency": "EUR",
+      "per": "month",
+      "note": "2025/26 rate"
+    },
+    "requirements": [
+      "Earlier studies finished outside Austria",
+      "Very good English, B2 or C1 depending on the programme"
+    ],
+    "documents": [
+      "Research proposal",
+      "Letter of consent from a supervisor in Austria",
+      "Two recommendation letters. For a PhD, one must come from an ASEA-UNINET member university",
+      "Degree certificates with an English or German translation"
+    ],
+    "steps": [
+      "Find a supervisor at an Austrian university.",
+      "Apply online by the deadline.",
+      "Shortlisted people are interviewed in person."
+    ],
     "url": "https://oead.at/en/to-austria/grants-and-scholarships",
     "summary": "Up to 36 months of PhD funding, or 4 to 6 months for postdocs, in Austria.",
     "sources": [
@@ -32,15 +53,9 @@
         "url": "https://hcmus.edu.vn/wp-content/uploads/2026/08/INFO-Ernst-Mach-Grant-ASEA-UNINET-Call-2027_28.pdf",
         "title": "Ernst Mach ASEA-UNINET call 2027/28",
         "kind": "secondary",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "stipend": {
-      "min": 1300,
-      "currency": "EUR",
-      "per": "month",
-      "note": "2025/26 rate"
-    }
+    ]
   },
   {
     "id": "ista-phd",

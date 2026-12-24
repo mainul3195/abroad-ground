@@ -64,6 +64,21 @@
       "date": "2027-04-01",
       "text": "1 April 2027, the early deadline for admission."
     },
+    "universityId": "ada-university",
+    "requirements": [
+      "Academic IELTS 6.0 or TOEFL iBT 75, or an equal accepted test"
+    ],
+    "documents": [
+      "School diploma, or a letter with your expected graduation date",
+      "School transcript",
+      "CV of up to two pages",
+      "Statement of purpose of 300 to 500 words"
+    ],
+    "steps": [
+      "Apply on ADA University's own form and pay its fee.",
+      "Also apply in the Study in Azerbaijan system.",
+      "Shortlisted people have an online interview."
+    ],
     "url": "https://www.ada.edu.az/en/admission/undergraduate",
     "summary": "Aid for international undergraduates in Baku. Your admission form is the application.",
     "sources": [
@@ -71,9 +86,8 @@
         "url": "https://www.ada.edu.az/en/admission/undergraduate",
         "title": "ADA University: undergraduate admission",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "ada-university"
+    ]
   }
 ]

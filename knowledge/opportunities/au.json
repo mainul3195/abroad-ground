@@ -263,6 +263,17 @@
       "text": "10 September 2027 for research periods one and two of 2028.",
       "date": "2027-09-10"
     },
+    "universityId": "university-of-sydney",
+    "stipend": {
+      "min": 44293,
+      "currency": "AUD",
+      "per": "year",
+      "note": "2027 rate"
+    },
+    "steps": [
+      "Apply for admission to a research degree by the date for international students.",
+      "Send the scholarship application form by its own deadline."
+    ],
     "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
     "summary": "Funding for international research students.",
     "sources": [
@@ -270,16 +281,9 @@
         "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
         "title": "University of Sydney: RTP international",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "university-of-sydney",
-    "stipend": {
-      "min": 44293,
-      "currency": "AUD",
-      "per": "year",
-      "note": "2027 rate"
-    }
+    ]
   },
   {
     "id": "sydney-vice-chancellor",
@@ -310,6 +314,21 @@
       "date": "2027-02-15",
       "text": "For semester 2, 2027: rounds on 15 February, 22 March and 3 May 2027."
     },
+    "universityId": "university-of-sydney",
+    "stipend": {
+      "min": 5000,
+      "currency": "AUD",
+      "per": "once",
+      "max": 60000
+    },
+    "requirements": [
+      "Not yet started a coursework degree at Sydney",
+      "No Australian government scholarship"
+    ],
+    "steps": [
+      "Apply for your course and get an unconditional offer by a round's closing date.",
+      "Accept the offer by the date in your scholarship letter."
+    ],
     "url": "https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-scholarships-scheme.html",
     "summary": "Merit awards for international students on coursework degrees.",
     "sources": [
@@ -317,16 +336,9 @@
         "url": "https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-scholarships-scheme.html",
         "title": "University of Sydney: VCIS",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "university-of-sydney",
-    "stipend": {
-      "min": 5000,
-      "currency": "AUD",
-      "per": "once",
-      "max": 60000
-    }
+    ]
   },
   {
     "id": "queensland-graduate-school",

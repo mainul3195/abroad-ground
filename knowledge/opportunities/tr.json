@@ -115,6 +115,16 @@
       "status": "varies",
       "text": "Follows the admission dates."
     },
+    "universityId": "sabanci-university",
+    "documents": [
+      "Transcripts and exam results",
+      "Reference letters",
+      "Proof of prizes or Olympiads, if you have any"
+    ],
+    "steps": [
+      "Apply for admission with every document you have. The committee reads them all.",
+      "Apply early. Early applicants have a better chance."
+    ],
     "url": "https://iro.sabanciuniv.edu/en/scholarships",
     "summary": "Merit scholarships at a private university in Istanbul. Funded research students also get a monthly allowance.",
     "sources": [
@@ -122,9 +132,8 @@
         "url": "https://iro.sabanciuniv.edu/en/scholarships",
         "title": "Sabancı University: scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "sabanci-university"
+    ]
   }
 ]

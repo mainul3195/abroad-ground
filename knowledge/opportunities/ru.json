@@ -27,6 +27,19 @@
       "status": "varies",
       "text": "Universities give January to February 2027 for the 2027/2028 quota. Your country's selection may close earlier."
     },
+    "documents": [
+      "Application form",
+      "Passport copy",
+      "Last certificate or diploma",
+      "Proof of achievements",
+      "Medical certificates",
+      "Russian translations, certified by a notary"
+    ],
+    "steps": [
+      "Check the quota and the selection dates for your country.",
+      "Apply in the state system and choose universities.",
+      "This document list is from MISIS University, so confirm with yours."
+    ],
     "url": "https://education-in-russia.com/",
     "summary": "State-funded places at Russian universities. Check your government's travel advice before you apply.",
     "sources": [
@@ -34,7 +47,7 @@
         "url": "https://en.misis.ru/applicants/scholarships/quota/",
         "title": "MISIS University: quota admission",
         "kind": "secondary",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   }

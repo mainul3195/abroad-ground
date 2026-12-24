@@ -41,6 +41,15 @@
       "status": "varies",
       "text": "Your home authority sets the date."
     },
+    "requirements": [
+      "Aged 26 or under for study stays and 30 or under for research visits",
+      "Slovene for study stays, unless the course uses another language",
+      "It does not fund a whole degree"
+    ],
+    "steps": [
+      "Ask a Slovenian university for a letter of acceptance.",
+      "Apply to the authority in your own country. Direct applications are not read."
+    ],
     "url": "https://studyinslovenia.si/wp-content/uploads/Invitation-Slovenia-Bilateral-scholarships-2026-27.pdf",
     "summary": "Part-degree stays of about 3 to 10 months at Slovenian universities.",
     "sources": [
@@ -48,7 +57,7 @@
         "url": "https://studyinslovenia.si/wp-content/uploads/Invitation-Slovenia-Bilateral-scholarships-2026-27.pdf",
         "title": "CMEPIUS: bilateral scholarships 2026/27",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   }

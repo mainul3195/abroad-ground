@@ -69,6 +69,22 @@
       "date": "2027-01-12",
       "text": "12 January 2027 on the EduCanada portal, then 28 February 2027 on the Chinese portal."
     },
+    "stipend": {
+      "min": 2500,
+      "currency": "CNY",
+      "per": "month",
+      "max": 3000,
+      "note": "Undergraduate to master's level"
+    },
+    "requirements": [
+      "Canadian citizenship",
+      "Interest in China studies",
+      "English, French or Chinese for your course. In Chinese, HSK 3 for undergraduate study and HSK 4 for graduate study"
+    ],
+    "steps": [
+      "Apply on the EduCanada portal by the first deadline.",
+      "Complete the Chinese portal by the second."
+    ],
     "url": "https://www.educanada.ca/scholarships-bourses/can/ccsep-peucc.aspx",
     "summary": "Study, research or language training in China for Canadians.",
     "sources": [
@@ -76,16 +92,9 @@
         "url": "https://www.educanada.ca/scholarships-bourses/can/ccsep-peucc.aspx",
         "title": "CCSEP",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "stipend": {
-      "min": 2500,
-      "currency": "CNY",
-      "per": "month",
-      "max": 3000,
-      "note": "Undergraduate to master's level"
-    }
+    ]
   },
   {
     "id": "anso-cas-twas-unesco",

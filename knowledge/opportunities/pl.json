@@ -31,6 +31,27 @@
       "status": "estimated",
       "text": "The last round closed on 8 May 2026. Expect a similar date in 2027."
     },
+    "stipend": {
+      "min": 2500,
+      "currency": "PLN",
+      "per": "month",
+      "note": "From a secondary guide"
+    },
+    "requirements": [
+      "A bachelor's degree finished in the period the call names",
+      "Polish at B1 for the preparatory year, Polish at B2 or English at B2 for the degree",
+      "No Polish citizenship"
+    ],
+    "documents": [
+      "Academic records",
+      "Language certificate",
+      "A video, following the call"
+    ],
+    "steps": [
+      "Choose a route: Polish, Polish with a preparatory year, or English. You cannot change it later.",
+      "Apply online to NAWA.",
+      "Apply to the university separately."
+    ],
     "url": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme/landing",
     "summary": "Master's study at Polish universities.",
     "sources": [
@@ -38,14 +59,8 @@
         "url": "https://globalscholarships.com/external/banach-nawa-scholarship-programme/",
         "title": "Banach NAWA programme",
         "kind": "secondary",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "stipend": {
-      "min": 2500,
-      "currency": "PLN",
-      "per": "month",
-      "note": "From a secondary guide"
-    }
+    ]
   }
 ]

@@ -110,6 +110,20 @@
       "status": "estimated",
       "text": "You had to apply for admission between 1 October and 1 December 2026. Expect the same window in 2027."
     },
+    "universityId": "politecnico-di-milano",
+    "fields": [
+      "Engineering",
+      "Architecture",
+      "Design"
+    ],
+    "requirements": [
+      "Admission application and fee in the early window, 1 October to 1 December",
+      "English certificate by early March"
+    ],
+    "steps": [
+      "Apply for the master's in the early window.",
+      "Then send the scholarship form in Politecnico di Milano's online services."
+    ],
     "url": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
     "summary": "Considered automatically if you apply in the early period.",
     "sources": [
@@ -117,14 +131,8 @@
         "url": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
         "title": "Politecnico di Milano: scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "politecnico-di-milano",
-    "fields": [
-      "Engineering",
-      "Architecture",
-      "Design"
     ]
   },
   {

@@ -129,6 +129,11 @@
       "status": "varies",
       "text": "Considered automatically with your admission application."
     },
+    "universityId": "hong-kong-polytechnic-university",
+    "requirements": [
+      "School leavers from outside Hong Kong with an IB Diploma or A-levels",
+      "Meet the university's entry rules"
+    ],
     "url": "https://www.polyu.edu.hk/study/ug/fees-and-scholarships/scholarships/non-local-gceal-ial",
     "summary": "Merit awards for international undergraduates. The amounts shown are for 2026/27.",
     "sources": [
@@ -136,9 +141,8 @@
         "url": "https://www.polyu.edu.hk/study/ug/fees-and-scholarships/scholarships/non-local-gceal-ial",
         "title": "PolyU: non-local entry scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "hong-kong-polytechnic-university"
+    ]
   }
 ]

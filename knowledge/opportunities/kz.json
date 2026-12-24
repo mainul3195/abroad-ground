@@ -71,6 +71,16 @@
       "status": "varies",
       "text": "Follows the admission rounds. The university's pages give different dates, so ask the admissions team."
     },
+    "universityId": "nazarbayev-university",
+    "requirements": [
+      "IELTS or TOEFL taken at a test centre. Online versions are not accepted",
+      "One semester at a university that teaches in English may replace the test"
+    ],
+    "steps": [
+      "Apply online and upload your documents.",
+      "Shortlisted people are interviewed by video or in person.",
+      "The decision comes by email."
+    ],
     "url": "https://apply.nu.edu.kz/international-students",
     "summary": "Every international applicant is considered automatically.",
     "sources": [
@@ -78,9 +88,8 @@
         "url": "https://apply.nu.edu.kz/international-students",
         "title": "Nazarbayev University: international students",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "nazarbayev-university"
+    ]
   }
 ]

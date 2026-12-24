@@ -28,6 +28,26 @@
       "text": "1 December every year.",
       "date": "2027-12-01"
     },
+    "universityId": "university-of-iceland",
+    "fields": [
+      "Icelandic language",
+      "Humanities"
+    ],
+    "requirements": [
+      "At least one year of university study in humanities",
+      "Basic Icelandic. The free courses Icelandic Online 1 and 2 are enough",
+      "People under 35 come first"
+    ],
+    "documents": [
+      "Certified transcripts and diplomas",
+      "Two letters from academic supervisors",
+      "Proof of English",
+      "Passport copy"
+    ],
+    "steps": [
+      "Fill in the form from the institute's page.",
+      "Send it by post, stamped by 1 December. Email is not accepted."
+    ],
     "url": "https://www.arnastofnun.is/en/about-scholarship",
     "summary": "A year of Icelandic as a second language at the University of Iceland.",
     "sources": [
@@ -35,13 +55,8 @@
         "url": "https://www.arnastofnun.is/en/about-scholarship",
         "title": "Árni Magnússon Institute: about the scholarship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "university-of-iceland",
-    "fields": [
-      "Icelandic language",
-      "Humanities"
     ]
   }
 ]

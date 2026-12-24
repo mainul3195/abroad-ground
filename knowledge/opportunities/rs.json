@@ -32,6 +32,25 @@
       "text": "The last deadline was 1 June 2026. Expect a similar date in 2027.",
       "date": "2027-06-01"
     },
+    "stipend": {
+      "min": 18000,
+      "currency": "RSD",
+      "per": "month"
+    },
+    "requirements": [
+      "Under 21 for a bachelor's, under 25 for a master's, under 35 for a PhD",
+      "The right earlier degree. A PhD needs an average of 80%",
+      "Basic English or Serbian on arrival, A1 level"
+    ],
+    "documents": [
+      "CV with a motivation letter",
+      "Passport copy, valid for a long time ahead",
+      "Certified school or degree documents"
+    ],
+    "steps": [
+      "Ask the authority in your country that nominates candidates.",
+      "Give it your documents before its own date."
+    ],
     "url": "https://prosveta.gov.rs/wp-content/uploads/2026/05/WORLD-IN-SERBIA-PROJECT-DESCRIPTION-2026-2027-2028.pdf",
     "summary": "Full degrees at Serbian universities after a language year.",
     "sources": [
@@ -39,13 +58,8 @@
         "url": "https://prosveta.gov.rs/wp-content/uploads/2026/05/WORLD-IN-SERBIA-PROJECT-DESCRIPTION-2026-2027-2028.pdf",
         "title": "Ministry of Education of Serbia: World in Serbia",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "stipend": {
-      "min": 18000,
-      "currency": "RSD",
-      "per": "month"
-    }
+    ]
   }
 ]

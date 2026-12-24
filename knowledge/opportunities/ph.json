@@ -30,6 +30,21 @@
       "date": "2026-10-31",
       "text": "Applications to ministries for 2027-2028 closed on 31 October 2026. The window usually opens in September."
     },
+    "fields": [
+      "Agriculture",
+      "Forestry",
+      "Rural development"
+    ],
+    "requirements": [
+      "Regular staff of a university, research institute or government agency",
+      "Aged 40 or under for a master's, 45 or under for a PhD",
+      "A subject in agriculture or a related science"
+    ],
+    "steps": [
+      "Send your documents to your ministry of education.",
+      "The ministry endorses people to SEARCA in November.",
+      "Shortlisted people upload the same documents to SEARCA's portal."
+    ],
     "url": "https://www.searca.org/scholarship",
     "summary": "Agriculture, forestry and related sciences at Southeast Asian universities.",
     "sources": [
@@ -37,13 +52,8 @@
         "url": "https://www.searca.org/scholarship",
         "title": "SEARCA Graduate Scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "fields": [
-      "Agriculture",
-      "Forestry",
-      "Rural development"
     ]
   }
 ]

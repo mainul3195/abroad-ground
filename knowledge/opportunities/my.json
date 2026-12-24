@@ -105,16 +105,55 @@
       "30% to 50% off tuition"
     ],
     "eligibility": {
-      "mode": "open",
-      "exclude": [
-        "MY"
+      "mode": "listed",
+      "countries": [
+        "DZ",
+        "AF",
+        "BD",
+        "KH",
+        "CN",
+        "EG",
+        "GH",
+        "IN",
+        "ID",
+        "JO",
+        "LA",
+        "LY",
+        "NE",
+        "PK",
+        "PS",
+        "PH",
+        "RU",
+        "SA",
+        "SO",
+        "LK",
+        "SD",
+        "SY",
+        "TR",
+        "AE",
+        "UZ",
+        "ZW"
       ],
-      "note": "For international PhD students."
+      "note": "For PhD students from the 26 countries UPM lists. Current students can apply up to their second semester."
     },
     "deadline": {
       "status": "unknown",
       "text": "The last round opened in August 2026. We could not confirm the next one."
     },
+    "universityId": "universiti-putra-malaysia",
+    "requirements": [
+      "A master's degree",
+      "No other scholarship, and no job when you apply",
+      "At least one journal article, or a strong recommendation from your institution"
+    ],
+    "documents": [
+      "Support letter from a supervisor",
+      "Letter from your embassy saying you have no other funding"
+    ],
+    "steps": [
+      "Apply in UPM's student portal.",
+      "Ask your supervisor and dean to support the application there."
+    ],
     "url": "https://sgs.upm.edu.my/financial_assistance_scholarships/scholarship_financial_assistance_upm/international_graduate_student_scholarship_igss-1402",
     "summary": "A tuition discount for new and early-stage doctoral students.",
     "sources": [
@@ -122,9 +161,8 @@
         "url": "https://sgs.upm.edu.my/financial_assistance_scholarships/scholarship_financial_assistance_upm/international_graduate_student_scholarship_igss-1402",
         "title": "UPM School of Graduate Studies: IGSS",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "universiti-putra-malaysia"
+    ]
   }
 ]

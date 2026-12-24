@@ -42,6 +42,25 @@
       "status": "estimated",
       "text": "The 2026 call opened in February. Expect the same in 2027."
     },
+    "stipend": {
+      "min": 592,
+      "currency": "EUR",
+      "per": "month",
+      "note": "2026 rate"
+    },
+    "requirements": [
+      "A bachelor's degree finished by the end of the academic year",
+      "No master's degree from any country",
+      "Not funded by this scheme before"
+    ],
+    "documents": [
+      "Letter of acceptance or pre-acceptance from a Lithuanian institution",
+      "Documents in English or Lithuanian"
+    ],
+    "steps": [
+      "Get your acceptance letter first.",
+      "Register in the online system and choose the call for full-time master's studies."
+    ],
     "url": "https://studyin.lt/scholarships/full-time-master-degree-studies/",
     "summary": "70 grants in 2026 for full-time master's study in Lithuania.",
     "sources": [
@@ -49,14 +68,8 @@
         "url": "https://studyin.lt/scholarships/full-time-master-degree-studies/",
         "title": "Study in Lithuania: master's scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "stipend": {
-      "min": 592,
-      "currency": "EUR",
-      "per": "month",
-      "note": "2026 rate"
-    }
+    ]
   }
 ]

@@ -153,6 +153,14 @@
       "text": "The last call closed on 31 March 2026. The next is expected in early 2027.",
       "date": "2027-03-31"
     },
+    "requirements": [
+      "Enrolled full-time at an institution in an eligible country, and paying its tuition",
+      "No other funding from the Canadian government"
+    ],
+    "steps": [
+      "You cannot apply directly. Ask your own university whether it has a Canadian partner.",
+      "The Canadian institution chooses students and sends the application."
+    ],
     "url": "https://www.educanada.ca/scholarships-bourses/can/institutions/study-in-canada-sep-etudes-au-canada-pct.aspx?lang=eng",
     "summary": "Short exchanges at Canadian institutions. A Canadian college or university applies for you. Ask your own institution whether it has an exchange agreement.",
     "sources": [
@@ -160,7 +168,7 @@
         "url": "https://www.educanada.ca/scholarships-bourses/can/institutions/study-in-canada-sep-etudes-au-canada-pct.aspx?lang=eng",
         "title": "EduCanada: Study in Canada Scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   },
@@ -208,6 +216,10 @@
       "text": "The last call closed on 31 March 2026. Expect a similar date in 2027.",
       "date": "2027-03-31"
     },
+    "steps": [
+      "You cannot apply directly. Ask your own university whether it has a Canadian partner.",
+      "The Canadian institution chooses students and sends the application."
+    ],
     "url": "https://www.educanada.ca/scholarships-bourses/can/institutions/elap-pfla.aspx?lang=eng",
     "summary": "Short exchanges for study or research in Canada. A Canadian college or university applies for you. Ask your own institution whether it has an exchange agreement.",
     "sources": [
@@ -215,7 +227,7 @@
         "url": "https://www.educanada.ca/scholarships-bourses/can/institutions/elap-pfla.aspx?lang=eng",
         "title": "EduCanada: ELAP",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   },
@@ -256,6 +268,15 @@
       "text": "The last call closed on 24 March 2026. Expect a similar date in 2027.",
       "date": "2027-03-24"
     },
+    "requirements": [
+      "No Canadian citizenship or permanent residence, and none applied for",
+      "Not already in a Canadian degree or another Canadian government award",
+      "Not a past holder of this award"
+    ],
+    "steps": [
+      "Ask your university's international office about an exchange agreement with a Canadian institution.",
+      "The Canadian institution applies for you."
+    ],
     "url": "https://www.educanada.ca/scholarships-bourses/can/institutions/asean-anase.aspx?lang=eng",
     "summary": "Short exchanges in Canada linked to development goals. A Canadian college or university applies for you. Ask your own institution whether it has an exchange agreement.",
     "sources": [
@@ -263,7 +284,7 @@
         "url": "https://www.educanada.ca/scholarships-bourses/can/institutions/asean-anase.aspx?lang=eng",
         "title": "EduCanada: SEED",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   },
@@ -294,6 +315,21 @@
       "date": "2027-01-10",
       "text": "10 January 2027 for scholarships that need an application. Apply to a programme first."
     },
+    "universityId": "university-of-alberta",
+    "stipend": {
+      "min": 120000,
+      "currency": "CAD",
+      "per": "programme",
+      "note": "Maximum, over four years"
+    },
+    "requirements": [
+      "Superior admission average",
+      "Leadership you can show"
+    ],
+    "steps": [
+      "Apply for a bachelor's degree first.",
+      "Then send the university's single scholarship application. It covers many awards."
+    ],
     "url": "https://www.ualberta.ca/en/admissions/tuition-and-scholarships/international-entrance-scholarships/index.html",
     "summary": "The university's top entrance award for international students. Smaller leader awards go up to CAD 15,000.",
     "sources": [
@@ -301,16 +337,9 @@
         "url": "https://www.ualberta.ca/en/admissions/tuition-and-scholarships/international-entrance-scholarships/index.html",
         "title": "University of Alberta: International Entrance Scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "university-of-alberta",
-    "stipend": {
-      "min": 120000,
-      "currency": "CAD",
-      "per": "programme",
-      "note": "Maximum, over four years"
-    }
+    ]
   },
   {
     "id": "manitoba-international-excellence",
@@ -340,6 +369,20 @@
       "text": "Applications closed on 1 December 2026. Expect the same date in 2027.",
       "date": "2027-12-01"
     },
+    "universityId": "university-of-manitoba",
+    "requirements": [
+      "Average of 90% or more across five listed school subjects",
+      "Leadership and steady community work",
+      "Full-time study in the first year"
+    ],
+    "documents": [
+      "One recommendation from a teacher or principal",
+      "Predicted or interim grades by 1 March"
+    ],
+    "steps": [
+      "Apply for admission and pay the fee.",
+      "Send the award application by 1 December. The recommendation must arrive by then too."
+    ],
     "url": "https://umanitoba.ca/financial-aid-and-awards/entrance-awards/international-excellence-entrance-scholarship",
     "summary": "Three awards a year for school leavers with strong grades and leadership.",
     "sources": [
@@ -347,10 +390,9 @@
         "url": "https://umanitoba.ca/financial-aid-and-awards/entrance-awards/international-excellence-entrance-scholarship",
         "title": "University of Manitoba: International Excellence",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "university-of-manitoba"
+    ]
   },
   {
     "id": "york-presidents-international",
@@ -424,6 +466,19 @@
       "text": "The 2027-2028 call closed on 2 December 2026. Expect a similar date in 2027.",
       "date": "2027-12-02"
     },
+    "stipend": {
+      "min": 25000,
+      "currency": "CAD",
+      "per": "year",
+      "note": "Doctoral rate"
+    },
+    "requirements": [
+      "No application for permanent residence in Canada when you apply"
+    ],
+    "steps": [
+      "Read the programme rules in French and choose the right form for your level.",
+      "Prepare early. The funds warn that support is busy near the deadline."
+    ],
     "url": "https://frq.gouv.qc.ca/programme/bourses-dexcellence-pour-etudiantes-etrangeres-et-etudiants-etrangers-pbeee-2027-2028/",
     "summary": "Doctoral and postdoctoral research in Quebec.",
     "sources": [
@@ -431,15 +486,9 @@
         "url": "https://frq.gouv.qc.ca/programme/bourses-dexcellence-pour-etudiantes-etrangeres-et-etudiants-etrangers-pbeee-2027-2028/",
         "title": "FRQ: PBEEE 2027-2028",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "stipend": {
-      "min": 25000,
-      "currency": "CAD",
-      "per": "year",
-      "note": "Doctoral rate"
-    }
+    ]
   },
   {
     "id": "mccall-macbain",
@@ -465,6 +514,19 @@
       "status": "estimated",
       "text": "Applications for 2027 have closed. Expect the next round in summer 2027."
     },
+    "universityId": "mcgill-university",
+    "requirements": [
+      "First bachelor's finishing by the summer before you start, or earned in the last five years, or earned earlier if you were 30 or under",
+      "Meet McGill's own degree and language rules"
+    ],
+    "documents": [
+      "Two reference forms"
+    ],
+    "steps": [
+      "Apply for the scholarship online, usually from June. It is separate from McGill admission.",
+      "Semi-finalists have regional interviews, and finalists go to Montreal with travel paid.",
+      "Apply to a McGill programme by its deadline, or by December if you are a finalist."
+    ],
     "url": "https://www.mccallmacbainscholars.org/apply/",
     "summary": "Up to 30 full awards a year at McGill, ten of them for international students.",
     "sources": [
@@ -472,9 +534,8 @@
         "url": "https://www.mccallmacbainscholars.org/apply/",
         "title": "McCall MacBain Scholarships: apply",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "mcgill-university"
+    ]
   }
 ]

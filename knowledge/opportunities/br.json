@@ -65,6 +65,20 @@
       "status": "estimated",
       "text": "The 2027 round opened in March 2026. Expect the next notice around March 2027."
     },
+    "requirements": [
+      "Aged 18 or over by 1 January of the year you start",
+      "School average of at least 60%, also in your language subject",
+      "Portuguese certificate, or a preparatory course first"
+    ],
+    "documents": [
+      "Financial agreement signed by a guarantor for at least USD 300 a month",
+      "Signed commitment form",
+      "School certificate and transcript"
+    ],
+    "steps": [
+      "Read the notice for your year when the ministry publishes it.",
+      "Apply through the Brazilian embassy or consulate in your country."
+    ],
     "url": "https://www.gov.br/mre/en/subjects/culture-and-education/educational-themes/study-opportunities-for-international-applicants",
     "summary": "Undergraduate places at Brazilian universities.",
     "sources": [
@@ -72,7 +86,7 @@
         "url": "https://www.mof.gov.jm/wp-content/uploads/EMBASSY-OF-BRAZIL-PEC-G-2027-APPLICATION-GUIDE-Call-Notice-of-25-Mar-2026.pdf",
         "title": "Embassy of Brazil PEC-G 2027 guide",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   }

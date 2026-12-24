@@ -30,6 +30,17 @@
       "date": "2027-03-15",
       "text": "15 March 2027 for autumn 2027."
     },
+    "universityId": "american-university-of-beirut",
+    "requirements": [
+      "No master's degree already, for the on-campus master's",
+      "Strong grades",
+      "Show that you can study in English, with one of several accepted tests"
+    ],
+    "steps": [
+      "Fill in AUB's online graduate application.",
+      "Choose the Mastercard Foundation programme in its financial part.",
+      "Then complete the AUB financial aid form. Both are needed."
+    ],
     "url": "https://www.aub.edu.lb/mcf/Pages/Graduate.aspx",
     "summary": "Funded graduate study in Beirut. Check your government's travel advice first.",
     "sources": [
@@ -37,9 +48,8 @@
         "url": "https://www.aub.edu.lb/mcf/Pages/Graduate.aspx",
         "title": "AUB: On-Campus Graduate Scholarship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "american-university-of-beirut"
+    ]
   }
 ]

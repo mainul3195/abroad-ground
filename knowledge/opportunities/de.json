@@ -178,6 +178,10 @@
       "date": "2027-03-01",
       "text": "Open from 15 January to 1 March 2027. A second window runs from 15 July to 1 September 2027."
     },
+    "steps": [
+      "Apply in the online portal while it is open.",
+      "If your first degree is from abroad, you can apply before your master's in Germany starts."
+    ],
     "url": "https://www.boell.de/en/scholarships",
     "summary": "Support for master's and PhD students who share the foundation's green and democratic values.",
     "sources": [
@@ -185,7 +189,7 @@
         "url": "https://www.boell.de/en/scholarships",
         "title": "Heinrich Böll Foundation: scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   },
@@ -213,6 +217,14 @@
       "status": "varies",
       "text": "There are two rounds a year. One closes on 1 October for the summer semester."
     },
+    "requirements": [
+      "Master's or PhD students at a state or recognised university in Germany",
+      "Living in Germany during your studies",
+      "PhD: any subject except medicine, dentistry and veterinary medicine"
+    ],
+    "steps": [
+      "Apply directly online. Documents sent by post are not accepted."
+    ],
     "url": "https://www.rosalux.de/en/foundation/studienwerk",
     "summary": "Support for students with strong results and social or political engagement.",
     "sources": [
@@ -220,7 +232,7 @@
         "url": "https://www.rosalux.de/en/foundation/studienwerk",
         "title": "Rosa Luxemburg Foundation: scholarship department",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   },
@@ -365,6 +377,15 @@
       "status": "varies",
       "text": "Each university sets its dates. KIT opens every April, and TUM plans its next round for summer 2027."
     },
+    "stipend": {
+      "min": 300,
+      "currency": "EUR",
+      "per": "month"
+    },
+    "steps": [
+      "Check your own university's page. Each one runs its own application.",
+      "Prepare a CV, a motivation letter and proof of everything you mention. Karlsruhe asks for these, for example."
+    ],
     "url": "https://www.careerservice.kit.edu/en/studierende/foerderprogramme/deutschlandstipendium/",
     "summary": "Merit support at hundreds of German universities. You apply to your own university.",
     "sources": [
@@ -372,13 +393,8 @@
         "url": "https://www.careerservice.kit.edu/en/studierende/foerderprogramme/deutschlandstipendium/",
         "title": "KIT: Deutschlandstipendium",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "stipend": {
-      "min": 300,
-      "currency": "EUR",
-      "per": "month"
-    }
+    ]
   }
 ]

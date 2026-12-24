@@ -185,6 +185,23 @@
       "status": "varies",
       "text": "Each graduate school sets its date."
     },
+    "universityId": "university-of-tokyo",
+    "stipend": {
+      "min": 200000,
+      "currency": "JPY",
+      "per": "month"
+    },
+    "documents": [
+      "Fellowship form",
+      "Recommendation letter, best from your master's supervisor",
+      "List of achievements",
+      "Bachelor's and master's transcripts, with the grading rules",
+      "Up to three main papers"
+    ],
+    "steps": [
+      "Apply together with your entrance exam application. This list is from the Graduate School of Frontier Sciences, so check your own school.",
+      "The school nominates people, and the university decides."
+    ],
     "url": "https://www.k.u-tokyo.ac.jp/en/exam/master/foreign_research_students/tokyo_fellowship/",
     "summary": "Support for strong international doctoral students.",
     "sources": [
@@ -192,14 +209,8 @@
         "url": "https://www.k.u-tokyo.ac.jp/en/exam/master/foreign_research_students/tokyo_fellowship/",
         "title": "UTokyo Frontier Sciences: UTokyo Fellowship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "university-of-tokyo",
-    "stipend": {
-      "min": 200000,
-      "currency": "JPY",
-      "per": "month"
-    }
+    ]
   }
 ]

@@ -131,6 +131,24 @@
       "date": "2027-04-01",
       "text": "1 April 2027 for the Americas, 1 May for Africa, 15 June for most other regions, and 15 July for Southeast Asia and Oceania."
     },
+    "stipend": {
+      "min": 2000,
+      "currency": "EUR",
+      "per": "once",
+      "max": 5000
+    },
+    "universityId": "trinity-college-dublin",
+    "requirements": [
+      "An offer for a full-time postgraduate course",
+      "Business, engineering, natural sciences and computer science are not covered"
+    ],
+    "documents": [
+      "A statement on how you will contribute to the Trinity community"
+    ],
+    "steps": [
+      "Get your course offer first.",
+      "Fill in the online form early. Awards are given as applications come in."
+    ],
     "url": "https://www.tcd.ie/study/international/scholarships/postgraduate/gexpg.php",
     "summary": "A fee reduction for taught master's students. Business, engineering, natural sciences and computer science have their own schemes.",
     "sources": [
@@ -138,15 +156,8 @@
         "url": "https://www.tcd.ie/study/international/scholarships/postgraduate/gexpg.php",
         "title": "Trinity College Dublin: Global Excellence",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "stipend": {
-      "min": 2000,
-      "currency": "EUR",
-      "per": "once",
-      "max": 5000
-    },
-    "universityId": "trinity-college-dublin"
+    ]
   }
 ]

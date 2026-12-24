@@ -119,6 +119,11 @@
       "status": "varies",
       "text": "Follows the college's admission deadlines. Apply for aid at the same time."
     },
+    "universityId": "princeton-university",
+    "steps": [
+      "Apply for admission and open your applicant portal.",
+      "Send the financial aid application and your family's income documents there."
+    ],
     "url": "https://admission.princeton.edu/cost-aid",
     "summary": "Your request for aid does not affect the admission decision. Aid comes as grants, not loans.",
     "sources": [
@@ -126,10 +131,9 @@
         "url": "https://admission.princeton.edu/cost-aid",
         "title": "Princeton University: financial aid",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "princeton-university"
+    ]
   },
   {
     "id": "yale-aid",
@@ -157,6 +161,15 @@
       "status": "varies",
       "text": "Follows the college's admission deadlines. Apply for aid at the same time."
     },
+    "universityId": "yale-university",
+    "documents": [
+      "CSS Profile",
+      "The family income documents on your checklist"
+    ],
+    "steps": [
+      "Say on the admission form that you want financial aid.",
+      "Follow the checklist in your applicant portal. New items can appear later."
+    ],
     "url": "https://admissions.yale.edu/affordability",
     "summary": "Aid meets full demonstrated need whatever your citizenship, without loans.",
     "sources": [
@@ -164,10 +177,9 @@
         "url": "https://admissions.yale.edu/affordability",
         "title": "Yale University: financial aid",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "yale-university"
+    ]
   },
   {
     "id": "mit-aid",
@@ -234,6 +246,16 @@
       "date": "2027-01-15",
       "text": "CSS Profile by 15 January 2027. The priority date for admission is 1 January 2027."
     },
+    "universityId": "university-of-notre-dame",
+    "documents": [
+      "CSS Profile, school code 1841",
+      "Parents' tax return or a statement that they do not file",
+      "Parents' earning statements"
+    ],
+    "steps": [
+      "Send the CSS Profile.",
+      "Upload the other documents in the secure online portal."
+    ],
     "url": "https://financialaid.nd.edu/apply-or-renew/international-students/",
     "summary": "Admission does not look at your ability to pay, including for international applicants.",
     "sources": [
@@ -241,10 +263,9 @@
         "url": "https://financialaid.nd.edu/apply-or-renew/international-students/",
         "title": "University of Notre Dame: financial aid",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "university-of-notre-dame"
+    ]
   },
   {
     "id": "washington-lee-aid",
@@ -273,6 +294,15 @@
       "date": "2027-01-15",
       "text": "15 January 2027 for Early Decision II and 15 February 2027 for Regular Decision."
     },
+    "universityId": "washington-and-lee-university",
+    "documents": [
+      "CSS Profile, or a request to waive its fee"
+    ],
+    "steps": [
+      "Send the CSS Profile or the fee waiver request by the aid deadline for your round.",
+      "Follow the checklist in the applicant portal.",
+      "The grant then continues for four years without new forms."
+    ],
     "url": "https://www.wlu.edu/admissions/financial-aid/types-of-aid/international-student-aid",
     "summary": "Aid meets full need without loans. Merit awards come through the Johnson Scholarship.",
     "sources": [
@@ -280,10 +310,9 @@
         "url": "https://www.wlu.edu/admissions/financial-aid/types-of-aid/international-student-aid",
         "title": "Washington and Lee University: financial aid",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "washington-and-lee-university"
+    ]
   },
   {
     "id": "bowdoin-aid",
@@ -312,6 +341,14 @@
       "date": "2027-01-05",
       "text": "5 January 2027 for Early Decision II and Regular Decision."
     },
+    "universityId": "bowdoin-college",
+    "documents": [
+      "CSS Profile, or the ISFAA form if you cannot use it"
+    ],
+    "steps": [
+      "Apply for admission. You send aid documents only if you are admitted.",
+      "After an offer, send everything within seven days."
+    ],
     "url": "https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html",
     "summary": "Aid meets the full need of every admitted international student through scholarships and a small campus job.",
     "sources": [
@@ -319,10 +356,9 @@
         "url": "https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html",
         "title": "Bowdoin College: financial aid",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "bowdoin-college"
+    ]
   },
   {
     "id": "amherst-aid",
@@ -391,6 +427,12 @@
       "text": "30 November every year, for the autumn intake.",
       "date": "2027-11-30"
     },
+    "universityId": "berea-college",
+    "steps": [
+      "Send every item through the online portal by 30 November. Incomplete files are not read.",
+      "Decisions come by 31 March.",
+      "Admitted students pay a deposit of USD 2,200 before the visa form is issued."
+    ],
     "url": "https://www.berea.edu/admissions/admission-information/apply/checklist-items/international-faqs",
     "summary": "A work college with no tuition bill. Accepted international students pay a deposit of about USD 2,200.",
     "sources": [
@@ -398,10 +440,9 @@
         "url": "https://www.berea.edu/admissions/admission-information/apply/checklist-items/international-faqs",
         "title": "Berea College: financial aid",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "berea-college"
+    ]
   },
   {
     "id": "duke-karsh",
@@ -432,6 +473,11 @@
       "status": "varies",
       "text": "Apply to Duke by its normal deadlines and ask for financial aid."
     },
+    "universityId": "duke-university",
+    "steps": [
+      "Apply to Duke and ask for financial aid.",
+      "There is no separate application."
+    ],
     "url": "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
     "summary": "No separate application. Duke chooses scholars from international applicants who ask for aid.",
     "sources": [
@@ -439,10 +485,9 @@
         "url": "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
         "title": "Duke University: financial aid",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "duke-university"
+    ]
   },
   {
     "id": "clark-presidential",
@@ -468,6 +513,16 @@
       "status": "varies",
       "text": "Follows Clark's admission deadlines."
     },
+    "universityId": "clark-university",
+    "documents": [
+      "School transcripts for the last three years, in English",
+      "Two recommendation letters",
+      "English test, unless English is your first language",
+      "Certification of finances form"
+    ],
+    "steps": [
+      "Apply through the Common Application or Clark's other accepted form."
+    ],
     "url": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
     "summary": "Three to five awards a year. Every admitted student is considered.",
     "sources": [
@@ -475,10 +530,9 @@
         "url": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
         "title": "Clark University: financial aid",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "clark-university"
+    ]
   },
   {
     "id": "robertson-scholars",
@@ -506,6 +560,10 @@
       "text": "The final deadline for 2027 was 15 November 2026. Expect the same date in 2027.",
       "date": "2027-11-15"
     },
+    "steps": [
+      "Send the Robertson high school application.",
+      "Apply separately to Duke, UNC-Chapel Hill or both by their own deadlines."
+    ],
     "url": "https://robertsonscholars.org/domestic-students/",
     "summary": "Undergraduate leadership programme shared by two neighbouring universities.",
     "sources": [
@@ -513,7 +571,7 @@
         "url": "https://robertsonscholars.org/domestic-students/",
         "title": "Robertson Scholars: apply",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   },

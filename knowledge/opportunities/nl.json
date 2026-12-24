@@ -26,6 +26,14 @@
       "status": "varies",
       "text": "Open for 2027-2028. Each institution sets its own deadline."
     },
+    "requirements": [
+      "No earlier degree from the Netherlands",
+      "Meet the rules of the institution you choose"
+    ],
+    "steps": [
+      "Check that your institution takes part, and its own deadline.",
+      "Apply to the institution, not to the ministry."
+    ],
     "url": "https://www.studyinnl.org/finances/nl-scholarship",
     "summary": "A one-off €5,000 in your first year. It does not cover full tuition.",
     "sources": [
@@ -33,7 +41,7 @@
         "url": "https://www.studyinnl.org/finances/nl-scholarship",
         "title": "NL Scholarship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   },
@@ -160,6 +168,16 @@
       "date": "2027-01-31",
       "text": "31 January 2027, 23:59 CET."
     },
+    "universityId": "radboud-university",
+    "requirements": [
+      "Bachelor's degree from outside the Netherlands, and no Dutch degree",
+      "Full admission to a master's taught in English",
+      "English at the level the programme asks for"
+    ],
+    "steps": [
+      "Apply for the master's in the OSIRIS system.",
+      "Mark there that you want the Radboud Scholarship and add what it asks for."
+    ],
     "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
     "summary": "32 awards that bring the master's fee down to the European level.",
     "sources": [
@@ -167,10 +185,9 @@
         "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
         "title": "Radboud Scholarship Programme",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "radboud-university"
+    ]
   },
   {
     "id": "twente-uts",
@@ -199,6 +216,22 @@
       "date": "2027-04-01",
       "text": "1 April 2027. You need an admission letter first."
     },
+    "universityId": "university-of-twente",
+    "stipend": {
+      "min": 3000,
+      "currency": "EUR",
+      "per": "year",
+      "max": 22000
+    },
+    "requirements": [
+      "Among the best 5 to 10% of your class",
+      "Never graduated from Twente",
+      "English test already sent with your course application"
+    ],
+    "steps": [
+      "Get your admission letter first, with your student number.",
+      "Send the separate scholarship application."
+    ],
     "url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
     "summary": "Support for strong students on a master's at Twente.",
     "sources": [
@@ -206,16 +239,9 @@
         "url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
         "title": "University of Twente Scholarship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "university-of-twente",
-    "stipend": {
-      "min": 3000,
-      "currency": "EUR",
-      "per": "year",
-      "max": 22000
-    }
+    ]
   },
   {
     "id": "groningen-eric-bleumink",
@@ -248,6 +274,16 @@
       "text": "Applications for September 2027 had to be in before 1 December 2026. Expect the same date in 2027.",
       "date": "2027-12-01"
     },
+    "universityId": "university-of-groningen",
+    "requirements": [
+      "An offer from Groningen before 1 February",
+      "Free to follow the whole programme"
+    ],
+    "steps": [
+      "You cannot apply for it. Apply for a master's and pay the fee before 1 December.",
+      "The admission office picks up to two people per faculty in early January.",
+      "Those people have one week to send a motivation letter."
+    ],
     "url": "https://www.rug.nl/education/scholarships/eric-bleumink-fund",
     "summary": "Up to four full awards a year. The university nominates you; you do not apply to the fund.",
     "sources": [
@@ -255,10 +291,9 @@
         "url": "https://www.rug.nl/education/scholarships/eric-bleumink-fund",
         "title": "University of Groningen: Eric Bleumink Fund",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "university-of-groningen"
+    ]
   },
   {
     "id": "tue-excellence",
@@ -461,6 +496,12 @@
       "date": "2027-02-01",
       "text": "1 February 2027, 23:59 CET."
     },
+    "requirements": [
+      "Grades equal to a Dutch 8, which is rare",
+      "Admitted, with or without conditions, to a full-time English-taught master's starting in September",
+      "No degree or current study in the Netherlands",
+      "No preparatory programme needed"
+    ],
     "url": "https://vu.nl/en/education/more-about/incoming-master-scholarships",
     "summary": "A merit-based waiver that you can combine with the NL Scholarship.",
     "sources": [
@@ -468,7 +509,7 @@
         "url": "https://vu.nl/en/education/more-about/incoming-master-scholarships",
         "title": "VU Amsterdam: scholarships for incoming master's students",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ]
   }

@@ -381,6 +381,16 @@
       "date": "2027-03-05",
       "text": "Register your interest by 5 March 2027. Invitations go out in early February."
     },
+    "universityId": "umea-university",
+    "requirements": [
+      "Umeå as priority 1 on universityadmissions.se by 15 January",
+      "Application fee paid by 1 February"
+    ],
+    "steps": [
+      "Apply for the programme.",
+      "Wait for the personal invitation by email in early February.",
+      "Register your interest by 5 March."
+    ],
     "url": "https://www.umu.se/en/education/application-and-admission/scholarships/",
     "summary": "Tuition waivers for admitted fee-paying students.",
     "sources": [
@@ -388,10 +398,9 @@
         "url": "https://www.umu.se/en/education/application-and-admission/scholarships/",
         "title": "Umeå University: scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
-    ],
-    "universityId": "umea-university"
+    ]
   },
   {
     "id": "gothenburg-axel-adler",
