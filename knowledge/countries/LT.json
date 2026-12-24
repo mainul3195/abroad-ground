@@ -1,0 +1,38 @@
+{
+  "code": "LT",
+  "tier": 2,
+  "summary": "Affordable degrees in English, led by Vilnius University and Kaunas University of Technology.",
+  "portal": "https://studyin.lt/",
+  "tuition": [
+    {
+      "label": "Bachelor's average",
+      "amount": {
+        "min": 1300,
+        "currency": "EUR",
+        "per": "year"
+      }
+    },
+    {
+      "label": "Master's average",
+      "amount": {
+        "min": 2300,
+        "currency": "EUR",
+        "per": "year"
+      }
+    }
+  ],
+  "gaps": [
+    "Funds you must show",
+    "Living costs",
+    "Work rights"
+  ],
+  "sources": [
+    {
+      "url": "https://studyin.lt/how-to-apply/tuition-fees/",
+      "title": "Study in Lithuania: tuition fees",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "intakes": []
+}

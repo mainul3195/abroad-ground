@@ -31,6 +31,7 @@ python3 -I scripts/links.py       # finds dead source links (about a minute)
 | `knowledge/countries` | Costs, visa facts and known gaps, one file per country |
 | `knowledge/opportunities` | Scholarships, grouped by host country |
 | `knowledge/universities` | University directory, built by `scripts/universities.py` |
+| `knowledge/updates.json` | Update ledger: every source link, when it was last checked and what changed. Fills itself |
 | `knowledge/rankings.json` | World positions of the listed universities in four rankings, with each publisher's credit line |
 | `knowledge/comments` | Student experiences, summarised in our own words with links |
 | `knowledge/guide` | Application advice, based on a higher-study guide that is not included in this repository |
@@ -39,6 +40,25 @@ python3 -I scripts/links.py       # finds dead source links (about a minute)
 | `src/components/home` | Homepage sections, including the 3D suitcase |
 | `src/lib/match.ts` | Decides who can apply |
 | `public/map` | Country shapes, built by `npm run map` |
+
+
+## Professor search
+
+`/professors` searches [OpenAlex](https://openalex.org) from the visitor's browser (`src/lib/professors.ts`), so there is no list of people to store or refresh. Each university carries its OpenAlex number in `openalex`. Without a key, OpenAlex gives each internet connection $0.10 of searches a day, which is about 90 searches. No email addresses are stored: "Find official email" opens a web search limited to the university's own site.
+
+## Keep the information current
+
+```bash
+npm run update                  # checks the source links that are due, most urgent first (about a minute)
+npm run update -- --list        # shows the to-do list without checking
+npm run update -- --only SE     # checks one country code, award or university now
+npm run update -- --done SE     # you read its changed pages and the record is right
+python3 -I scripts/us_tuition.py  # renews all US fees in one request
+```
+
+Every link in `knowledge/` is in `knowledge/updates.json` with its last check date. New countries, universities and awards join by themselves on `npm run validate` or `npm run update`. Awards with a close deadline are due every 14 days, other awards every 60, countries every 90, fees every 180 and the rest every 180 to 365.
+
+The script reports pages with a new date or amount, pages that are gone, and pages it cannot read. It never edits a record: read the page, correct the record and set `checked` to today, and it leaves the list.
 
 ## Update the data
 

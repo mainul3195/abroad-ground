@@ -103,16 +103,21 @@ export default async function CountryPage({ params }: Props) {
         <section id="universities" className="scroll-mt-16 bg-surface py-16">
           <div className="wrap [&>*]:max-w-[62rem]">
             <h2 className="text-3xl">Universities to look at</h2>
-            <p className="mb-5 mt-2"><Link className="link" href={`/rankings?to=${code}`}>See how they rank</Link></p>
+            {unis.some((u) => u.tuition) && <p className="mt-2 text-muted">Fees are for students from abroad. Some are one example course, so check the page for yours.</p>}
+            <p className="mb-5 mt-2 flex flex-wrap gap-x-5 gap-y-1"><Link className="link" href={`/professors?to=${code}`}>Find professors by topic</Link><Link className="link" href={`/rankings?to=${code}`}>See how they rank</Link></p>
             <ul className="grid gap-x-10 sm:grid-cols-2">
-              {unis.map((u) => (
+              {unis.map((u) => {
+                const fees = u.sources.find((s) => s.url !== u.url);
+                return (
                 <li key={u.id} className="border-t-[1.5px] border-line py-3.5">
                   <a className="font-semibold underline underline-offset-4" href={u.url} target="_blank" rel="noreferrer">{u.name}</a>
                   <p className="text-sm text-muted">{u.city}</p>
                   {u.tuition && <p className="mt-1"><MoneyText money={u.tuition} /></p>}
+                  {u.tuition && fees && <p className="text-sm"><a className="link" href={fees.url} target="_blank" rel="noreferrer">Fees: {fees.title}</a></p>}
                   {u.note && <p className="mt-1">{u.note}</p>}
                 </li>
-              ))}
+                );
+              })}
             </ul>
           </div>
         </section>

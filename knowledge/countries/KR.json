@@ -4,7 +4,7 @@
   "summary": "Embassy and university scholarship routes, with degrees in Korean and English.",
   "portal": "https://www.studyinkorea.go.kr/",
   "gaps": [
-    "Tuition range",
+    "National tuition range",
     "Work-hour limit: sources differ (20 or 30 hours a week)"
   ],
   "sources": [
@@ -12,6 +12,18 @@
       "url": "https://www.study-abroad.org/blog/kr-student-visa-guide",
       "title": "South Korea student visa guide 2026",
       "kind": "secondary",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://oia.korea.ac.kr/oia2026/Tuition.do",
+      "title": "Korea University tuition",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/coa",
+      "title": "KAIST cost of attendance",
+      "kind": "official",
       "checked": "2026-12-24"
     }
   ],
@@ -27,5 +39,26 @@
     "per": "once",
     "max": 120,
     "note": "Single or multiple entry, from a secondary guide"
-  }
+  },
+  "tuition": [
+    {
+      "label": "Korea University, bachelor's",
+      "amount": {
+        "min": 5800000,
+        "max": 7800000,
+        "currency": "KRW",
+        "per": "semester",
+        "note": "Bachelor's, 2026, approximate"
+      }
+    },
+    {
+      "label": "KAIST, bachelor's",
+      "amount": {
+        "min": 3433000,
+        "currency": "KRW",
+        "per": "semester",
+        "note": "Bachelor's. A KAIST scholarship covers it for four years once admitted"
+      }
+    }
+  ]
 }

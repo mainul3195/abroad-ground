@@ -1,0 +1,30 @@
+{
+  "code": "KZ",
+  "tier": 2,
+  "summary": "Nazarbayev University teaches in English and has scholarships that cover tuition.",
+  "tuition": [
+    {
+      "label": "Nazarbayev University, bachelor's",
+      "amount": {
+        "min": 15000,
+        "currency": "USD",
+        "per": "year",
+        "note": "2026/27"
+      }
+    }
+  ],
+  "gaps": [
+    "Living costs",
+    "Visa fee",
+    "Work rights"
+  ],
+  "sources": [
+    {
+      "url": "https://nu.edu.kz/admissions/international-admission/international-admission_general/",
+      "title": "Nazarbayev University: international admission",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "intakes": []
+}

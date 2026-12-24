@@ -4,13 +4,25 @@
   "summary": "English-taught master's degrees and a major scholarship open to 34 countries.",
   "portal": "https://studyinsweden.se/",
   "gaps": [
-    "Typical tuition range",
+    "National tuition range",
     "Permit fee"
   ],
   "sources": [
     {
       "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
       "title": "Swedish Migration Agency: higher education",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.su.se/english/education/how-to-apply/costs-fees-and-scholarships",
+      "title": "Stockholm costs, fees and scholarships",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.chalmers.se/en/education/application-and-admission/tuition-fees/",
+      "title": "Chalmers tuition fees",
       "kind": "official",
       "checked": "2026-12-24"
     }
@@ -22,5 +34,27 @@
     "note": "For applications made in 2026"
   },
   "workRights": "Up to 15 hours a week for bachelor's and master's students with permits granted on or after 11 June 2026. June to August and study-related work are exempt.",
-  "postStudy": "Up to 12 months to look for work or start a business after at least two semesters of completed study."
+  "postStudy": "Up to 12 months to look for work or start a business after at least two semesters of completed study.",
+  "tuition": [
+    {
+      "label": "Stockholm University, humanities to science",
+      "amount": {
+        "min": 90000,
+        "max": 140000,
+        "currency": "SEK",
+        "per": "year",
+        "note": "Humanities to science, non-EU"
+      }
+    },
+    {
+      "label": "Chalmers, master's",
+      "amount": {
+        "min": 95000,
+        "max": 135000,
+        "currency": "SEK",
+        "per": "semester",
+        "note": "Master's, 2027/28, non-EU. The higher fee is architecture and design"
+      }
+    }
+  ]
 }

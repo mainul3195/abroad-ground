@@ -1,0 +1,40 @@
+{
+  "code": "MT",
+  "tier": 2,
+  "summary": "English-speaking EU island state with one main public university.",
+  "portal": "https://www.um.edu.mt/",
+  "tuition": [
+    {
+      "label": "Bachelor's at the University of Malta, non-EU",
+      "amount": {
+        "min": 8500,
+        "max": 26000,
+        "currency": "EUR",
+        "per": "year",
+        "note": "The highest fee is medicine"
+      }
+    }
+  ],
+  "workRights": "Up to 20 hours per week, with an e-residence permit.",
+  "language": "English is an official language.",
+  "gaps": [
+    "Living costs",
+    "Funds you must show",
+    "Visa fee"
+  ],
+  "sources": [
+    {
+      "url": "https://www.um.edu.mt/media/um/docs/directorates/finance/FeesNonEUStudents.pdf",
+      "title": "University of Malta: fees for non-EU students",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.um.edu.mt/international/students/workinginmalta/",
+      "title": "University of Malta: working in Malta",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "intakes": []
+}

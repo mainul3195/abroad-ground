@@ -4,13 +4,19 @@
   "summary": "Top technical universities, research scholarships, and high living costs.",
   "portal": "https://www.studyinswitzerland.plus/",
   "gaps": [
-    "Tuition: fee rules changed at ETH in 2025",
+    "National tuition range",
     "Visa fee"
   ],
   "sources": [
     {
       "url": "https://www.unibe.ch/studies/mobility/incoming/general_information/financial_matters/index_eng.html",
       "title": "University of Bern: financial matters",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.epfl.ch/education/studies/en/rules-and-procedures/study-taxes/tuition-fee-other-fees/",
+      "title": "EPFL tuition fee",
       "kind": "official",
       "checked": "2026-12-24"
     }
@@ -27,5 +33,16 @@
     "per": "month",
     "note": "University of Bern figure; other cantons may ask for more"
   },
-  "workRights": "Up to 15 hours a week. Non-EU/EFTA students can start only after six months in the country."
+  "workRights": "Up to 15 hours a week. Non-EU/EFTA students can start only after six months in the country.",
+  "tuition": [
+    {
+      "label": "EPFL, students who moved to study",
+      "amount": {
+        "min": 2190,
+        "currency": "CHF",
+        "per": "semester",
+        "note": "Students who moved to Switzerland to study"
+      }
+    }
+  ]
 }

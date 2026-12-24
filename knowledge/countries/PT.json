@@ -1,0 +1,31 @@
+{
+  "code": "PT",
+  "tier": 2,
+  "summary": "Public universities with moderate international fees, set by each faculty.",
+  "tuition": [
+    {
+      "label": "Bachelor's in science at the University of Lisbon",
+      "amount": {
+        "min": 3500,
+        "currency": "EUR",
+        "per": "year",
+        "note": "2026/27"
+      }
+    }
+  ],
+  "gaps": [
+    "Visa fee",
+    "Funds you must show",
+    "Living costs",
+    "Work rights"
+  ],
+  "sources": [
+    {
+      "url": "https://ciencias.ulisboa.pt/en/international-student-tuition-fees",
+      "title": "University of Lisbon: science faculty fees",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "intakes": []
+}

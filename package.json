@@ -8,7 +8,8 @@
     "start": "node scripts/serve.mjs",
     "lint": "eslint",
     "test": "vitest run",
-    "validate": "tsx scripts/validate.ts",
+    "validate": "python3 -I scripts/update.py --sync && tsx scripts/validate.ts",
+    "update": "python3 -I scripts/update.py",
     "coverage": "tsx scripts/coverage.ts",
     "map": "tsx scripts/build-map.ts",
     "typecheck": "next typegen && tsc --noEmit"

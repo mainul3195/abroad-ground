@@ -4,7 +4,7 @@
   "summary": "English-taught degrees with fees for non-EU/EEA students.",
   "portal": "https://studyindenmark.dk/",
   "gaps": [
-    "Typical tuition range",
+    "National tuition range",
     "Work rights: official pages differ by programme and application date"
   ],
   "sources": [
@@ -12,6 +12,12 @@
       "url": "https://nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education",
       "title": "SIRI: higher education (read through search results)",
       "kind": "secondary",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.dtu.dk/english/education/graduate/fees-and-funding/how-to-pay-tuition-fees",
+      "title": "DTU tuition fees",
+      "kind": "official",
       "checked": "2026-12-24"
     }
   ],
@@ -26,5 +32,16 @@
     "currency": "DKK",
     "per": "month",
     "note": "2026 level"
-  }
+  },
+  "tuition": [
+    {
+      "label": "Technical University of Denmark, master's",
+      "amount": {
+        "min": 16000,
+        "currency": "EUR",
+        "per": "year",
+        "note": "Master's, non-EU"
+      }
+    }
+  ]
 }

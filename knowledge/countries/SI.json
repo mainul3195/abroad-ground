@@ -1,0 +1,41 @@
+{
+  "code": "SI",
+  "tier": 2,
+  "summary": "A compact system led by the University of Ljubljana, with student jobs open to all enrolled students.",
+  "portal": "https://studyinslovenia.si/",
+  "tuition": [
+    {
+      "label": "Bachelor's, non-EU",
+      "amount": {
+        "min": 2000,
+        "max": 11000,
+        "currency": "EUR",
+        "per": "year"
+      }
+    },
+    {
+      "label": "Master's, non-EU",
+      "amount": {
+        "min": 2000,
+        "max": 15000,
+        "currency": "EUR",
+        "per": "year"
+      }
+    }
+  ],
+  "workRights": "International students can work through student job centres on the same terms as Slovenian students.",
+  "gaps": [
+    "Funds you must show: the official figure is dated",
+    "Living costs",
+    "Visa fee"
+  ],
+  "sources": [
+    {
+      "url": "https://studyinslovenia.si/study/tuition-and-funding/",
+      "title": "Study in Slovenia: tuition and funding",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "intakes": []
+}

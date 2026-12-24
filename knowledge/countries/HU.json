@@ -4,7 +4,7 @@
   "summary": "Degrees in English across many fields and one of Europe's largest government scholarships.",
   "portal": "https://studyinhungary.hu/",
   "gaps": [
-    "Tuition range"
+    "National tuition range"
   ],
   "sources": [
     {
@@ -18,6 +18,12 @@
       "title": "Hungary student visa guide 2026",
       "kind": "secondary",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://eco.u-szeged.hu/english/training-programmes/programmes-for-international-students/business-administration-and-management-bsc/fees-and-scholarships/fees-and-scholarships",
+      "title": "Szeged business fees and scholarships",
+      "kind": "official",
+      "checked": "2026-12-24"
     }
   ],
   "proofOfFunds": {
@@ -26,5 +32,16 @@
     "per": "month",
     "note": "Approximate, from a secondary guide"
   },
-  "workRights": "Up to 30 hours a week."
+  "workRights": "Up to 30 hours a week.",
+  "tuition": [
+    {
+      "label": "University of Szeged, business bachelor's",
+      "amount": {
+        "min": 2700,
+        "currency": "EUR",
+        "per": "semester",
+        "note": "Business bachelor's, non-EU, 2026/27. Medicine costs more"
+      }
+    }
+  ]
 }

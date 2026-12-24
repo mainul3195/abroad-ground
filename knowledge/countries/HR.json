@@ -1,0 +1,51 @@
+{
+  "code": "HR",
+  "tier": 2,
+  "summary": "Adriatic study destination with moderate fees and medical degrees in English.",
+  "portal": "https://www.studyincroatia.hr/",
+  "tuition": [
+    {
+      "label": "Humanities and social sciences",
+      "amount": {
+        "min": 1100,
+        "max": 10400,
+        "currency": "EUR",
+        "per": "year"
+      }
+    },
+    {
+      "label": "Medicine",
+      "amount": {
+        "min": 10000,
+        "max": 12000,
+        "currency": "EUR",
+        "per": "year"
+      }
+    }
+  ],
+  "living": {
+    "min": 500,
+    "max": 800,
+    "currency": "EUR",
+    "per": "month"
+  },
+  "gaps": [
+    "Funds you must show",
+    "Work rights"
+  ],
+  "sources": [
+    {
+      "url": "https://www.studyincroatia.hr/study-in-croatia/tuition-fees-and-scholarships/",
+      "title": "Study in Croatia: tuition fees",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.studyincroatia.hr/live-and-work-in-croatia/finance-and-living-costs/",
+      "title": "Study in Croatia: living costs",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "intakes": []
+}

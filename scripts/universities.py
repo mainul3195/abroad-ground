@@ -385,6 +385,9 @@ for (country, name, city, host), code in zip(rows, codes):
         dropped.append(f"{name} ({code})")
         continue
     url = f"https://{host}/"
-    out.append(dict(id=slug(name), name=name, country=country, city=city, url=url, sources=[dict(url=url, title=f"{name} website", kind="official", checked=today)]))
+    # Keep what was added by hand (tuition, notes and their sources); only the website source is renewed.
+    old = before.get(slug(name), {})
+    more = [s for s in old.get("sources", []) if s["url"] not in (url, old.get("url"))]
+    out.append({**old, **dict(id=slug(name), name=name, country=country, city=city, url=url, sources=[dict(url=url, title=f"{name} website", kind="official", checked=today)] + more)})
 path.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n")
 print(len(out), "kept;", len(dropped), "dropped:", "; ".join(dropped))

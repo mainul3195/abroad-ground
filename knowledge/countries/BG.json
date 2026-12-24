@@ -1,0 +1,28 @@
+{
+  "code": "BG",
+  "tier": 3,
+  "summary": "Low fees in the EU, with medicine taught in English.",
+  "portal": "https://studyinbulgaria.bg/",
+  "tuition": [],
+  "visaFee": {
+    "min": 100,
+    "currency": "EUR",
+    "per": "once",
+    "note": "Long-stay visa"
+  },
+  "gaps": [
+    "National tuition range",
+    "Living costs",
+    "Funds you must show",
+    "Work rights"
+  ],
+  "sources": [
+    {
+      "url": "https://studyinbulgaria.bg/fees-and-costs.html",
+      "title": "Study in Bulgaria: fees and costs",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "intakes": []
+}

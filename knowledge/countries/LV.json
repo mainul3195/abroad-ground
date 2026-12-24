@@ -1,0 +1,49 @@
+{
+  "code": "LV",
+  "tier": 2,
+  "summary": "Degrees in English at modest fees, with medicine and dentistry popular among students from abroad.",
+  "portal": "https://www.studyinlatvia.lv/",
+  "tuition": [
+    {
+      "label": "Most programmes up to dentistry",
+      "amount": {
+        "min": 1600,
+        "max": 15000,
+        "currency": "EUR",
+        "per": "year"
+      }
+    }
+  ],
+  "proofOfFunds": {
+    "min": 9400,
+    "currency": "EUR",
+    "per": "year",
+    "note": "From January 2026"
+  },
+  "postStudy": "Four months after graduation. Master's and doctoral graduates can ask for nine more to look for work.",
+  "gaps": [
+    "Living costs: official pages disagree",
+    "Work rights"
+  ],
+  "sources": [
+    {
+      "url": "https://www.studyinlatvia.lv/admission/fees-costs/tuition-fees",
+      "title": "Study in Latvia: tuition fees",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://apply.rtu.lv/",
+      "title": "Riga Technical University: apply",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://studyinlatvia.lv/latvia/live",
+      "title": "Study in Latvia: living",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "intakes": []
+}

@@ -11,8 +11,22 @@
         "title": "University of Oxford website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/course-fees",
+        "title": "Oxford course fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 39620,
+      "max": 66580,
+      "currency": "GBP",
+      "per": "year",
+      "note": "Bachelor's, 2027 entry. Clinical medicine costs more"
+    },
+    "openalex": "I40120149"
   },
   {
     "id": "university-of-cambridge",
@@ -27,7 +41,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I241749"
   },
   {
     "id": "university-of-edinburgh",
@@ -41,8 +56,22 @@
         "title": "University of Edinburgh website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://registryservices.ed.ac.uk/tuition-fees/find/undergraduate/2027-2028/full-time-current-students",
+        "title": "Edinburgh undergraduate fee table",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 29600,
+      "max": 38900,
+      "currency": "GBP",
+      "per": "year",
+      "note": "Classroom to laboratory courses, 2026 entrants in 2027-28"
+    },
+    "openalex": "I98677209"
   },
   {
     "id": "university-college-london",
@@ -56,8 +85,22 @@
         "title": "University College London website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.ucl.ac.uk/digital-presence-services/degree-fees-drupal/index.php?coursetype=undergraduate&year=2027",
+        "title": "UCL undergraduate fee table 2027/28",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 30700,
+      "max": 59600,
+      "currency": "GBP",
+      "per": "year",
+      "note": "Bachelor's, 2027/28"
+    },
+    "openalex": "I45129253"
   },
   {
     "id": "university-of-manchester",
@@ -72,7 +115,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I28407311"
   },
   {
     "id": "university-of-glasgow",
@@ -86,8 +130,22 @@
         "title": "University of Glasgow website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.gla.ac.uk/undergraduate/fees/intlfees/",
+        "title": "Glasgow international fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 28275,
+      "max": 67112,
+      "currency": "GBP",
+      "per": "year",
+      "note": "Bachelor's, 2027/28. The highest fee is for clinical courses"
+    },
+    "openalex": "I7882870"
   },
   {
     "id": "massachusetts-institute-of-technology",
@@ -101,8 +159,21 @@
         "title": "Massachusetts Institute of Technology website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?166683",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 64730,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I63966007"
   },
   {
     "id": "stanford-university",
@@ -116,8 +187,21 @@
         "title": "Stanford University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?243744",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 68544,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I97018004"
   },
   {
     "id": "university-of-california-berkeley",
@@ -131,8 +215,21 @@
         "title": "University of California, Berkeley website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?110635",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 54800,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I95457486"
   },
   {
     "id": "university-of-michigan",
@@ -146,8 +243,21 @@
         "title": "University of Michigan website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?170976",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 63962,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I27837315"
   },
   {
     "id": "georgia-institute-of-technology",
@@ -161,8 +271,21 @@
         "title": "Georgia Institute of Technology website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?139755",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 35092,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I130701444"
   },
   {
     "id": "arizona-state-university",
@@ -176,8 +299,21 @@
         "title": "Arizona State University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?104151",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 35167,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I55732556"
   },
   {
     "id": "university-of-toronto",
@@ -191,8 +327,21 @@
         "title": "University of Toronto website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://planningandbudget.utoronto.ca/wp-content/uploads/2026/04/2026-27-Tuition-Fee-Report_FINAL.pdf",
+        "title": "Toronto tuition fee report 2026-27",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 66110,
+      "currency": "CAD",
+      "per": "year",
+      "note": "Arts and science, first year, 2026-27"
+    },
+    "openalex": "I185261750"
   },
   {
     "id": "university-of-british-columbia",
@@ -206,8 +355,22 @@
         "title": "University of British Columbia website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://vancouver.calendar.ubc.ca/fees/tuition-fees/undergraduate",
+        "title": "UBC Vancouver tuition calendar",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 51530,
+      "max": 53675,
+      "currency": "CAD",
+      "per": "year",
+      "note": "Arts to applied science, 30 credits, 2026/27 entry. Commerce costs more"
+    },
+    "openalex": "I141945490"
   },
   {
     "id": "mcgill-university",
@@ -222,7 +385,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I5023651"
   },
   {
     "id": "university-of-alberta",
@@ -236,8 +400,22 @@
         "title": "University of Alberta website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.ualberta.ca/en/admissions/media-library/uai-assets/docs/viewbook-2027-28/web-spreads/ua_viewbook_international_2027-28_web_spreads.pdf",
+        "title": "Alberta international viewbook 2027-28",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 22795,
+      "max": 52700,
+      "currency": "CAD",
+      "per": "year",
+      "note": "Bachelor's, fall 2027 entry"
+    },
+    "openalex": "I154425047"
   },
   {
     "id": "university-of-waterloo",
@@ -252,7 +430,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I151746483"
   },
   {
     "id": "university-of-melbourne",
@@ -267,7 +446,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I165779595"
   },
   {
     "id": "australian-national-university",
@@ -281,8 +461,21 @@
         "title": "Australian National University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://programsandcourses.anu.edu.au/2027/program/BARTY",
+        "title": "ANU programme page with fee",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 51170,
+      "currency": "AUD",
+      "per": "year",
+      "note": "Bachelor of Arts with a year in Asia, 2027. Other degrees cost more"
+    },
+    "openalex": "I118347636"
   },
   {
     "id": "university-of-sydney",
@@ -296,8 +489,22 @@
         "title": "University of Sydney website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html",
+        "title": "Sydney international tuition fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 51700,
+      "max": 69200,
+      "currency": "AUD",
+      "per": "year",
+      "note": "Bachelor's, 2027 guide figures"
+    },
+    "openalex": "I129604602"
   },
   {
     "id": "monash-university",
@@ -311,8 +518,21 @@
         "title": "Monash University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.monash.edu/study/courses/find-a-course/arts-a2000?international=true",
+        "title": "Monash Bachelor of Arts page",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 47340,
+      "currency": "AUD",
+      "per": "year",
+      "note": "Bachelor of Arts, 2027. Science and engineering cost more"
+    },
+    "openalex": "I56590836"
   },
   {
     "id": "university-of-queensland",
@@ -326,8 +546,21 @@
         "title": "University of Queensland website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://study.uq.edu.au/study-options/programs/bachelor-arts-2000?studentType=international",
+        "title": "Queensland Bachelor of Arts page",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 48080,
+      "currency": "AUD",
+      "per": "year",
+      "note": "Bachelor of Arts, 2027. Science and business cost more"
+    },
+    "openalex": "I165143802"
   },
   {
     "id": "university-of-auckland",
@@ -341,8 +574,22 @@
         "title": "University of Auckland website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html",
+        "title": "Auckland international undergraduate fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 42236.4,
+      "max": 72158.4,
+      "currency": "NZD",
+      "per": "year",
+      "note": "Bachelor's, 2027 estimate. Medicine costs more"
+    },
+    "openalex": "I154130895"
   },
   {
     "id": "university-of-otago",
@@ -356,8 +603,22 @@
         "title": "University of Otago website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.otago.ac.nz/study/fees/international-tuition-fees/humanities",
+        "title": "Otago humanities international fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 39690,
+      "max": 50295,
+      "currency": "NZD",
+      "per": "year",
+      "note": "Humanities bachelor's, 2027. Science is similar, medicine much higher"
+    },
+    "openalex": "I80281795"
   },
   {
     "id": "university-of-canterbury",
@@ -371,8 +632,22 @@
         "title": "University of Canterbury website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/bachelors",
+        "title": "Canterbury bachelor's international fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 36410,
+      "max": 54180,
+      "currency": "NZD",
+      "per": "year",
+      "note": "Bachelor's, 2027 estimate"
+    },
+    "openalex": "I185492890"
   },
   {
     "id": "trinity-college-dublin",
@@ -386,8 +661,22 @@
         "title": "Trinity College Dublin website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.tcd.ie/courses/undergraduate/fees/",
+        "title": "Trinity undergraduate fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 21240,
+      "max": 30450,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Bachelor's for non-EU students, 2027/28. Medicine and dentistry cost more"
+    },
+    "openalex": "I205274468"
   },
   {
     "id": "university-college-dublin",
@@ -402,7 +691,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I100930933"
   },
   {
     "id": "university-of-galway",
@@ -416,8 +706,22 @@
         "title": "University of Galway website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.universityofgalway.ie/courses/fees-and-funding/fees.html",
+        "title": "Galway fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 16150,
+      "max": 30250,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Bachelor's for non-EU students, 2027/28. Medicine costs more"
+    },
+    "openalex": "I188760350"
   },
   {
     "id": "technical-university-of-munich",
@@ -431,8 +735,22 @@
         "title": "Technical University of Munich website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.tum.de/en/studies/fees/tuition",
+        "title": "TUM tuition fees for non-EU students",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 2300,
+      "max": 6800,
+      "currency": "EUR",
+      "per": "semester",
+      "note": "Non-EU, from winter 2027/28. Bachelor's 2,300 or 3,400, master's 4,600 or 6,800"
+    },
+    "openalex": "I62916508"
   },
   {
     "id": "heidelberg-university",
@@ -446,8 +764,21 @@
         "title": "Heidelberg University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.uni-heidelberg.de/en/study/management-of-studies/semester-fees/tuition-fees-for-international-students",
+        "title": "Heidelberg tuition fees for international students",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 1500,
+      "currency": "EUR",
+      "per": "semester",
+      "note": "Non-EU"
+    },
+    "openalex": "I223822909"
   },
   {
     "id": "lmu-munich",
@@ -462,7 +793,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I8204097"
   },
   {
     "id": "rwth-aachen-university",
@@ -477,7 +809,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I887968799"
   },
   {
     "id": "university-of-freiburg",
@@ -492,7 +825,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I161046081"
   },
   {
     "id": "universite-paris-saclay",
@@ -507,7 +841,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I277688954"
   },
   {
     "id": "sorbonne-university",
@@ -521,8 +856,22 @@
         "title": "Sorbonne University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.sorbonne-universite.fr/en/education/study-sorbonne-university/enrolment-procedures-and-tuition-fees",
+        "title": "Sorbonne enrolment and tuition fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 178,
+      "max": 255,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Bachelor's to master's. In 2026-27 Sorbonne let all non-EU students pay the EU fee"
+    },
+    "openalex": "I39804081"
   },
   {
     "id": "sciences-po",
@@ -536,8 +885,22 @@
         "title": "Sciences Po website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.sciencespo.fr/en/news/how-much-is-tuition-at-sciences-po/",
+        "title": "Sciences Po tuition",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 15090,
+      "max": 20900,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Tax home outside the EEA, 2027-28. Bachelor's to master's"
+    },
+    "openalex": "I205092303"
   },
   {
     "id": "university-of-strasbourg",
@@ -552,7 +915,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I68947357"
   },
   {
     "id": "delft-university-of-technology",
@@ -566,8 +930,22 @@
         "title": "Delft University of Technology website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/tuition-fee-finances",
+        "title": "TU Delft tuition fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 20563,
+      "max": 26479,
+      "currency": "EUR",
+      "per": "year",
+      "note": "2027/28, non-EU. Bachelor's to master's"
+    },
+    "openalex": "I98358874"
   },
   {
     "id": "university-of-amsterdam",
@@ -581,8 +959,21 @@
         "title": "University of Amsterdam website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://pple.uva.nl/how-to-apply/fees-and-costs/tuition-fees-and-costs.html",
+        "title": "Amsterdam PPLE fees and costs",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 19200,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Politics, psychology, law and economics bachelor's, 2027/28, non-EU"
+    },
+    "openalex": "I887064364"
   },
   {
     "id": "wageningen-university",
@@ -596,8 +987,21 @@
         "title": "Wageningen University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors",
+        "title": "Wageningen bachelor's study expenses",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 18800,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Bachelor's, 2027/28 estimate, non-EU. Master's about 22,500"
+    },
+    "openalex": "I913481162"
   },
   {
     "id": "leiden-university",
@@ -611,8 +1015,22 @@
         "title": "Leiden University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.universiteitleiden.nl/en/education/admission-and-application/bachelors/tuition-fee",
+        "title": "Leiden bachelor's tuition fee",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 14700,
+      "max": 31400,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Bachelor's, 2027/28, non-EU. The highest fee is medicine"
+    },
+    "openalex": "I121797337"
   },
   {
     "id": "ghent-university",
@@ -626,8 +1044,21 @@
         "title": "Ghent University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.ugent.be/student/en/administration/tuition/tuition-fee-master-programme-not-advanced-and-masters-programme-in-teaching.htm/tuitionmasterteacher20272028.htm",
+        "title": "Ghent master's tuition 2027-28",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 12557.7,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Master's, 2027-28, non-EEA. Reduced for citizens of some countries"
+    },
+    "openalex": "I32597200"
   },
   {
     "id": "uclouvain",
@@ -642,7 +1073,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I95674353"
   },
   {
     "id": "eth-zurich",
@@ -656,8 +1088,21 @@
         "title": "ETH Zurich website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://ethz.ch/en/news-and-events/eth-news/news/2025/09/entries-stabilising-at-a-high-level.html",
+        "title": "ETH news on the new tuition fee",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 2190,
+      "currency": "CHF",
+      "per": "semester",
+      "note": "New students from abroad since autumn 2025"
+    },
+    "openalex": "I35440088"
   },
   {
     "id": "epfl",
@@ -671,8 +1116,21 @@
         "title": "EPFL website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.epfl.ch/education/studies/en/rules-and-procedures/study-taxes/tuition-fee-other-fees/",
+        "title": "EPFL tuition fee",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 2190,
+      "currency": "CHF",
+      "per": "semester",
+      "note": "Students who moved to Switzerland to study"
+    },
+    "openalex": "I5124864"
   },
   {
     "id": "university-of-geneva",
@@ -687,7 +1145,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I114457229"
   },
   {
     "id": "university-of-vienna",
@@ -701,8 +1160,21 @@
         "title": "University of Vienna website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://oeh.univie.ac.at/en/page/how-much-is-the-tuition-fee",
+        "title": "Vienna student union on tuition fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 726.72,
+      "currency": "EUR",
+      "per": "semester",
+      "note": "Non-EU. Citizens of some countries are exempt"
+    },
+    "openalex": "I129774422"
   },
   {
     "id": "tu-wien",
@@ -717,7 +1189,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I145847075"
   },
   {
     "id": "university-of-innsbruck",
@@ -732,7 +1205,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I190249584"
   },
   {
     "id": "lund-university",
@@ -746,8 +1220,21 @@
         "title": "Lund University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.lunduniversity.lu.se/study/molecular-biology-general-master-programme-NAMOB-ALLM",
+        "title": "Lund programme page",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 370000,
+      "currency": "SEK",
+      "per": "programme",
+      "note": "Two-year master's in molecular biology, non-EU"
+    },
+    "openalex": "I187531555"
   },
   {
     "id": "kth-royal-institute-of-technology",
@@ -761,8 +1248,21 @@
         "title": "KTH Royal Institute of Technology website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.kth.se/en/studies/master/admissions/application-and-tuition-fees-for-master-s-studies-1.65817",
+        "title": "KTH application and tuition fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 385000,
+      "currency": "SEK",
+      "per": "programme",
+      "note": "Most two-year master's, non-EU"
+    },
+    "openalex": "I86987016"
   },
   {
     "id": "uppsala-university",
@@ -776,8 +1276,21 @@
         "title": "Uppsala University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.uu.se/en/study/programme/masters-programme-computer-science",
+        "title": "Uppsala programme page",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 300000,
+      "currency": "SEK",
+      "per": "programme",
+      "note": "Two-year master's in computer science, autumn 2027, non-EU"
+    },
+    "openalex": "I123387679"
   },
   {
     "id": "university-of-oslo",
@@ -791,8 +1304,22 @@
         "title": "University of Oslo website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.uio.no/english/studies/admission/tuition/table-of-costs/",
+        "title": "Oslo tuition fee table",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 186000,
+      "max": 218000,
+      "currency": "NOK",
+      "per": "year",
+      "note": "Most programmes, 2027/28, non-EU"
+    },
+    "openalex": "I184942183"
   },
   {
     "id": "ntnu",
@@ -806,8 +1333,21 @@
         "title": "NTNU website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.ntnu.edu/studies/msmatch/admission",
+        "title": "NTNU programme admission page",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 212850,
+      "currency": "NOK",
+      "per": "year",
+      "note": "Master's in materials science, non-EU. Each programme has its own fee"
+    },
+    "openalex": "I204778367"
   },
   {
     "id": "university-of-bergen",
@@ -822,7 +1362,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I4432739"
   },
   {
     "id": "university-of-copenhagen",
@@ -837,7 +1378,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I124055696"
   },
   {
     "id": "technical-university-of-denmark",
@@ -851,8 +1393,21 @@
         "title": "Technical University of Denmark website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.dtu.dk/english/education/graduate/fees-and-funding/how-to-pay-tuition-fees",
+        "title": "DTU tuition fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 16000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Master's, non-EU"
+    },
+    "openalex": "I96673099"
   },
   {
     "id": "aarhus-university",
@@ -867,7 +1422,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I204337017"
   },
   {
     "id": "university-of-helsinki",
@@ -881,8 +1437,21 @@
         "title": "University of Helsinki website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.helsinki.fi/en/degree-programmes/english-studies-masters-programme/admissions",
+        "title": "Helsinki programme admissions",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 13000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Master's in English studies, non-EU. Science costs more"
+    },
+    "openalex": "I133731052"
   },
   {
     "id": "aalto-university",
@@ -896,8 +1465,22 @@
         "title": "Aalto University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+        "title": "Aalto scholarships and tuition fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 12000,
+      "max": 20000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Non-EU, students who start from August 2025. Bachelor's to art and design master's"
+    },
+    "openalex": "I9927081"
   },
   {
     "id": "university-of-turku",
@@ -911,8 +1494,22 @@
         "title": "University of Turku website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.utu.fi/en/study-at-utu/financial-matters-degree-students",
+        "title": "Turku financial matters",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 10000,
+      "max": 12000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Non-EU"
+    },
+    "openalex": "I155660961"
   },
   {
     "id": "university-of-bologna",
@@ -927,7 +1524,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I9360294"
   },
   {
     "id": "politecnico-di-milano",
@@ -941,8 +1539,22 @@
         "title": "Politecnico di Milano website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/laurea-laurea-magistrale-and-single-cycle-programmes",
+        "title": "Politecnico di Milano fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 880.04,
+      "max": 3883.04,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Depends on family income. First instalment plus up to 3,003"
+    },
+    "openalex": "I93860229"
   },
   {
     "id": "university-of-padua",
@@ -957,7 +1569,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I138689650"
   },
   {
     "id": "sapienza-university-of-rome",
@@ -972,7 +1585,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I861853513"
   },
   {
     "id": "eotvos-lorand-university",
@@ -987,7 +1601,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I106118109"
   },
   {
     "id": "university-of-szeged",
@@ -1001,8 +1616,21 @@
         "title": "University of Szeged website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://eco.u-szeged.hu/english/training-programmes/programmes-for-international-students/business-administration-and-management-bsc/fees-and-scholarships/fees-and-scholarships",
+        "title": "Szeged business fees and scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 2700,
+      "currency": "EUR",
+      "per": "semester",
+      "note": "Business bachelor's, non-EU, 2026/27. Medicine costs more"
+    },
+    "openalex": "I227486990"
   },
   {
     "id": "university-of-debrecen",
@@ -1017,7 +1645,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I132735039"
   },
   {
     "id": "university-of-barcelona",
@@ -1031,8 +1660,21 @@
         "title": "University of Barcelona website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.ub.edu/school-economics/master-in-economics/",
+        "title": "Barcelona master's in economics",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 4920,
+      "currency": "EUR",
+      "per": "programme",
+      "note": "Master's in economics, 60 credits, non-EU"
+    },
+    "openalex": "I71999127"
   },
   {
     "id": "autonomous-university-of-madrid",
@@ -1047,7 +1689,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I63634437"
   },
   {
     "id": "university-of-granada",
@@ -1062,7 +1705,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I173304897"
   },
   {
     "id": "university-of-lisbon",
@@ -1076,8 +1720,21 @@
         "title": "University of Lisbon website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://ciencias.ulisboa.pt/en/international-student-tuition-fees",
+        "title": "Lisbon science faculty fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 3500,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Bachelor's in science, 2026/27. Other faculties charge up to 11,000"
+    },
+    "openalex": "I141596103"
   },
   {
     "id": "university-of-porto",
@@ -1092,7 +1749,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I182534213"
   },
   {
     "id": "university-of-coimbra",
@@ -1107,7 +1765,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I76903346"
   },
   {
     "id": "university-of-warsaw",
@@ -1121,8 +1780,21 @@
         "title": "University of Warsaw website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://historia.uw.edu.pl/en/hamc_en/",
+        "title": "Warsaw programme page",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 3000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Master's in ancient Mediterranean history, non-EU. Each field has its own fee"
+    },
+    "openalex": "I4654613"
   },
   {
     "id": "jagiellonian-university",
@@ -1137,7 +1809,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I126596746"
   },
   {
     "id": "charles-university",
@@ -1151,8 +1824,21 @@
         "title": "Charles University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.mff.cuni.cz/en/admissions/costs-and-dates",
+        "title": "Charles University mathematics and physics costs",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 7500,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Mathematics and physics in English, 2027/28, non-EU. Each faculty sets its own fee"
+    },
+    "openalex": "I21250087"
   },
   {
     "id": "masaryk-university",
@@ -1167,7 +1853,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I21449261"
   },
   {
     "id": "university-of-tartu",
@@ -1181,8 +1868,21 @@
         "title": "University of Tartu website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://ut.ee/en/curriculum/computer-science",
+        "title": "Tartu programme page",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 7200,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Master's in computer science, non-EU"
+    },
+    "openalex": "I56085075"
   },
   {
     "id": "tallinn-university-of-technology",
@@ -1197,7 +1897,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I111112146"
   },
   {
     "id": "university-of-latvia",
@@ -1212,7 +1913,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I91123046"
   },
   {
     "id": "vilnius-university",
@@ -1227,7 +1929,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I173212132"
   },
   {
     "id": "national-and-kapodistrian-university-of-athens",
@@ -1242,7 +1945,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I200777214"
   },
   {
     "id": "babes-bolyai-university",
@@ -1257,7 +1961,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I3125347698"
   },
   {
     "id": "comenius-university",
@@ -1272,7 +1977,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I74788687"
   },
   {
     "id": "university-of-ljubljana",
@@ -1287,7 +1993,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I153976015"
   },
   {
     "id": "university-of-tokyo",
@@ -1301,8 +2008,21 @@
         "title": "University of Tokyo website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html",
+        "title": "Tokyo admission fee and tuition",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 642960,
+      "currency": "JPY",
+      "per": "year",
+      "note": "Bachelor's. Master's is 535,800 and PhD 520,800"
+    },
+    "openalex": "I74801974"
   },
   {
     "id": "kyoto-university",
@@ -1316,8 +2036,21 @@
         "title": "Kyoto University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.kyoto-u.ac.jp/en/current/how-to/tuition/tuition-and-fees",
+        "title": "Kyoto tuition and fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 535800,
+      "currency": "JPY",
+      "per": "year",
+      "note": "Bachelor's and graduate. Admission fee of 282,000 once"
+    },
+    "openalex": "I22299242"
   },
   {
     "id": "osaka-university",
@@ -1331,8 +2064,21 @@
         "title": "Osaka University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.osaka-u.ac.jp/en/campus/tuition/tuition.html",
+        "title": "Osaka tuition fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 535800,
+      "currency": "JPY",
+      "per": "year",
+      "note": "Bachelor's and graduate. Admission fee of 282,000 once"
+    },
+    "openalex": "I98285908"
   },
   {
     "id": "tohoku-university",
@@ -1346,8 +2092,21 @@
         "title": "Tohoku University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.insc.tohoku.ac.jp/japanese/wp-content/uploads/2026/04/TOHOKU-UNIVERSITY-GATEWAY_JP_EN.pdf",
+        "title": "Tohoku Gateway College brochure",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 900000,
+      "currency": "JPY",
+      "per": "year",
+      "note": "International students from 2027 entry. Marked tentative for some courses"
+    },
+    "openalex": "I201537933"
   },
   {
     "id": "seoul-national-university",
@@ -1361,8 +2120,21 @@
         "title": "Seoul National University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://en.snu.ac.kr/academics/resources/registration",
+        "title": "SNU registration and tuition",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 6034163,
+      "currency": "KRW",
+      "per": "year",
+      "note": "Average for bachelor's, 2024"
+    },
+    "openalex": "I139264467"
   },
   {
     "id": "kaist",
@@ -1376,8 +2148,21 @@
         "title": "KAIST website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/coa",
+        "title": "KAIST cost of attendance",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 3433000,
+      "currency": "KRW",
+      "per": "semester",
+      "note": "Bachelor's. A KAIST scholarship covers it for four years once admitted"
+    },
+    "openalex": "I157485424"
   },
   {
     "id": "tsinghua-university",
@@ -1392,7 +2177,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I99065089"
   },
   {
     "id": "peking-university",
@@ -1406,8 +2192,22 @@
         "title": "Peking University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://isd.pku.edu.cn/en/detail.php?id=502",
+        "title": "Peking University undergraduate notice",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 26000,
+      "max": 30000,
+      "currency": "CNY",
+      "per": "year",
+      "note": "Bachelor's. Humanities to science"
+    },
+    "openalex": "I20231570"
   },
   {
     "id": "zhejiang-university",
@@ -1422,7 +2222,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I76130692"
   },
   {
     "id": "fudan-university",
@@ -1437,7 +2238,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I24943067"
   },
   {
     "id": "university-of-hong-kong",
@@ -1451,8 +2253,22 @@
         "title": "University of Hong Kong website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.hku.hk/en/admission-aid/tuition-fee-scholarships",
+        "title": "HKU tuition fee and scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 224000,
+      "max": 249000,
+      "currency": "HKD",
+      "per": "year",
+      "note": "Bachelor's, 2026-27. Some 2027-28 courses list 250,000"
+    },
+    "openalex": "I889458895"
   },
   {
     "id": "hong-kong-university-of-science-and-technology",
@@ -1466,8 +2282,21 @@
         "title": "Hong Kong University of Science and Technology website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://join.hkust.edu.hk/fees-and-scholarships",
+        "title": "HKUST fees and scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 260000,
+      "currency": "HKD",
+      "per": "year",
+      "note": "Bachelor's, 2027/28"
+    },
+    "openalex": "I200769079"
   },
   {
     "id": "chinese-university-of-hong-kong",
@@ -1481,8 +2310,21 @@
         "title": "Chinese University of Hong Kong website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://admission.cuhk.edu.hk/fees-financing-your-studies/fees/",
+        "title": "CUHK undergraduate fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 230000,
+      "currency": "HKD",
+      "per": "year",
+      "note": "Bachelor's, 2027-28"
+    },
+    "openalex": "I177725633"
   },
   {
     "id": "national-taiwan-university",
@@ -1496,8 +2338,22 @@
         "title": "National Taiwan University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://oia.ntu.edu.tw/en/prospective-students/fees-hpk6/tuition-fees-xkz2",
+        "title": "NTU tuition fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 50460,
+      "max": 58940,
+      "currency": "TWD",
+      "per": "semester",
+      "note": "Bachelor's, liberal arts to engineering. Medicine costs more"
+    },
+    "openalex": "I16733864"
   },
   {
     "id": "national-tsing-hua-university",
@@ -1512,7 +2368,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I25846049"
   },
   {
     "id": "national-university-of-singapore",
@@ -1527,7 +2384,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I165932596"
   },
   {
     "id": "nanyang-technological-university",
@@ -1541,8 +2399,22 @@
         "title": "Nanyang Technological University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees",
+        "title": "NTU tuition fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 36350,
+      "max": 40600,
+      "currency": "SGD",
+      "per": "year",
+      "note": "Bachelor's without the government tuition grant, 2026 entry"
+    },
+    "openalex": "I172675005"
   },
   {
     "id": "universiti-malaya",
@@ -1557,7 +2429,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I33849332"
   },
   {
     "id": "universiti-putra-malaysia",
@@ -1572,7 +2445,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I130343225"
   },
   {
     "id": "universiti-sains-malaysia",
@@ -1587,7 +2461,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I139322472"
   },
   {
     "id": "chulalongkorn-university",
@@ -1602,7 +2477,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I158708052"
   },
   {
     "id": "mahidol-university",
@@ -1616,8 +2492,21 @@
         "title": "Mahidol University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://muic.mahidol.ac.th/en/news/budgeting-for-your-muic-journey-a-practical-financial-guide/",
+        "title": "Mahidol international college budget guide",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 1200000,
+      "currency": "THB",
+      "per": "programme",
+      "note": "Four-year bachelor's at the international college, from"
+    },
+    "openalex": "I25399158"
   },
   {
     "id": "asian-institute-of-technology",
@@ -1632,7 +2521,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I38538140"
   },
   {
     "id": "vietnam-national-university-hanoi",
@@ -1647,7 +2537,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I177233841"
   },
   {
     "id": "gadjah-mada-university",
@@ -1661,8 +2552,22 @@
         "title": "Gadjah Mada University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://admissions.ugm.ac.id/v26/international-applicants-foreign/information/tuition-fee/",
+        "title": "Gadjah Mada tuition for foreign applicants",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 25000000,
+      "max": 46500000,
+      "currency": "IDR",
+      "per": "semester",
+      "note": "International bachelor's, by subject. Medicine costs more. A one-time development fee is added"
+    },
+    "openalex": "I165230279"
   },
   {
     "id": "university-of-the-philippines",
@@ -1677,7 +2582,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I103911934"
   },
   {
     "id": "indian-institute-of-science",
@@ -1692,7 +2598,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I59270414"
   },
   {
     "id": "indian-institute-of-technology-bombay",
@@ -1707,7 +2614,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I162827531"
   },
   {
     "id": "university-of-delhi",
@@ -1722,7 +2630,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I110166357"
   },
   {
     "id": "university-of-dhaka",
@@ -1737,7 +2646,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I205746353"
   },
   {
     "id": "buet",
@@ -1752,7 +2662,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I183697816"
   },
   {
     "id": "lahore-university-of-management-sciences",
@@ -1767,7 +2678,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I207789805"
   },
   {
     "id": "university-of-colombo",
@@ -1782,7 +2694,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I90678064"
   },
   {
     "id": "middle-east-technical-university",
@@ -1797,7 +2710,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I201799495"
   },
   {
     "id": "bogazici-university",
@@ -1812,7 +2726,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I4405392"
   },
   {
     "id": "istanbul-technical-university",
@@ -1827,7 +2742,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I48912391"
   },
   {
     "id": "king-abdullah-university-of-science-and-technology",
@@ -1842,7 +2758,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I71920554"
   },
   {
     "id": "king-fahd-university-of-petroleum-and-minerals",
@@ -1857,7 +2774,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I134085113"
   },
   {
     "id": "king-saud-university",
@@ -1872,7 +2790,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I28022161"
   },
   {
     "id": "khalifa-university",
@@ -1887,7 +2806,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I176601375"
   },
   {
     "id": "mbzuai",
@@ -1902,7 +2822,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I4210113480"
   },
   {
     "id": "united-arab-emirates-university",
@@ -1917,7 +2838,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I201726411"
   },
   {
     "id": "qatar-university",
@@ -1932,7 +2854,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I60342839"
   },
   {
     "id": "hamad-bin-khalifa-university",
@@ -1947,7 +2870,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I4210144839"
   },
   {
     "id": "sultan-qaboos-university",
@@ -1962,7 +2886,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I47818738"
   },
   {
     "id": "kuwait-university",
@@ -1977,7 +2902,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I36721946"
   },
   {
     "id": "universiti-brunei-darussalam",
@@ -1992,7 +2918,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I189462010"
   },
   {
     "id": "american-university-of-beirut",
@@ -2007,7 +2934,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I98635879"
   },
   {
     "id": "hebrew-university-of-jerusalem",
@@ -2022,7 +2950,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I197251160"
   },
   {
     "id": "cairo-university",
@@ -2037,7 +2966,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I145487455"
   },
   {
     "id": "american-university-in-cairo",
@@ -2051,8 +2981,21 @@
         "title": "American University in Cairo website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.aucegypt.edu/admissions/tuition-and-financial-assistance",
+        "title": "AUC tuition",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 17640,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, 24 credits at 735, 2026-27"
+    },
+    "openalex": "I80693520"
   },
   {
     "id": "alexandria-university",
@@ -2067,7 +3010,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I84524832"
   },
   {
     "id": "university-of-cape-town",
@@ -2082,7 +3026,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I157614274"
   },
   {
     "id": "university-of-the-witwatersrand",
@@ -2097,7 +3042,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I192619145"
   },
   {
     "id": "stellenbosch-university",
@@ -2112,7 +3058,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I26092322"
   },
   {
     "id": "university-of-nairobi",
@@ -2127,7 +3074,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I12859529"
   },
   {
     "id": "university-of-ghana",
@@ -2142,7 +3090,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I138690464"
   },
   {
     "id": "university-of-ibadan",
@@ -2157,7 +3106,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I181631907"
   },
   {
     "id": "makerere-university",
@@ -2172,7 +3122,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I72227227"
   },
   {
     "id": "university-of-rwanda",
@@ -2187,7 +3138,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I4210087849"
   },
   {
     "id": "addis-ababa-university",
@@ -2202,7 +3154,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I4537092"
   },
   {
     "id": "university-of-sao-paulo",
@@ -2217,7 +3170,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I17974374"
   },
   {
     "id": "state-university-of-campinas",
@@ -2232,7 +3186,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I181391015"
   },
   {
     "id": "university-of-buenos-aires",
@@ -2247,7 +3202,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I24354313"
   },
   {
     "id": "national-autonomous-university-of-mexico",
@@ -2262,7 +3218,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I8961855"
   },
   {
     "id": "tecnologico-de-monterrey",
@@ -2277,7 +3234,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I98461037"
   },
   {
     "id": "pontifical-catholic-university-of-chile",
@@ -2292,7 +3250,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I162148367"
   },
   {
     "id": "university-of-chile",
@@ -2307,7 +3266,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I69737025"
   },
   {
     "id": "university-of-the-andes",
@@ -2322,7 +3282,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I162096671"
   },
   {
     "id": "pontifical-catholic-university-of-peru",
@@ -2337,7 +3298,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I65285256"
   },
   {
     "id": "nazarbayev-university",
@@ -2351,8 +3313,21 @@
         "title": "Nazarbayev University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://nu.edu.kz/admissions/international-admission/international-admission_general/",
+        "title": "Nazarbayev international admission",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 15000,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, 2026/27. Master's from 16,000"
+    },
+    "openalex": "I60559429"
   },
   {
     "id": "ada-university",
@@ -2367,7 +3342,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I308136634"
   },
   {
     "id": "lomonosov-moscow-state-university",
@@ -2382,7 +3358,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I19880235"
   },
   {
     "id": "university-of-iceland",
@@ -2396,8 +3373,22 @@
         "title": "University of Iceland website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://english.hi.is/news/students-outside-eeaefta-will-pay-tuition-fees-starting-next-academic-year",
+        "title": "University of Iceland news on tuition",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 1450000,
+      "max": 3250000,
+      "currency": "ISK",
+      "per": "year",
+      "note": "Non-EEA, new from 2027-28"
+    },
+    "openalex": "I165368041"
   },
   {
     "id": "university-of-luxembourg",
@@ -2412,7 +3403,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I186903577"
   },
   {
     "id": "university-of-malta",
@@ -2426,8 +3418,22 @@
         "title": "University of Malta website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.um.edu.mt/media/um/docs/directorates/finance/FeesNonEUStudents.pdf",
+        "title": "Malta fees for non-EU students",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 8500,
+      "max": 26000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Bachelor's, non-EU. The highest fee is medicine"
+    },
+    "openalex": "I197854408"
   },
   {
     "id": "university-of-cyprus",
@@ -2442,7 +3448,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I34771391"
   },
   {
     "id": "university-of-zagreb",
@@ -2457,7 +3464,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I181343428"
   },
   {
     "id": "sofia-university",
@@ -2471,8 +3479,21 @@
         "title": "Sofia University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.uni-sofia.bg/index.php/eng/the_university/faculties/faculty_of_philosophy/degree_programmes/master_s_degree_programmes/faculty_of_philosophy/philosophy/philosophy_taught_in_english",
+        "title": "Sofia programme page",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 3850,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Master's in philosophy taught in English, non-EU"
+    },
+    "openalex": "I58918642"
   },
   {
     "id": "university-of-belgrade",
@@ -2487,7 +3508,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I4068193"
   },
   {
     "id": "taras-shevchenko-national-university-of-kyiv",
@@ -2502,7 +3524,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I189238007"
   },
   {
     "id": "university-of-the-south-pacific",
@@ -2517,7 +3540,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I44666525"
   },
   {
     "id": "university-of-the-west-indies-mona",
@@ -2532,7 +3556,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I4210129319"
   },
   {
     "id": "imperial-college-london",
@@ -2547,7 +3572,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I47508984"
   },
   {
     "id": "university-of-warwick",
@@ -2561,8 +3587,22 @@
         "title": "University of Warwick website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://warwick.ac.uk/services/finance/studentfinance/fees/overseasfees/",
+        "title": "Warwick overseas undergraduate fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 21950,
+      "max": 37310,
+      "currency": "GBP",
+      "per": "year",
+      "note": "Bachelor's, 2027/28. Medicine costs more"
+    },
+    "openalex": "I39555362"
   },
   {
     "id": "university-of-bristol",
@@ -2576,8 +3616,21 @@
         "title": "University of Bristol website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.bristol.ac.uk/study/undergraduate/2027/english/ba-english-with-study-abroad/",
+        "title": "Bristol English degree page",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 29300,
+      "currency": "GBP",
+      "per": "year",
+      "note": "English degree, 2027/28. Science costs more, medicine 47,600"
+    },
+    "openalex": "I36234482"
   },
   {
     "id": "university-of-leeds",
@@ -2591,8 +3644,21 @@
         "title": "University of Leeds website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://courses.leeds.ac.uk/a753/international-relations-ba",
+        "title": "Leeds course page with fee",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 27300,
+      "currency": "GBP",
+      "per": "year",
+      "note": "International relations. Computer science costs more"
+    },
+    "openalex": "I130828816"
   },
   {
     "id": "university-of-sussex",
@@ -2606,8 +3672,22 @@
         "title": "University of Sussex website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.sussex.ac.uk/study/fees-funding/tuition-fees",
+        "title": "Sussex tuition fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 24200,
+      "max": 28100,
+      "currency": "GBP",
+      "per": "year",
+      "note": "Bachelor's, 2027/28"
+    },
+    "openalex": "I162608824"
   },
   {
     "id": "university-of-nottingham",
@@ -2621,8 +3701,21 @@
         "title": "University of Nottingham website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Mathematics-MMath-Hons.html",
+        "title": "Nottingham course page with fee",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 26200,
+      "currency": "GBP",
+      "per": "year",
+      "note": "Mathematics, 2027/28. Science costs more"
+    },
+    "openalex": "I142263535"
   },
   {
     "id": "university-of-westminster",
@@ -2636,8 +3729,21 @@
         "title": "University of Westminster website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.westminster.ac.uk/economics-courses/2027-28/september/full-time/economics-bsc-honours",
+        "title": "Westminster course page with fee",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 19000,
+      "currency": "GBP",
+      "per": "year",
+      "note": "Most bachelor's courses, 2027/28"
+    },
+    "openalex": "I94951947"
   },
   {
     "id": "king-s-college-london",
@@ -2652,7 +3758,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I183935753"
   },
   {
     "id": "london-school-of-economics-and-political-science",
@@ -2667,7 +3774,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I909854389"
   },
   {
     "id": "university-of-sheffield",
@@ -2681,8 +3789,22 @@
         "title": "University of Sheffield website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://sheffield.ac.uk/new-students/tuition-fees/undergraduate-overseas",
+        "title": "Sheffield overseas undergraduate fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 27650,
+      "max": 34670,
+      "currency": "GBP",
+      "per": "year",
+      "note": "Bachelor's, 2027/28. Medicine and dentistry cost more"
+    },
+    "openalex": "I91136226"
   },
   {
     "id": "university-of-birmingham",
@@ -2696,8 +3818,21 @@
         "title": "University of Birmingham website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-bsc?location=India",
+        "title": "Birmingham course page with fee",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 28680,
+      "currency": "GBP",
+      "per": "year",
+      "note": "Business management, 2027/28"
+    },
+    "openalex": "I79619799"
   },
   {
     "id": "university-of-southampton",
@@ -2711,8 +3846,22 @@
         "title": "University of Southampton website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.southampton.ac.uk/courses/fees/undergraduate/tuition-fees.page",
+        "title": "Southampton undergraduate course fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 27500,
+      "max": 35900,
+      "currency": "GBP",
+      "per": "year",
+      "note": "Bachelor's, 2027/28. Clinical years cost more"
+    },
+    "openalex": "I43439940"
   },
   {
     "id": "durham-university",
@@ -2726,8 +3875,21 @@
         "title": "Durham University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.durham.ac.uk/study/courses/international-relations-l250/",
+        "title": "Durham course page with fee",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 29500,
+      "currency": "GBP",
+      "per": "year",
+      "note": "International relations, 2027/28. Engineering is 36,000"
+    },
+    "openalex": "I190082696"
   },
   {
     "id": "university-of-st-andrews",
@@ -2741,8 +3903,22 @@
         "title": "University of St Andrews website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.st-andrews.ac.uk/study/tuition-fees/undergraduate/",
+        "title": "St Andrews undergraduate fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 34910,
+      "max": 41600,
+      "currency": "GBP",
+      "per": "year",
+      "note": "Bachelor's, 2027 entry. The higher fee is medicine"
+    },
+    "openalex": "I16835326"
   },
   {
     "id": "cardiff-university",
@@ -2756,8 +3932,21 @@
         "title": "Cardiff University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.cardiff.ac.uk/study/undergraduate/courses/course/international-relations-ba",
+        "title": "Cardiff course page with fee",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 25450,
+      "currency": "GBP",
+      "per": "year",
+      "note": "International relations, 2027 entry. Computer science is 31,700"
+    },
+    "openalex": "I79510175"
   },
   {
     "id": "queen-s-university-belfast",
@@ -2771,8 +3960,22 @@
         "title": "Queen's University Belfast website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.qub.ac.uk/Study/international-students/tuition-fees/",
+        "title": "Queen's Belfast international fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 24600,
+      "max": 39990,
+      "currency": "GBP",
+      "per": "year",
+      "note": "Bachelor's, 2027/28. The highest fee is pre-clinical"
+    },
+    "openalex": "I126231945"
   },
   {
     "id": "harvard-university",
@@ -2786,8 +3989,21 @@
         "title": "Harvard University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?166027",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 64796,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I136199984"
   },
   {
     "id": "yale-university",
@@ -2801,8 +4017,21 @@
         "title": "Yale University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?130794",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 69900,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I32971472"
   },
   {
     "id": "princeton-university",
@@ -2816,8 +4045,21 @@
         "title": "Princeton University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?186131",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 65510,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I20089843"
   },
   {
     "id": "columbia-university",
@@ -2831,8 +4073,21 @@
         "title": "Columbia University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?190150",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 74180,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I78577930"
   },
   {
     "id": "university-of-notre-dame",
@@ -2846,8 +4101,21 @@
         "title": "University of Notre Dame website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?152080",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 67607,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I107639228"
   },
   {
     "id": "brown-university",
@@ -2861,8 +4129,21 @@
         "title": "Brown University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?217156",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 74650,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I27804330"
   },
   {
     "id": "washington-and-lee-university",
@@ -2876,8 +4157,21 @@
         "title": "Washington and Lee University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?234207",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 71365,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I184889055"
   },
   {
     "id": "duke-university",
@@ -2891,8 +4185,21 @@
         "title": "Duke University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?198419",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 72795,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I170897317"
   },
   {
     "id": "bowdoin-college",
@@ -2906,8 +4213,21 @@
         "title": "Bowdoin College website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?161004",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 71740,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I135474949"
   },
   {
     "id": "amherst-college",
@@ -2921,8 +4241,21 @@
         "title": "Amherst College website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?164465",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 73830,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I177605424"
   },
   {
     "id": "clark-university",
@@ -2936,8 +4269,21 @@
         "title": "Clark University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?165334",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 61140,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I130785548"
   },
   {
     "id": "berea-college",
@@ -2951,8 +4297,21 @@
         "title": "Berea College website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?156295",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 55480,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's. Berea's no-tuition promise covers this for admitted students"
+    },
+    "openalex": "I99568074"
   },
   {
     "id": "carnegie-mellon-university",
@@ -2966,8 +4325,21 @@
         "title": "Carnegie Mellon University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?211440",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 68776,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I74973139"
   },
   {
     "id": "university-of-illinois-urbana-champaign",
@@ -2981,8 +4353,21 @@
         "title": "University of Illinois Urbana-Champaign website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?145637",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 36706,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I157725225"
   },
   {
     "id": "university-of-texas-at-austin",
@@ -2996,8 +4381,21 @@
         "title": "University of Texas at Austin website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?228778",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 44816,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I86519309"
   },
   {
     "id": "university-of-washington",
@@ -3011,8 +4409,21 @@
         "title": "University of Washington website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?236948",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 44640,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I201448701"
   },
   {
     "id": "purdue-university",
@@ -3026,8 +4437,21 @@
         "title": "Purdue University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?243780",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 28794,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I219193219"
   },
   {
     "id": "york-university",
@@ -3041,8 +4465,22 @@
         "title": "York University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://futurestudents.yorku.ca/financing-your-degree/tuition-fees",
+        "title": "York University tuition and fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 38000,
+      "max": 47000,
+      "currency": "CAD",
+      "per": "year",
+      "note": "Bachelor's estimate, 2026-27"
+    },
+    "openalex": "I192455969"
   },
   {
     "id": "university-of-manitoba",
@@ -3056,8 +4494,21 @@
         "title": "University of Manitoba website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://umanitoba.ca/explore/student-experience/tuition-and-financial-supports/international",
+        "title": "Manitoba tuition for international students",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 28000,
+      "currency": "CAD",
+      "per": "year",
+      "note": "Average first year with student fees"
+    },
+    "openalex": "I46247651"
   },
   {
     "id": "mcmaster-university",
@@ -3072,7 +4523,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I98251732"
   },
   {
     "id": "university-of-calgary",
@@ -3087,7 +4539,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I168635309"
   },
   {
     "id": "university-of-ottawa",
@@ -3102,7 +4555,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I153718931"
   },
   {
     "id": "universite-de-montreal",
@@ -3117,7 +4571,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I70931966"
   },
   {
     "id": "dalhousie-university",
@@ -3132,7 +4587,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I129902397"
   },
   {
     "id": "simon-fraser-university",
@@ -3147,7 +4603,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I18014758"
   },
   {
     "id": "unsw-sydney",
@@ -3161,8 +4618,21 @@
         "title": "UNSW Sydney website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours?studentType=international",
+        "title": "UNSW engineering degree page",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 64500,
+      "currency": "AUD",
+      "per": "year",
+      "note": "Engineering, first year, 2027. Arts degrees cost less"
+    },
+    "openalex": "I31746571"
   },
   {
     "id": "university-of-western-australia",
@@ -3177,7 +4647,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I177877127"
   },
   {
     "id": "university-of-adelaide",
@@ -3192,7 +4663,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I5681781"
   },
   {
     "id": "macquarie-university",
@@ -3206,8 +4678,21 @@
         "title": "Macquarie University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf",
+        "title": "Macquarie international student guide 2027",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 43300,
+      "currency": "AUD",
+      "per": "year",
+      "note": "Bachelor of Arts, 2027"
+    },
+    "openalex": "I99043593"
   },
   {
     "id": "deakin-university",
@@ -3221,8 +4706,21 @@
         "title": "Deakin University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.deakin.edu.au/__data/assets/pdf_file/0034/274669/deakin-international-course-guide.pdf",
+        "title": "Deakin international course guide 2027",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 38200,
+      "currency": "AUD",
+      "per": "year",
+      "note": "Bachelor of Arts, 2027"
+    },
+    "openalex": "I149704539"
   },
   {
     "id": "victoria-university-of-wellington",
@@ -3236,8 +4734,22 @@
         "title": "Victoria University of Wellington website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.wgtn.ac.nz/students/money/fees/international",
+        "title": "Wellington international fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 35696,
+      "max": 49237,
+      "currency": "NZD",
+      "per": "year",
+      "note": "Bachelor's averages by subject, 2027"
+    },
+    "openalex": "I41156924"
   },
   {
     "id": "massey-university",
@@ -3252,7 +4764,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I51158804"
   },
   {
     "id": "university-college-cork",
@@ -3266,8 +4779,22 @@
         "title": "University College Cork website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.ucc.ie/en/financeoffice/fees/schedules/internationalundergraduatefees202728/",
+        "title": "UCC international undergraduate fees 2027/28",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 17214,
+      "max": 28314,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Bachelor's for non-EU students, 2027/28. Medicine and dentistry cost more"
+    },
+    "openalex": "I27577105"
   },
   {
     "id": "humboldt-university-of-berlin",
@@ -3282,7 +4809,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I39343248"
   },
   {
     "id": "technical-university-of-berlin",
@@ -3297,7 +4825,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I4577782"
   },
   {
     "id": "karlsruhe-institute-of-technology",
@@ -3312,7 +4841,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I102335020"
   },
   {
     "id": "university-of-bonn",
@@ -3327,7 +4857,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I135140700"
   },
   {
     "id": "university-of-gottingen",
@@ -3342,7 +4873,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I74656192"
   },
   {
     "id": "tu-dresden",
@@ -3357,7 +4889,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I78650965"
   },
   {
     "id": "ecole-normale-superieure-psl",
@@ -3372,7 +4905,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I29607241"
   },
   {
     "id": "ens-de-lyon",
@@ -3387,7 +4921,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I113428412"
   },
   {
     "id": "institut-polytechnique-de-paris",
@@ -3402,7 +4937,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I4210145102"
   },
   {
     "id": "universite-grenoble-alpes",
@@ -3417,7 +4953,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I899635006"
   },
   {
     "id": "university-of-bordeaux",
@@ -3432,7 +4969,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I15057530"
   },
   {
     "id": "radboud-university",
@@ -3446,8 +4984,21 @@
         "title": "Radboud University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.ru.nl/en/education/bachelors/psychology/tuition",
+        "title": "Radboud psychology tuition",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 13812,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Bachelor's in psychology, 2027/28, non-EEA. Science costs more"
+    },
+    "openalex": "I145872427"
   },
   {
     "id": "university-of-twente",
@@ -3461,8 +5012,22 @@
         "title": "University of Twente website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.utwente.nl/en/education/bachelor/tuition-fees/",
+        "title": "Twente bachelor's tuition fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 12652,
+      "max": 16869,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Bachelor's, 2027/28, non-EU. Master's 18,720 or 22,320"
+    },
+    "openalex": "I94624287"
   },
   {
     "id": "university-of-groningen",
@@ -3476,8 +5041,22 @@
         "title": "University of Groningen website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/tuition-fee/bachelor?lang=en",
+        "title": "Groningen bachelor's tuition fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 14400,
+      "max": 32000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Bachelor's, 2027/28, non-EU. The highest fee is medicine"
+    },
+    "openalex": "I169381384"
   },
   {
     "id": "eindhoven-university-of-technology",
@@ -3491,8 +5070,21 @@
         "title": "Eindhoven University of Technology website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.tue.nl/en/education/become-a-tue-student/tuition-fees-living-expenses",
+        "title": "Eindhoven tuition fees and living expenses",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 22400,
+      "currency": "EUR",
+      "per": "year",
+      "note": "2027/28, non-EU"
+    },
+    "openalex": "I83019370"
   },
   {
     "id": "utrecht-university",
@@ -3506,8 +5098,21 @@
         "title": "Utrecht University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.uu.nl/en/masters/international-relations-historical/tuition-fees-and-financial-support",
+        "title": "Utrecht master's tuition page",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 22000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Master's in international relations in historical perspective, 2027/28, non-EU"
+    },
+    "openalex": "I193662353"
   },
   {
     "id": "maastricht-university",
@@ -3521,8 +5126,22 @@
         "title": "Maastricht University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.maastrichtuniversity.nl/new-calculation-institutional-tuition-fees-and-transitional-arrangement",
+        "title": "Maastricht institutional tuition fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 13400,
+      "max": 32000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Non-EU, 2027/28. The highest fee is medicine"
+    },
+    "openalex": "I34352273"
   },
   {
     "id": "university-of-liege",
@@ -3537,7 +5156,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I157674565"
   },
   {
     "id": "university-of-lausanne",
@@ -3552,7 +5172,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I97565354"
   },
   {
     "id": "university-of-graz",
@@ -3567,7 +5188,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I15766117"
   },
   {
     "id": "bocconi-university",
@@ -3581,8 +5203,21 @@
         "title": "Bocconi University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/fees",
+        "title": "Bocconi bachelor's fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 17700,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Bachelor's, 2027-28"
+    },
+    "openalex": "I71209653"
   },
   {
     "id": "politecnico-di-torino",
@@ -3597,7 +5232,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I177477856"
   },
   {
     "id": "university-of-trento",
@@ -3612,7 +5248,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I193223587"
   },
   {
     "id": "pompeu-fabra-university",
@@ -3627,7 +5264,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I170486558"
   },
   {
     "id": "complutense-university-of-madrid",
@@ -3642,7 +5280,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I121748325"
   },
   {
     "id": "university-of-valencia",
@@ -3657,7 +5296,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I16097986"
   },
   {
     "id": "nova-university-lisbon",
@@ -3672,7 +5312,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I83558840"
   },
   {
     "id": "chalmers-university-of-technology",
@@ -3686,8 +5327,22 @@
         "title": "Chalmers University of Technology website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.chalmers.se/en/education/application-and-admission/tuition-fees/",
+        "title": "Chalmers tuition fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 95000,
+      "max": 135000,
+      "currency": "SEK",
+      "per": "semester",
+      "note": "Master's, 2027/28, non-EU. The higher fee is architecture and design"
+    },
+    "openalex": "I66862912"
   },
   {
     "id": "linkoping-university",
@@ -3702,7 +5357,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I102134673"
   },
   {
     "id": "umea-university",
@@ -3717,7 +5373,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I90267481"
   },
   {
     "id": "stockholm-university",
@@ -3731,8 +5388,22 @@
         "title": "Stockholm University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.su.se/english/education/how-to-apply/costs-fees-and-scholarships",
+        "title": "Stockholm costs, fees and scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 90000,
+      "max": 140000,
+      "currency": "SEK",
+      "per": "year",
+      "note": "Humanities to science, non-EU"
+    },
+    "openalex": "I161593684"
   },
   {
     "id": "tampere-university",
@@ -3746,8 +5417,22 @@
         "title": "Tampere University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+        "title": "Tampere tuition fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 10000,
+      "max": 12000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "2027 entry, non-EU. Bachelor's to master's"
+    },
+    "openalex": "I166825849"
   },
   {
     "id": "university-of-oulu",
@@ -3761,8 +5446,22 @@
         "title": "University of Oulu website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+        "title": "Oulu tuition fees and scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 8500,
+      "max": 14000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Master's, 2027 entry, non-EU"
+    },
+    "openalex": "I98381234"
   },
   {
     "id": "aalborg-university",
@@ -3777,7 +5476,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I891191580"
   },
   {
     "id": "university-of-southern-denmark",
@@ -3792,7 +5492,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I177969490"
   },
   {
     "id": "agh-university-of-krakow",
@@ -3807,7 +5508,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I686019"
   },
   {
     "id": "warsaw-university-of-technology",
@@ -3822,7 +5524,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I108403487"
   },
   {
     "id": "czech-technical-university-in-prague",
@@ -3837,7 +5540,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I44504214"
   },
   {
     "id": "university-of-bucharest",
@@ -3852,7 +5556,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I141595442"
   },
   {
     "id": "kaunas-university-of-technology",
@@ -3867,7 +5572,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I172574986"
   },
   {
     "id": "aristotle-university-of-thessaloniki",
@@ -3882,7 +5588,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I21370196"
   },
   {
     "id": "okinawa-institute-of-science-and-technology",
@@ -3897,7 +5604,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I142637625"
   },
   {
     "id": "nagoya-university",
@@ -3912,7 +5620,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I60134161"
   },
   {
     "id": "kyushu-university",
@@ -3927,7 +5636,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I135598925"
   },
   {
     "id": "waseda-university",
@@ -3942,7 +5652,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I150744194"
   },
   {
     "id": "postech",
@@ -3957,7 +5668,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I123900574"
   },
   {
     "id": "unist",
@@ -3972,7 +5684,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I48566637"
   },
   {
     "id": "korea-university",
@@ -3986,8 +5699,22 @@
         "title": "Korea University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://oia.korea.ac.kr/oia2026/Tuition.do",
+        "title": "Korea University tuition",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 5800000,
+      "max": 7800000,
+      "currency": "KRW",
+      "per": "semester",
+      "note": "Bachelor's, 2026, approximate"
+    },
+    "openalex": "I197347611"
   },
   {
     "id": "shanghai-jiao-tong-university",
@@ -4002,7 +5729,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I183067930"
   },
   {
     "id": "nanjing-university",
@@ -4017,7 +5745,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I881766915"
   },
   {
     "id": "university-of-science-and-technology-of-china",
@@ -4032,7 +5761,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I126520041"
   },
   {
     "id": "city-university-of-hong-kong",
@@ -4047,7 +5777,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I168719708"
   },
   {
     "id": "hong-kong-polytechnic-university",
@@ -4061,8 +5792,21 @@
         "title": "Hong Kong Polytechnic University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.polyu.edu.hk/study/ug/fees-and-scholarships/fees",
+        "title": "PolyU undergraduate fees",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 240000,
+      "currency": "HKD",
+      "per": "year",
+      "note": "Bachelor's, 2027/28"
+    },
+    "openalex": "I14243506"
   },
   {
     "id": "singapore-management-university",
@@ -4077,7 +5821,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I79891267"
   },
   {
     "id": "universiti-kebangsaan-malaysia",
@@ -4092,7 +5837,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I885383172"
   },
   {
     "id": "universiti-teknologi-malaysia",
@@ -4107,7 +5853,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I4576418"
   },
   {
     "id": "bandung-institute-of-technology",
@@ -4122,7 +5869,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I134635517"
   },
   {
     "id": "vinuniversity",
@@ -4136,8 +5884,22 @@
         "title": "VinUniversity website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://admissions.vinuni.edu.vn/undergraduate/faqs/tuition-fee-scholarship-and-financial-aids/",
+        "title": "VinUni tuition questions",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 349650000,
+      "max": 815850000,
+      "currency": "VND",
+      "per": "year",
+      "note": "Bachelor's. Nursing is the lower fee. A 35% subsidy applies"
+    },
+    "openalex": "I4210142044"
   },
   {
     "id": "chiang-mai-university",
@@ -4152,7 +5914,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I48076826"
   },
   {
     "id": "ateneo-de-manila-university",
@@ -4167,7 +5930,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I19722"
   },
   {
     "id": "indian-institute-of-technology-madras",
@@ -4182,7 +5946,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I24676775"
   },
   {
     "id": "national-university-of-sciences-and-technology",
@@ -4197,7 +5962,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I929597975"
   },
   {
     "id": "quaid-i-azam-university",
@@ -4212,7 +5978,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I12469534"
   },
   {
     "id": "university-of-peradeniya",
@@ -4227,7 +5994,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I111199411"
   },
   {
     "id": "koc-university",
@@ -4241,8 +6009,22 @@
         "title": "Koç University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://international.ku.edu.tr/undergraduate-programs/admitted-students/",
+        "title": "Koç University admitted students",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 38000,
+      "max": 59000,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, before any scholarship. The higher fee is medicine"
+    },
+    "openalex": "I1351752"
   },
   {
     "id": "bilkent-university",
@@ -4256,8 +6038,21 @@
         "title": "Bilkent University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://w3.bilkent.edu.tr/bilkent/international-and-other-students-tuition-fees/",
+        "title": "Bilkent tuition for international students",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 18400,
+      "currency": "USD",
+      "per": "year",
+      "note": "2026 entry, 10% tax included"
+    },
+    "openalex": "I168864056"
   },
   {
     "id": "sabanci-university",
@@ -4272,7 +6067,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I134235054"
   },
   {
     "id": "american-university-of-sharjah",
@@ -4287,7 +6083,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I199440890"
   },
   {
     "id": "technion-israel-institute-of-technology",
@@ -4302,7 +6099,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I174306211"
   },
   {
     "id": "tel-aviv-university",
@@ -4317,7 +6115,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I16391192"
   },
   {
     "id": "university-of-pretoria",
@@ -4332,7 +6131,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I69552723"
   },
   {
     "id": "university-of-johannesburg",
@@ -4347,7 +6147,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I24027795"
   },
   {
     "id": "university-of-kwazulu-natal",
@@ -4362,7 +6163,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I95023434"
   },
   {
     "id": "kenyatta-university",
@@ -4377,7 +6179,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I153975220"
   },
   {
     "id": "kwame-nkrumah-university-of-science-and-technology",
@@ -4392,7 +6195,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I28046988"
   },
   {
     "id": "university-of-dar-es-salaam",
@@ -4407,7 +6211,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I182078086"
   },
   {
     "id": "university-of-mauritius",
@@ -4422,7 +6227,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I69072986"
   },
   {
     "id": "cheikh-anta-diop-university",
@@ -4437,7 +6243,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I96840727"
   },
   {
     "id": "university-of-zambia",
@@ -4452,7 +6259,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I33278361"
   },
   {
     "id": "university-of-botswana",
@@ -4467,7 +6275,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I157273133"
   },
   {
     "id": "university-of-namibia",
@@ -4482,7 +6291,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I217085601"
   },
   {
     "id": "national-university-of-la-plata",
@@ -4497,7 +6307,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I874386039"
   },
   {
     "id": "national-university-of-cordoba",
@@ -4512,7 +6323,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I166401450"
   },
   {
     "id": "federal-university-of-rio-de-janeiro",
@@ -4527,7 +6339,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I122140584"
   },
   {
     "id": "national-university-of-colombia",
@@ -4542,7 +6355,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I36243813"
   },
   {
     "id": "university-of-costa-rica",
@@ -4557,7 +6371,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I31944674"
   },
   {
     "id": "university-of-the-republic",
@@ -4572,7 +6387,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I180910786"
   },
   {
     "id": "san-francisco-university-of-quito",
@@ -4587,7 +6403,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I69094615"
   },
   {
     "id": "university-of-the-west-indies-st-augustine",
@@ -4602,7 +6419,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I4210088717"
   },
   {
     "id": "national-university-of-uzbekistan",
@@ -4617,7 +6435,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I47151758"
   },
   {
     "id": "american-university-of-central-asia",
@@ -4632,7 +6451,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I220289513"
   },
   {
     "id": "national-university-of-mongolia",
@@ -4647,7 +6467,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I64222039"
   },
   {
     "id": "royal-university-of-phnom-penh",
@@ -4662,7 +6483,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I86346663"
   },
   {
     "id": "university-of-novi-sad",
@@ -4677,7 +6499,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I170726198"
   },
   {
     "id": "california-institute-of-technology",
@@ -4691,8 +6514,21 @@
         "title": "California Institute of Technology website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?110404",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 68208,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I122411786"
   },
   {
     "id": "university-of-pennsylvania",
@@ -4706,8 +6542,21 @@
         "title": "University of Pennsylvania website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?215062",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 71236,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I79576946"
   },
   {
     "id": "cornell-university",
@@ -4721,8 +6570,21 @@
         "title": "Cornell University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?190415",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 72270,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I205783295"
   },
   {
     "id": "johns-hopkins-university",
@@ -4736,8 +6598,21 @@
         "title": "Johns Hopkins University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?162928",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 67170,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I145311948"
   },
   {
     "id": "university-of-chicago",
@@ -4751,8 +6626,21 @@
         "title": "University of Chicago website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?144050",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 73962,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I40347166"
   },
   {
     "id": "northwestern-university",
@@ -4766,8 +6654,21 @@
         "title": "Northwestern University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?147767",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 70589,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I111979921"
   },
   {
     "id": "university-of-california-los-angeles",
@@ -4781,8 +6682,21 @@
         "title": "University of California, Los Angeles website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?110662",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 53331,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I161318765"
   },
   {
     "id": "university-of-california-san-diego",
@@ -4796,8 +6710,21 @@
         "title": "University of California, San Diego website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?110680",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 54939,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I36258959"
   },
   {
     "id": "new-york-university",
@@ -4811,8 +6738,21 @@
         "title": "New York University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?193900",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 65622,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I57206974"
   },
   {
     "id": "pennsylvania-state-university",
@@ -4826,8 +6766,21 @@
         "title": "Pennsylvania State University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?214777",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 43490,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I130769515"
   },
   {
     "id": "boston-university",
@@ -4841,8 +6794,21 @@
         "title": "Boston University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?164988",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 71372,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I111088046"
   },
   {
     "id": "universite-psl",
@@ -4857,7 +6823,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I2746051580"
   },
   {
     "id": "freie-universitat-berlin",
@@ -4872,7 +6839,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I75951250"
   },
   {
     "id": "queen-mary-university-of-london",
@@ -4886,8 +6854,21 @@
         "title": "Queen Mary University of London website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/politics/",
+        "title": "Queen Mary course page with fee",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 28300,
+      "currency": "GBP",
+      "per": "year",
+      "note": "Politics, 2027/28"
+    },
+    "openalex": "I166337079"
   },
   {
     "id": "university-of-technology-sydney",
@@ -4902,7 +6883,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I114017466"
   },
   {
     "id": "rmit-university",
@@ -4916,8 +6898,21 @@
         "title": "RMIT University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.rmit.edu.au/content/dam/rmit/documents/study-with-us/career-advisers/brochures/rmit-international-guide.pdf",
+        "title": "RMIT international course guide 2027",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 39360,
+      "currency": "AUD",
+      "per": "year",
+      "note": "Bachelor of International Studies, 2027, one of the lowest fees"
+    },
+    "openalex": "I82951845"
   },
   {
     "id": "institute-of-science-tokyo",
@@ -4932,7 +6927,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I4400009020"
   },
   {
     "id": "sungkyunkwan-university",
@@ -4947,7 +6943,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I848706"
   },
   {
     "id": "university-of-wisconsin-madison",
@@ -4961,8 +6958,21 @@
         "title": "University of Wisconsin-Madison website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?240444",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 44191,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I135310074"
   },
   {
     "id": "university-of-california-san-francisco",
@@ -4977,7 +6987,8 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I180670191"
   },
   {
     "id": "university-of-north-carolina-at-chapel-hill",
@@ -4991,8 +7002,21 @@
         "title": "University of North Carolina at Chapel Hill website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?199120",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 45228,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I114027177"
   },
   {
     "id": "washington-university-in-st-louis",
@@ -5006,8 +7030,21 @@
         "title": "Washington University in St. Louis website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?179867",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 69594,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I204465549"
   },
   {
     "id": "university-of-minnesota-twin-cities",
@@ -5021,8 +7058,21 @@
         "title": "University of Minnesota Twin Cities website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?174066",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 41368,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I130238516"
   },
   {
     "id": "university-of-southern-california",
@@ -5036,8 +7086,21 @@
         "title": "University of Southern California website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?123961",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 75162,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I1174212"
   },
   {
     "id": "university-of-california-davis",
@@ -5051,8 +7114,21 @@
         "title": "University of California, Davis website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?110644",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 54948,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I84218800"
   },
   {
     "id": "university-of-maryland-college-park",
@@ -5066,8 +7142,21 @@
         "title": "University of Maryland, College Park website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?163286",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 42053,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I66946132"
   },
   {
     "id": "university-of-colorado-boulder",
@@ -5081,8 +7170,21 @@
         "title": "University of Colorado Boulder website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?126614",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 47142,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I188538660"
   },
   {
     "id": "ohio-state-university",
@@ -5096,8 +7198,21 @@
         "title": "Ohio State University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?204796",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 42423,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I52357470"
   },
   {
     "id": "vanderbilt-university",
@@ -5111,8 +7226,21 @@
         "title": "Vanderbilt University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?221999",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 71226,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I200719446"
   },
   {
     "id": "dartmouth-college",
@@ -5126,8 +7254,21 @@
         "title": "Dartmouth College website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?182670",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 71525,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I107672454"
   },
   {
     "id": "rice-university",
@@ -5141,8 +7282,21 @@
         "title": "Rice University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://collegescorecard.ed.gov/school/?227757",
+        "title": "College Scorecard, US Department of Education",
+        "kind": "official",
+        "checked": "2026-12-24"
       }
-    ]
+    ],
+    "tuition": {
+      "min": 67857,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, listed tuition and fees before any aid"
+    },
+    "openalex": "I74775410"
   },
   {
     "id": "karolinska-institute",
@@ -5157,6 +7311,7 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
-    ]
+    ],
+    "openalex": "I28166907"
   }
 ]

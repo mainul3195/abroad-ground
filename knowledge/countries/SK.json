@@ -1,0 +1,40 @@
+{
+  "code": "SK",
+  "tier": 2,
+  "summary": "Free full-time study in Slovak, with paid programmes in English.",
+  "portal": "https://www.studyinslovakia.saia.sk/",
+  "tuition": [
+    {
+      "label": "Programmes in a foreign language",
+      "amount": {
+        "min": 0,
+        "max": 13000,
+        "currency": "EUR",
+        "per": "year",
+        "note": "Full-time study in Slovak is free within the standard length"
+      }
+    }
+  ],
+  "workRights": "University students with a study permit may work up to 80 hours per month.",
+  "postStudy": "Residence can be extended by nine months to look for work.",
+  "gaps": [
+    "Funds you must show",
+    "Living costs",
+    "Visa fee"
+  ],
+  "sources": [
+    {
+      "url": "https://www.studyinslovakia.saia.sk/en/main/study-in-slovakia/higher-education-in-slovakia/admission-and-tuition-fees",
+      "title": "Study in Slovakia: admission and tuition fees",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.studyinslovakia.saia.sk/en/main/study-in-slovakia/working-while-studying",
+      "title": "Study in Slovakia: working while studying",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "intakes": []
+}

@@ -83,6 +83,8 @@ export const University = z.object({
   country: Iso2,
   city: z.string(),
   url: z.url(),
+  /** Institution number in OpenAlex, the open index of research behind the professor search. */
+  openalex: z.string().regex(/^I\d+$/).optional(),
   tuition: Money.optional(),
   note: z.string().optional(),
   sources: z.array(Source).min(1),

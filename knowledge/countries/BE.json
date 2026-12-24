@@ -4,13 +4,19 @@
   "summary": "Dutch-, French- and English-taught degrees, with development scholarships for selected countries.",
   "portal": "https://www.studyinflanders.be/",
   "gaps": [
-    "Typical tuition range",
+    "National tuition range",
     "Work-hour limit"
   ],
   "sources": [
     {
       "url": "https://dofi.ibz.be/en/themes/ressortissants-dun-pays-tiers/etudes/favoris/sufficient-means-subsistence",
       "title": "Immigration Office: sufficient means",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.ugent.be/student/en/administration/tuition/tuition-fee-master-programme-not-advanced-and-masters-programme-in-teaching.htm/tuitionmasterteacher20272028.htm",
+      "title": "Ghent master's tuition 2027-28",
       "kind": "official",
       "checked": "2026-12-24"
     }
@@ -20,5 +26,16 @@
     "currency": "EUR",
     "per": "month",
     "note": "Net, 2026-2027 academic year, usually shown for 12 months"
-  }
+  },
+  "tuition": [
+    {
+      "label": "Ghent University, master's",
+      "amount": {
+        "min": 12557.7,
+        "currency": "EUR",
+        "per": "year",
+        "note": "Master's, 2027-28, non-EEA. Reduced for citizens of some countries"
+      }
+    }
+  ]
 }

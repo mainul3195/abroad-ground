@@ -1,0 +1,31 @@
+{
+  "code": "IS",
+  "tier": 3,
+  "summary": "Tuition for students from outside the EEA starts at the University of Iceland in 2027-28.",
+  "tuition": [
+    {
+      "label": "Bachelor's and master's at the University of Iceland, non-EEA",
+      "amount": {
+        "min": 1450000,
+        "max": 3250000,
+        "currency": "ISK",
+        "per": "year",
+        "note": "From 2027-28. PhDs are exempt"
+      }
+    }
+  ],
+  "gaps": [
+    "Living costs",
+    "Funds you must show",
+    "Work rights"
+  ],
+  "sources": [
+    {
+      "url": "https://english.hi.is/news/students-outside-eeaefta-will-pay-tuition-fees-starting-next-academic-year",
+      "title": "University of Iceland: tuition from 2027-28",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "intakes": []
+}

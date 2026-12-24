@@ -17,7 +17,7 @@
   },
   "workRights": "Up to 25 hours a week while studying and full-time in holidays, depending on visa conditions.",
   "gaps": [
-    "Typical tuition range",
+    "National tuition range",
     "Post-study work visa length"
   ],
   "sources": [
@@ -26,6 +26,24 @@
       "title": "Fee Paying Student Visa",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html",
+      "title": "Auckland international undergraduate fees",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "tuition": [
+    {
+      "label": "University of Auckland, bachelor's",
+      "amount": {
+        "min": 42236.4,
+        "max": 72158.4,
+        "currency": "NZD",
+        "per": "year",
+        "note": "Bachelor's, 2027 estimate. Medicine costs more"
+      }
     }
   ]
 }

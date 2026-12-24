@@ -43,9 +43,9 @@ def allowed(url):
         robots[root] = rp
     return robots[root].can_fetch(UA, url)
 
-def page(url):
+def page(url, fresh=False):
     f = CACHE / (hashlib.sha1(url.encode()).hexdigest() + ".txt")
-    if f.exists(): return f.read_text()
+    if f.exists() and not fresh: return f.read_text()
     with guard: lock = locks.setdefault(urlsplit(url).netloc, threading.Lock())
     with lock:
         try:
@@ -60,14 +60,15 @@ def page(url):
     f.write_text(text)
     return text
 
-ap = argparse.ArgumentParser()
-ap.add_argument("--grep"); ap.add_argument("--max", type=int, default=3500); ap.add_argument("urls", nargs="+")
-a = ap.parse_args()
-with cf.ThreadPoolExecutor(16) as ex:
-    for url, text in zip(a.urls, ex.map(page, a.urls)):
-        if a.grep and not text.startswith("!!"):
-            lines, keep = text.splitlines(), set()
-            for i, l in enumerate(lines):
-                if re.search(a.grep, l, re.I): keep.update(range(max(0, i - 1), min(len(lines), i + 3)))
-            text = "\n".join(lines[i] for i in sorted(keep))
-        print(f"\n##### {url} [{len(text)} chars]\n{text[:a.max]}")
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--grep"); ap.add_argument("--max", type=int, default=3500); ap.add_argument("urls", nargs="+")
+    a = ap.parse_args()
+    with cf.ThreadPoolExecutor(16) as ex:
+        for url, text in zip(a.urls, ex.map(page, a.urls)):
+            if a.grep and not text.startswith("!!"):
+                lines, keep = text.splitlines(), set()
+                for i, l in enumerate(lines):
+                    if re.search(a.grep, l, re.I): keep.update(range(max(0, i - 1), min(len(lines), i + 3)))
+                text = "\n".join(lines[i] for i in sorted(keep))
+            print(f"\n##### {url} [{len(text)} chars]\n{text[:a.max]}")

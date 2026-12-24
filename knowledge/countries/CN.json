@@ -4,7 +4,7 @@
   "summary": "A very large university system with government, provincial and university scholarships.",
   "portal": "https://www.campuschina.org/",
   "gaps": [
-    "Tuition: sources differ widely",
+    "National tuition range",
     "Work rights: sources differ",
     "Living costs"
   ],
@@ -20,7 +20,25 @@
       "title": "China X1 student visa",
       "kind": "secondary",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://isd.pku.edu.cn/en/detail.php?id=502",
+      "title": "Peking University undergraduate notice",
+      "kind": "official",
+      "checked": "2026-12-24"
     }
   ],
-  "workRights": "A student visa does not give a general right to work. Ask your university and the local police bureau first."
+  "workRights": "A student visa does not give a general right to work. Ask your university and the local police bureau first.",
+  "tuition": [
+    {
+      "label": "Peking University, bachelor's",
+      "amount": {
+        "min": 26000,
+        "max": 30000,
+        "currency": "CNY",
+        "per": "year",
+        "note": "Bachelor's. Humanities to science"
+      }
+    }
+  ]
 }

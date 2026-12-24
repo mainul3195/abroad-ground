@@ -3,7 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { usePrefs } from "@/lib/store";
 
-const LINKS = [["/find", "Find"], ["/rankings", "Rankings"], ["/compare", "Compare"], ["/prepare", "Prepare"], ["/saved", "Saved"]] as const;
+const LINKS = [["/find", "Find"], ["/professors", "Professors"], ["/rankings", "Rankings"], ["/compare", "Compare"], ["/prepare", "Prepare"], ["/saved", "Saved"]] as const;
 
 export function Nav() {
   const path = usePathname().replace(/\/$/, "");

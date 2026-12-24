@@ -4,7 +4,7 @@
   "summary": "Highly ranked universities, with subsidised fees in return for working in Singapore after graduation.",
   "portal": "https://www.moe.gov.sg/",
   "gaps": [
-    "Fee amounts",
+    "National tuition range",
     "Work rights during study"
   ],
   "sources": [
@@ -21,5 +21,17 @@
       "checked": "2026-12-24"
     }
   ],
-  "postStudy": "International students who take the MOE Tuition Grant must work for a Singapore entity for three years after graduating."
+  "postStudy": "International students who take the MOE Tuition Grant must work for a Singapore entity for three years after graduating.",
+  "tuition": [
+    {
+      "label": "Nanyang Technological University, bachelor's",
+      "amount": {
+        "min": 36350,
+        "max": 40600,
+        "currency": "SGD",
+        "per": "year",
+        "note": "Bachelor's without the government tuition grant, 2026 entry"
+      }
+    }
+  ]
 }

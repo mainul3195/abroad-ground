@@ -1,0 +1,9654 @@
+{
+ "https://adelaide.edu.au/study/scholarships/int/adelaide-merit-scholarship-15/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "adelaide-merit"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://admission.cuhk.edu.hk/fees-financing-your-studies/fees/": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "chinese-university-of-hong-kong"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 17000",
+   "amount 230000",
+   "amount 450",
+   "amount 45000",
+   "amount 49500"
+  ]
+ },
+ "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "kaist-graduate"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1000000",
+   "amount 300000"
+  ]
+ },
+ "https://admission.kaist.ac.kr/intl-undergraduate/support/coa": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "KR",
+   "kaist"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 166000",
+   "amount 279917",
+   "amount 30000",
+   "amount 350000",
+   "amount 5000",
+   "amount 50000",
+   "amount 76390"
+  ]
+ },
+ "https://admission.princeton.edu/cost-aid": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "princeton-aid"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 121467",
+   "amount 175000",
+   "amount 217",
+   "amount 500",
+   "amount 71200",
+   "amount 7574",
+   "amount 83000",
+   "amount 90574"
+  ]
+ },
+ "https://admissions.hku.hk/fees-and-scholarships/scholarships/belt-and-road-scholarship": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "hk-belt-road"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-31"
+  ]
+ },
+ "https://admissions.kaust.edu.sa/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "kaust-fellowship",
+   "SA"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://admissions.ugm.ac.id/v26/international-applicants-foreign/information/tuition-fee/": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "ID",
+   "gadjah-mada-university"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://admissions.vinuni.edu.vn/scholarship-and-financial-aid/undergraduate-programs/scholarships/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "vinuni-undergraduate"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://admissions.vinuni.edu.vn/undergraduate/faqs/tuition-fee-scholarship-and-financial-aids/": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "vinuniversity"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 15000",
+   "amount 35000"
+  ]
+ },
+ "https://admissions.yale.edu/affordability": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "yale-aid"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10000",
+   "amount 100000",
+   "amount 150000",
+   "amount 2000",
+   "amount 20000",
+   "amount 200000",
+   "amount 250000",
+   "amount 300000",
+   "amount 350000",
+   "amount 43000",
+   "amount 53000",
+   "amount 63000",
+   "amount 75220"
+  ]
+ },
+ "https://ai.aims.ac.za/apply": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "aims-ai-science"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-03-08"
+  ]
+ },
+ "https://ait.ac.th/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "asian-institute-of-technology"
+  ],
+  "state": "read"
+ },
+ "https://ait.ac.th/financial/royal-thai-government-scholarships/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "ait-royal-thai"
+  ],
+  "state": "by hand"
+ },
+ "https://alexu.edu.eg/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "alexandria-university"
+  ],
+  "state": "read"
+ },
+ "https://ambbucarest.esteri.it/wp-content/uploads/2026/07/University-Sudy.doc": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "IT"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://anid.cl/concursos/beca-de-doctorado-nacional-ano-academico-2027/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "anid-doctorado"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1200"
+  ]
+ },
+ "https://apply.nu.edu.kz/international-students": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "nu-abay-kunanbayev"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 12000",
+   "amount 400"
+  ]
+ },
+ "https://apply.rtu.lv/": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "LV"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 9400"
+  ]
+ },
+ "https://assist.applyboard.com/hc/en-us/articles/32833954417933-Germany-Blocked-Account-2026-Amount-How-to-Open-One": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "DE"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 119",
+   "amount 11904",
+   "amount 159",
+   "amount 380",
+   "amount 440",
+   "amount 475",
+   "amount 503",
+   "amount 992"
+  ]
+ },
+ "https://assist.applyboard.com/hc/en-us/articles/43170065693837-Ireland-Stamp-2-Student-Visa-2026-Work-Rights-Requirements": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "IE"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://au.int/en/announcements/20251115/pan-african-university-call-scholarships-applications-academic-year-2026-2027": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "pan-african-university"
+  ],
+  "state": "read",
+  "facts": [
+   "2026-12-24"
+  ]
+ },
+ "https://auca.kg/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "american-university-of-central-asia"
+  ],
+  "state": "read"
+ },
+ "https://australiaawardsbangladesh.org/khin-won-nu/": {
+  "last": "2026-12-24",
+  "kind": "comment",
+  "for": [
+   "au-flinders-awards"
+  ],
+  "state": "read"
+ },
+ "https://bg.ac.rs/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-belgrade"
+  ],
+  "state": "read"
+ },
+ "https://blogg.lnu.se/adecolonialview/?p=433": {
+  "last": "2026-12-24",
+  "kind": "comment",
+  "for": [
+   "se-nigeria-isolation"
+  ],
+  "state": "read"
+ },
+ "https://blogit.utu.fi/studentlife/five-lessons-about-studying-in-finland/": {
+  "last": "2026-12-24",
+  "kind": "comment",
+  "for": [
+   "fi-turku-grades"
+  ],
+  "state": "read"
+ },
+ "https://bogazici.edu.tr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "bogazici-university"
+  ],
+  "state": "read"
+ },
+ "https://brussels.mfa.gov.az/en/news/heydar-aliyev-international-education-grant-program": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "heydar-aliyev-grant"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://cancilleria.gov.co/sala-de-prensa/noticias/colombia-abre-convocatoria-de-hasta-70-becas-para-que-extranjeros-realicen-estudios-de-posgrado-y-espanol-en-nuestro-pais": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "beca-colombia"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://catalog.mit.edu/mit/undergraduate-education/financial-aid/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "mit-aid"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://cerg1.ugc.edu.hk/hkpfs/index.html": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "hkpfs"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 14400",
+   "amount 1840",
+   "amount 344400",
+   "amount 44150"
+  ]
+ },
+ "https://ciencias.ulisboa.pt/en/international-student-tuition-fees": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "PT",
+   "university-of-lisbon"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-15",
+   "2027-02-05",
+   "2027-05-21"
+  ]
+ },
+ "https://cmb.ac.lk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-colombo"
+  ],
+  "state": "read"
+ },
+ "https://collegescorecard.ed.gov/data/": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "massachusetts-institute-of-technology",
+   "stanford-university",
+   "university-of-california-berkeley",
+   "university-of-michigan",
+   "georgia-institute-of-technology",
+   "arizona-state-university",
+   "harvard-university",
+   "yale-university",
+   "princeton-university",
+   "columbia-university",
+   "university-of-notre-dame",
+   "brown-university",
+   "washington-and-lee-university",
+   "duke-university",
+   "bowdoin-college",
+   "amherst-college",
+   "clark-university",
+   "berea-college",
+   "carnegie-mellon-university",
+   "university-of-illinois-urbana-champaign",
+   "university-of-texas-at-austin",
+   "university-of-washington",
+   "purdue-university",
+   "california-institute-of-technology",
+   "university-of-pennsylvania",
+   "cornell-university",
+   "johns-hopkins-university",
+   "university-of-chicago",
+   "northwestern-university",
+   "university-of-california-los-angeles",
+   "university-of-california-san-diego",
+   "new-york-university",
+   "pennsylvania-state-university",
+   "boston-university",
+   "university-of-wisconsin-madison",
+   "university-of-north-carolina-at-chapel-hill",
+   "washington-university-in-st-louis",
+   "university-of-minnesota-twin-cities",
+   "university-of-southern-california",
+   "university-of-california-davis",
+   "university-of-maryland-college-park",
+   "university-of-colorado-boulder",
+   "ohio-state-university",
+   "vanderbilt-university",
+   "dartmouth-college",
+   "rice-university"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://conshochiminh.esteri.it/en/news/dal_consolato/2026/03/bando-per-lassegnazione-di-borse-di-studio-offerte-dal-governo-italiano-a-studenti-stranieri-per-la-a-2026-2027/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "maeci-italy"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://courses.leeds.ac.uk/a753/international-relations-ba": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-leeds"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10050",
+   "amount 27300"
+  ]
+ },
+ "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "commonwealth-masters"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 154",
+   "amount 1712",
+   "amount 2000",
+   "amount 622"
+  ]
+ },
+ "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "commonwealth-shared"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 154",
+   "amount 1712",
+   "amount 2000",
+   "amount 622"
+  ]
+ },
+ "https://cu.edu.eg/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "cairo-university"
+  ],
+  "state": "read"
+ },
+ "https://cuni.cz/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "charles-university"
+  ],
+  "state": "read"
+ },
+ "https://cwur.org/2026.php": {
+  "last": "2026-12-24",
+  "kind": "ranking",
+  "for": [
+   "ranking-cwur"
+  ],
+  "state": "read"
+ },
+ "https://dofi.ibz.be/en/themes/ressortissants-dun-pays-tiers/etudes/favoris/sufficient-means-subsistence": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "BE"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://duke.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "duke-university"
+  ],
+  "state": "read"
+ },
+ "https://eco.u-szeged.hu/english/training-programmes/programmes-for-international-students/business-administration-and-management-bsc/fees-and-scholarships/fees-and-scholarships": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "HU",
+   "university-of-szeged"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-03",
+   "amount 200",
+   "amount 2700"
+  ]
+ },
+ "https://edinburgh-global.ed.ac.uk/stories/202728-mastercard-foundation-scholars-program-application-process-change": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "mastercard-scholars"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://education.ec.europa.eu/nl/study-in-europe/countries/estonia": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "EE"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1500",
+   "amount 15000",
+   "amount 300",
+   "amount 500"
+  ]
+ },
+ "https://education.ec.europa.eu/study-in-europe/country-profiles/turkiye": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "TR"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1200",
+   "amount 150",
+   "amount 20000",
+   "amount 250",
+   "amount 400",
+   "amount 4000",
+   "amount 500",
+   "amount 700",
+   "amount 800"
+  ]
+ },
+ "https://educationmalaysia.gov.my/": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "MY"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 39000"
+  ]
+ },
+ "https://en.huji.ac.il/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "hebrew-university-of-jerusalem"
+  ],
+  "state": "by hand"
+ },
+ "https://en.interel.uoa.gr/fileadmin/depts/interel.uoa.gr/www/uploads/erasmus_en/2024-2025/Visa_and_Residence_Permit_Guide_for_students.pdf": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "GR"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://en.misis.ru/applicants/scholarships/quota/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "russia-quota"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-20"
+  ]
+ },
+ "https://en.mofa.gov.tw/cp.aspx?n=1325": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "mofa-taiwan"
+  ],
+  "state": "by hand"
+ },
+ "https://en.nagoya-u.ac.jp/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "nagoya-university"
+  ],
+  "state": "read"
+ },
+ "https://en.sjtu.edu.cn/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "shanghai-jiao-tong-university"
+  ],
+  "state": "read"
+ },
+ "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/846": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "sjtu-shanghai-government"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-02-15",
+   "2027-03-29"
+  ]
+ },
+ "https://en.snu.ac.kr/academics/resources/registration": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "seoul-national-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 6034163"
+  ]
+ },
+ "https://en.uj.edu.pl/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "jagiellonian-university"
+  ],
+  "state": "read"
+ },
+ "https://en.ustc.edu.cn/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-science-and-technology-of-china"
+  ],
+  "state": "read"
+ },
+ "https://en.uw.edu.pl/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-warsaw"
+  ],
+  "state": "read"
+ },
+ "https://english.hi.is/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-iceland"
+  ],
+  "state": "read"
+ },
+ "https://english.hi.is/news/students-outside-eeaefta-will-pay-tuition-fees-starting-next-academic-year": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "IS",
+   "university-of-iceland"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://english.pku.edu.cn/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "peking-university"
+  ],
+  "state": "read"
+ },
+ "https://english.tau.ac.il/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "tel-aviv-university"
+  ],
+  "state": "read"
+ },
+ "https://enterpriseam.com/egypt/blackboards/egypts-higher-education-export-strategy-comes-with-both-low-prices-and-low-bars-for-admission/": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "EG"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "erasmus-mundus"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://ethz.ch/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "eth-zurich"
+  ],
+  "state": "read"
+ },
+ "https://ethz.ch/en/news-and-events/eth-news/news/2025/09/entries-stabilising-at-a-high-level.html": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "eth-zurich"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 2190",
+   "amount 730"
+  ]
+ },
+ "https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "eth-excellence"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 12000",
+   "amount 13500"
+  ]
+ },
+ "https://financialaid.nd.edu/apply-or-renew/international-students/": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "notre-dame-aid"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-04",
+   "2027-01-15",
+   "2027-03-01",
+   "2027-03-15",
+   "2027-04-15",
+   "2027-05-01",
+   "2027-06-25",
+   "2027-10-01",
+   "2027-11-01",
+   "2027-11-15"
+  ]
+ },
+ "https://foreign.fulbrightonline.org/about/foreign-fulbright": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "fulbright-foreign-student"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://frq.gouv.qc.ca/programme/bourses-dexcellence-pour-etudiantes-etrangeres-et-etudiants-etrangers-pbeee-2027-2028/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "quebec-pbeee"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-03-31",
+   "2028-01-15",
+   "amount 100000",
+   "amount 12000",
+   "amount 20000",
+   "amount 25000",
+   "amount 3000",
+   "amount 35000",
+   "amount 40000"
+  ]
+ },
+ "https://future.utoronto.ca/pearson/about/": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "pearson-toronto"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://futurestudents.yorku.ca/financing-your-degree/tuition-fees": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "york-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10600",
+   "amount 11000",
+   "amount 1151",
+   "amount 12000",
+   "amount 13000",
+   "amount 350",
+   "amount 359",
+   "amount 38000",
+   "amount 400",
+   "amount 40000",
+   "amount 4200",
+   "amount 4350",
+   "amount 44000",
+   "amount 450",
+   "amount 47000",
+   "amount 4800",
+   "amount 5400",
+   "amount 6200",
+   "amount 8000",
+   "amount 8800",
+   "amount 9000",
+   "amount 9200"
+  ]
+ },
+ "https://futurestudents.yorku.ca/scholarships-incoming-students": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "york-presidents-international"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-19",
+   "2027-01-26",
+   "2027-01-27",
+   "2027-02-04",
+   "2027-02-17",
+   "2027-02-20",
+   "amount 1000",
+   "amount 10000",
+   "amount 100000",
+   "amount 120000",
+   "amount 14000",
+   "amount 1500",
+   "amount 15000",
+   "amount 16000",
+   "amount 180000",
+   "amount 2000",
+   "amount 2200",
+   "amount 24000",
+   "amount 2500",
+   "amount 25000",
+   "amount 3000",
+   "amount 30000",
+   "amount 32000",
+   "amount 33600",
+   "amount 3500",
+   "amount 37500",
+   "amount 38000",
+   "amount 4000",
+   "amount 40000",
+   "amount 45000",
+   "amount 500",
+   "amount 5000",
+   "amount 6000",
+   "amount 7500",
+   "amount 8000",
+   "amount 8400",
+   "amount 8800",
+   "amount 9500"
+  ]
+ },
+ "https://galvanizetestprep.com/blogs/cost-of-studying-in-taiwan/": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "TW"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-03-15",
+   "amount 10000",
+   "amount 108000",
+   "amount 121440",
+   "amount 1216100",
+   "amount 12500",
+   "amount 12900",
+   "amount 144000",
+   "amount 15000",
+   "amount 157000",
+   "amount 15800",
+   "amount 16000",
+   "amount 16500",
+   "amount 18000",
+   "amount 199",
+   "amount 20000",
+   "amount 2100",
+   "amount 25080",
+   "amount 253152",
+   "amount 25800",
+   "amount 26300",
+   "amount 3000",
+   "amount 31000",
+   "amount 317152",
+   "amount 3340",
+   "amount 360000",
+   "amount 36300",
+   "amount 369600",
+   "amount 4000",
+   "amount 40000",
+   "amount 46000",
+   "amount 46100",
+   "amount 47879",
+   "amount 48000",
+   "amount 48960",
+   "amount 4956",
+   "amount 5000",
+   "amount 50460",
+   "amount 51070",
+   "amount 51280",
+   "amount 52619",
+   "amount 53200",
+   "amount 55180",
+   "amount 56239",
+   "amount 60000",
+   "amount 60720",
+   "amount 61259",
+   "amount 62000",
+   "amount 62100",
+   "amount 62360",
+   "amount 62730",
+   "amount 66000",
+   "amount 7000",
+   "amount 72000",
+   "amount 720000",
+   "amount 7900",
+   "amount 8000",
+   "amount 826",
+   "amount 8800",
+   "amount 9000",
+   "amount 96000",
+   "amount 9912"
+  ]
+ },
+ "https://globalscholarships.com/external/banach-nawa-scholarship-programme/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "banach-nawa"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 2500"
+  ]
+ },
+ "https://globalscholarships.com/scholarship-posts/nawshin-tabassum": {
+  "last": "2026-12-24",
+  "kind": "comment",
+  "for": [
+   "de-daad-helmut-schmidt"
+  ],
+  "state": "read"
+ },
+ "https://globalscholarships.com/scholarship-posts/nishat-i-mowla": {
+  "last": "2026-12-24",
+  "kind": "comment",
+  "for": [
+   "kr-ewha-phd"
+  ],
+  "state": "read"
+ },
+ "https://globalscholarships.com/scholarship-posts/tanzin-afran/": {
+  "last": "2026-12-24",
+  "kind": "comment",
+  "for": [
+   "nl-hanze-mba"
+  ],
+  "state": "read"
+ },
+ "https://gsh.uva.nl/fees-funding/scholarships/amsterdam-merit-scholarship/ams-scholarships-for-students-humanities.html": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "llams-amsterdam"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-02-15",
+   "amount 23500",
+   "amount 40000"
+  ]
+ },
+ "https://gsse.ku.edu.tr/en/application/financial-aid-packages/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "koc-gsse"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10000",
+   "amount 30000",
+   "amount 39000",
+   "amount 57500",
+   "amount 60000",
+   "amount 6700",
+   "amount 83000"
+  ]
+ },
+ "https://guides.scholarshipunion.com/brunei-scholarship/index.html": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "brunei-bdgs"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-07-01"
+  ]
+ },
+ "https://guides.scholarshipunion.com/malaysia-scholarship/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "malaysia-international"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1500",
+   "amount 2026",
+   "amount 6000"
+  ]
+ },
+ "https://guides.scholarshipunion.com/romanian-scholarship/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "romania-mfa"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-03-31",
+   "2027-10-01",
+   "amount 100",
+   "amount 2026",
+   "amount 300",
+   "amount 400",
+   "amount 450",
+   "amount 500"
+  ]
+ },
+ "https://hbku.edu.qa/scholarship": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "hbku-graduate"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://hcmus.edu.vn/wp-content/uploads/2026/08/INFO-Ernst-Mach-Grant-ASEA-UNINET-Call-2027_28.pdf": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "ernst-mach-asea"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-03-01"
+  ]
+ },
+ "https://hea.ie/policy/internationalisation/goi-ies/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "goi-ies"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 750"
+  ]
+ },
+ "https://historia.uw.edu.pl/en/hamc_en/": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-warsaw"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 3000",
+   "amount 950"
+  ]
+ },
+ "https://hkust.edu.hk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "hong-kong-university-of-science-and-technology"
+  ],
+  "state": "read"
+ },
+ "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "HU"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 110",
+   "amount 23000",
+   "amount 24000",
+   "amount 39000"
+  ]
+ },
+ "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-ireland_en": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "IE"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 7000"
+  ]
+ },
+ "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-poland_en": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "PL"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 100",
+   "amount 200",
+   "amount 2500",
+   "amount 340",
+   "amount 500",
+   "amount 600",
+   "amount 776"
+  ]
+ },
+ "https://home.dartmouth.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "dartmouth-college"
+  ],
+  "state": "by hand"
+ },
+ "https://iisc.ac.in/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "indian-institute-of-science"
+  ],
+  "state": "read"
+ },
+ "https://illinois.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-illinois-urbana-champaign"
+  ],
+  "state": "by hand"
+ },
+ "https://ind.nl/en/fees-costs-of-an-application": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "NL"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1139",
+   "amount 1163",
+   "amount 1337",
+   "amount 1406",
+   "amount 1454",
+   "amount 168",
+   "amount 171",
+   "amount 197",
+   "amount 214",
+   "amount 241",
+   "amount 2539",
+   "amount 254",
+   "amount 412",
+   "amount 423",
+   "amount 466",
+   "amount 5080",
+   "amount 847"
+  ]
+ },
+ "https://ind.nl/en/required-amounts-income-requirements": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "NL"
+  ],
+  "state": "read",
+  "facts": [
+   "2026-12-31",
+   "amount 1130",
+   "amount 1168",
+   "amount 1261",
+   "amount 1354",
+   "amount 1396",
+   "amount 1448",
+   "amount 1462",
+   "amount 1493",
+   "amount 1508",
+   "amount 1534",
+   "amount 1564",
+   "amount 1572",
+   "amount 1606",
+   "amount 1613",
+   "amount 1635",
+   "amount 1657",
+   "amount 1697",
+   "amount 1734",
+   "amount 1766",
+   "amount 1921",
+   "amount 1934",
+   "amount 1995",
+   "amount 2039",
+   "amount 2069",
+   "amount 2089",
+   "amount 2118",
+   "amount 2133",
+   "amount 2154",
+   "amount 2191",
+   "amount 2234",
+   "amount 2245",
+   "amount 2294",
+   "amount 2304",
+   "amount 2337",
+   "amount 2367",
+   "amount 2383",
+   "amount 2425",
+   "amount 2477",
+   "amount 2523",
+   "amount 2536",
+   "amount 2564",
+   "amount 2683",
+   "amount 2695",
+   "amount 2766",
+   "amount 2804",
+   "amount 2897",
+   "amount 2971",
+   "amount 2987",
+   "amount 3017",
+   "amount 3028",
+   "amount 3122",
+   "amount 3200",
+   "amount 3265",
+   "amount 3452",
+   "amount 3467",
+   "amount 3505",
+   "amount 3654",
+   "amount 3739",
+   "amount 3785",
+   "amount 3972",
+   "amount 4000",
+   "amount 4020",
+   "amount 4038",
+   "amount 4077",
+   "amount 4233",
+   "amount 4290",
+   "amount 4357",
+   "amount 4440",
+   "amount 4674",
+   "amount 4754",
+   "amount 4795",
+   "amount 5047",
+   "amount 5942",
+   "amount 690",
+   "amount 928"
+  ]
+ },
+ "https://inlaksfoundation.org/opportunities/scholarship/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "inlaks-scholarship"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 120000"
+  ]
+ },
+ "https://international.ku.edu.tr/undergraduate-programs/admitted-students/": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "koc-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 38000",
+   "amount 59000"
+  ]
+ },
+ "https://investyourtalent.esteri.it/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "invest-your-talent"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://iro.sabanciuniv.edu/en/scholarships": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "sabanci-undergraduate"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://isd.pku.edu.cn/en/detail.php?id=502": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "CN",
+   "peking-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 26000",
+   "amount 30000",
+   "amount 800"
+  ]
+ },
+ "https://join.hkust.edu.hk/fees-and-scholarships": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "hong-kong-university-of-science-and-technology"
+  ],
+  "state": "by hand"
+ },
+ "https://ki.se/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "karolinska-institute"
+  ],
+  "state": "read"
+ },
+ "https://knight-hennessy.stanford.edu/admission": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "knight-hennessy"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://knight-hennessy.stanford.edu/admission/before-you-apply/eligibility": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "knight-hennessy"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://knu.ua/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "taras-shevchenko-national-university-of-kyiv"
+  ],
+  "state": "read"
+ },
+ "https://ksu.edu.sa/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "king-saud-university"
+  ],
+  "state": "read"
+ },
+ "https://ktu.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "kaunas-university-of-technology"
+  ],
+  "state": "read"
+ },
+ "https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-incoming-call": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "inphinit-incoming"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-12",
+   "2027-04-09",
+   "2027-04-29",
+   "2027-05-13"
+  ]
+ },
+ "https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-retaining-call": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "inphinit-retaining"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-03-02",
+   "2027-05-28",
+   "2027-06-16",
+   "2027-06-29"
+  ]
+ },
+ "https://leapscholar.com/blog/italy-student-visa/": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "IT"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10179",
+   "amount 111",
+   "amount 116",
+   "amount 12914",
+   "amount 12965",
+   "amount 232",
+   "amount 25880",
+   "amount 30000",
+   "amount 6947"
+  ]
+ },
+ "https://liu.se/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "linkoping-university"
+  ],
+  "state": "by hand"
+ },
+ "https://liu.se/en/article/scholarships": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "linkoping-international"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://lums.edu.pk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "lahore-university-of-management-sciences"
+  ],
+  "state": "read"
+ },
+ "https://magazine.qs.com/qs-insights-magazine-44/argentinas-university-gamble": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "AR"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://mahidol.ac.th/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "mahidol-university"
+  ],
+  "state": "read"
+ },
+ "https://masters.au.dk/scholarships-and-grants": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "danish-government-aarhus"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://mbzuai.ac.ae/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "mbzuai"
+  ],
+  "state": "read"
+ },
+ "https://mofa.gov.bs/government-of-indonesia-knb-scholarship-2026-2027-applications-open/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "knb-indonesia"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "czech-government"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://muic.mahidol.ac.th/en/news/budgeting-for-your-muic-journey-a-practical-financial-guide/": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "mahidol-university"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://my.rotary.org/en/peace-fellowship-application": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "rotary-peace"
+  ],
+  "state": "by hand"
+ },
+ "https://nairametrics.com/2023/09/08/egypt-unveils-egyaid-an-international-student-visa-program/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "egyaid"
+  ],
+  "state": "read",
+  "facts": [
+   "2026-12-24",
+   "amount 15000",
+   "amount 7000"
+  ]
+ },
+ "https://nomad.watch/visas/student-visas/austria-residence-permit-student": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "AT"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1464",
+   "amount 1626",
+   "amount 244",
+   "amount 726",
+   "amount 813"
+  ]
+ },
+ "https://nomad.watch/visas/student-visas/china-x1-student-visa": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "CN"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 14000",
+   "amount 154000",
+   "amount 2100",
+   "amount 23000"
+  ]
+ },
+ "https://nu.edu.kz/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "nazarbayev-university"
+  ],
+  "state": "read"
+ },
+ "https://nu.edu.kz/admissions/international-admission/international-admission_general/": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "KZ",
+   "nazarbayev-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 11200",
+   "amount 11750",
+   "amount 12000",
+   "amount 15000",
+   "amount 16000",
+   "amount 23500",
+   "amount 25000",
+   "amount 300",
+   "amount 30000",
+   "amount 400",
+   "amount 6000",
+   "amount 7500",
+   "amount 8000"
+  ]
+ },
+ "https://nus.edu.sg/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "national-university-of-singapore"
+  ],
+  "state": "read"
+ },
+ "https://nusgs.nus.edu.sg/scholarships/nus-research-scholarship": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "nus-research"
+  ],
+  "state": "by hand"
+ },
+ "https://nust.edu.pk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "national-university-of-sciences-and-technology"
+  ],
+  "state": "read"
+ },
+ "https://nuu.uz/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "national-university-of-uzbekistan"
+  ],
+  "state": "read"
+ },
+ "https://nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "DK"
+  ],
+  "state": "by hand"
+ },
+ "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant/faq-ernst-mach-grant-asea-uninet": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "ernst-mach-asea-phd"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-03-01",
+   "amount 300"
+  ]
+ },
+ "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "AT"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1308",
+   "amount 201",
+   "amount 2064",
+   "amount 218",
+   "amount 30000",
+   "amount 386",
+   "amount 722"
+  ]
+ },
+ "https://oeh.univie.ac.at/en/page/how-much-is-the-tuition-fee": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-vienna"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 363",
+   "amount 726"
+  ]
+ },
+ "https://oia.korea.ac.kr/oia2026/Tuition.do": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "KR",
+   "korea-university"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://oia.ntu.edu.tw/en/prospective-students/fees-hpk6/tuition-fees-xkz2": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "national-taiwan-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 3580000"
+  ]
+ },
+ "https://open.leidenranking.com/ranking/2026/list": {
+  "last": "2026-12-24",
+  "kind": "ranking",
+  "for": [
+   "ranking-leiden"
+  ],
+  "state": "read"
+ },
+ "https://opportunitiescorners.com/stipendium-hungaricum-scholarship-2027/": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "stipendium-hungaricum"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-15"
+  ]
+ },
+ "https://opportunitiesforyouth.org/2026/12/15/stipendium-hungaricum-scholarship-2027-2028-in-hungary-fully-funded-bachelors-masters-and-phd-scholarships/": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "stipendium-hungaricum"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-15",
+   "amount 10000",
+   "amount 100000",
+   "amount 12000",
+   "amount 200000",
+   "amount 50000"
+  ]
+ },
+ "https://opportunityinside.com/scholarships/mbzuai-graduate-scholarship-uae-2027.html": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "mbzuai-graduate"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-22",
+   "2027-02-28",
+   "2027-03-31",
+   "2027-04-15",
+   "amount 15500",
+   "amount 170000",
+   "amount 17500",
+   "amount 200",
+   "amount 37500",
+   "amount 43500",
+   "amount 5000"
+  ]
+ },
+ "https://ourblogs.aalto.fi/more-than-the-degree/small-struggles-of-an-international-student-moving-to-finland-for-the-first-time": {
+  "last": "2026-12-24",
+  "kind": "comment",
+  "for": [
+   "fi-portugal-paperwork"
+  ],
+  "state": "read"
+ },
+ "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "duke-karsh"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://phd.ista.ac.at/phd-application-admission/": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "ista-phd"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-08",
+   "2027-01-12"
+  ]
+ },
+ "https://planningandbudget.utoronto.ca/wp-content/uploads/2026/04/2026-27-Tuition-Fee-Report_FINAL.pdf": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-toronto"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 100270",
+   "amount 10070",
+   "amount 10080",
+   "amount 10090",
+   "amount 10130",
+   "amount 101930",
+   "amount 10230",
+   "amount 10260",
+   "amount 10270",
+   "amount 10280",
+   "amount 103280",
+   "amount 10330",
+   "amount 10350",
+   "amount 10480",
+   "amount 10539",
+   "amount 10550",
+   "amount 10660",
+   "amount 10750",
+   "amount 10760",
+   "amount 10770",
+   "amount 108570",
+   "amount 10870",
+   "amount 10965",
+   "amount 1105",
+   "amount 110740",
+   "amount 11295",
+   "amount 1140",
+   "amount 11400",
+   "amount 11420",
+   "amount 11430",
+   "amount 11500",
+   "amount 11620",
+   "amount 11630",
+   "amount 11640",
+   "amount 11650",
+   "amount 11730",
+   "amount 118040",
+   "amount 11950",
+   "amount 12010",
+   "amount 12180",
+   "amount 12280",
+   "amount 12310",
+   "amount 123940",
+   "amount 12400",
+   "amount 12420",
+   "amount 12550",
+   "amount 12580",
+   "amount 12640",
+   "amount 12700",
+   "amount 12720",
+   "amount 127480",
+   "amount 12970",
+   "amount 13000",
+   "amount 13080",
+   "amount 13130",
+   "amount 13150",
+   "amount 13290",
+   "amount 13340",
+   "amount 13380",
+   "amount 133850",
+   "amount 13520",
+   "amount 13570",
+   "amount 13590",
+   "amount 13600",
+   "amount 13630",
+   "amount 13640",
+   "amount 13740",
+   "amount 137680",
+   "amount 13820",
+   "amount 13861",
+   "amount 13870",
+   "amount 1392",
+   "amount 14130",
+   "amount 14180",
+   "amount 1419",
+   "amount 14230",
+   "amount 1426",
+   "amount 14260",
+   "amount 14270",
+   "amount 14280",
+   "amount 14340",
+   "amount 14410",
+   "amount 14460",
+   "amount 1454",
+   "amount 14650",
+   "amount 14750",
+   "amount 14790",
+   "amount 14850",
+   "amount 14940",
+   "amount 15000",
+   "amount 15150",
+   "amount 15290",
+   "amount 15300",
+   "amount 15340",
+   "amount 15380",
+   "amount 15390",
+   "amount 1582",
+   "amount 15900",
+   "amount 15960",
+   "amount 16000",
+   "amount 1614",
+   "amount 16210",
+   "amount 16320",
+   "amount 16785",
+   "amount 16860",
+   "amount 16880",
+   "amount 16890",
+   "amount 1698",
+   "amount 17120",
+   "amount 17210",
+   "amount 17320",
+   "amount 17540",
+   "amount 17565",
+   "amount 17600",
+   "amount 17680",
+   "amount 17730",
+   "amount 1782",
+   "amount 17950",
+   "amount 18030",
+   "amount 1806"
+  ]
+ },
+ "https://pple.uva.nl/how-to-apply/fees-and-costs/tuition-fees-and-costs.html": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-amsterdam"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 19200",
+   "amount 5819"
+  ]
+ },
+ "https://programsandcourses.anu.edu.au/2027/program/BARTY": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "australian-national-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 51170"
+  ]
+ },
+ "https://prosveta.gov.rs/wp-content/uploads/2026/05/WORLD-IN-SERBIA-PROJECT-DESCRIPTION-2026-2027-2028.pdf": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "world-in-serbia"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://psl.eu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "universite-psl"
+  ],
+  "state": "read"
+ },
+ "https://qau.edu.pk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "quaid-i-azam-university"
+  ],
+  "state": "read"
+ },
+ "https://qna.org.qa/en/News-Area/News/2026-12/8/qu-opens-applications-for-fall-2027-graduate-scholarships-targeting-3-categories-of-outstanding-students": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "qatar-university-graduate"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-02-28"
+  ]
+ },
+ "https://registryservices.ed.ac.uk/student-funding/undergraduate/international/mathematics": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "edinburgh-maths"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-03-31",
+   "2027-04-23",
+   "amount 5000"
+  ]
+ },
+ "https://registryservices.ed.ac.uk/tuition-fees/find/undergraduate/2027-2028/full-time-current-students": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-edinburgh"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10050",
+   "amount 1820",
+   "amount 23100",
+   "amount 24500",
+   "amount 260",
+   "amount 26500",
+   "amount 28000",
+   "amount 29600",
+   "amount 30400",
+   "amount 32200",
+   "amount 34800",
+   "amount 36800",
+   "amount 38900"
+  ]
+ },
+ "https://robertsonscholars.org/domestic-students/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "robertson-scholars"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-04-03"
+  ]
+ },
+ "https://roc-taiwan.org/uploads/sites/93/2025/01/ICDF.pdf": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "taiwan-icdf"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 18000",
+   "amount 20000"
+  ]
+ },
+ "https://scholarships.portalvs.sk/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "slovakia-talent"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 15000",
+   "amount 500",
+   "amount 5000"
+  ]
+ },
+ "https://scholarships.unimelb.edu.au/awards/melbourne-research-scholarship": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "melbourne-research"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 138000",
+   "amount 2000",
+   "amount 3000",
+   "amount 41100"
+  ]
+ },
+ "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "queensland-graduate-school"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-25",
+   "2027-02-22",
+   "2027-04-06",
+   "2027-05-31",
+   "2027-08-10",
+   "2027-10-04",
+   "2027-12-14",
+   "amount 40600"
+  ]
+ },
+ "https://scholarships365.info/erasmus-mundus-scholarship-guide": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "erasmus-mundus"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1400",
+   "amount 33600"
+  ]
+ },
+ "https://scholarshipspace.org/?p=229": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "KW"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-05-28"
+  ]
+ },
+ "https://scholarshipunion.com/taiwanicdf-higher-education-scholarship-2027/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "taiwan-icdf"
+  ],
+  "state": "read",
+  "facts": [
+   "2026-12-28",
+   "2026-12-30",
+   "2027-01-15",
+   "2027-03-15",
+   "2027-03-17",
+   "2027-06-30",
+   "2027-07-31"
+  ]
+ },
+ "https://scmp.com/news/hong-kong/education/article/3369662/hong-kong-public-universities-non-local-fees-jump-26-quota-expands": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "HK"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 590000",
+   "amount 75187"
+  ]
+ },
+ "https://sgs.upm.edu.my/financial_assistance_scholarships/scholarship_financial_assistance_upm/international_graduate_student_scholarship_igss-1402": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "upm-igss"
+  ],
+  "state": "read",
+  "facts": [
+   "2026-12-31"
+  ]
+ },
+ "https://sheffield.ac.uk/new-students/tuition-fees/undergraduate-overseas": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-sheffield"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 25000",
+   "amount 27650",
+   "amount 32100",
+   "amount 34670",
+   "amount 47575",
+   "amount 50925",
+   "amount 51380",
+   "amount 55000"
+  ]
+ },
+ "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "si-global-professionals"
+  ],
+  "state": "by hand"
+ },
+ "https://singaporetech.edu.sg/admissions/scholarships/singapore-international-graduate-award-singa": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "singa"
+  ],
+  "state": "by hand"
+ },
+ "https://sta.uwi.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-the-west-indies-st-augustine"
+  ],
+  "state": "read"
+ },
+ "https://studies.ku.dk/masters/tuition-fees--scholarships/scholarships--loans-at-ucph/danish-government-scholarships/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "danish-government-copenhagen"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1120",
+   "amount 1280",
+   "amount 150"
+  ]
+ },
+ "https://study.anu.edu.au/scholarships/find-scholarship/anu-chancellors-international-scholarship": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "anu-chancellors"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://study.uq.edu.au/study-options/programs/bachelor-arts-2000?studentType=international": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-queensland"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-02-22",
+   "2027-07-26",
+   "amount 15140",
+   "amount 48080"
+  ]
+ },
+ "https://studyin.lt/how-to-apply/tuition-fees/": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "LT"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1300",
+   "amount 2300",
+   "amount 8400"
+  ]
+ },
+ "https://studyin.lt/scholarships/full-time-master-degree-studies/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "lithuania-state-master"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-06-30",
+   "amount 592"
+  ]
+ },
+ "https://studyinbulgaria.bg/fees-and-costs.html": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "BG"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1700",
+   "amount 1750",
+   "amount 180",
+   "amount 2000",
+   "amount 250",
+   "amount 300",
+   "amount 340",
+   "amount 3500",
+   "amount 3850",
+   "amount 4000",
+   "amount 450",
+   "amount 500",
+   "amount 7700"
+  ]
+ },
+ "https://studyindenmark.dk/study-options/scholarships": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "danish-government-aarhus"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://studyinindia.gov.in/": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "IN"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://studyinlatvia.lv/latvia/live": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "LV"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 100",
+   "amount 120",
+   "amount 170",
+   "amount 200",
+   "amount 250",
+   "amount 350",
+   "amount 42600",
+   "amount 450",
+   "amount 700"
+  ]
+ },
+ "https://studyinslovenia.si/study/tuition-and-funding/": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "SI"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 11000",
+   "amount 15000",
+   "amount 2000",
+   "amount 6000"
+  ]
+ },
+ "https://studyinslovenia.si/wp-content/uploads/Invitation-Slovenia-Bilateral-scholarships-2026-27.pdf": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "slovenia-bilateral"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-09-30",
+   "amount 400"
+  ]
+ },
+ "https://studyinsweden.se/blogs/2023/10/17/from-nairobi-warmth-to-swedish-winters-my-first-months": {
+  "last": "2026-12-24",
+  "kind": "comment",
+  "for": [
+   "se-kenya-arrival"
+  ],
+  "state": "read"
+ },
+ "https://studyinthestates.dhs.gov/students/work/working-in-the-united-states": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "US"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://taltech.ee/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "tallinn-university-of-technology"
+  ],
+  "state": "read"
+ },
+ "https://tbsgraduates.net/?p=30255": {
+  "last": "2026-12-24",
+  "kind": "comment",
+  "for": [
+   "tr-omu-environment"
+  ],
+  "state": "read"
+ },
+ "https://tec.mx/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "tecnologico-de-monterrey"
+  ],
+  "state": "read"
+ },
+ "https://tertiaryeducation.govmu.org/te/wp-content/uploads/2026/10/Guidelines-MASS-2027.pdf": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "mauritius-africa"
+  ],
+  "state": "read",
+  "facts": [
+   "2028-01-01",
+   "amount 1000"
+  ]
+ },
+ "https://the.akdn/en/international-scholarships": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "aga-khan-isp"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://tu-dresden.de/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "tu-dresden"
+  ],
+  "state": "read"
+ },
+ "https://turkiyeburslari.gov.tr/news/turkiye-scholarships-2026-applications-121": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "turkiye-scholarships"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://twas.org/opportunities/fellowships/phd": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "anso-cas-twas-unesco"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-02-28",
+   "2027-04-01",
+   "2027-11-15"
+  ]
+ },
+ "https://twin-cities.umn.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-minnesota-twin-cities"
+  ],
+  "state": "read"
+ },
+ "https://u-paris.fr/en/meet-the-2023-eiffel-scholarship-recipients": {
+  "last": "2026-12-24",
+  "kind": "comment",
+  "for": [
+   "fr-eiffel-australia"
+  ],
+  "state": "read"
+ },
+ "https://u-paris.fr/language/en/smarts-up-call-for-applications-apply-for-an-incoming-mobility-scholarship/": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "smarts-up-paris-cite"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-15",
+   "amount 10000"
+  ]
+ },
+ "https://u-szeged.hu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-szeged"
+  ],
+  "state": "read"
+ },
+ "https://ubd.edu.bn/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "universiti-brunei-darussalam"
+  ],
+  "state": "read"
+ },
+ "https://ubd.edu.bn/admission/undergraduate/undergraduate-why-ubd/gennext-degree-programme/undergraduate-fees-funding/": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "BN"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 100",
+   "amount 1000",
+   "amount 120",
+   "amount 12000",
+   "amount 14000",
+   "amount 150",
+   "amount 16500",
+   "amount 170",
+   "amount 18000",
+   "amount 18500",
+   "amount 200",
+   "amount 2000",
+   "amount 20000",
+   "amount 250",
+   "amount 30000",
+   "amount 36000",
+   "amount 42000",
+   "amount 45000",
+   "amount 5000",
+   "amount 54000",
+   "amount 60000"
+  ]
+ },
+ "https://uchile.cl/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-chile"
+  ],
+  "state": "read"
+ },
+ "https://ucsd.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-california-san-diego"
+  ],
+  "state": "read"
+ },
+ "https://uct.ac.za/node/648803": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "mastercard-scholars"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://udelar.edu.uy/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-the-republic"
+  ],
+  "state": "read"
+ },
+ "https://ufe.edu.eg/": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "EG"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://ufrj.br/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "federal-university-of-rio-de-janeiro"
+  ],
+  "state": "read"
+ },
+ "https://ugm.ac.id/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "gadjah-mada-university"
+  ],
+  "state": "read"
+ },
+ "https://ukzn.ac.za/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-kwazulu-natal"
+  ],
+  "state": "read"
+ },
+ "https://umanitoba.ca/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-manitoba"
+  ],
+  "state": "read"
+ },
+ "https://umanitoba.ca/explore/student-experience/tuition-and-financial-supports/international": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-manitoba"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10500",
+   "amount 17000",
+   "amount 20300",
+   "amount 28000"
+  ]
+ },
+ "https://umanitoba.ca/financial-aid-and-awards/entrance-awards/international-excellence-entrance-scholarship": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "manitoba-international-excellence"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10000",
+   "amount 25000"
+  ]
+ },
+ "https://umd.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-maryland-college-park"
+  ],
+  "state": "read"
+ },
+ "https://umich.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-michigan"
+  ],
+  "state": "read"
+ },
+ "https://unal.edu.co/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "national-university-of-colombia"
+  ],
+  "state": "read"
+ },
+ "https://uni-freiburg.de/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-freiburg"
+  ],
+  "state": "read"
+ },
+ "https://uni-ulm.de/en/study/application-and-enrolment/tuition-fees": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "DE"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1500",
+   "amount 650"
+  ]
+ },
+ "https://uniba.sk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "comenius-university"
+  ],
+  "state": "by hand"
+ },
+ "https://unibuc.ro/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-bucharest"
+  ],
+  "state": "read"
+ },
+ "https://unicamp.br/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "state-university-of-campinas"
+  ],
+  "state": "read"
+ },
+ "https://unideb.hu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-debrecen"
+  ],
+  "state": "read"
+ },
+ "https://unlp.edu.ar/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "national-university-of-la-plata"
+  ],
+  "state": "by hand"
+ },
+ "https://up.edu.ph/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-the-philippines"
+  ],
+  "state": "read"
+ },
+ "https://ur.ac.rw/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-rwanda"
+  ],
+  "state": "read"
+ },
+ "https://ut.ee/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-tartu"
+  ],
+  "state": "read"
+ },
+ "https://ut.ee/en/curriculum/computer-science": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-tartu"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-14",
+   "2027-08-30",
+   "amount 100",
+   "amount 7200"
+  ]
+ },
+ "https://uwaterloo.ca/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-waterloo"
+  ],
+  "state": "read"
+ },
+ "https://vancouver.calendar.ubc.ca/fees/tuition-fees/undergraduate": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-british-columbia"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1020",
+   "amount 1033",
+   "amount 104",
+   "amount 1053",
+   "amount 1074",
+   "amount 1095",
+   "amount 1116",
+   "amount 1138",
+   "amount 1149",
+   "amount 1290",
+   "amount 1315",
+   "amount 1341",
+   "amount 1367",
+   "amount 1393",
+   "amount 1420",
+   "amount 1421",
+   "amount 1434",
+   "amount 1448",
+   "amount 1476",
+   "amount 1501",
+   "amount 1505",
+   "amount 1520",
+   "amount 1544",
+   "amount 1547",
+   "amount 1570",
+   "amount 1574",
+   "amount 1577",
+   "amount 1591",
+   "amount 1601",
+   "amount 1605",
+   "amount 1608",
+   "amount 1622",
+   "amount 1633",
+   "amount 1636",
+   "amount 1640",
+   "amount 1654",
+   "amount 1664",
+   "amount 1668",
+   "amount 1671",
+   "amount 1672",
+   "amount 1686",
+   "amount 1697",
+   "amount 1701",
+   "amount 1704",
+   "amount 1705",
+   "amount 1717",
+   "amount 1719",
+   "amount 1720",
+   "amount 1730",
+   "amount 1738",
+   "amount 1746",
+   "amount 1752",
+   "amount 1769",
+   "amount 1771",
+   "amount 1789",
+   "amount 1868",
+   "amount 1905",
+   "amount 1942",
+   "amount 1980",
+   "amount 1998",
+   "amount 2018",
+   "amount 2037",
+   "amount 2057",
+   "amount 206",
+   "amount 2077",
+   "amount 2118",
+   "amount 21219",
+   "amount 2159",
+   "amount 220",
+   "amount 2201",
+   "amount 2222",
+   "amount 230",
+   "amount 275",
+   "amount 306",
+   "amount 330",
+   "amount 333",
+   "amount 44596",
+   "amount 453",
+   "amount 45487",
+   "amount 46197",
+   "amount 463",
+   "amount 46397",
+   "amount 486",
+   "amount 493",
+   "amount 503",
+   "amount 7432",
+   "amount 7581",
+   "amount 7732",
+   "amount 84360",
+   "amount 86014",
+   "amount 87701",
+   "amount 89404",
+   "amount 91140",
+   "amount 92910",
+   "amount 93812"
+  ]
+ },
+ "https://victordibia.github.io/blog/post-grad-life-hongkong/": {
+  "last": "2026-12-24",
+  "kind": "comment",
+  "for": [
+   "hk-phd-review"
+  ],
+  "state": "read"
+ },
+ "https://vinuni.edu.vn/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "vinuniversity"
+  ],
+  "state": "read"
+ },
+ "https://vnu.edu.vn/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "vietnam-national-university-hanoi"
+  ],
+  "state": "read"
+ },
+ "https://vu.nl/en/education/more-about/incoming-master-scholarships": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "vu-fellowship"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-02-01",
+   "amount 10000",
+   "amount 5000",
+   "amount 50000"
+  ]
+ },
+ "https://w3.bilkent.edu.tr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "bilkent-university"
+  ],
+  "state": "read"
+ },
+ "https://w3.bilkent.edu.tr/bilkent/international-and-other-students-tuition-fees/": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "bilkent-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 16300",
+   "amount 16950",
+   "amount 17600",
+   "amount 18400",
+   "amount 9088737"
+  ]
+ },
+ "https://warwick.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-warwick"
+  ],
+  "state": "read"
+ },
+ "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "warwick-chancellors"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-21",
+   "2027-01-25",
+   "2027-03-05",
+   "amount 5000"
+  ]
+ },
+ "https://warwick.ac.uk/services/finance/studentfinance/fees/overseasfees/": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-warwick"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 19720",
+   "amount 20905",
+   "amount 21945",
+   "amount 21950",
+   "amount 26290",
+   "amount 27870",
+   "amount 29260",
+   "amount 30670",
+   "amount 32510",
+   "amount 33520",
+   "amount 34135",
+   "amount 35530",
+   "amount 37310",
+   "amount 53460",
+   "amount 56660",
+   "amount 59495"
+  ]
+ },
+ "https://washu.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "washington-university-in-st-louis"
+  ],
+  "state": "read"
+ },
+ "https://web.mit.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "massachusetts-institute-of-technology"
+  ],
+  "state": "read"
+ },
+ "https://web.ub.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-barcelona"
+  ],
+  "state": "by hand"
+ },
+ "https://wentchina.com/china-student-visa-requirements-2026-x1-and-x2-visa-process-document-checklist-fees-and-step-by-step-application-guide-updated-july/": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "CN"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 100",
+   "amount 10000",
+   "amount 12500",
+   "amount 140",
+   "amount 1500",
+   "amount 151",
+   "amount 2500",
+   "amount 3000",
+   "amount 400",
+   "amount 5000",
+   "amount 800"
+  ]
+ },
+ "https://wentchina.com/csc-scholarship-2027-guide/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "china-csc"
+  ],
+  "state": "read",
+  "facts": [
+   "2026-12-31",
+   "2027-01-05",
+   "2027-01-10",
+   "2027-01-23",
+   "2027-02-01",
+   "2027-02-06",
+   "2027-02-10",
+   "2027-02-12",
+   "2027-02-14",
+   "2027-02-15",
+   "2027-02-20",
+   "2027-02-21",
+   "2027-02-25",
+   "2027-02-28",
+   "2027-03-01",
+   "2027-03-20",
+   "2027-03-31",
+   "amount 100",
+   "amount 1400",
+   "amount 2200",
+   "amount 2500",
+   "amount 300",
+   "amount 3000",
+   "amount 3500",
+   "amount 400",
+   "amount 500",
+   "amount 800",
+   "amount 900"
+  ]
+ },
+ "https://www.aalto.fi/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "aalto-university"
+  ],
+  "state": "read"
+ },
+ "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "aalto-excellence",
+   "aalto-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 12000",
+   "amount 15000",
+   "amount 17000",
+   "amount 20000",
+   "amount 3000",
+   "amount 5000",
+   "amount 50000"
+  ]
+ },
+ "https://www.aau.dk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "aalborg-university"
+  ],
+  "state": "read"
+ },
+ "https://www.aau.edu.et/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "addis-ababa-university"
+  ],
+  "state": "read"
+ },
+ "https://www.aauw.org/resources/programs/fellowships-grants/aauw-international-fellowships/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "aauw-international"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-09-01",
+   "2027-09-15",
+   "2028-04-30",
+   "2028-07-31",
+   "amount 20000",
+   "amount 25000"
+  ]
+ },
+ "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships/": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "queen-elizabeth-commonwealth"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-13"
+  ]
+ },
+ "https://www.ada.edu.az/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "ada-university"
+  ],
+  "state": "read"
+ },
+ "https://www.ada.edu.az/en/admission/undergraduate": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "ada-topchubashov"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-04-01",
+   "2027-06-30",
+   "2027-07-01"
+  ]
+ },
+ "https://www.adelaide.edu.au/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-adelaide"
+  ],
+  "state": "read"
+ },
+ "https://www.admissions.hku.hk/fees-and-scholarships/tuition-and-living-expenses": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "HK"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 250000",
+   "amount 280000",
+   "amount 49500",
+   "amount 590000"
+  ]
+ },
+ "https://www.agh.edu.pl/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "agh-university-of-krakow"
+  ],
+  "state": "read"
+ },
+ "https://www.amherst.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "amherst-college"
+  ],
+  "state": "read"
+ },
+ "https://www.amherst.edu/offices/financialaid/frequently-asked-questions": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "amherst-aid"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1800",
+   "amount 3000",
+   "amount 600",
+   "amount 750",
+   "amount 76000",
+   "amount 89000"
+  ]
+ },
+ "https://www.anu.edu.au/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "australian-national-university"
+  ],
+  "state": "read"
+ },
+ "https://www.ares-ac.be/en/international-training-scholarships-2027-2028": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "ares-belgium"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.arnastofnun.is/en/about-scholarship": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "iceland-government"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.ashinaga.org/en/our-work/ashinaga-africa-initiative/apply-to-the-aai/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "ashinaga-africa"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.asu.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "arizona-state-university"
+  ],
+  "state": "read"
+ },
+ "https://www.ateneo.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "ateneo-de-manila-university"
+  ],
+  "state": "read"
+ },
+ "https://www.au.dk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "aarhus-university"
+  ],
+  "state": "by hand"
+ },
+ "https://www.aub.edu.lb/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "american-university-of-beirut"
+  ],
+  "state": "read"
+ },
+ "https://www.aub.edu.lb/mcf/Pages/Graduate.aspx": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "aub-mastercard-graduate"
+  ],
+  "state": "by hand"
+ },
+ "https://www.aucegypt.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "american-university-in-cairo"
+  ],
+  "state": "read"
+ },
+ "https://www.aucegypt.edu/admissions/fellowships/mastercard-foundation-scholars-program": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "mastercard-scholars"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.aucegypt.edu/admissions/tuition-and-financial-assistance": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "american-university-in-cairo"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 700",
+   "amount 735"
+  ]
+ },
+ "https://www.auckland.ac.nz/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-auckland"
+  ],
+  "state": "read"
+ },
+ "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "NZ",
+   "university-of-auckland"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1158",
+   "amount 13728",
+   "amount 42236",
+   "amount 42520",
+   "amount 44770",
+   "amount 44959",
+   "amount 45072",
+   "amount 47221",
+   "amount 47270",
+   "amount 47656",
+   "amount 49578",
+   "amount 49581",
+   "amount 49582",
+   "amount 49681",
+   "amount 50054",
+   "amount 51020",
+   "amount 51133",
+   "amount 51609",
+   "amount 51687",
+   "amount 52552",
+   "amount 52556",
+   "amount 54592",
+   "amount 54754",
+   "amount 54788",
+   "amount 57974",
+   "amount 58039",
+   "amount 60909",
+   "amount 61452",
+   "amount 64564",
+   "amount 72158",
+   "amount 76487",
+   "amount 91754"
+  ]
+ },
+ "https://www.auckland.ac.nz/en/study/scholarships-and-awards/scholarship-types/postgraduate-scholarships/doctoral-scholarships.html": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "auckland-doctoral"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-01",
+   "2027-01-07",
+   "2027-02-01",
+   "2027-04-01",
+   "2027-05-01",
+   "2027-06-01",
+   "2027-07-01",
+   "2027-08-01",
+   "2027-09-01",
+   "2027-10-01",
+   "2027-11-01",
+   "2028-02-01",
+   "2028-05-01",
+   "amount 36887"
+  ]
+ },
+ "https://www.aus.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "american-university-of-sharjah"
+  ],
+  "state": "by hand"
+ },
+ "https://www.auth.gr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "aristotle-university-of-thessaloniki"
+  ],
+  "state": "read"
+ },
+ "https://www.bath.ac.uk/case-studies/from-bangladesh-to-bath-jengis-experience-as-a-chevening-scholar/": {
+  "last": "2026-12-24",
+  "kind": "comment",
+  "for": [
+   "gb-bath-chevening"
+  ],
+  "state": "read"
+ },
+ "https://www.bd.emb-japan.go.jp/files/000474070.pdf": {
+  "last": "2026-12-24",
+  "kind": "comment",
+  "for": [
+   "jp-toyama-robotics"
+  ],
+  "state": "read"
+ },
+ "https://www.berea.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "berea-college"
+  ],
+  "state": "read"
+ },
+ "https://www.berea.edu/admissions/admission-information/apply/checklist-items/international-faqs": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "berea-tuition-promise"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 2000",
+   "amount 2200"
+  ]
+ },
+ "https://www.berkeley.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-california-berkeley"
+  ],
+  "state": "read"
+ },
+ "https://www.bg.ac.rs/wp-content/uploads/2024/05/Welcome-Guide.pdf": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "RS"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 100",
+   "amount 120",
+   "amount 350",
+   "amount 600"
+  ]
+ },
+ "https://www.birmingham.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-birmingham"
+  ],
+  "state": "read"
+ },
+ "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-bsc?location=India": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-birmingham"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-13",
+   "amount 28680",
+   "amount 500",
+   "amount 5000"
+  ]
+ },
+ "https://www.boell.de/en/scholarships": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "boell-foundation"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-15",
+   "2027-03-01",
+   "2027-07-15",
+   "2027-09-01"
+  ]
+ },
+ "https://www.bowdoin.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "bowdoin-college"
+  ],
+  "state": "read"
+ },
+ "https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "bowdoin-aid"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.bristol.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-bristol"
+  ],
+  "state": "read"
+ },
+ "https://www.bristol.ac.uk/international/fees-finance/scholarships/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "bristol-think-big"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-03-19",
+   "amount 13000",
+   "amount 26000",
+   "amount 3000",
+   "amount 5000",
+   "amount 6500"
+  ]
+ },
+ "https://www.bristol.ac.uk/study/undergraduate/2027/english/ba-english-with-study-abroad/": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-bristol"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10050",
+   "amount 29300"
+  ]
+ },
+ "https://www.britishcouncil.org/study-work-abroad/in-uk/scholarship-women-stem": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "british-council-women-stem"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.brown.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "brown-university"
+  ],
+  "state": "read"
+ },
+ "https://www.bu.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "boston-university"
+  ],
+  "state": "read"
+ },
+ "https://www.buet.ac.bd/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "buet"
+  ],
+  "state": "read"
+ },
+ "https://www.caltech.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "california-institute-of-technology"
+  ],
+  "state": "read"
+ },
+ "https://www.cam.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-cambridge"
+  ],
+  "state": "read"
+ },
+ "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "eiffel"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-06",
+   "2027-04-12"
+  ]
+ },
+ "https://www.campusfrance.org/en/tuition-fees-France": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "FR"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10000",
+   "amount 15000",
+   "amount 178",
+   "amount 18000",
+   "amount 255",
+   "amount 2620",
+   "amount 2902",
+   "amount 3950",
+   "amount 397",
+   "amount 398",
+   "amount 6000",
+   "amount 630"
+  ]
+ },
+ "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "CA"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 22895",
+   "amount 23448",
+   "amount 28502",
+   "amount 29192",
+   "amount 35040",
+   "amount 35888",
+   "amount 42543",
+   "amount 43572",
+   "amount 48252",
+   "amount 49419",
+   "amount 54420",
+   "amount 55736",
+   "amount 60589",
+   "amount 6170",
+   "amount 62054",
+   "amount 6318"
+  ]
+ },
+ "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "CA"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.canterbury.ac.nz/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-canterbury"
+  ],
+  "state": "read"
+ },
+ "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/bachelors": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-canterbury"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 34110",
+   "amount 34160",
+   "amount 34625",
+   "amount 34880",
+   "amount 35490",
+   "amount 35610",
+   "amount 35750",
+   "amount 36125",
+   "amount 36150",
+   "amount 36355",
+   "amount 36410",
+   "amount 36415",
+   "amount 37050",
+   "amount 37325",
+   "amount 37390",
+   "amount 37890",
+   "amount 37920",
+   "amount 37955",
+   "amount 37960",
+   "amount 38230",
+   "amount 38235",
+   "amount 38570",
+   "amount 38730",
+   "amount 38850",
+   "amount 39500",
+   "amount 39560",
+   "amount 39590",
+   "amount 39850",
+   "amount 39860",
+   "amount 40270",
+   "amount 40435",
+   "amount 40560",
+   "amount 41240",
+   "amount 41320",
+   "amount 41540",
+   "amount 41570",
+   "amount 41955",
+   "amount 41975",
+   "amount 42080",
+   "amount 42280",
+   "amount 42290",
+   "amount 42460",
+   "amount 42590",
+   "amount 43035",
+   "amount 43080",
+   "amount 43140",
+   "amount 43300",
+   "amount 43800",
+   "amount 43820",
+   "amount 43930",
+   "amount 44150",
+   "amount 44930",
+   "amount 44980",
+   "amount 45000",
+   "amount 45140",
+   "amount 45300",
+   "amount 45990",
+   "amount 46010",
+   "amount 46125",
+   "amount 46310",
+   "amount 46360",
+   "amount 46960",
+   "amount 47125",
+   "amount 47180",
+   "amount 47230",
+   "amount 47300",
+   "amount 47450",
+   "amount 48350",
+   "amount 49025",
+   "amount 49480",
+   "amount 49540",
+   "amount 50770",
+   "amount 51475",
+   "amount 51900",
+   "amount 52020",
+   "amount 54180",
+   "amount 56890"
+  ]
+ },
+ "https://www.cardiff.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "cardiff-university"
+  ],
+  "state": "read"
+ },
+ "https://www.cardiff.ac.uk/study/undergraduate/courses/course/international-relations-ba": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "cardiff-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 25450",
+   "amount 9790"
+  ]
+ },
+ "https://www.careerservice.kit.edu/en/studierende/foerderprogramme/deutschlandstipendium/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "deutschlandstipendium"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 300"
+  ]
+ },
+ "https://www.cgichicago.gov.in/content/applicant_guidelines_beforefilling-ICCR.pdf": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "iccr-india"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 12500",
+   "amount 1500",
+   "amount 18000",
+   "amount 20000",
+   "amount 22000",
+   "amount 5000",
+   "amount 500000",
+   "amount 5500",
+   "amount 6500",
+   "amount 7000"
+  ]
+ },
+ "https://www.chalmers.se/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "chalmers-university-of-technology"
+  ],
+  "state": "read"
+ },
+ "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "chalmers-scholarships"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.chalmers.se/en/education/application-and-admission/tuition-fees/": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "SE",
+   "chalmers-university-of-technology"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 105000",
+   "amount 135000",
+   "amount 2667",
+   "amount 3167",
+   "amount 320000",
+   "amount 3500",
+   "amount 380000",
+   "amount 420000",
+   "amount 4500",
+   "amount 540000",
+   "amount 80000",
+   "amount 95000"
+  ]
+ },
+ "https://www.chevening.org/scholarships/who-can-apply/eligibility/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "chevening"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.chula.ac.th/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "chulalongkorn-university"
+  ],
+  "state": "read"
+ },
+ "https://www.cityu.edu.hk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "city-university-of-hong-kong"
+  ],
+  "state": "read"
+ },
+ "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "HK"
+  ],
+  "state": "by hand"
+ },
+ "https://www.clarku.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "clark-university"
+  ],
+  "state": "read"
+ },
+ "https://www.clarku.edu/undergraduate-admissions/apply/international-students/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "clark-presidential"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 12000",
+   "amount 15000",
+   "amount 40000",
+   "amount 85000"
+  ]
+ },
+ "https://www.cmu.ac.th/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "chiang-mai-university"
+  ],
+  "state": "read"
+ },
+ "https://www.cmu.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "carnegie-mellon-university"
+  ],
+  "state": "read"
+ },
+ "https://www.colorado.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-colorado-boulder"
+  ],
+  "state": "read"
+ },
+ "https://www.columbia.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "columbia-university"
+  ],
+  "state": "read"
+ },
+ "https://www.cornell.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "cornell-university"
+  ],
+  "state": "read"
+ },
+ "https://www.cuhk.edu.hk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "chinese-university-of-hong-kong"
+  ],
+  "state": "read"
+ },
+ "https://www.cvut.cz/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "czech-technical-university-in-prague"
+  ],
+  "state": "read"
+ },
+ "https://www.daad.de/en/studying-in-germany/scholarships/daad-funding-programmes/helmut-schmidt-programme/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "helmut-schmidt"
+  ],
+  "state": "by hand"
+ },
+ "https://www.dal.ca/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "dalhousie-university"
+  ],
+  "state": "read"
+ },
+ "https://www.deakin.edu.au/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "deakin-university"
+  ],
+  "state": "read"
+ },
+ "https://www.deakin.edu.au/__data/assets/pdf_file/0034/274669/deakin-international-course-guide.pdf": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "deakin-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 118",
+   "amount 123",
+   "amount 124",
+   "amount 127",
+   "amount 13600",
+   "amount 14400",
+   "amount 14700",
+   "amount 15800",
+   "amount 15900",
+   "amount 15916",
+   "amount 17100",
+   "amount 17200",
+   "amount 18900",
+   "amount 19900",
+   "amount 20000",
+   "amount 20100",
+   "amount 20400",
+   "amount 20900",
+   "amount 21300",
+   "amount 21900",
+   "amount 222",
+   "amount 22200",
+   "amount 22600",
+   "amount 229",
+   "amount 22900",
+   "amount 23000",
+   "amount 234",
+   "amount 23900",
+   "amount 24000",
+   "amount 25900",
+   "amount 27200",
+   "amount 29400",
+   "amount 310",
+   "amount 311",
+   "amount 31600",
+   "amount 31800",
+   "amount 319",
+   "amount 332",
+   "amount 34400",
+   "amount 38200",
+   "amount 38600",
+   "amount 39000",
+   "amount 39200",
+   "amount 39600",
+   "amount 39800",
+   "amount 40200",
+   "amount 40800",
+   "amount 41000",
+   "amount 41400",
+   "amount 41600",
+   "amount 41800",
+   "amount 42200",
+   "amount 42600",
+   "amount 43000",
+   "amount 43600",
+   "amount 43800",
+   "amount 44400",
+   "amount 44800",
+   "amount 45200",
+   "amount 45400",
+   "amount 45600",
+   "amount 45800",
+   "amount 46800",
+   "amount 47000",
+   "amount 47200",
+   "amount 47600",
+   "amount 47800",
+   "amount 48000",
+   "amount 48200",
+   "amount 48800",
+   "amount 51800",
+   "amount 52800",
+   "amount 53600",
+   "amount 71400",
+   "amount 94600"
+  ]
+ },
+ "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "australia-awards"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.dfat.gov.au/people-to-people/australia-awards/participating-countries": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "australia-awards"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.dgist.ac.kr/iadm/sub02_01_02.do": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "dgist-graduate"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 170000",
+   "amount 220000",
+   "amount 290000"
+  ]
+ },
+ "https://www.dtu.dk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "technical-university-of-denmark"
+  ],
+  "state": "read"
+ },
+ "https://www.dtu.dk/english/education/graduate/fees-and-funding/how-to-pay-tuition-fees": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "DK",
+   "technical-university-of-denmark"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 16000",
+   "amount 32000"
+  ]
+ },
+ "https://www.du.ac.bd/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-dhaka"
+  ],
+  "state": "read"
+ },
+ "https://www.du.ac.in/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-delhi"
+  ],
+  "state": "read"
+ },
+ "https://www.durham.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "durham-university"
+  ],
+  "state": "read"
+ },
+ "https://www.durham.ac.uk/study/courses/international-relations-l250/": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "durham-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10050",
+   "amount 29500",
+   "amount 32425"
+  ]
+ },
+ "https://www.eca.ed.ac.uk/scholarship/edinburgh-doctoral-college-scholarship": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "edinburgh-doctoral"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-19",
+   "2027-02-02",
+   "amount 21805"
+  ]
+ },
+ "https://www.ed.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-edinburgh"
+  ],
+  "state": "read"
+ },
+ "https://www.edb.gov.hk/en/edu-system/postsecondary/local-higher-edu/publicly-funded-programmes/scholarship.html": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "hk-belt-road"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10000",
+   "amount 15000",
+   "amount 20000",
+   "amount 250",
+   "amount 30000",
+   "amount 40000",
+   "amount 800",
+   "amount 80000"
+  ]
+ },
+ "https://www.educanada.ca/scholarships-bourses/can/ccsep-peucc.aspx": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "canada-china-exchange"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-12",
+   "2027-02-23",
+   "2027-02-28"
+  ]
+ },
+ "https://www.educanada.ca/scholarships-bourses/can/institutions/asean-anase.aspx?lang=eng": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "canada-asean-seed"
+  ],
+  "state": "by hand"
+ },
+ "https://www.educanada.ca/scholarships-bourses/can/institutions/elap-pfla.aspx?lang=eng": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "elap-canada"
+  ],
+  "state": "by hand"
+ },
+ "https://www.educanada.ca/scholarships-bourses/can/institutions/study-in-canada-sep-etudes-au-canada-pct.aspx?lang=eng": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "study-in-canada"
+  ],
+  "state": "by hand"
+ },
+ "https://www.education.gov.au/research-block-grants/research-training-program": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "australia-rtp"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.elte.hu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "eotvos-lorand-university"
+  ],
+  "state": "read"
+ },
+ "https://www.elte.hu/en/content/from-scholarship-to-success-my-stipendium-hungaricum-journey-part-3-my-experience-so-far.t.3614": {
+  "last": "2026-12-24",
+  "kind": "comment",
+  "for": [
+   "hu-elte-education"
+  ],
+  "state": "read"
+ },
+ "https://www.en.aau.dk/education/apply/master/non-eu-applicants": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "danish-government-aalborg"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10812",
+   "amount 11500",
+   "amount 118100",
+   "amount 1538",
+   "amount 15803",
+   "amount 200",
+   "amount 56700",
+   "amount 7587",
+   "amount 80800"
+  ]
+ },
+ "https://www.ens-lyon.fr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "ens-de-lyon"
+  ],
+  "state": "by hand"
+ },
+ "https://www.ens-lyon.fr/en/article/studies/international-students-application-merit-scholarships-2027-2028": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "ens-lyon-merit"
+  ],
+  "state": "by hand"
+ },
+ "https://www.ens.psl.eu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "ecole-normale-superieure-psl"
+  ],
+  "state": "read"
+ },
+ "https://www.ens.psl.eu/en/academics/admissions/international-selection": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "ens-psl-international"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-21",
+   "2027-01-27",
+   "2027-01-28",
+   "2027-02-15",
+   "2027-02-26",
+   "2027-03-02",
+   "2027-03-03",
+   "2027-03-09",
+   "2027-03-19",
+   "2027-03-26",
+   "2027-10-16",
+   "2027-12-15"
+  ]
+ },
+ "https://www.epfl.ch/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "epfl"
+  ],
+  "state": "read"
+ },
+ "https://www.epfl.ch/education/master/master-excellence-fellowships/": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "epfl-excellence"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10000"
+  ]
+ },
+ "https://www.epfl.ch/education/studies/en/rules-and-procedures/study-taxes/tuition-fee-other-fees/": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "CH",
+   "epfl"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 2190",
+   "amount 2240",
+   "amount 730",
+   "amount 780"
+  ]
+ },
+ "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "gks-graduate"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1135",
+   "amount 1136",
+   "amount 13845",
+   "amount 14400000",
+   "amount 16560000",
+   "amount 20880000",
+   "amount 4465",
+   "amount 4466"
+  ]
+ },
+ "https://www.facultyforthefuture.net/apply-now/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "faculty-for-the-future"
+  ],
+  "state": "by hand"
+ },
+ "https://www.freiheit.org/scholarships": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "friedrich-naumann"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 100",
+   "amount 1500",
+   "amount 155",
+   "amount 1650",
+   "amount 259",
+   "amount 276",
+   "amount 603",
+   "amount 7236",
+   "amount 992"
+  ]
+ },
+ "https://www.fu-berlin.de/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "freie-universitat-berlin"
+  ],
+  "state": "read"
+ },
+ "https://www.fudan.edu.cn/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "fudan-university"
+  ],
+  "state": "read"
+ },
+ "https://www.fundacioncarolina.es/wp-content/uploads/2026/01/NDP-Convocatoria-Becas-26-27.pdf": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "fundacion-carolina"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.gatech.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "georgia-institute-of-technology"
+  ],
+  "state": "read"
+ },
+ "https://www.gatescambridge.org/apply/eligibility/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "gates-cambridge"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.gatescambridge.org/programme/the-scholarship/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "gates-cambridge"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 12793",
+   "amount 18244",
+   "amount 210",
+   "amount 23152",
+   "amount 5000",
+   "amount 750"
+  ]
+ },
+ "https://www.gla.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-glasgow"
+  ],
+  "state": "read"
+ },
+ "https://www.gla.ac.uk/scholarships/asbsentrepreneurialleadersaward/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "glasgow-entrepreneurial-leaders"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-03-31",
+   "2027-04-02",
+   "2027-04-09",
+   "2027-04-19",
+   "amount 25000"
+  ]
+ },
+ "https://www.gla.ac.uk/scholarships/worldchangersindiaexcellenceaward/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "glasgow-world-changers-india"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-03-31",
+   "2027-04-14",
+   "amount 12500"
+  ]
+ },
+ "https://www.gla.ac.uk/undergraduate/fees/intlfees/": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-glasgow"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10000",
+   "amount 12000",
+   "amount 12360",
+   "amount 170",
+   "amount 24000",
+   "amount 24720",
+   "amount 27720",
+   "amount 28000",
+   "amount 28275",
+   "amount 33210",
+   "amount 33708",
+   "amount 37350",
+   "amount 38670",
+   "amount 40000",
+   "amount 5000",
+   "amount 58500",
+   "amount 60255",
+   "amount 62730",
+   "amount 67112",
+   "amount 7000"
+  ]
+ },
+ "https://www.global.uzh.ch/en/global_university/funding-instruments/open_calls/scholarship-program-slovak-republic.html": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "slovakia-nsp"
+  ],
+  "state": "by hand"
+ },
+ "https://www.gob.mx/amexcid/acciones-y-programas/becas-para-extranjeros-29785": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "mexico-excellence"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.gov.br/mre/en/subjects/culture-and-education/educational-themes/study-opportunities-for-international-applicants/pec-pg-graduate/about-the-program": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "brazil-pec-pg"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.gov.il/en/service/scholarships_application_for_academic_studies_in_israel": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "israel-mfa"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-15",
+   "amount 6000"
+  ]
+ },
+ "https://www.gov.kz/org/kazaid/activities/30352?lang=en": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "study-in-kazakhstan"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.gov.uk/graduate-visa": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "GB"
+  ],
+  "state": "read",
+  "facts": [
+   "2026-12-31",
+   "2027-01-01",
+   "amount 1035",
+   "amount 937"
+  ]
+ },
+ "https://www.gov.uk/student-visa": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "GB"
+  ],
+  "state": "read",
+  "facts": [
+   "2026-12-31",
+   "2027-01-01",
+   "amount 558"
+  ]
+ },
+ "https://www.gov.uk/student-visa/money": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "GB"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1203",
+   "amount 1570",
+   "amount 558"
+  ]
+ },
+ "https://www.graduateinstitute.ch/communications/news/abdullah-all-shakil-bangladesh-master-anthropology-and-sociology": {
+  "last": "2026-12-24",
+  "kind": "comment",
+  "for": [
+   "ch-geneva-anso"
+  ],
+  "state": "read"
+ },
+ "https://www.graduateinstitute.ch/fees-financial-aid": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "graduate-institute-geneva"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1000",
+   "amount 1020",
+   "amount 1400",
+   "amount 1887",
+   "amount 200",
+   "amount 2000",
+   "amount 20000",
+   "amount 2025",
+   "amount 300",
+   "amount 3000",
+   "amount 32000",
+   "amount 400",
+   "amount 5000",
+   "amount 720",
+   "amount 8000",
+   "amount 870"
+  ]
+ },
+ "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "gothenburg-axel-adler"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.harno.ee/en/scholarships-and-grants/scholarships-studying-and-working-estonia/scholarships-international": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "estonia-scholarships"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 21000",
+   "amount 350",
+   "amount 660",
+   "amount 700"
+  ]
+ },
+ "https://www.harvard.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "harvard-university"
+  ],
+  "state": "read"
+ },
+ "https://www.hbku.edu.qa/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "hamad-bin-khalifa-university"
+  ],
+  "state": "read"
+ },
+ "https://www.helsinki.fi/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-helsinki"
+  ],
+  "state": "read"
+ },
+ "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "helsinki-master"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-19"
+  ]
+ },
+ "https://www.helsinki.fi/en/degree-programmes/english-studies-masters-programme/admissions": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-helsinki"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-19",
+   "amount 13000"
+  ]
+ },
+ "https://www.hku.hk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-hong-kong"
+  ],
+  "state": "read"
+ },
+ "https://www.hku.hk/en/admission-aid/tuition-fee-scholarships": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-hong-kong"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.hu-berlin.de/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "humboldt-university-of-berlin"
+  ],
+  "state": "read"
+ },
+ "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "humboldt-fellowship"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-03-15",
+   "amount 3000",
+   "amount 3600",
+   "amount 500",
+   "amount 800"
+  ]
+ },
+ "https://www.humphreyfellowship.org/how-to-apply/eligibility/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "humphrey-fellowship"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.iitb.ac.in/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "indian-institute-of-technology-bombay"
+  ],
+  "state": "read"
+ },
+ "https://www.iitm.ac.in/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "indian-institute-of-technology-madras"
+  ],
+  "state": "read"
+ },
+ "https://www.immigration.govt.nz/visas/fee-paying-student-visa/": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "NZ"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1417",
+   "amount 1667",
+   "amount 17000",
+   "amount 20000",
+   "amount 850"
+  ]
+ },
+ "https://www.imperial.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "imperial-college-london"
+  ],
+  "state": "read"
+ },
+ "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "imperial-presidents-phd"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-11",
+   "2027-01-31",
+   "2027-03-01",
+   "2027-04-15",
+   "2027-05-31",
+   "amount 2000",
+   "amount 27036"
+  ]
+ },
+ "https://www.insc.tohoku.ac.jp/japanese/wp-content/uploads/2026/04/TOHOKU-UNIVERSITY-GATEWAY_JP_EN.pdf": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "tohoku-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 282000",
+   "amount 48000",
+   "amount 535800",
+   "amount 900000"
+  ]
+ },
+ "https://www.ip-paris.fr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "institut-polytechnique-de-paris"
+  ],
+  "state": "read"
+ },
+ "https://www.ip-paris.fr/en/education/scholarships": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "ip-paris-excellence"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10000",
+   "amount 243",
+   "amount 380",
+   "amount 7000",
+   "amount 82800"
+  ]
+ },
+ "https://www.isct.ac.jp/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "institute-of-science-tokyo"
+  ],
+  "state": "read"
+ },
+ "https://www.isdb.org/scholarships": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "isdb-scholarships"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.itb.ac.id/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "bandung-institute-of-technology"
+  ],
+  "state": "read"
+ },
+ "https://www.itu.edu.tr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "istanbul-technical-university"
+  ],
+  "state": "read"
+ },
+ "https://www.jhu.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "johns-hopkins-university"
+  ],
+  "state": "read"
+ },
+ "https://www.k.u-tokyo.ac.jp/en/exam/master/foreign_research_students/tokyo_fellowship/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "utokyo-fellowship"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 200000"
+  ]
+ },
+ "https://www.kaad.de/en/stipendien/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "kaad"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.kaist.ac.kr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "kaist"
+  ],
+  "state": "read"
+ },
+ "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "kas-international"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 120",
+   "amount 1400",
+   "amount 250",
+   "amount 276",
+   "amount 750",
+   "amount 992"
+  ]
+ },
+ "https://www.kaust.edu.sa/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "king-abdullah-university-of-science-and-technology"
+  ],
+  "state": "read"
+ },
+ "https://www.kcl.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "king-s-college-london"
+  ],
+  "state": "read"
+ },
+ "https://www.ke.emb-japan.go.jp/itpr_en/MonicaKahumburu.html": {
+  "last": "2026-12-24",
+  "kind": "comment",
+  "for": [
+   "jp-kobe-linguistics"
+  ],
+  "state": "read"
+ },
+ "https://www.kent.ac.uk/scholarships/search/FNADCHEVEN02": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "chevening"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-07-08"
+  ]
+ },
+ "https://www.kent.edu/globaleducation/news/home-away-home-journey-nadim-boukhdhir-tunisian-fulbright-scholar-kent-state": {
+  "last": "2026-12-24",
+  "kind": "comment",
+  "for": [
+   "us-tunisia-kent"
+  ],
+  "state": "read"
+ },
+ "https://www.kfupm.edu.sa/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "king-fahd-university-of-petroleum-and-minerals"
+  ],
+  "state": "read"
+ },
+ "https://www.kfupm.edu.sa/study/international-students/fees-and-scholarships": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "kfupm-graduate"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1000",
+   "amount 135",
+   "amount 2000"
+  ]
+ },
+ "https://www.kit.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "karlsruhe-institute-of-technology"
+  ],
+  "state": "read"
+ },
+ "https://www.knust.edu.gh/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "kwame-nkrumah-university-of-science-and-technology"
+  ],
+  "state": "read"
+ },
+ "https://www.korea.ac.kr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "korea-university"
+  ],
+  "state": "read"
+ },
+ "https://www.kth.se/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "kth-royal-institute-of-technology"
+  ],
+  "state": "read"
+ },
+ "https://www.kth.se/en/studies/master/admissions/application-and-tuition-fees-for-master-s-studies-1.65817": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "kth-royal-institute-of-technology"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 385000",
+   "amount 900"
+  ]
+ },
+ "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "kth-scholarship"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-15",
+   "2027-04-01"
+  ]
+ },
+ "https://www.ku.ac.ae/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "khalifa-university"
+  ],
+  "state": "read"
+ },
+ "https://www.ku.ac.ae/scholarship/graduate-research-teaching-scholarship-for-international-students": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "khalifa-graduate"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10000",
+   "amount 2000",
+   "amount 20000",
+   "amount 4000"
+  ]
+ },
+ "https://www.ku.ac.ke/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "kenyatta-university"
+  ],
+  "state": "read"
+ },
+ "https://www.ku.dk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-copenhagen"
+  ],
+  "state": "read"
+ },
+ "https://www.ku.edu.kw/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "kuwait-university"
+  ],
+  "state": "by hand"
+ },
+ "https://www.ku.edu.tr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "koc-university"
+  ],
+  "state": "read"
+ },
+ "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "kuleuven-outstanding"
+  ],
+  "state": "by hand"
+ },
+ "https://www.kuleuven.be/scholarships/year/2027-2028/science-leuven-scholarship": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "science-leuven"
+  ],
+  "state": "by hand"
+ },
+ "https://www.kyoto-u.ac.jp/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "kyoto-university"
+  ],
+  "state": "read"
+ },
+ "https://www.kyoto-u.ac.jp/en/current/how-to/tuition/tuition-and-fees": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "kyoto-university"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.kyushu-u.ac.jp/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "kyushu-university"
+  ],
+  "state": "read"
+ },
+ "https://www.leeds.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-leeds"
+  ],
+  "state": "read"
+ },
+ "https://www.leeds.ac.uk/scholarship/12/masters-international-excellence-scholarships-2027": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "leeds-masters-excellence"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-02-28",
+   "2027-04-02",
+   "2027-05-16",
+   "2027-06-11",
+   "amount 16000",
+   "amount 3000",
+   "amount 6000"
+  ]
+ },
+ "https://www.leeds.ac.uk/scholarship/15/undergraduate-international-excellence-scholarships-2027": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "leeds-undergraduate-excellence"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-04-11",
+   "2027-05-10",
+   "amount 16000",
+   "amount 3000",
+   "amount 6000",
+   "amount 8000"
+  ]
+ },
+ "https://www.lmu.de/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "lmu-munich"
+  ],
+  "state": "read"
+ },
+ "https://www.lse.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "london-school-of-economics-and-political-science"
+  ],
+  "state": "read"
+ },
+ "https://www.lse.ac.uk/study-at-lse/Assets/PDF/Prospectus-and-Brochures/pg-funding-guide.pdf": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "lse-graduate-support"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-13",
+   "2027-04-22",
+   "2027-05-27",
+   "amount 10000",
+   "amount 13206",
+   "amount 20000",
+   "amount 23805",
+   "amount 31122",
+   "amount 5000"
+  ]
+ },
+ "https://www.lu.lv/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-latvia"
+  ],
+  "state": "read"
+ },
+ "https://www.lunduniversity.lu.se/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "lund-university"
+  ],
+  "state": "read"
+ },
+ "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "lund-global"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.lunduniversity.lu.se/study/molecular-biology-general-master-programme-NAMOB-ALLM": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "lund-university"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-08-30",
+   "2029-06-03",
+   "amount 370000",
+   "amount 92500"
+  ]
+ },
+ "https://www.maastrichtuniversity.nl/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "maastricht-university"
+  ],
+  "state": "read"
+ },
+ "https://www.maastrichtuniversity.nl/new-calculation-institutional-tuition-fees-and-transitional-arrangement": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "maastricht-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10300",
+   "amount 10700",
+   "amount 10900",
+   "amount 12750",
+   "amount 13400",
+   "amount 14800",
+   "amount 16571",
+   "amount 17900",
+   "amount 18700",
+   "amount 20471",
+   "amount 20600",
+   "amount 21800",
+   "amount 25500",
+   "amount 32000",
+   "amount 8950"
+  ]
+ },
+ "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "maastricht-high-potential"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-02-01",
+   "2027-09-01",
+   "2027-09-02",
+   "2027-10-01",
+   "2028-07-16",
+   "amount 100",
+   "amount 125",
+   "amount 1550",
+   "amount 160",
+   "amount 20150",
+   "amount 38750",
+   "amount 700",
+   "amount 960"
+  ]
+ },
+ "https://www.mak.ac.ug/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "makerere-university"
+  ],
+  "state": "read"
+ },
+ "https://www.manchester.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-manchester"
+  ],
+  "state": "read"
+ },
+ "https://www.manchester.ac.uk/study/international/country-specific-information/indonesia/scholarships/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "manchester-global-futures"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-04-23",
+   "2027-05-14",
+   "2027-06-01",
+   "2027-06-07",
+   "2027-07-02",
+   "amount 12000",
+   "amount 36000"
+  ]
+ },
+ "https://www.mandelarhodes.org/scholarship/apply/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "mandela-rhodes"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-03-09",
+   "2027-04-14",
+   "2028-01-01"
+  ]
+ },
+ "https://www.marshallscholarship.org/apply/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "marshall"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.massey.ac.nz/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "massey-university"
+  ],
+  "state": "read"
+ },
+ "https://www.mastersportal.com/articles/2899/tuition-fees-and-living-costs-in-taiwan.html": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "TW"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1000",
+   "amount 10000",
+   "amount 100000",
+   "amount 1225",
+   "amount 12900",
+   "amount 150",
+   "amount 1500",
+   "amount 15000",
+   "amount 150000",
+   "amount 15500",
+   "amount 157000",
+   "amount 180",
+   "amount 18000",
+   "amount 18500",
+   "amount 2000",
+   "amount 210",
+   "amount 257000",
+   "amount 275000",
+   "amount 3000",
+   "amount 35000",
+   "amount 4000",
+   "amount 410",
+   "amount 42280",
+   "amount 45000",
+   "amount 490",
+   "amount 5000",
+   "amount 505",
+   "amount 569000",
+   "amount 6000",
+   "amount 62100",
+   "amount 7000",
+   "amount 72000",
+   "amount 7500",
+   "amount 8000",
+   "amount 826",
+   "amount 955"
+  ]
+ },
+ "https://www.mastersportal.com/scholarships/380/ubd-graduate-research-scholarship.html": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "ubd-graduate-research"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.mccallmacbainscholars.org/apply/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "mccall-macbain"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.mcgill.ca/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "mcgill-university"
+  ],
+  "state": "read"
+ },
+ "https://www.mcmaster.ca/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "mcmaster-university"
+  ],
+  "state": "read"
+ },
+ "https://www.metu.edu.tr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "middle-east-technical-university"
+  ],
+  "state": "read"
+ },
+ "https://www.mff.cuni.cz/en/admissions/costs-and-dates": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "charles-university"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-04-30",
+   "2027-10-01",
+   "amount 1500",
+   "amount 4200",
+   "amount 7500",
+   "amount 800"
+  ]
+ },
+ "https://www.mheducation.ca/blog/student-perspective-my-experience-as-an-international-student": {
+  "last": "2026-12-24",
+  "kind": "comment",
+  "for": [
+   "ca-india-work"
+  ],
+  "state": "read"
+ },
+ "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "SE"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10584",
+   "amount 10656",
+   "amount 1500",
+   "amount 2026",
+   "amount 2664",
+   "amount 2960",
+   "amount 4440",
+   "amount 4704",
+   "amount 4736",
+   "amount 750"
+  ]
+ },
+ "https://www.moe.gov.sg/financial-matters/tuition-grant-scheme": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "moe-tuition-grant",
+   "SG"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.mof.gov.jm/wp-content/uploads/EMBASSY-OF-BRAZIL-PEC-G-2027-APPLICATION-GUIDE-Call-Notice-of-25-Mar-2026.pdf": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "brazil-pec-g"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-01",
+   "amount 300"
+  ]
+ },
+ "https://www.mona.uwi.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-the-west-indies-mona"
+  ],
+  "state": "read"
+ },
+ "https://www.monash.edu.my/research/support-and-scholarships/gems-scholarship": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "monash-malaysia-gems"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-12-31",
+   "amount 199680",
+   "amount 230400",
+   "amount 2950",
+   "amount 8500",
+   "amount 9000"
+  ]
+ },
+ "https://www.monash.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "monash-university"
+  ],
+  "state": "read"
+ },
+ "https://www.monash.edu/study/courses/find-a-course/arts-a2000?international=true": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "monash-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10000",
+   "amount 280000",
+   "amount 47340"
+  ]
+ },
+ "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-graduate-scholarship-mgs": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "monash-graduate"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 41100"
+  ]
+ },
+ "https://www.mq.edu.au/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "macquarie-university"
+  ],
+  "state": "read"
+ },
+ "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "macquarie-university"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-02-22",
+   "2027-05-10",
+   "2027-07-26",
+   "2027-10-05",
+   "amount 100",
+   "amount 10000",
+   "amount 141",
+   "amount 16200",
+   "amount 16800",
+   "amount 176",
+   "amount 18900",
+   "amount 200",
+   "amount 21400",
+   "amount 23700",
+   "amount 23950",
+   "amount 24300",
+   "amount 24900",
+   "amount 25200",
+   "amount 270",
+   "amount 275",
+   "amount 295",
+   "amount 300",
+   "amount 32400",
+   "amount 342",
+   "amount 361",
+   "amount 380",
+   "amount 40200",
+   "amount 40800",
+   "amount 41300",
+   "amount 418",
+   "amount 42400",
+   "amount 42800",
+   "amount 43100",
+   "amount 43300",
+   "amount 43700",
+   "amount 44100",
+   "amount 45900",
+   "amount 46100",
+   "amount 469",
+   "amount 470",
+   "amount 47300",
+   "amount 47800",
+   "amount 47900",
+   "amount 48000",
+   "amount 48300",
+   "amount 48900",
+   "amount 49200",
+   "amount 49900",
+   "amount 500",
+   "amount 50200",
+   "amount 50800",
+   "amount 51800",
+   "amount 52400",
+   "amount 53600",
+   "amount 54300",
+   "amount 549",
+   "amount 550",
+   "amount 560",
+   "amount 56800",
+   "amount 575",
+   "amount 585",
+   "amount 589",
+   "amount 599",
+   "amount 600",
+   "amount 613",
+   "amount 620",
+   "amount 624",
+   "amount 630",
+   "amount 650",
+   "amount 660",
+   "amount 66300",
+   "amount 66700",
+   "amount 670",
+   "amount 676",
+   "amount 679",
+   "amount 680",
+   "amount 689",
+   "amount 698",
+   "amount 700",
+   "amount 725",
+   "amount 739",
+   "amount 750",
+   "amount 760",
+   "amount 772",
+   "amount 780",
+   "amount 78600",
+   "amount 796",
+   "amount 800",
+   "amount 835",
+   "amount 849",
+   "amount 850",
+   "amount 855",
+   "amount 869",
+   "amount 893",
+   "amount 899",
+   "amount 906",
+   "amount 929",
+   "amount 97900"
+  ]
+ },
+ "https://www.msu.ru/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "lomonosov-moscow-state-university"
+  ],
+  "state": "read"
+ },
+ "https://www.muni.cz/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "masaryk-university"
+  ],
+  "state": "read"
+ },
+ "https://www.nd.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-notre-dame"
+  ],
+  "state": "read"
+ },
+ "https://www.nju.edu.cn/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "nanjing-university"
+  ],
+  "state": "read"
+ },
+ "https://www.nord.no/en/study-programmes/admission/tuition-fees": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "NO"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 60000",
+   "amount 63000",
+   "amount 85000",
+   "amount 88000"
+  ]
+ },
+ "https://www.northwestern.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "northwestern-university"
+  ],
+  "state": "read"
+ },
+ "https://www.nottingham.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-nottingham"
+  ],
+  "state": "read"
+ },
+ "https://www.nottingham.ac.uk/pgstudy/funding/developing-solutions-masters-scholarship": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "nottingham-developing-solutions"
+  ],
+  "state": "by hand"
+ },
+ "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Mathematics-MMath-Hons.html": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-nottingham"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10050",
+   "amount 26200",
+   "amount 47800"
+  ]
+ },
+ "https://www.nthu.edu.tw/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "national-tsing-hua-university"
+  ],
+  "state": "read"
+ },
+ "https://www.ntnu.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "ntnu"
+  ],
+  "state": "read"
+ },
+ "https://www.ntnu.edu/studies/msmatch/admission": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "ntnu"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 212850",
+   "amount 700"
+  ]
+ },
+ "https://www.ntu.edu.sg/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "nanyang-technological-university"
+  ],
+  "state": "read"
+ },
+ "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "nanyang-president"
+  ],
+  "state": "read",
+  "facts": [
+   "2026-12-30",
+   "2026-12-31",
+   "amount 1500",
+   "amount 4300",
+   "amount 4800",
+   "amount 500",
+   "amount 5000",
+   "amount 5300",
+   "amount 600"
+  ]
+ },
+ "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/rss": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "ntu-research"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 2900",
+   "amount 3000",
+   "amount 3400",
+   "amount 3800",
+   "amount 500"
+  ]
+ },
+ "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "moe-tuition-grant",
+   "SG",
+   "nanyang-technological-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1016",
+   "amount 1068",
+   "amount 1121",
+   "amount 11600",
+   "amount 13300",
+   "amount 13500",
+   "amount 1602",
+   "amount 18050",
+   "amount 20100",
+   "amount 20700",
+   "amount 21400",
+   "amount 21800",
+   "amount 220",
+   "amount 246",
+   "amount 31000",
+   "amount 32000",
+   "amount 36100",
+   "amount 36350",
+   "amount 40600",
+   "amount 425",
+   "amount 45600",
+   "amount 51850",
+   "amount 632",
+   "amount 689",
+   "amount 80850",
+   "amount 8300",
+   "amount 91250",
+   "amount 924",
+   "amount 9500"
+  ]
+ },
+ "https://www.ntu.edu.tw/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "national-taiwan-university"
+  ],
+  "state": "read"
+ },
+ "https://www.num.edu.mn/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "national-university-of-mongolia"
+  ],
+  "state": "read"
+ },
+ "https://www.nyu.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "new-york-university"
+  ],
+  "state": "read"
+ },
+ "https://www.nzscholarships.govt.nz/check-eligible-countries/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "manaaki-new-zealand"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.oist.jp/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "okinawa-institute-of-science-and-technology"
+  ],
+  "state": "read"
+ },
+ "https://www.oist.jp/admissions": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "oist-phd"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.oist.jp/education/student-support": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "oist-phd"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.opportunitiesforafricans.com/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "mauritius-africa"
+  ],
+  "state": "read",
+  "facts": [
+   "2026-12-24",
+   "2026-12-31",
+   "2027-01-13",
+   "2027-01-25",
+   "2027-01-31",
+   "2027-02-03",
+   "2027-03-31",
+   "amount 1000",
+   "amount 10000",
+   "amount 25000",
+   "amount 3250",
+   "amount 330000",
+   "amount 40000",
+   "amount 5000",
+   "amount 50000"
+  ]
+ },
+ "https://www.opportunitiesforafricans.com/daad-epos-scholarships-2027-2028-for-young-professionals-from-developing-countries/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "daad-epos"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.osaka-u.ac.jp/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "osaka-university"
+  ],
+  "state": "read"
+ },
+ "https://www.osaka-u.ac.jp/en/campus/tuition/tuition.html": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "osaka-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 14400",
+   "amount 17000",
+   "amount 267900",
+   "amount 28200",
+   "amount 282000",
+   "amount 28900",
+   "amount 30000",
+   "amount 402000",
+   "amount 535800",
+   "amount 804000",
+   "amount 84600",
+   "amount 9800"
+  ]
+ },
+ "https://www.osu.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "ohio-state-university"
+  ],
+  "state": "read"
+ },
+ "https://www.otago.ac.nz/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-otago"
+  ],
+  "state": "read"
+ },
+ "https://www.otago.ac.nz/international/future-students/fees-scholarships/international-scholarships": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "otago-doctoral"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10000",
+   "amount 15000",
+   "amount 34128",
+   "amount 35000",
+   "amount 45000",
+   "amount 5000",
+   "amount 65000"
+  ]
+ },
+ "https://www.otago.ac.nz/study/fees/international-tuition-fees/humanities": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-otago"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10351",
+   "amount 21640",
+   "amount 21945",
+   "amount 39690",
+   "amount 39700",
+   "amount 39795",
+   "amount 40530",
+   "amount 40740",
+   "amount 41000",
+   "amount 41265",
+   "amount 41370",
+   "amount 41475",
+   "amount 41580",
+   "amount 42105",
+   "amount 42210",
+   "amount 42375",
+   "amount 42420",
+   "amount 42630",
+   "amount 42945",
+   "amount 43050",
+   "amount 43260",
+   "amount 43365",
+   "amount 43680",
+   "amount 43785",
+   "amount 43995",
+   "amount 44310",
+   "amount 44520",
+   "amount 44940",
+   "amount 45255",
+   "amount 45360",
+   "amount 45570",
+   "amount 45650",
+   "amount 45675",
+   "amount 46200",
+   "amount 46515",
+   "amount 46620",
+   "amount 46725",
+   "amount 46830",
+   "amount 46935",
+   "amount 47040",
+   "amount 47145",
+   "amount 47250",
+   "amount 47355",
+   "amount 47460",
+   "amount 47775",
+   "amount 48090",
+   "amount 48195",
+   "amount 48720",
+   "amount 48825",
+   "amount 48930",
+   "amount 49140",
+   "amount 49350",
+   "amount 49665",
+   "amount 49875",
+   "amount 50295",
+   "amount 50820",
+   "amount 50925",
+   "amount 54000",
+   "amount 54390",
+   "amount 56385",
+   "amount 56700",
+   "amount 59325",
+   "amount 59535",
+   "amount 61005",
+   "amount 64860",
+   "amount 65625",
+   "amount 66255",
+   "amount 66465",
+   "amount 70180",
+   "amount 8864",
+   "amount 9584"
+  ]
+ },
+ "https://www.oulu.fi/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-oulu"
+  ],
+  "state": "read"
+ },
+ "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-oulu"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.oulu.fi/en/apply/unioulu-ambassador-blog/emotional-experiences-first-year-international-student": {
+  "last": "2026-12-24",
+  "kind": "comment",
+  "for": [
+   "fi-greece-first-year"
+  ],
+  "state": "read"
+ },
+ "https://www.ox.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-oxford"
+  ],
+  "state": "read"
+ },
+ "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "weidenfeld-hoffmann"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-04-02",
+   "amount 21805"
+  ]
+ },
+ "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "clarendon-oxford"
+  ],
+  "state": "by hand"
+ },
+ "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/course-fees": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-oxford"
+  ],
+  "state": "by hand"
+ },
+ "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-support/reach-oxford-scholarship": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "reach-oxford"
+  ],
+  "state": "by hand"
+ },
+ "https://www.pdn.ac.lk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-peradeniya"
+  ],
+  "state": "read"
+ },
+ "https://www.polimi.it/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "politecnico-di-milano"
+  ],
+  "state": "read"
+ },
+ "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "polimi-merit"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-03-04",
+   "amount 10000",
+   "amount 170"
+  ]
+ },
+ "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/laurea-laurea-magistrale-and-single-cycle-programmes": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "IT",
+   "politecnico-di-milano"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-04-21",
+   "2027-04-22",
+   "amount 157",
+   "amount 22000",
+   "amount 22001",
+   "amount 27740",
+   "amount 30000",
+   "amount 3003",
+   "amount 3943",
+   "amount 880"
+  ]
+ },
+ "https://www.polito.it/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "politecnico-di-torino"
+  ],
+  "state": "read"
+ },
+ "https://www.polito.it/en/education/international-students/financial-aid": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "topolito"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 25000",
+   "amount 8000"
+  ]
+ },
+ "https://www.polyu.edu.hk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "hong-kong-polytechnic-university"
+  ],
+  "state": "read"
+ },
+ "https://www.polyu.edu.hk/study/ug/fees-and-scholarships/fees": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "hong-kong-polytechnic-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 18515",
+   "amount 18717",
+   "amount 240000",
+   "amount 53040"
+  ]
+ },
+ "https://www.polyu.edu.hk/study/ug/fees-and-scholarships/scholarships/non-local-gceal-ial": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "polyu-entry"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 30000",
+   "amount 50000",
+   "amount 70000"
+  ]
+ },
+ "https://www.postech.ac.kr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "postech"
+  ],
+  "state": "read"
+ },
+ "https://www.princeton.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "princeton-university"
+  ],
+  "state": "read"
+ },
+ "https://www.psu.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "pennsylvania-state-university"
+  ],
+  "state": "read"
+ },
+ "https://www.pucp.edu.pe/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "pontifical-catholic-university-of-peru"
+  ],
+  "state": "read"
+ },
+ "https://www.purdue.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "purdue-university"
+  ],
+  "state": "read"
+ },
+ "https://www.pw.edu.pl/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "warsaw-university-of-technology"
+  ],
+  "state": "read"
+ },
+ "https://www.qmul.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "queen-mary-university-of-london"
+  ],
+  "state": "read"
+ },
+ "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/politics/": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "queen-mary-university-of-london"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10050",
+   "amount 28300"
+  ]
+ },
+ "https://www.qu.edu.qa/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "qatar-university"
+  ],
+  "state": "read"
+ },
+ "https://www.qub.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "queen-s-university-belfast"
+  ],
+  "state": "read"
+ },
+ "https://www.qub.ac.uk/Study/international-students/tuition-fees/": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "queen-s-university-belfast"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.rhodeshouse.ox.ac.uk/scholarships/apply/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "rhodes"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.rice.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "rice-university"
+  ],
+  "state": "read"
+ },
+ "https://www.rmit.edu.au/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "rmit-university"
+  ],
+  "state": "read"
+ },
+ "https://www.rmit.edu.au/content/dam/rmit/documents/study-with-us/career-advisers/brochures/rmit-international-guide.pdf": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "rmit-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 100",
+   "amount 13500",
+   "amount 16250",
+   "amount 20160",
+   "amount 20750",
+   "amount 21250",
+   "amount 21600",
+   "amount 22250",
+   "amount 22560",
+   "amount 23000",
+   "amount 23040",
+   "amount 23250",
+   "amount 23750",
+   "amount 24000",
+   "amount 24480",
+   "amount 25440",
+   "amount 25500",
+   "amount 25750",
+   "amount 25920",
+   "amount 26000",
+   "amount 26250",
+   "amount 26400",
+   "amount 26500",
+   "amount 26750",
+   "amount 27000",
+   "amount 27500",
+   "amount 27750",
+   "amount 28250",
+   "amount 28320",
+   "amount 30250",
+   "amount 31750",
+   "amount 36480",
+   "amount 37440",
+   "amount 38400",
+   "amount 39360",
+   "amount 400",
+   "amount 40320",
+   "amount 41280",
+   "amount 42240",
+   "amount 43200",
+   "amount 44160",
+   "amount 450",
+   "amount 45120",
+   "amount 46080",
+   "amount 47040",
+   "amount 48000",
+   "amount 48960",
+   "amount 49920",
+   "amount 50760",
+   "amount 50880",
+   "amount 51840",
+   "amount 52632",
+   "amount 52800",
+   "amount 53760",
+   "amount 53856",
+   "amount 54060",
+   "amount 54120",
+   "amount 550",
+   "amount 55080",
+   "amount 55680",
+   "amount 56640",
+   "amount 59040",
+   "amount 74880",
+   "amount 83520"
+  ]
+ },
+ "https://www.roc-taiwan.org/cz_cs/post/5500.html": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "moe-taiwan",
+   "huayu-enrichment"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-08-31",
+   "amount 28000",
+   "amount 853"
+  ]
+ },
+ "https://www.rosalux.de/en/foundation/studienwerk": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "rosa-luxemburg"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.ru.nl/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "radboud-university"
+  ],
+  "state": "read"
+ },
+ "https://www.ru.nl/en/education/bachelors/psychology/tuition": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "radboud-university"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-04",
+   "amount 13812",
+   "amount 2771",
+   "amount 9427"
+  ]
+ },
+ "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "radboud-scholarship"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-04",
+   "2027-01-31",
+   "2027-02-14",
+   "2027-09-01",
+   "amount 19000",
+   "amount 2771"
+  ]
+ },
+ "https://www.rug.nl/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-groningen"
+  ],
+  "state": "read"
+ },
+ "https://www.rug.nl/education/application-enrolment-tuition-fees/tuition-fee/bachelor?lang=en": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-groningen"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 12200",
+   "amount 12500",
+   "amount 14000",
+   "amount 14400",
+   "amount 16000",
+   "amount 16500",
+   "amount 17200",
+   "amount 17700",
+   "amount 19800",
+   "amount 1984",
+   "amount 2039",
+   "amount 2694",
+   "amount 2771",
+   "amount 27800",
+   "amount 28600",
+   "amount 32000",
+   "amount 4342",
+   "amount 4950",
+   "amount 5343",
+   "amount 5494",
+   "amount 6700",
+   "amount 6900",
+   "amount 7448",
+   "amount 7950"
+  ]
+ },
+ "https://www.rug.nl/education/scholarships/eric-bleumink-fund": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "groningen-eric-bleumink"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.rupp.edu.kh/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "royal-university-of-phnom-penh"
+  ],
+  "state": "read"
+ },
+ "https://www.rwth-aachen.de/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "rwth-aachen-university"
+  ],
+  "state": "read"
+ },
+ "https://www.sabanciuniv.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "sabanci-university"
+  ],
+  "state": "by hand"
+ },
+ "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "swiss-government-excellence"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 2450"
+  ]
+ },
+ "https://www.scholarships.unsw.edu.au/international-student-award": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "unsw-international-award"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.schwarzmanscholars.org/admissions/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "schwarzman-scholars"
+  ],
+  "state": "read",
+  "facts": [
+   "2028-08-01"
+  ]
+ },
+ "https://www.sciencespo.fr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "sciences-po"
+  ],
+  "state": "read"
+ },
+ "https://www.sciencespo.fr/en/news/how-much-is-tuition-at-sciences-po/": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "sciences-po"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "emile-boutmy"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-13",
+   "2027-04-01",
+   "amount 18500",
+   "amount 9500"
+  ]
+ },
+ "https://www.sdu.dk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-southern-denmark"
+  ],
+  "state": "read"
+ },
+ "https://www.searca.org/scholarship": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "searca-graduate"
+  ],
+  "state": "read",
+  "facts": [
+   "2026-12-31",
+   "2027-01-15",
+   "2027-04-15",
+   "2027-05-31"
+  ]
+ },
+ "https://www.sfu.ca/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "simon-fraser-university"
+  ],
+  "state": "read"
+ },
+ "https://www.shanghairanking.com/rankings/arwu/2026": {
+  "last": "2026-12-24",
+  "kind": "ranking",
+  "for": [
+   "ranking-arwu"
+  ],
+  "state": "read"
+ },
+ "https://www.sheffield.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-sheffield"
+  ],
+  "state": "read"
+ },
+ "https://www.skku.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "sungkyunkwan-university"
+  ],
+  "state": "read"
+ },
+ "https://www.smu.edu.sg/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "singapore-management-university"
+  ],
+  "state": "read"
+ },
+ "https://www.snu.ac.kr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "seoul-national-university"
+  ],
+  "state": "read"
+ },
+ "https://www.sorbonne-universite.fr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "sorbonne-university"
+  ],
+  "state": "read"
+ },
+ "https://www.sorbonne-universite.fr/en/education/study-sorbonne-university/enrolment-procedures-and-tuition-fees": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "sorbonne-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 178",
+   "amount 255",
+   "amount 398",
+   "amount 630"
+  ]
+ },
+ "https://www.southampton.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-southampton"
+  ],
+  "state": "read"
+ },
+ "https://www.southampton.ac.uk/courses/fees/undergraduate/tuition-fees.page": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-southampton"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10050",
+   "amount 14150",
+   "amount 16950",
+   "amount 17050",
+   "amount 26800",
+   "amount 27500",
+   "amount 28300",
+   "amount 28400",
+   "amount 29000",
+   "amount 29200",
+   "amount 29800",
+   "amount 30000",
+   "amount 33000",
+   "amount 33500",
+   "amount 33600",
+   "amount 33900",
+   "amount 34100",
+   "amount 35900",
+   "amount 5025",
+   "amount 64900"
+  ]
+ },
+ "https://www.squ.edu.om/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "sultan-qaboos-university"
+  ],
+  "state": "read"
+ },
+ "https://www.st-andrews.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-st-andrews"
+  ],
+  "state": "read"
+ },
+ "https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/st-leonards-masters-scholarship-international/": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "st-andrews-st-leonards"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-02-03",
+   "2027-03-22",
+   "amount 18000",
+   "amount 2000"
+  ]
+ },
+ "https://www.st-andrews.ac.uk/study/tuition-fees/undergraduate/": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-st-andrews"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10050",
+   "amount 152",
+   "amount 1820",
+   "amount 23910",
+   "amount 25100",
+   "amount 26350",
+   "amount 28190",
+   "amount 303",
+   "amount 31670",
+   "amount 33250",
+   "amount 34910",
+   "amount 37730",
+   "amount 39620",
+   "amount 41600",
+   "amount 455",
+   "amount 607",
+   "amount 910",
+   "amount 9535",
+   "amount 9790"
+  ]
+ },
+ "https://www.stanford.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "stanford-university"
+  ],
+  "state": "read"
+ },
+ "https://www.study-abroad.org/blog/hu-student-visa-guide/": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "HU"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 100",
+   "amount 110",
+   "amount 200000",
+   "amount 39000",
+   "amount 500",
+   "amount 7800"
+  ]
+ },
+ "https://www.study-abroad.org/blog/kr-student-visa-guide": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "KR"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10000",
+   "amount 100000",
+   "amount 10000000",
+   "amount 10320",
+   "amount 1170000",
+   "amount 120",
+   "amount 120000",
+   "amount 1500",
+   "amount 15000",
+   "amount 150000",
+   "amount 167000",
+   "amount 2000",
+   "amount 200000",
+   "amount 20000000",
+   "amount 250000",
+   "amount 300000",
+   "amount 30000000",
+   "amount 35000",
+   "amount 350000",
+   "amount 40000",
+   "amount 400000",
+   "amount 490",
+   "amount 50000",
+   "amount 5000000",
+   "amount 535800",
+   "amount 60000",
+   "amount 657000",
+   "amount 800",
+   "amount 8000",
+   "amount 80000",
+   "amount 800000",
+   "amount 870",
+   "amount 9500"
+  ]
+ },
+ "https://www.study-abroad.org/blog/uae-costs-guide/": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "AE"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 100",
+   "amount 1000",
+   "amount 10000",
+   "amount 110876",
+   "amount 1200",
+   "amount 127000",
+   "amount 12800",
+   "amount 140",
+   "amount 146806",
+   "amount 150",
+   "amount 1500",
+   "amount 15000",
+   "amount 1600",
+   "amount 17400",
+   "amount 17600",
+   "amount 1800",
+   "amount 19100",
+   "amount 200",
+   "amount 2000",
+   "amount 20400",
+   "amount 21400",
+   "amount 21800",
+   "amount 22100",
+   "amount 2300",
+   "amount 24100",
+   "amount 24500",
+   "amount 25000",
+   "amount 2610",
+   "amount 263000",
+   "amount 3000",
+   "amount 30200",
+   "amount 3415",
+   "amount 350",
+   "amount 3500",
+   "amount 400",
+   "amount 4000",
+   "amount 40000",
+   "amount 4200",
+   "amount 42000",
+   "amount 47000",
+   "amount 5380",
+   "amount 5800",
+   "amount 600",
+   "amount 6000",
+   "amount 64000",
+   "amount 64557",
+   "amount 6500",
+   "amount 700",
+   "amount 7000",
+   "amount 71662",
+   "amount 72000",
+   "amount 7500",
+   "amount 75000",
+   "amount 78650",
+   "amount 800",
+   "amount 80000",
+   "amount 81250",
+   "amount 900",
+   "amount 90000",
+   "amount 93410",
+   "amount 9580"
+  ]
+ },
+ "https://www.study-abroad.org/blog/za-student-visa-guide/": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "ZA"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1000",
+   "amount 12000",
+   "amount 120000",
+   "amount 1500",
+   "amount 18000",
+   "amount 2000",
+   "amount 20000",
+   "amount 3500",
+   "amount 4500",
+   "amount 7000"
+  ]
+ },
+ "https://www.study-abroad.org/study-in-india/costs-and-funding/": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "IN"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10000",
+   "amount 150",
+   "amount 2000",
+   "amount 20000",
+   "amount 200000",
+   "amount 25000",
+   "amount 280",
+   "amount 30000",
+   "amount 360000",
+   "amount 5000",
+   "amount 500000",
+   "amount 63000",
+   "amount 800000"
+  ]
+ },
+ "https://www.study.eu/article/tuition-fees-in-europe": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "CZ",
+   "ES",
+   "PL"
+  ],
+  "state": "by hand"
+ },
+ "https://www.studyaustralia.gov.au/en/Agent-Hub/agent-news-index/student-visa-application-charge-increase": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "AU"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 2000",
+   "amount 2500",
+   "amount 4600",
+   "amount 5750"
+  ]
+ },
+ "https://www.studyaustralia.gov.au/en_in/plan-your-move/your-guide-to-visas/student-visa-subclass-500.html": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "AU"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.studyincroatia.hr/live-and-work-in-croatia/finance-and-living-costs/": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "HR"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 800"
+  ]
+ },
+ "https://www.studyincroatia.hr/study-in-croatia/tuition-fees-and-scholarships/": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "HR"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10400",
+   "amount 1100",
+   "amount 12000",
+   "amount 175",
+   "amount 300",
+   "amount 6000"
+  ]
+ },
+ "https://www.studyinfinland.fi/scholarships": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "FI"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1200",
+   "amount 20000",
+   "amount 900",
+   "amount 9000"
+  ]
+ },
+ "https://www.studyinjapan.go.jp/en/planning/academic-fees/": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "JP"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "mext"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 117000",
+   "amount 143000"
+  ]
+ },
+ "https://www.studyinlatvia.lv/admission/fees-costs/tuition-fees": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "LV"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 15000",
+   "amount 1600",
+   "amount 1800",
+   "amount 2000",
+   "amount 25600",
+   "amount 2700",
+   "amount 8000"
+  ]
+ },
+ "https://www.studyinnl.org/finances/nl-scholarship": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "nl-scholarship"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 5000"
+  ]
+ },
+ "https://www.studyinnl.org/finances/tuition-fees": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "NL"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 100",
+   "amount 12000",
+   "amount 20000",
+   "amount 2694",
+   "amount 30000",
+   "amount 9000"
+  ]
+ },
+ "https://www.studyinslovakia.saia.sk/en/main/study-in-slovakia/higher-education-in-slovakia/admission-and-tuition-fees": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "SK"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 13000"
+  ]
+ },
+ "https://www.studyinslovakia.saia.sk/en/main/study-in-slovakia/working-while-studying": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "SK"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.su.ac.za/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "stellenbosch-university"
+  ],
+  "state": "read"
+ },
+ "https://www.su.se/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "stockholm-university"
+  ],
+  "state": "read"
+ },
+ "https://www.su.se/english/education/how-to-apply/costs-fees-and-scholarships": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "SE",
+   "stockholm-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 11214",
+   "amount 140000",
+   "amount 900",
+   "amount 90000"
+  ]
+ },
+ "https://www.sussex.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-sussex"
+  ],
+  "state": "read"
+ },
+ "https://www.sussex.ac.uk/study/fees-funding/tuition-fees": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-sussex"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10050",
+   "amount 140",
+   "amount 145",
+   "amount 23500",
+   "amount 24200",
+   "amount 27300",
+   "amount 280",
+   "amount 28100",
+   "amount 290",
+   "amount 300",
+   "amount 310",
+   "amount 420",
+   "amount 435",
+   "amount 5238",
+   "amount 560",
+   "amount 580",
+   "amount 625",
+   "amount 645",
+   "amount 9790"
+  ]
+ },
+ "https://www.sussex.ac.uk/study/fees-funding/undergraduate-scholarships/view/1968-Chancellor-s-International-Scholarship": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "sussex-chancellors-international"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-04-30",
+   "amount 5000"
+  ]
+ },
+ "https://www.sydney.edu.au/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-sydney"
+  ],
+  "state": "read"
+ },
+ "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "sydney-international-stipend"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-02-26",
+   "2027-05-18",
+   "2027-06-30",
+   "2027-09-10",
+   "2027-11-16",
+   "2027-12-20",
+   "amount 44293"
+  ]
+ },
+ "https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-scholarships-scheme.html": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "sydney-vice-chancellor"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-02-15",
+   "2027-03-22",
+   "2027-05-03",
+   "amount 10000",
+   "amount 20000",
+   "amount 40000",
+   "amount 5000",
+   "amount 60000"
+  ]
+ },
+ "https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-sydney"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 46400",
+   "amount 46900",
+   "amount 47500",
+   "amount 48100",
+   "amount 48700",
+   "amount 49200",
+   "amount 49700",
+   "amount 49900",
+   "amount 50300",
+   "amount 50500",
+   "amount 50800",
+   "amount 51300",
+   "amount 51700",
+   "amount 51900",
+   "amount 52200",
+   "amount 52500",
+   "amount 52800",
+   "amount 53300",
+   "amount 53900",
+   "amount 54100",
+   "amount 54500",
+   "amount 55100",
+   "amount 55500",
+   "amount 56300",
+   "amount 56800",
+   "amount 57300",
+   "amount 57900",
+   "amount 58400",
+   "amount 59100",
+   "amount 60200",
+   "amount 60600",
+   "amount 60800",
+   "amount 61300",
+   "amount 61700",
+   "amount 63400",
+   "amount 63600",
+   "amount 64800",
+   "amount 65900",
+   "amount 69200",
+   "amount 69300",
+   "amount 72800",
+   "amount 83500",
+   "amount 87000"
+  ]
+ },
+ "https://www.tcd.ie/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "trinity-college-dublin"
+  ],
+  "state": "read"
+ },
+ "https://www.tcd.ie/courses/undergraduate/fees/": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "IE",
+   "trinity-college-dublin"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10110",
+   "amount 11500",
+   "amount 1222",
+   "amount 13000",
+   "amount 1381",
+   "amount 15060",
+   "amount 15510",
+   "amount 1638",
+   "amount 1825",
+   "amount 19670",
+   "amount 1985",
+   "amount 20720",
+   "amount 21240",
+   "amount 21860",
+   "amount 22560",
+   "amount 22980",
+   "amount 23250",
+   "amount 2350",
+   "amount 2423",
+   "amount 26080",
+   "amount 26220",
+   "amount 27680",
+   "amount 30100",
+   "amount 30450",
+   "amount 32960",
+   "amount 3331",
+   "amount 3988",
+   "amount 417",
+   "amount 42440",
+   "amount 4756",
+   "amount 4773",
+   "amount 4982",
+   "amount 5681",
+   "amount 5940",
+   "amount 6021",
+   "amount 62000",
+   "amount 660",
+   "amount 6989",
+   "amount 7106",
+   "amount 7200",
+   "amount 7332",
+   "amount 7630",
+   "amount 8290",
+   "amount 8371",
+   "amount 9332",
+   "amount 9339",
+   "amount 9550"
+  ]
+ },
+ "https://www.tcd.ie/study/international/scholarships/postgraduate/gexpg.php": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "trinity-global-excellence"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-04-01",
+   "2027-05-01",
+   "2027-06-15",
+   "2027-07-15",
+   "amount 2000",
+   "amount 5000"
+  ]
+ },
+ "https://www.technion.ac.il/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "technion-israel-institute-of-technology"
+  ],
+  "state": "by hand"
+ },
+ "https://www.thailandwithmonchai.com/blogs/study-in-thailand-2026-the-complete-guide-to-8-top-universities-with-real-costs-amp-student-life": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "TH"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 11200",
+   "amount 1400",
+   "amount 14000",
+   "amount 15000",
+   "amount 1700",
+   "amount 18500",
+   "amount 2000",
+   "amount 2250",
+   "amount 2500",
+   "amount 2800",
+   "amount 3100",
+   "amount 3400",
+   "amount 3650",
+   "amount 4000",
+   "amount 5000",
+   "amount 6200",
+   "amount 8400"
+  ]
+ },
+ "https://www.thestar.com.my/news/education/2026/07/19/oman-scholarship": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "oman-cultural-scientific",
+   "OM"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/studying-brazil-key-facts": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "BR"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking": {
+  "last": "2026-12-24",
+  "kind": "ranking",
+  "for": [
+   "ranking-the"
+  ],
+  "state": "read"
+ },
+ "https://www.tohoku.ac.jp/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "tohoku-university"
+  ],
+  "state": "read"
+ },
+ "https://www.topuniversities.com/world-university-rankings": {
+  "last": "2026-12-24",
+  "kind": "ranking",
+  "for": [
+   "ranking-qs"
+  ],
+  "state": "read"
+ },
+ "https://www.tsinghua.edu.cn/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "tsinghua-university"
+  ],
+  "state": "read"
+ },
+ "https://www.tu.berlin/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "technical-university-of-berlin"
+  ],
+  "state": "read"
+ },
+ "https://www.tudelft.nl/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "delft-university-of-technology"
+  ],
+  "state": "read"
+ },
+ "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/scholarships": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "delft-van-effen"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 14200"
+  ]
+ },
+ "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/tuition-fee-finances": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "delft-university-of-technology"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-22",
+   "2027-02-24",
+   "2027-03-24",
+   "2027-04-23",
+   "2027-05-24",
+   "2027-09-24",
+   "2027-10-22",
+   "2027-11-24",
+   "2027-12-22",
+   "2028-01-24",
+   "2028-02-24",
+   "2028-03-24",
+   "2028-04-24",
+   "2028-05-24",
+   "2028-08-31",
+   "amount 14200",
+   "amount 16894",
+   "amount 17310",
+   "amount 18175",
+   "amount 19084",
+   "amount 19906",
+   "amount 20563",
+   "amount 22290",
+   "amount 23404",
+   "amount 254",
+   "amount 25633",
+   "amount 26479",
+   "amount 2694",
+   "amount 2771",
+   "amount 285",
+   "amount 2979",
+   "amount 34106",
+   "amount 39833",
+   "amount 7400",
+   "amount 8406",
+   "amount 8550",
+   "amount 8683"
+  ]
+ },
+ "https://www.tue.nl/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "eindhoven-university-of-technology"
+  ],
+  "state": "read"
+ },
+ "https://www.tue.nl/en/education/become-a-tue-student/scholarships-and-grants/": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "tue-excellence"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-01"
+  ]
+ },
+ "https://www.tue.nl/en/education/become-a-tue-student/tuition-fees-living-expenses": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "eindhoven-university-of-technology"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 100",
+   "amount 1000",
+   "amount 130",
+   "amount 150",
+   "amount 18600",
+   "amount 200",
+   "amount 21700",
+   "amount 22400",
+   "amount 2694",
+   "amount 300",
+   "amount 500"
+  ]
+ },
+ "https://www.tum.de/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "technical-university-of-munich"
+  ],
+  "state": "read"
+ },
+ "https://www.tum.de/en/studies/fees/tuition": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "technical-university-of-munich"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.tuni.fi/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "tampere-university"
+  ],
+  "state": "read"
+ },
+ "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "tampere-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10000",
+   "amount 12000",
+   "amount 2000"
+  ]
+ },
+ "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "tampere-scholarship"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10000",
+   "amount 12000",
+   "amount 2000"
+  ]
+ },
+ "https://www.tuwien.at/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "tu-wien"
+  ],
+  "state": "read"
+ },
+ "https://www.u-bordeaux.fr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-bordeaux"
+  ],
+  "state": "read"
+ },
+ "https://www.u-tokyo.ac.jp/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-tokyo"
+  ],
+  "state": "read"
+ },
+ "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-tokyo"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 13000",
+   "amount 14800",
+   "amount 2024",
+   "amount 23000",
+   "amount 28200",
+   "amount 282000",
+   "amount 28900",
+   "amount 30000",
+   "amount 346800",
+   "amount 4000",
+   "amount 520800",
+   "amount 535800",
+   "amount 642960",
+   "amount 7000",
+   "amount 804000",
+   "amount 84600",
+   "amount 9800"
+  ]
+ },
+ "https://www.uaeu.ac.ae/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "united-arab-emirates-university"
+  ],
+  "state": "read"
+ },
+ "https://www.ualberta.ca/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-alberta"
+  ],
+  "state": "read"
+ },
+ "https://www.ualberta.ca/en/admissions/media-library/uai-assets/docs/viewbook-2027-28/web-spreads/ua_viewbook_international_2027-28_web_spreads.pdf": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-alberta"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-10",
+   "amount 10000",
+   "amount 1033",
+   "amount 120000",
+   "amount 1309",
+   "amount 1335",
+   "amount 14863",
+   "amount 15000",
+   "amount 1598",
+   "amount 22795",
+   "amount 2482",
+   "amount 24998",
+   "amount 2672",
+   "amount 2800",
+   "amount 3300",
+   "amount 3700",
+   "amount 37882",
+   "amount 41391",
+   "amount 41980",
+   "amount 43088",
+   "amount 49107",
+   "amount 5000",
+   "amount 52700",
+   "amount 57000",
+   "amount 66232",
+   "amount 76220"
+  ]
+ },
+ "https://www.ualberta.ca/en/admissions/tuition-and-scholarships/international-entrance-scholarships/index.html": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "alberta-international-distinction"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10000",
+   "amount 100000",
+   "amount 120000",
+   "amount 15000",
+   "amount 28000",
+   "amount 5000",
+   "amount 56000"
+  ]
+ },
+ "https://www.uam.es/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "autonomous-university-of-madrid"
+  ],
+  "state": "read"
+ },
+ "https://www.ub.bw/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-botswana"
+  ],
+  "state": "read"
+ },
+ "https://www.ub.edu/school-economics/master-in-economics/": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-barcelona"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-06-08"
+  ]
+ },
+ "https://www.uba.ar/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-buenos-aires"
+  ],
+  "state": "read"
+ },
+ "https://www.ubbcluj.ro/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "babes-bolyai-university"
+  ],
+  "state": "read"
+ },
+ "https://www.ubc.ca/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-british-columbia"
+  ],
+  "state": "read"
+ },
+ "https://www.uc.cl/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "pontifical-catholic-university-of-chile"
+  ],
+  "state": "read"
+ },
+ "https://www.uc.pt/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-coimbra"
+  ],
+  "state": "by hand"
+ },
+ "https://www.ucad.sn/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "cheikh-anta-diop-university"
+  ],
+  "state": "read"
+ },
+ "https://www.ucalgary.ca/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-calgary"
+  ],
+  "state": "read"
+ },
+ "https://www.ucc.ie/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-college-cork"
+  ],
+  "state": "read"
+ },
+ "https://www.ucc.ie/en/financeoffice/fees/schedules/internationalundergraduatefees202728/": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-college-cork"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1000",
+   "amount 12414",
+   "amount 1500",
+   "amount 15514",
+   "amount 15600",
+   "amount 1600",
+   "amount 17200",
+   "amount 17214",
+   "amount 19514",
+   "amount 2000",
+   "amount 20314",
+   "amount 20914",
+   "amount 22200",
+   "amount 22814",
+   "amount 23314",
+   "amount 25214",
+   "amount 25614",
+   "amount 28014",
+   "amount 28314",
+   "amount 4814",
+   "amount 54414",
+   "amount 55214",
+   "amount 58614",
+   "amount 6714",
+   "amount 7314",
+   "amount 750",
+   "amount 8070",
+   "amount 9670"
+  ]
+ },
+ "https://www.ucd.ie/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-college-dublin"
+  ],
+  "state": "read"
+ },
+ "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/globalexcellencescholarships/": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "ucd-global-excellence"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-02-01",
+   "2027-02-05",
+   "2027-02-28",
+   "2027-03-31"
+  ]
+ },
+ "https://www.ucdavis.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-california-davis"
+  ],
+  "state": "read"
+ },
+ "https://www.uchicago.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-chicago"
+  ],
+  "state": "read"
+ },
+ "https://www.ucl.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-college-london"
+  ],
+  "state": "read"
+ },
+ "https://www.ucl.ac.uk/digital-presence-services/degree-fees-drupal/index.php?coursetype=undergraduate&year=2027": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-college-london"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10050",
+   "amount 16650",
+   "amount 20400",
+   "amount 22200",
+   "amount 30700",
+   "amount 33300",
+   "amount 36800",
+   "amount 40800",
+   "amount 44400",
+   "amount 48600",
+   "amount 5025",
+   "amount 59600",
+   "amount 6000",
+   "amount 72134"
+  ]
+ },
+ "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "ucl-global-masters"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-05-06",
+   "2027-05-22",
+   "amount 15000"
+  ]
+ },
+ "https://www.ucla.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-california-los-angeles"
+  ],
+  "state": "read"
+ },
+ "https://www.uclouvain.be/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "uclouvain"
+  ],
+  "state": "read"
+ },
+ "https://www.ucm.es/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "complutense-university-of-madrid"
+  ],
+  "state": "read"
+ },
+ "https://www.ucr.ac.cr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-costa-rica"
+  ],
+  "state": "read"
+ },
+ "https://www.ucsf.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-california-san-francisco"
+  ],
+  "state": "by hand"
+ },
+ "https://www.uct.ac.za/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-cape-town"
+  ],
+  "state": "read"
+ },
+ "https://www.ucy.ac.cy/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-cyprus"
+  ],
+  "state": "by hand"
+ },
+ "https://www.udi.no/en/want-to-apply/studies/studietillatelse/?c=bgd": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "NO"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 130745",
+   "amount 15488",
+   "amount 154880",
+   "amount 170368",
+   "amount 77440",
+   "amount 92928"
+  ]
+ },
+ "https://www.udsm.ac.tz/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-dar-es-salaam"
+  ],
+  "state": "read"
+ },
+ "https://www.ug.edu.gh/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-ghana"
+  ],
+  "state": "read"
+ },
+ "https://www.ugent.be/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "ghent-university"
+  ],
+  "state": "read"
+ },
+ "https://www.ugent.be/en/research/funding/globalsouth/master-mind": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "ghent-master-mind"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-03-01",
+   "amount 1229",
+   "amount 12557",
+   "amount 5375"
+  ]
+ },
+ "https://www.ugent.be/student/en/administration/tuition/tuition-fee-master-programme-not-advanced-and-masters-programme-in-teaching.htm/tuitionmasterteacher20272028.htm": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "BE",
+   "ghent-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 100",
+   "amount 103",
+   "amount 1229",
+   "amount 12557",
+   "amount 145",
+   "amount 2028",
+   "amount 2387",
+   "amount 317",
+   "amount 7361"
+  ]
+ },
+ "https://www.ugr.es/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-granada"
+  ],
+  "state": "read"
+ },
+ "https://www.ui.edu.ng/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-ibadan"
+  ],
+  "state": "read"
+ },
+ "https://www.uib.no/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-bergen"
+  ],
+  "state": "read"
+ },
+ "https://www.uibk.ac.at/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-innsbruck"
+  ],
+  "state": "read"
+ },
+ "https://www.uio.no/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-oslo"
+  ],
+  "state": "read"
+ },
+ "https://www.uio.no/english/studies/admission/tuition/table-of-costs/": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-oslo"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 24670",
+   "amount 30330",
+   "amount 34000",
+   "amount 49170"
+  ]
+ },
+ "https://www.uj.ac.za/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-johannesburg"
+  ],
+  "state": "read"
+ },
+ "https://www.ukm.my/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "universiti-kebangsaan-malaysia"
+  ],
+  "state": "read"
+ },
+ "https://www.uliege.be/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-liege"
+  ],
+  "state": "read"
+ },
+ "https://www.ulisboa.pt/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-lisbon"
+  ],
+  "state": "by hand"
+ },
+ "https://www.um.edu.mt/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-malta"
+  ],
+  "state": "read"
+ },
+ "https://www.um.edu.mt/international/students/workinginmalta/": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "MT"
+  ],
+  "state": "by hand"
+ },
+ "https://www.um.edu.mt/media/um/docs/directorates/finance/FeesNonEUStudents.pdf": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "MT",
+   "university-of-malta"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.um.edu.my/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "universiti-malaya"
+  ],
+  "state": "read"
+ },
+ "https://www.umontreal.ca/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "universite-de-montreal"
+  ],
+  "state": "read"
+ },
+ "https://www.umu.se/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "umea-university"
+  ],
+  "state": "read"
+ },
+ "https://www.umu.se/en/education/application-and-admission/scholarships/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "umea-scholarship"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 12000",
+   "amount 15000"
+  ]
+ },
+ "https://www.unam.edu.na/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-namibia"
+  ],
+  "state": "read"
+ },
+ "https://www.unam.mx/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "national-autonomous-university-of-mexico"
+  ],
+  "state": "read"
+ },
+ "https://www.unc.edu.ar/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "national-university-of-cordoba"
+  ],
+  "state": "read"
+ },
+ "https://www.unc.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-north-carolina-at-chapel-hill"
+  ],
+  "state": "read"
+ },
+ "https://www.uni-bonn.de/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-bonn"
+  ],
+  "state": "read"
+ },
+ "https://www.uni-goettingen.de/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-gottingen"
+  ],
+  "state": "read"
+ },
+ "https://www.uni-graz.at/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-graz"
+  ],
+  "state": "read"
+ },
+ "https://www.uni-heidelberg.de/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "heidelberg-university"
+  ],
+  "state": "read"
+ },
+ "https://www.uni-heidelberg.de/en/study/management-of-studies/semester-fees/tuition-fees-for-international-students": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "heidelberg-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1500"
+  ]
+ },
+ "https://www.uni-lj.si/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-ljubljana"
+  ],
+  "state": "read"
+ },
+ "https://www.uni-sofia.bg/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "sofia-university"
+  ],
+  "state": "read"
+ },
+ "https://www.uni-sofia.bg/index.php/eng/the_university/faculties/faculty_of_philosophy/degree_programmes/master_s_degree_programmes/faculty_of_philosophy/philosophy/philosophy_taught_in_english": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "sofia-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 3300",
+   "amount 3850",
+   "amount 842",
+   "amount 893"
+  ]
+ },
+ "https://www.uni.lu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-luxembourg"
+  ],
+  "state": "read"
+ },
+ "https://www.uni.lu/en/admissions/admission-criteria/": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "LU"
+  ],
+  "state": "by hand"
+ },
+ "https://www.uni.lu/life-en/financial-support/scholarships/guillaume-dupaix-international-masters-scholarship/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "guillaume-dupaix"
+  ],
+  "state": "by hand"
+ },
+ "https://www.uni2study.com/articles/cost-studying-thailand-vietnam-china-mekong-students": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "VN"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1400",
+   "amount 1600",
+   "amount 2500",
+   "amount 3000",
+   "amount 3500",
+   "amount 400",
+   "amount 5700"
+  ]
+ },
+ "https://www.uniandes.edu.co/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-the-andes"
+  ],
+  "state": "read"
+ },
+ "https://www.unibe.ch/studies/mobility/incoming/general_information/financial_matters/index_eng.html": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "CH"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1500"
+  ]
+ },
+ "https://www.unibo.it/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-bologna"
+  ],
+  "state": "read"
+ },
+ "https://www.unibocconi.it/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "bocconi-university"
+  ],
+  "state": "read"
+ },
+ "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/fees": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "IT",
+   "bocconi-university"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-08-25",
+   "2027-12-01",
+   "amount 100",
+   "amount 10620",
+   "amount 14160",
+   "amount 14400",
+   "amount 17700",
+   "amount 19200",
+   "amount 24000",
+   "amount 3540",
+   "amount 4800",
+   "amount 7080",
+   "amount 9600"
+  ]
+ },
+ "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2027-28": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "bocconi-merit"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-09-30",
+   "2027-10-30",
+   "2028-09-10"
+  ]
+ },
+ "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/graduate-women-award-ay-2027-28": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "bocconi-women"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-09-30",
+   "2028-09-10"
+  ]
+ },
+ "https://www.unige.ch/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-geneva"
+  ],
+  "state": "read"
+ },
+ "https://www.unige.ch/sciences/en/enseignements/formations/masters/excellencemasterfellowships": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "geneva-excellence"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.unil.ch/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-lausanne"
+  ],
+  "state": "read"
+ },
+ "https://www.unil.ch/unil/en/home/menuinst/etudier/mobilite-et-echange/etudiantes-et-etudiants-internationaux/etudiantes-internationaux-reguliers/bourse-de-master.html": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "unil-master"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1600",
+   "amount 200",
+   "amount 2000"
+  ]
+ },
+ "https://www.unimelb.edu.au/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-melbourne"
+  ],
+  "state": "read"
+ },
+ "https://www.unipd.it/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-padua"
+  ],
+  "state": "read"
+ },
+ "https://www.unipd.it/en/padua-international-excellence-scholarship-programme": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "padua-excellence"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 4000",
+   "amount 8000"
+  ]
+ },
+ "https://www.uniroma1.it/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "sapienza-university-of-rome"
+  ],
+  "state": "read"
+ },
+ "https://www.unist.ac.kr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "unist"
+  ],
+  "state": "read"
+ },
+ "https://www.unistra.fr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-strasbourg"
+  ],
+  "state": "read"
+ },
+ "https://www.unitn.it/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-trento"
+  ],
+  "state": "by hand"
+ },
+ "https://www.univ-grenoble-alpes.fr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "universite-grenoble-alpes"
+  ],
+  "state": "read"
+ },
+ "https://www.univ-msila.dz/site/announcement-of-the-study-in-saudi-arabia-scholarship-for-the-academic-year-2026-2027/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "study-in-saudi"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.universite-paris-saclay.fr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "universite-paris-saclay"
+  ],
+  "state": "read"
+ },
+ "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "paris-saclay-masters"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.universiteitleiden.nl/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "leiden-university"
+  ],
+  "state": "read"
+ },
+ "https://www.universiteitleiden.nl/en/education/admission-and-application/bachelors/tuition-fee": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "leiden-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10600",
+   "amount 14400",
+   "amount 14700",
+   "amount 18050",
+   "amount 19200",
+   "amount 2771",
+   "amount 28200",
+   "amount 3070",
+   "amount 31400"
+  ]
+ },
+ "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "leiden-lexs"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10000",
+   "amount 15000",
+   "amount 17500",
+   "amount 18500",
+   "amount 19000"
+  ]
+ },
+ "https://www.universityofgalway.ie/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-galway"
+  ],
+  "state": "read"
+ },
+ "https://www.universityofgalway.ie/courses/fees-and-funding/fees.html": {
+  "last": "2026-12-25",
+  "kind": "country",
+  "for": [
+   "IE",
+   "university-of-galway"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1000",
+   "amount 10650",
+   "amount 1070",
+   "amount 10840",
+   "amount 11140",
+   "amount 11150",
+   "amount 11250",
+   "amount 11340",
+   "amount 11850",
+   "amount 12150",
+   "amount 12840",
+   "amount 1340",
+   "amount 13601",
+   "amount 14250",
+   "amount 1440",
+   "amount 14440",
+   "amount 14500",
+   "amount 14640",
+   "amount 14940",
+   "amount 150",
+   "amount 15000",
+   "amount 15140",
+   "amount 15440",
+   "amount 16150",
+   "amount 16300",
+   "amount 16350",
+   "amount 16405",
+   "amount 16440",
+   "amount 16450",
+   "amount 17440",
+   "amount 17940",
+   "amount 18300",
+   "amount 1840",
+   "amount 18405",
+   "amount 18440",
+   "amount 18450",
+   "amount 18940",
+   "amount 18950",
+   "amount 190",
+   "amount 19000",
+   "amount 19150",
+   "amount 1940",
+   "amount 19440",
+   "amount 19450",
+   "amount 195",
+   "amount 19500",
+   "amount 19640",
+   "amount 19750",
+   "amount 19900",
+   "amount 19950",
+   "amount 200",
+   "amount 20040",
+   "amount 20050",
+   "amount 20550",
+   "amount 20650",
+   "amount 21150",
+   "amount 21350",
+   "amount 2140",
+   "amount 21450",
+   "amount 22250",
+   "amount 22350",
+   "amount 22640",
+   "amount 22650",
+   "amount 23150",
+   "amount 2350",
+   "amount 2405",
+   "amount 24800",
+   "amount 24890",
+   "amount 2570",
+   "amount 2590",
+   "amount 2620",
+   "amount 26790",
+   "amount 27640",
+   "amount 2770",
+   "amount 28000",
+   "amount 28140",
+   "amount 28350",
+   "amount 28450",
+   "amount 28640",
+   "amount 28950",
+   "amount 2900",
+   "amount 29450",
+   "amount 29550",
+   "amount 3005",
+   "amount 30050",
+   "amount 30250",
+   "amount 3090",
+   "amount 3248",
+   "amount 3265",
+   "amount 3320",
+   "amount 3400",
+   "amount 350",
+   "amount 3550",
+   "amount 35550",
+   "amount 3726",
+   "amount 3926",
+   "amount 4000",
+   "amount 4100",
+   "amount 4120",
+   "amount 4140",
+   "amount 4175",
+   "amount 4190",
+   "amount 4243",
+   "amount 4300",
+   "amount 4325",
+   "amount 4420",
+   "amount 4490",
+   "amount 4565",
+   "amount 4570",
+   "amount 4600",
+   "amount 4756",
+   "amount 4918",
+   "amount 500",
+   "amount 5050",
+   "amount 5100",
+   "amount 5140",
+   "amount 55000",
+   "amount 5518",
+   "amount 5748",
+   "amount 5750"
+  ]
+ },
+ "https://www.univie.ac.at/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-vienna"
+  ],
+  "state": "read"
+ },
+ "https://www.unizg.hr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-zagreb"
+  ],
+  "state": "read"
+ },
+ "https://www.unl.pt/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "nova-university-lisbon"
+  ],
+  "state": "by hand"
+ },
+ "https://www.uns.ac.rs/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-novi-sad"
+  ],
+  "state": "read"
+ },
+ "https://www.unsw.edu.au/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "unsw-sydney"
+  ],
+  "state": "read"
+ },
+ "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours?studentType=international": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "unsw-sydney"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1000",
+   "amount 105000",
+   "amount 277500",
+   "amount 39000",
+   "amount 64500",
+   "amount 8500"
+  ]
+ },
+ "https://www.unza.zm/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-zambia"
+  ],
+  "state": "read"
+ },
+ "https://www.uoa.gr/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "national-and-kapodistrian-university-of-athens"
+  ],
+  "state": "read"
+ },
+ "https://www.uom.ac.mu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-mauritius"
+  ],
+  "state": "read"
+ },
+ "https://www.uonbi.ac.ke/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-nairobi"
+  ],
+  "state": "by hand"
+ },
+ "https://www.uottawa.ca/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-ottawa"
+  ],
+  "state": "read"
+ },
+ "https://www.up.ac.za/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-pretoria"
+  ],
+  "state": "read"
+ },
+ "https://www.up.pt/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-porto"
+  ],
+  "state": "read"
+ },
+ "https://www.upenn.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-pennsylvania"
+  ],
+  "state": "read"
+ },
+ "https://www.upf.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "pompeu-fabra-university"
+  ],
+  "state": "by hand"
+ },
+ "https://www.upm.edu.my/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "universiti-putra-malaysia"
+  ],
+  "state": "read"
+ },
+ "https://www.uq.edu.au/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-queensland"
+  ],
+  "state": "by hand"
+ },
+ "https://www.usc.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-southern-california"
+  ],
+  "state": "read"
+ },
+ "https://www.usfq.edu.ec/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "san-francisco-university-of-quito"
+  ],
+  "state": "read"
+ },
+ "https://www.usm.my/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "universiti-sains-malaysia"
+  ],
+  "state": "read"
+ },
+ "https://www.usp.ac.fj/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-the-south-pacific"
+  ],
+  "state": "read"
+ },
+ "https://www.usp.ac.fj/research/pg-affairs/post-graduate-scholarships/pacific-scholarship-for-excellence-in-research-innovation-pseri/": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "usp-pseri"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-05",
+   "amount 10883",
+   "amount 1942",
+   "amount 21600",
+   "amount 24000",
+   "amount 750"
+  ]
+ },
+ "https://www.utexas.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-texas-at-austin"
+  ],
+  "state": "read"
+ },
+ "https://www.utm.my/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "universiti-teknologi-malaysia"
+  ],
+  "state": "read"
+ },
+ "https://www.utoronto.ca/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-toronto"
+  ],
+  "state": "read"
+ },
+ "https://www.uts.edu.au/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-technology-sydney"
+  ],
+  "state": "read"
+ },
+ "https://www.utu.fi/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-turku"
+  ],
+  "state": "read"
+ },
+ "https://www.utu.fi/en/study-at-utu/financial-matters-degree-students": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-turku"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 12000",
+   "amount 200",
+   "amount 230",
+   "amount 250",
+   "amount 270",
+   "amount 290",
+   "amount 300",
+   "amount 450",
+   "amount 500",
+   "amount 550",
+   "amount 600",
+   "amount 800",
+   "amount 900",
+   "amount 9600"
+  ]
+ },
+ "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "turku-scholarship"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 1000",
+   "amount 10000",
+   "amount 12000",
+   "amount 1500",
+   "amount 2000"
+  ]
+ },
+ "https://www.utwente.nl/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-twente"
+  ],
+  "state": "read"
+ },
+ "https://www.utwente.nl/en/education/bachelor/tuition-fees/": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-twente"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 12300",
+   "amount 12652",
+   "amount 1311",
+   "amount 16400",
+   "amount 16869",
+   "amount 19640",
+   "amount 19904",
+   "amount 239",
+   "amount 244",
+   "amount 2694",
+   "amount 2771",
+   "amount 5388",
+   "amount 561",
+   "amount 750"
+  ]
+ },
+ "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "twente-uts"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-04-01",
+   "amount 22000",
+   "amount 3000"
+  ]
+ },
+ "https://www.uu.nl/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "utrecht-university"
+  ],
+  "state": "read"
+ },
+ "https://www.uu.nl/en/masters/international-relations-historical/tuition-fees-and-financial-support": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "utrecht-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 21342",
+   "amount 22000",
+   "amount 2694",
+   "amount 2771"
+  ]
+ },
+ "https://www.uu.se/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "uppsala-university"
+  ],
+  "state": "read"
+ },
+ "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "uppsala-global"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-02-01"
+  ]
+ },
+ "https://www.uu.se/en/study/programme/masters-programme-computer-science": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "uppsala-university"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-15",
+   "2027-08-30",
+   "2028-06-04",
+   "2029-06-03",
+   "amount 300000",
+   "amount 75000"
+  ]
+ },
+ "https://www.uv.es/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-valencia"
+  ],
+  "state": "read"
+ },
+ "https://www.uva.nl/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-amsterdam"
+  ],
+  "state": "read"
+ },
+ "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/scholarships": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "amsterdam-merit"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.uwa.edu.au/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-western-australia"
+  ],
+  "state": "read"
+ },
+ "https://www.vanderbilt.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "vanderbilt-university"
+  ],
+  "state": "read"
+ },
+ "https://www.viaa.gov.lv/en/latvian-state-scholarships": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "latvia-state"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.vliruos.be/en/scholarships": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "vlir-uos-icp"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.vu.lt/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "vilnius-university"
+  ],
+  "state": "read"
+ },
+ "https://www.waseda.jp/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "waseda-university"
+  ],
+  "state": "by hand"
+ },
+ "https://www.washington.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-washington"
+  ],
+  "state": "read"
+ },
+ "https://www.westminster.ac.uk/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-westminster"
+  ],
+  "state": "read"
+ },
+ "https://www.westminster.ac.uk/economics-courses/2027-28/september/full-time/economics-bsc-honours": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "university-of-westminster"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 10050",
+   "amount 19000",
+   "amount 4500"
+  ]
+ },
+ "https://www.westminster.ac.uk/study/fees-and-funding/scholarships": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "westminster-great",
+   "westminster-sanctuary"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-01",
+   "2027-04-16",
+   "2027-06-07",
+   "2027-06-11",
+   "2027-06-28",
+   "2027-07-01",
+   "2027-07-02",
+   "2027-08-09",
+   "2027-09-01",
+   "amount 1000",
+   "amount 10000",
+   "amount 2000",
+   "amount 3000",
+   "amount 4500",
+   "amount 5000"
+  ]
+ },
+ "https://www.wgtn.ac.nz/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "victoria-university-of-wellington"
+  ],
+  "state": "read"
+ },
+ "https://www.wgtn.ac.nz/scholarships/current/wellington-doctoral-scholarships": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "wellington-doctoral"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 32000"
+  ]
+ },
+ "https://www.wgtn.ac.nz/students/money/fees/international": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "victoria-university-of-wellington"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.wisc.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-wisconsin-madison"
+  ],
+  "state": "read"
+ },
+ "https://www.wits.ac.za/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-the-witwatersrand"
+  ],
+  "state": "read"
+ },
+ "https://www.wits.ac.za/internationalstudents/immigration-information/faqs/": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "ZA"
+  ],
+  "state": "read",
+  "facts": []
+ },
+ "https://www.wlu.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "washington-and-lee-university"
+  ],
+  "state": "read"
+ },
+ "https://www.wlu.edu/admissions/financial-aid/types-of-aid/international-student-aid": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "washington-lee-aid"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-15",
+   "2027-02-15"
+  ]
+ },
+ "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "jj-wbgsp"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-02-26",
+   "2027-05-21",
+   "amount 600"
+  ]
+ },
+ "https://www.wur.nl/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "wageningen-university"
+  ],
+  "state": "read"
+ },
+ "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors": {
+  "last": "2026-12-25",
+  "kind": "tuition",
+  "for": [
+   "wageningen-university"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 101466",
+   "amount 18300",
+   "amount 18800",
+   "amount 19300",
+   "amount 2250",
+   "amount 254",
+   "amount 2694",
+   "amount 2775",
+   "amount 2850",
+   "amount 3402",
+   "amount 41400",
+   "amount 51969"
+  ]
+ },
+ "https://www.yale.edu/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "yale-university"
+  ],
+  "state": "read"
+ },
+ "https://www.yorku.ca/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "york-university"
+  ],
+  "state": "read"
+ },
+ "https://www.zju.edu.cn/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "zhejiang-university"
+  ],
+  "state": "read"
+ },
+ "https://www2.fundsforngos.org/education/cfas-government-of-ireland-international-education-scholarships/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "goi-ies"
+  ],
+  "state": "by hand"
+ },
+ "https://www2.fundsforngos.org/individuals/fulbright-foreign-student-program-bangladesh/": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "fulbright-foreign-student"
+  ],
+  "state": "by hand"
+ },
+ "https://www4.gsid.nagoya-u.ac.jp/_wp/wp-content/uploads/2026/02/ADB_JSP_information2027-1.pdf": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "adb-jsp"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-04-01",
+   "amount 25000",
+   "amount 50000"
+  ]
+ },
+ "https://www4.uib.no/en/studies/admission-and-application/tuition-fee-for-international-students": {
+  "last": "2026-12-24",
+  "kind": "country",
+  "for": [
+   "NO"
+  ],
+  "state": "read",
+  "facts": [
+   "amount 204000",
+   "amount 234000"
+  ]
+ },
+ "https://www5.usp.br/": {
+  "last": "2026-12-24",
+  "kind": "homepage",
+  "for": [
+   "university-of-sao-paulo"
+  ],
+  "state": "read"
+ },
+ "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm": {
+  "last": "2026-12-24",
+  "kind": "opportunity",
+  "for": [
+   "yenching-academy"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-08"
+  ]
+ },
+ "https://you.ubc.ca/applying-ubc/dates-deadlines/": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "ubc-international-scholars"
+  ],
+  "state": "read",
+  "facts": [
+   "2027-01-15",
+   "2027-01-31",
+   "2027-02-15",
+   "2027-03-15",
+   "2027-05-01",
+   "2027-05-15",
+   "2027-05-31",
+   "2027-06-01",
+   "2027-06-30",
+   "2027-07-01",
+   "2027-07-25",
+   "2027-08-01",
+   "2027-08-15",
+   "2027-08-20",
+   "2027-09-15"
+  ]
+ },
+ "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "ubc-international-scholars"
+  ],
+  "state": "read",
+  "facts": []
+ }
+}

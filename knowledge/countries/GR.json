@@ -1,0 +1,28 @@
+{
+  "code": "GR",
+  "tier": 2,
+  "summary": "A national portal lists the English-taught degrees at Greek public universities.",
+  "portal": "https://studyingreece.edu.gr/",
+  "tuition": [],
+  "visaFee": {
+    "min": 90,
+    "currency": "EUR",
+    "per": "once",
+    "note": "Long-stay study visa"
+  },
+  "gaps": [
+    "Tuition",
+    "Funds you must show: official pages disagree",
+    "Living costs",
+    "Work rights"
+  ],
+  "sources": [
+    {
+      "url": "https://en.interel.uoa.gr/fileadmin/depts/interel.uoa.gr/www/uploads/erasmus_en/2024-2025/Visa_and_Residence_Permit_Guide_for_students.pdf",
+      "title": "Visa and residence permit guide for students",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "intakes": []
+}

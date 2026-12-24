@@ -4,7 +4,7 @@
   "summary": "Old public universities, English-taught degrees and government awards for foreign students.",
   "portal": "https://www.universitaly.it/",
   "gaps": [
-    "Tuition range",
+    "National tuition range",
     "Living costs",
     "Visa fee"
   ],
@@ -20,6 +20,18 @@
       "title": "Italy student visa 2026-27",
       "kind": "secondary",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/laurea-laurea-magistrale-and-single-cycle-programmes",
+      "title": "Politecnico di Milano fees",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/fees",
+      "title": "Bocconi bachelor's fees",
+      "kind": "official",
+      "checked": "2026-12-24"
     }
   ],
   "proofOfFunds": {
@@ -28,5 +40,26 @@
     "per": "year",
     "note": "From the 2026/2027 academic year, excluding tuition"
   },
-  "workRights": "Up to 20 hours a week, according to a secondary source."
+  "workRights": "Up to 20 hours a week, according to a secondary source.",
+  "tuition": [
+    {
+      "label": "Politecnico di Milano, depends on family income",
+      "amount": {
+        "min": 880.04,
+        "max": 3883.04,
+        "currency": "EUR",
+        "per": "year",
+        "note": "Depends on family income. First instalment plus up to 3,003"
+      }
+    },
+    {
+      "label": "Bocconi University, private",
+      "amount": {
+        "min": 17700,
+        "currency": "EUR",
+        "per": "year",
+        "note": "Bachelor's, 2027-28"
+      }
+    }
+  ]
 }

@@ -1,0 +1,28 @@
+{
+  "code": "LU",
+  "tier": 2,
+  "summary": "One public university, in a small country with high living costs.",
+  "portal": "https://www.uni.lu/en/",
+  "tuition": [],
+  "proofOfFunds": {
+    "min": 18652,
+    "currency": "EUR",
+    "per": "year",
+    "note": "2026 figure"
+  },
+  "gaps": [
+    "Tuition",
+    "Living costs",
+    "Work rights",
+    "Visa fee"
+  ],
+  "sources": [
+    {
+      "url": "https://www.uni.lu/en/admissions/admission-criteria/",
+      "title": "University of Luxembourg: admission criteria",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "intakes": []
+}

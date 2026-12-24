@@ -1,0 +1,32 @@
+{
+  "code": "ID",
+  "tier": 2,
+  "summary": "International bachelor's programmes in English at the leading public universities.",
+  "tuition": [
+    {
+      "label": "International bachelor's at Gadjah Mada University",
+      "amount": {
+        "min": 25000000,
+        "max": 46500000,
+        "currency": "IDR",
+        "per": "semester",
+        "note": "By subject. A one-time development fee is added"
+      }
+    }
+  ],
+  "gaps": [
+    "Living costs",
+    "Visa fee",
+    "Funds you must show",
+    "Work rights"
+  ],
+  "sources": [
+    {
+      "url": "https://admissions.ugm.ac.id/v26/international-applicants-foreign/information/tuition-fee/",
+      "title": "Gadjah Mada University: tuition for foreign applicants",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "intakes": []
+}
