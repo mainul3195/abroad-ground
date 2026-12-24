@@ -12,11 +12,9 @@ export function Nav() {
   return (
     <header className="sticky top-0 z-50 h-14 border-b border-black/5 bg-paper/75 backdrop-blur-xl backdrop-saturate-150 [@media(prefers-reduced-transparency:reduce)]:bg-paper">
       <div className="wrap flex h-full items-center justify-between gap-x-4">
-        <Link href="/" className="flex min-h-11 items-center gap-2.5 text-lg font-bold [font-stretch:118%]">
-          <svg aria-hidden width="26" height="26" viewBox="0 0 26 26">
-            <circle cx="13" cy="13" r="12" fill="#2e86a8" />
-            <path d="M4 9c4-1 5 2 8 1s2-5 6-6a12 12 0 0 0-14 5zM10 24c0-4 3-4 4-7s5-3 10-2a12 12 0 0 1-14 9z" fill="#f1cd6c" />
-          </svg>
+        <Link href="/" className="flex shrink-0 min-h-11 items-center gap-2.5 text-lg font-bold [font-stretch:118%]">
+          {/* eslint-disable-next-line @next/next/no-img-element -- a small vector file, nothing to optimise */}
+          <img src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/icon.svg`} alt="" width={36} height={36} className="-mx-1 size-9 max-w-none" />
           <span className="max-[27rem]:sr-only">Abroad Ground</span>
         </Link>
         <nav aria-label="Main" className="min-w-0">
