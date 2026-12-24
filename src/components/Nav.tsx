@@ -3,7 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { usePrefs } from "@/lib/store";
 
-const LINKS = [["/find", "Find"], ["/compare", "Compare"], ["/prepare", "Prepare"], ["/saved", "Saved"]] as const;
+const LINKS = [["/find", "Find"], ["/rankings", "Rankings"], ["/compare", "Compare"], ["/prepare", "Prepare"], ["/saved", "Saved"]] as const;
 
 export function Nav() {
   const path = usePathname().replace(/\/$/, "");
@@ -19,14 +19,14 @@ export function Nav() {
           </svg>
           <span className="max-[27rem]:sr-only">Abroad Ground</span>
         </Link>
-        <nav aria-label="Main">
-          <ul className="-ml-2.5 flex gap-0.5 sm:ml-0 sm:gap-2">
+        <nav aria-label="Main" className="min-w-0">
+          <ul className="flex overflow-x-auto [scrollbar-width:none] sm:gap-2">
             {LINKS.map(([href, label]) => (
               <li key={href}>
                 <Link
                   href={href}
                   aria-current={path === href ? "page" : undefined}
-                  className="flex min-h-10 items-center rounded-full px-3.5 font-medium hover:bg-sunk aria-[current=page]:bg-sunk max-sm:px-2"
+                  className="flex min-h-10 items-center rounded-full px-3.5 font-medium hover:bg-sunk aria-[current=page]:bg-sunk max-sm:px-[0.4rem] max-sm:text-[0.9rem]"
                 >
                   {label}
                   {href === "/saved" && saved > 0 && <span className="ml-1.5">({saved})</span>}

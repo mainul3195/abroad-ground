@@ -102,7 +102,8 @@ export default async function CountryPage({ params }: Props) {
       {unis.length > 0 && (
         <section id="universities" className="scroll-mt-16 bg-surface py-16">
           <div className="wrap [&>*]:max-w-[62rem]">
-            <h2 className="mb-5 text-3xl">Universities to look at</h2>
+            <h2 className="text-3xl">Universities to look at</h2>
+            <p className="mb-5 mt-2"><Link className="link" href={`/rankings?to=${code}`}>See how they rank</Link></p>
             <ul className="grid gap-x-10 sm:grid-cols-2">
               {unis.map((u) => (
                 <li key={u.id} className="border-t-[1.5px] border-line py-3.5">

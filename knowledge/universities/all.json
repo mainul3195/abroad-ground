@@ -2010,6 +2010,21 @@
     ]
   },
   {
+    "id": "hebrew-university-of-jerusalem",
+    "name": "Hebrew University of Jerusalem",
+    "country": "IL",
+    "city": "Jerusalem",
+    "url": "https://en.huji.ac.il/",
+    "sources": [
+      {
+        "url": "https://en.huji.ac.il/",
+        "title": "Hebrew University of Jerusalem website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
     "id": "cairo-university",
     "name": "Cairo University",
     "country": "EG",
@@ -2160,6 +2175,21 @@
     ]
   },
   {
+    "id": "university-of-rwanda",
+    "name": "University of Rwanda",
+    "country": "RW",
+    "city": "Kigali",
+    "url": "https://ur.ac.rw/",
+    "sources": [
+      {
+        "url": "https://ur.ac.rw/",
+        "title": "University of Rwanda website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
     "id": "addis-ababa-university",
     "name": "Addis Ababa University",
     "country": "ET",
@@ -2199,6 +2229,21 @@
       {
         "url": "https://unicamp.br/",
         "title": "State University of Campinas website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-buenos-aires",
+    "name": "University of Buenos Aires",
+    "country": "AR",
+    "city": "Buenos Aires",
+    "url": "https://www.uba.ar/",
+    "sources": [
+      {
+        "url": "https://www.uba.ar/",
+        "title": "University of Buenos Aires website",
         "kind": "official",
         "checked": "2026-12-24"
       }
@@ -4065,6 +4110,21 @@
     ]
   },
   {
+    "id": "bandung-institute-of-technology",
+    "name": "Bandung Institute of Technology",
+    "country": "ID",
+    "city": "Bandung",
+    "url": "https://www.itb.ac.id/",
+    "sources": [
+      {
+        "url": "https://www.itb.ac.id/",
+        "title": "Bandung Institute of Technology website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
     "id": "vinuniversity",
     "name": "VinUniversity",
     "country": "VN",
@@ -4620,15 +4680,480 @@
     ]
   },
   {
-    "id": "hebrew-university-of-jerusalem",
-    "name": "Hebrew University of Jerusalem",
-    "country": "IL",
-    "city": "Jerusalem",
-    "url": "https://en.huji.ac.il/",
+    "id": "california-institute-of-technology",
+    "name": "California Institute of Technology",
+    "country": "US",
+    "city": "Pasadena, California",
+    "url": "https://www.caltech.edu/",
     "sources": [
       {
-        "url": "https://en.huji.ac.il/",
-        "title": "Hebrew University of Jerusalem website",
+        "url": "https://www.caltech.edu/",
+        "title": "California Institute of Technology website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-pennsylvania",
+    "name": "University of Pennsylvania",
+    "country": "US",
+    "city": "Philadelphia, Pennsylvania",
+    "url": "https://www.upenn.edu/",
+    "sources": [
+      {
+        "url": "https://www.upenn.edu/",
+        "title": "University of Pennsylvania website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "cornell-university",
+    "name": "Cornell University",
+    "country": "US",
+    "city": "Ithaca, New York",
+    "url": "https://www.cornell.edu/",
+    "sources": [
+      {
+        "url": "https://www.cornell.edu/",
+        "title": "Cornell University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "johns-hopkins-university",
+    "name": "Johns Hopkins University",
+    "country": "US",
+    "city": "Baltimore, Maryland",
+    "url": "https://www.jhu.edu/",
+    "sources": [
+      {
+        "url": "https://www.jhu.edu/",
+        "title": "Johns Hopkins University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-chicago",
+    "name": "University of Chicago",
+    "country": "US",
+    "city": "Chicago, Illinois",
+    "url": "https://www.uchicago.edu/",
+    "sources": [
+      {
+        "url": "https://www.uchicago.edu/",
+        "title": "University of Chicago website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "northwestern-university",
+    "name": "Northwestern University",
+    "country": "US",
+    "city": "Evanston, Illinois",
+    "url": "https://www.northwestern.edu/",
+    "sources": [
+      {
+        "url": "https://www.northwestern.edu/",
+        "title": "Northwestern University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-california-los-angeles",
+    "name": "University of California, Los Angeles",
+    "country": "US",
+    "city": "Los Angeles, California",
+    "url": "https://www.ucla.edu/",
+    "sources": [
+      {
+        "url": "https://www.ucla.edu/",
+        "title": "University of California, Los Angeles website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-california-san-diego",
+    "name": "University of California, San Diego",
+    "country": "US",
+    "city": "San Diego, California",
+    "url": "https://ucsd.edu/",
+    "sources": [
+      {
+        "url": "https://ucsd.edu/",
+        "title": "University of California, San Diego website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "new-york-university",
+    "name": "New York University",
+    "country": "US",
+    "city": "New York, New York",
+    "url": "https://www.nyu.edu/",
+    "sources": [
+      {
+        "url": "https://www.nyu.edu/",
+        "title": "New York University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "pennsylvania-state-university",
+    "name": "Pennsylvania State University",
+    "country": "US",
+    "city": "University Park, Pennsylvania",
+    "url": "https://www.psu.edu/",
+    "sources": [
+      {
+        "url": "https://www.psu.edu/",
+        "title": "Pennsylvania State University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "boston-university",
+    "name": "Boston University",
+    "country": "US",
+    "city": "Boston, Massachusetts",
+    "url": "https://www.bu.edu/",
+    "sources": [
+      {
+        "url": "https://www.bu.edu/",
+        "title": "Boston University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "universite-psl",
+    "name": "Université PSL",
+    "country": "FR",
+    "city": "Paris",
+    "url": "https://psl.eu/",
+    "sources": [
+      {
+        "url": "https://psl.eu/",
+        "title": "Université PSL website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "freie-universitat-berlin",
+    "name": "Freie Universität Berlin",
+    "country": "DE",
+    "city": "Berlin",
+    "url": "https://www.fu-berlin.de/",
+    "sources": [
+      {
+        "url": "https://www.fu-berlin.de/",
+        "title": "Freie Universität Berlin website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "queen-mary-university-of-london",
+    "name": "Queen Mary University of London",
+    "country": "GB",
+    "city": "London",
+    "url": "https://www.qmul.ac.uk/",
+    "sources": [
+      {
+        "url": "https://www.qmul.ac.uk/",
+        "title": "Queen Mary University of London website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-technology-sydney",
+    "name": "University of Technology Sydney",
+    "country": "AU",
+    "city": "Sydney",
+    "url": "https://www.uts.edu.au/",
+    "sources": [
+      {
+        "url": "https://www.uts.edu.au/",
+        "title": "University of Technology Sydney website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "rmit-university",
+    "name": "RMIT University",
+    "country": "AU",
+    "city": "Melbourne",
+    "url": "https://www.rmit.edu.au/",
+    "sources": [
+      {
+        "url": "https://www.rmit.edu.au/",
+        "title": "RMIT University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "institute-of-science-tokyo",
+    "name": "Institute of Science Tokyo",
+    "country": "JP",
+    "city": "Tokyo",
+    "url": "https://www.isct.ac.jp/",
+    "sources": [
+      {
+        "url": "https://www.isct.ac.jp/",
+        "title": "Institute of Science Tokyo website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "sungkyunkwan-university",
+    "name": "Sungkyunkwan University",
+    "country": "KR",
+    "city": "Seoul",
+    "url": "https://www.skku.edu/",
+    "sources": [
+      {
+        "url": "https://www.skku.edu/",
+        "title": "Sungkyunkwan University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-wisconsin-madison",
+    "name": "University of Wisconsin-Madison",
+    "country": "US",
+    "city": "Madison, Wisconsin",
+    "url": "https://www.wisc.edu/",
+    "sources": [
+      {
+        "url": "https://www.wisc.edu/",
+        "title": "University of Wisconsin-Madison website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-california-san-francisco",
+    "name": "University of California, San Francisco",
+    "country": "US",
+    "city": "San Francisco, California",
+    "url": "https://www.ucsf.edu/",
+    "sources": [
+      {
+        "url": "https://www.ucsf.edu/",
+        "title": "University of California, San Francisco website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-north-carolina-at-chapel-hill",
+    "name": "University of North Carolina at Chapel Hill",
+    "country": "US",
+    "city": "Chapel Hill, North Carolina",
+    "url": "https://www.unc.edu/",
+    "sources": [
+      {
+        "url": "https://www.unc.edu/",
+        "title": "University of North Carolina at Chapel Hill website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "washington-university-in-st-louis",
+    "name": "Washington University in St. Louis",
+    "country": "US",
+    "city": "St. Louis, Missouri",
+    "url": "https://washu.edu/",
+    "sources": [
+      {
+        "url": "https://washu.edu/",
+        "title": "Washington University in St. Louis website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-minnesota-twin-cities",
+    "name": "University of Minnesota Twin Cities",
+    "country": "US",
+    "city": "Minneapolis, Minnesota",
+    "url": "https://twin-cities.umn.edu/",
+    "sources": [
+      {
+        "url": "https://twin-cities.umn.edu/",
+        "title": "University of Minnesota Twin Cities website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-southern-california",
+    "name": "University of Southern California",
+    "country": "US",
+    "city": "Los Angeles, California",
+    "url": "https://www.usc.edu/",
+    "sources": [
+      {
+        "url": "https://www.usc.edu/",
+        "title": "University of Southern California website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-california-davis",
+    "name": "University of California, Davis",
+    "country": "US",
+    "city": "Davis, California",
+    "url": "https://www.ucdavis.edu/",
+    "sources": [
+      {
+        "url": "https://www.ucdavis.edu/",
+        "title": "University of California, Davis website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-maryland-college-park",
+    "name": "University of Maryland, College Park",
+    "country": "US",
+    "city": "College Park, Maryland",
+    "url": "https://umd.edu/",
+    "sources": [
+      {
+        "url": "https://umd.edu/",
+        "title": "University of Maryland, College Park website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-colorado-boulder",
+    "name": "University of Colorado Boulder",
+    "country": "US",
+    "city": "Boulder, Colorado",
+    "url": "https://www.colorado.edu/",
+    "sources": [
+      {
+        "url": "https://www.colorado.edu/",
+        "title": "University of Colorado Boulder website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "ohio-state-university",
+    "name": "Ohio State University",
+    "country": "US",
+    "city": "Columbus, Ohio",
+    "url": "https://www.osu.edu/",
+    "sources": [
+      {
+        "url": "https://www.osu.edu/",
+        "title": "Ohio State University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "vanderbilt-university",
+    "name": "Vanderbilt University",
+    "country": "US",
+    "city": "Nashville, Tennessee",
+    "url": "https://www.vanderbilt.edu/",
+    "sources": [
+      {
+        "url": "https://www.vanderbilt.edu/",
+        "title": "Vanderbilt University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "dartmouth-college",
+    "name": "Dartmouth College",
+    "country": "US",
+    "city": "Hanover, New Hampshire",
+    "url": "https://home.dartmouth.edu/",
+    "sources": [
+      {
+        "url": "https://home.dartmouth.edu/",
+        "title": "Dartmouth College website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "rice-university",
+    "name": "Rice University",
+    "country": "US",
+    "city": "Houston, Texas",
+    "url": "https://www.rice.edu/",
+    "sources": [
+      {
+        "url": "https://www.rice.edu/",
+        "title": "Rice University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "karolinska-institute",
+    "name": "Karolinska Institute",
+    "country": "SE",
+    "city": "Stockholm",
+    "url": "https://ki.se/",
+    "sources": [
+      {
+        "url": "https://ki.se/",
+        "title": "Karolinska Institute website",
         "kind": "official",
         "checked": "2026-12-24"
       }

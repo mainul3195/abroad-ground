@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { z } from "zod";
-import { Comment, Country, Opportunity, University } from "../src/lib/schema";
+import { Comment, Country, Opportunity, Rankings, University } from "../src/lib/schema";
 
 const root = path.join(import.meta.dirname, "..", "knowledge");
 let failures = 0;
@@ -36,6 +36,22 @@ check("countries", Country, false);
 check("opportunities", Opportunity, true);
 check("universities", University, true);
 check("comments", Comment, true);
+const rankings = Rankings.safeParse(JSON.parse(fs.readFileSync(path.join(root, "rankings.json"), "utf8")));
+if (!rankings.success) {
+  failures++;
+  console.error(`✗ rankings.json\n${z.prettifyError(rankings.error)}`);
+} else {
+  const copied = new Set(rankings.data.sources.filter((s) => s.table).map((s) => s.id));
+  for (const [id, ranks] of Object.entries(rankings.data.ranks)) {
+    links.push(["rankings.json", id]);
+    for (const source of Object.keys(ranks) as (keyof typeof ranks)[]) {
+      if (copied.has(source)) continue;
+      failures++;
+      console.error(`✗ rankings.json ${id} copies ${source}, which does not allow it`);
+    }
+  }
+  counts.rankings = Object.keys(rankings.data.ranks).length;
+}
 for (const [label, id] of links) {
   if (!ids.has(`universities:${id}`)) {
     failures++;

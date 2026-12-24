@@ -3,9 +3,10 @@ import { HomeLists } from "@/components/HomeLists";
 import { CostSlider, type MonthlyCost } from "@/components/home/CostSlider";
 import { Departures } from "@/components/home/Departures";
 import { Postcards } from "@/components/home/Postcards";
+import { RankingGuide } from "@/components/home/RankingGuide";
 import { StartPlanner } from "@/components/home/StartPlanner";
 import { Story } from "@/components/home/Story";
-import { comments, countryFacts, opportunities, universities } from "@/lib/data";
+import { comments, countryFacts, opportunities, rankings, universities } from "@/lib/data";
 
 /** Only amounts given by the month or year can be compared. One-off bank balances cannot. */
 const costs = [...countryFacts.values()].flatMap((c): MonthlyCost[] => {
@@ -29,6 +30,7 @@ export default function Home() {
       <Explorer opportunities={opportunities} />
       <CostSlider costs={costs} />
       <Departures opportunities={opportunities} />
+      <RankingGuide sources={rankings.sources} />
       <StartPlanner />
       <Postcards comments={mixed} />
       <HomeLists opportunities={opportunities} withFacts={[...countryFacts.keys()]} />

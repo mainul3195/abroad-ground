@@ -31,6 +31,7 @@ python3 -I scripts/links.py       # finds dead source links (about a minute)
 | `knowledge/countries` | Costs, visa facts and known gaps, one file per country |
 | `knowledge/opportunities` | Scholarships, grouped by host country |
 | `knowledge/universities` | University directory, built by `scripts/universities.py` |
+| `knowledge/rankings.json` | World positions of the listed universities in four rankings, with each publisher's credit line |
 | `knowledge/comments` | Student experiences, summarised in our own words with links |
 | `knowledge/guide` | Application advice, based on a higher-study guide that is not included in this repository |
 | `knowledge/rates.json` | Exchange rates from exchangerate-api.com, with their date |
@@ -54,4 +55,6 @@ Scholarship dates change every year. Review them at least every three months.
 - Some records rest on secondary sources. Their pages carry a warning.
 - Matching uses nationality only, not age, grades, residence or language.
 - Many student experiences come from university or scholarship websites, so they lean positive. Reddit is not included, because the browser tool used for research cannot open it.
+- Rankings cover only the universities in the directory. A blank means we found no match, not that the university is unranked.
+- Ranking data belongs to its publishers. QS allows its data to be shown with its notice, for non-commercial use only. THE does not allow copying, so the site shows THE's own page in a frame. Leiden is public domain. Update `rankings.json` by hand each year.
 - Saved items stay in one browser. There are no accounts.

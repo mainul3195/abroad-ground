@@ -325,6 +325,39 @@ KG|American University of Central Asia|Bishkek|auca.kg
 MN|National University of Mongolia|Ulaanbaatar|www.num.edu.mn
 KH|Royal University of Phnom Penh|Phnom Penh|www.rupp.edu.kh
 RS|University of Novi Sad|Novi Sad|www.uns.ac.rs
+US|California Institute of Technology|Pasadena, California|www.caltech.edu
+US|University of Pennsylvania|Philadelphia, Pennsylvania|www.upenn.edu
+US|Cornell University|Ithaca, New York|www.cornell.edu
+US|Johns Hopkins University|Baltimore, Maryland|www.jhu.edu
+US|University of Chicago|Chicago, Illinois|www.uchicago.edu
+US|Northwestern University|Evanston, Illinois|www.northwestern.edu
+US|University of California, Los Angeles|Los Angeles, California|www.ucla.edu
+US|University of California, San Diego|San Diego, California|ucsd.edu
+US|New York University|New York, New York|www.nyu.edu
+US|Pennsylvania State University|University Park, Pennsylvania|www.psu.edu
+US|Boston University|Boston, Massachusetts|www.bu.edu
+FR|Université PSL|Paris|psl.eu
+DE|Freie Universität Berlin|Berlin|www.fu-berlin.de
+GB|Queen Mary University of London|London|www.qmul.ac.uk
+AU|University of Technology Sydney|Sydney|www.uts.edu.au
+AU|RMIT University|Melbourne|www.rmit.edu.au
+JP|Institute of Science Tokyo|Tokyo|www.isct.ac.jp
+KR|Sungkyunkwan University|Seoul|www.skku.edu
+US|University of Wisconsin-Madison|Madison, Wisconsin|www.wisc.edu
+US|University of California, San Francisco|San Francisco, California|www.ucsf.edu
+US|University of North Carolina at Chapel Hill|Chapel Hill, North Carolina|www.unc.edu
+US|Washington University in St. Louis|St. Louis, Missouri|washu.edu
+US|University of Minnesota Twin Cities|Minneapolis, Minnesota|twin-cities.umn.edu
+US|University of Southern California|Los Angeles, California|www.usc.edu
+US|University of California, Davis|Davis, California|www.ucdavis.edu
+US|University of Maryland, College Park|College Park, Maryland|umd.edu
+US|University of Colorado Boulder|Boulder, Colorado|www.colorado.edu
+US|Ohio State University|Columbus, Ohio|www.osu.edu
+US|Vanderbilt University|Nashville, Tennessee|www.vanderbilt.edu
+US|Dartmouth College|Hanover, New Hampshire|home.dartmouth.edu
+US|Rice University|Houston, Texas|www.rice.edu
+SE|Karolinska Institute|Stockholm|ki.se
+IL|Weizmann Institute of Science|Rehovot|www.weizmann.ac.il
 """
 rows = [line.split("|") for line in LIST.strip().splitlines()]
 def answers(host, wait=9):

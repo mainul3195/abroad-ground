@@ -125,6 +125,32 @@ export type Money = z.infer<typeof Money>;
 export type Region = z.infer<typeof Region>;
 export type Eligibility = z.infer<typeof Eligibility>;
 export type Opportunity = z.infer<typeof Opportunity>;
+export const RANKINGS = ["qs", "the", "arwu", "cwur", "leiden"] as const;
+export const Rankings = z.object({
+  checked: z.iso.date(),
+  sources: z.array(z.object({
+    id: z.enum(RANKINGS),
+    name: z.string(),
+    full: z.string(),
+    edition: z.string(),
+    publisher: z.string(),
+    url: z.url(),
+    method: z.url(),
+    /** Finishes the sentence "Choose this if". */
+    best: z.string(),
+    measures: z.string(),
+    /** The publisher's credit line. QS sets this wording as a condition of use. */
+    notice: z.string(),
+    /** The publisher's site allows its page to be shown in a frame. */
+    frame: z.boolean(),
+    /** We may list positions ourselves. False for THE, whose terms do not allow copying. */
+    table: z.boolean(),
+  })),
+  ranks: z.record(z.string(), z.partialRecord(z.enum(RANKINGS), z.string().regex(/^(=?\d+|\d+-\d+|\d+\+)$/))),
+});
+
+export type Rankings = z.infer<typeof Rankings>;
+export type RankingId = (typeof RANKINGS)[number];
 export type University = z.infer<typeof University>;
 export type Country = z.infer<typeof Country>;
 export type Comment = z.infer<typeof Comment>;

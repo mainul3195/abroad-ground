@@ -1,0 +1,1928 @@
+{
+ "checked": "2026-12-24",
+ "sources": [
+  {
+   "id": "qs",
+   "name": "QS",
+   "full": "QS World University Rankings",
+   "edition": "2027",
+   "publisher": "QS Quacquarelli Symonds",
+   "url": "https://www.topuniversities.com/world-university-rankings",
+   "method": "https://www.topuniversities.com/world-university-rankings/methodology",
+   "best": "You care about reputation, jobs after graduation and an international campus.",
+   "measures": "Surveys of academics and employers, citations, graduate employment, international students and staff, and sustainability.",
+   "notice": "Source: QS Quacquarelli Symonds (www.qs.com). With permission from QS Quacquarelli Symonds. Copyright © QS Quacquarelli Symonds Ltd.",
+   "frame": false,
+   "table": true
+  },
+  {
+   "id": "the",
+   "name": "Times Higher Education",
+   "full": "THE World University Rankings",
+   "edition": "2027",
+   "publisher": "Times Higher Education",
+   "url": "https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking",
+   "method": "https://www.timeshighereducation.com/world-university-rankings/methodology",
+   "best": "You want teaching weighed alongside research.",
+   "measures": "Teaching, research environment, research quality, industry links and international outlook.",
+   "notice": "Copyright © THE World Universities Insights Limited. We show THE's own page and do not copy its data.",
+   "frame": true,
+   "table": false
+  },
+  {
+   "id": "arwu",
+   "name": "ShanghaiRanking",
+   "full": "Academic Ranking of World Universities (ARWU)",
+   "edition": "2026",
+   "publisher": "ShanghaiRanking Consultancy",
+   "url": "https://www.shanghairanking.com/rankings/arwu/2026",
+   "method": "https://www.shanghairanking.com/methodology/arwu/2026",
+   "best": "You plan a research career, especially in the sciences.",
+   "measures": "Nobel Prizes and Fields Medals of alumni and staff, highly cited researchers, papers in Nature and Science, and other papers. No surveys.",
+   "notice": "Source: ShanghaiRanking Consultancy, Academic Ranking of World Universities 2026. Copyright © 2026 ShanghaiRanking Consultancy.",
+   "frame": true,
+   "table": true
+  },
+  {
+   "id": "cwur",
+   "name": "CWUR",
+   "full": "Global 2000 by the Center for World University Rankings",
+   "edition": "2026",
+   "publisher": "Center for World University Rankings",
+   "url": "https://cwur.org/2026.php",
+   "method": "https://cwur.org/methodology/world-university-rankings.php",
+   "best": "You want alumni success to count, without opinion surveys.",
+   "measures": "Education (25%), employability (25%), faculty awards (10%) and research (40%).",
+   "notice": "Source: Center for World University Rankings (cwur.org), 2026 edition. Copyright © 2012-2026 Center for World University Rankings.",
+   "frame": true,
+   "table": true
+  },
+  {
+   "id": "leiden",
+   "name": "Leiden",
+   "full": "CWTS Leiden Ranking Open Edition",
+   "edition": "2026",
+   "publisher": "CWTS, Leiden University",
+   "url": "https://open.leidenranking.com/ranking/2026/list",
+   "method": "https://open.leidenranking.com/information/indicators",
+   "best": "You are choosing a PhD and want to see how often a university's research is cited.",
+   "measures": "One thing only: the share of its 2021 to 2024 papers that are among the 10% most cited in their field. We include universities with at least 1,000 papers. Small and specialised universities can rank high.",
+   "notice": "Source: CWTS Leiden Ranking Open Edition 2026, Leiden University. Public domain (CC0). Ordered by PP(top 10%).",
+   "frame": false,
+   "table": true
+  }
+ ],
+ "ranks": {
+  "university-of-oxford": {
+   "qs": "4",
+   "arwu": "7",
+   "cwur": "5",
+   "leiden": "21"
+  },
+  "university-of-cambridge": {
+   "qs": "6",
+   "arwu": "4",
+   "cwur": "4",
+   "leiden": "29"
+  },
+  "university-of-edinburgh": {
+   "qs": "35",
+   "arwu": "38",
+   "cwur": "50",
+   "leiden": "142"
+  },
+  "university-college-london": {
+   "qs": "=8",
+   "arwu": "17",
+   "cwur": "19",
+   "leiden": "57"
+  },
+  "university-of-manchester": {
+   "qs": "=40",
+   "arwu": "51",
+   "cwur": "53",
+   "leiden": "208"
+  },
+  "university-of-glasgow": {
+   "qs": "80",
+   "arwu": "151-200",
+   "cwur": "134",
+   "leiden": "132"
+  },
+  "massachusetts-institute-of-technology": {
+   "qs": "1",
+   "arwu": "3",
+   "cwur": "2",
+   "leiden": "1"
+  },
+  "stanford-university": {
+   "qs": "=2",
+   "arwu": "2",
+   "cwur": "3",
+   "leiden": "6"
+  },
+  "university-of-california-berkeley": {
+   "qs": "=20",
+   "arwu": "5",
+   "cwur": "12",
+   "leiden": "18"
+  },
+  "university-of-michigan": {
+   "qs": "51",
+   "arwu": "35",
+   "cwur": "16",
+   "leiden": "204"
+  },
+  "georgia-institute-of-technology": {
+   "qs": "=142",
+   "arwu": "151-200",
+   "cwur": "71",
+   "leiden": "326"
+  },
+  "arizona-state-university": {
+   "qs": "172",
+   "arwu": "101-150",
+   "cwur": "205",
+   "leiden": "531"
+  },
+  "university-of-toronto": {
+   "qs": "32",
+   "arwu": "24",
+   "cwur": "23",
+   "leiden": "280"
+  },
+  "university-of-british-columbia": {
+   "qs": "=45",
+   "arwu": "54",
+   "cwur": "49",
+   "leiden": "335"
+  },
+  "mcgill-university": {
+   "qs": "30",
+   "arwu": "73",
+   "cwur": "28",
+   "leiden": "308"
+  },
+  "university-of-alberta": {
+   "qs": "96",
+   "arwu": "101-150",
+   "cwur": "82",
+   "leiden": "611"
+  },
+  "university-of-waterloo": {
+   "qs": "=113",
+   "arwu": "151-200",
+   "cwur": "216",
+   "leiden": "514"
+  },
+  "university-of-melbourne": {
+   "qs": "=22",
+   "arwu": "37",
+   "cwur": "64",
+   "leiden": "224"
+  },
+  "australian-national-university": {
+   "qs": "29",
+   "arwu": "101-150",
+   "cwur": "93",
+   "leiden": "279"
+  },
+  "university-of-sydney": {
+   "qs": "28",
+   "arwu": "79",
+   "cwur": "100",
+   "leiden": "218"
+  },
+  "monash-university": {
+   "qs": "31",
+   "arwu": "76",
+   "cwur": "113",
+   "leiden": "123"
+  },
+  "university-of-queensland": {
+   "qs": "=40",
+   "arwu": "73",
+   "cwur": "103",
+   "leiden": "171"
+  },
+  "university-of-auckland": {
+   "qs": "67",
+   "arwu": "201-300",
+   "cwur": "277",
+   "leiden": "471"
+  },
+  "university-of-otago": {
+   "qs": "198",
+   "arwu": "401-500",
+   "cwur": "415",
+   "leiden": "888"
+  },
+  "university-of-canterbury": {
+   "qs": "257",
+   "arwu": "501-600",
+   "cwur": "637",
+   "leiden": "902"
+  },
+  "trinity-college-dublin": {
+   "qs": "75",
+   "arwu": "201-300",
+   "cwur": "256",
+   "leiden": "340"
+  },
+  "university-college-dublin": {
+   "qs": "=100",
+   "arwu": "301-400",
+   "cwur": "304",
+   "leiden": "283"
+  },
+  "university-of-galway": {
+   "qs": "275",
+   "arwu": "601-700",
+   "cwur": "721",
+   "leiden": "284"
+  },
+  "technical-university-of-munich": {
+   "qs": "25",
+   "arwu": "45",
+   "cwur": "77",
+   "leiden": "444"
+  },
+  "heidelberg-university": {
+   "qs": "86",
+   "arwu": "59",
+   "cwur": "70",
+   "leiden": "276"
+  },
+  "lmu-munich": {
+   "qs": "61",
+   "arwu": "49",
+   "cwur": "51",
+   "leiden": "229"
+  },
+  "rwth-aachen-university": {
+   "qs": "104",
+   "arwu": "201-300",
+   "cwur": "228",
+   "leiden": "860"
+  },
+  "university-of-freiburg": {
+   "qs": "245",
+   "arwu": "101-150",
+   "cwur": "148",
+   "leiden": "391"
+  },
+  "universite-paris-saclay": {
+   "qs": "76",
+   "arwu": "13",
+   "cwur": "33",
+   "leiden": "682"
+  },
+  "sorbonne-university": {
+   "qs": "73",
+   "arwu": "55",
+   "cwur": "45",
+   "leiden": "494"
+  },
+  "sciences-po": {
+   "qs": "=354",
+   "cwur": "670"
+  },
+  "university-of-strasbourg": {
+   "qs": "=456",
+   "arwu": "101-150",
+   "cwur": "159",
+   "leiden": "768"
+  },
+  "delft-university-of-technology": {
+   "qs": "48",
+   "arwu": "151-200",
+   "cwur": "268",
+   "leiden": "191"
+  },
+  "university-of-amsterdam": {
+   "qs": "60",
+   "arwu": "101-150",
+   "cwur": "83",
+   "leiden": "72"
+  },
+  "wageningen-university": {
+   "qs": "154",
+   "arwu": "101-150",
+   "cwur": "199",
+   "leiden": "124"
+  },
+  "leiden-university": {
+   "qs": "=119",
+   "arwu": "101-150",
+   "cwur": "87",
+   "leiden": "115"
+  },
+  "ghent-university": {
+   "qs": "=150",
+   "arwu": "98",
+   "cwur": "137",
+   "leiden": "381"
+  },
+  "uclouvain": {
+   "qs": "=196",
+   "arwu": "201-300",
+   "cwur": "252",
+   "leiden": "625"
+  },
+  "eth-zurich": {
+   "qs": "=8",
+   "arwu": "19",
+   "cwur": "31",
+   "leiden": "12"
+  },
+  "epfl": {
+   "qs": "=22",
+   "arwu": "43",
+   "cwur": "109",
+   "leiden": "45"
+  },
+  "university-of-geneva": {
+   "qs": "168",
+   "arwu": "55",
+   "cwur": "116",
+   "leiden": "169"
+  },
+  "university-of-vienna": {
+   "qs": "=140",
+   "arwu": "101-150",
+   "cwur": "206",
+   "leiden": "242"
+  },
+  "tu-wien": {
+   "qs": "=191",
+   "arwu": "301-400",
+   "cwur": "483",
+   "leiden": "1178"
+  },
+  "university-of-innsbruck": {
+   "qs": "333",
+   "arwu": "201-300",
+   "cwur": "436",
+   "leiden": "566"
+  },
+  "lund-university": {
+   "qs": "71",
+   "arwu": "101-150",
+   "cwur": "135",
+   "leiden": "528"
+  },
+  "kth-royal-institute-of-technology": {
+   "qs": "=82",
+   "arwu": "201-300",
+   "cwur": "152",
+   "leiden": "412"
+  },
+  "uppsala-university": {
+   "qs": "=87",
+   "arwu": "94",
+   "cwur": "96",
+   "leiden": "435"
+  },
+  "university-of-oslo": {
+   "qs": "=131",
+   "arwu": "86",
+   "cwur": "88",
+   "leiden": "416"
+  },
+  "ntnu": {
+   "qs": "264",
+   "arwu": "151-200",
+   "cwur": "183",
+   "leiden": "465"
+  },
+  "university-of-bergen": {
+   "qs": "=283",
+   "arwu": "301-400",
+   "cwur": "310",
+   "leiden": "529"
+  },
+  "university-of-copenhagen": {
+   "qs": "=90",
+   "arwu": "34",
+   "cwur": "37",
+   "leiden": "289"
+  },
+  "technical-university-of-denmark": {
+   "qs": "105",
+   "arwu": "101-150",
+   "cwur": "213",
+   "leiden": "392"
+  },
+  "aarhus-university": {
+   "qs": "=128",
+   "arwu": "81",
+   "cwur": "97",
+   "leiden": "384"
+  },
+  "university-of-helsinki": {
+   "qs": "=123",
+   "arwu": "101-150",
+   "cwur": "130",
+   "leiden": "464"
+  },
+  "aalto-university": {
+   "qs": "=126",
+   "arwu": "401-500",
+   "cwur": "372",
+   "leiden": "268"
+  },
+  "university-of-turku": {
+   "qs": "=398",
+   "arwu": "301-400",
+   "cwur": "395",
+   "leiden": "715"
+  },
+  "university-of-bologna": {
+   "qs": "=123",
+   "arwu": "201-300",
+   "cwur": "208",
+   "leiden": "562"
+  },
+  "politecnico-di-milano": {
+   "qs": "=87",
+   "arwu": "201-300",
+   "cwur": "339",
+   "leiden": "801"
+  },
+  "university-of-padua": {
+   "arwu": "151-200",
+   "cwur": "182",
+   "leiden": "484"
+  },
+  "sapienza-university-of-rome": {
+   "qs": "=111",
+   "arwu": "151-200",
+   "cwur": "129",
+   "leiden": "502"
+  },
+  "eotvos-lorand-university": {
+   "qs": "=595",
+   "arwu": "501-600",
+   "cwur": "509",
+   "leiden": "1358"
+  },
+  "university-of-szeged": {
+   "qs": "633",
+   "arwu": "501-600",
+   "cwur": "604",
+   "leiden": "1224"
+  },
+  "university-of-debrecen": {
+   "qs": "=600",
+   "cwur": "825",
+   "leiden": "1328"
+  },
+  "university-of-barcelona": {
+   "qs": "=165",
+   "arwu": "151-200",
+   "cwur": "140",
+   "leiden": "536"
+  },
+  "autonomous-university-of-madrid": {
+   "qs": "226",
+   "arwu": "301-400",
+   "cwur": "315",
+   "leiden": "615"
+  },
+  "university-of-granada": {
+   "qs": "=447",
+   "arwu": "301-400",
+   "cwur": "359",
+   "leiden": "779"
+  },
+  "university-of-lisbon": {
+   "qs": "=237",
+   "arwu": "301-400",
+   "cwur": "223",
+   "leiden": "865"
+  },
+  "university-of-porto": {
+   "qs": "=255",
+   "arwu": "301-400",
+   "cwur": "301",
+   "leiden": "854"
+  },
+  "university-of-coimbra": {
+   "qs": "=342",
+   "arwu": "401-500",
+   "cwur": "460",
+   "leiden": "738"
+  },
+  "university-of-warsaw": {
+   "qs": "=289",
+   "arwu": "401-500",
+   "cwur": "438",
+   "leiden": "1165"
+  },
+  "jagiellonian-university": {
+   "qs": "=329",
+   "arwu": "501-600",
+   "cwur": "396",
+   "leiden": "1226"
+  },
+  "charles-university": {
+   "qs": "=273",
+   "arwu": "401-500",
+   "cwur": "248",
+   "leiden": "1110"
+  },
+  "masaryk-university": {
+   "qs": "=454",
+   "arwu": "401-500",
+   "cwur": "561",
+   "leiden": "1097"
+  },
+  "university-of-tartu": {
+   "qs": "=367",
+   "arwu": "501-600",
+   "cwur": "539",
+   "leiden": "954"
+  },
+  "tallinn-university-of-technology": {
+   "qs": "=600",
+   "cwur": "1507",
+   "leiden": "1144"
+  },
+  "university-of-latvia": {
+   "qs": "781-790",
+   "cwur": "1447",
+   "leiden": "1667"
+  },
+  "vilnius-university": {
+   "qs": "=465",
+   "arwu": "401-500",
+   "cwur": "756",
+   "leiden": "1452"
+  },
+  "national-and-kapodistrian-university-of-athens": {
+   "qs": "=402",
+   "arwu": "301-400",
+   "cwur": "297",
+   "leiden": "491"
+  },
+  "babes-bolyai-university": {
+   "qs": "851-900",
+   "cwur": "966",
+   "leiden": "1092"
+  },
+  "comenius-university": {
+   "qs": "=662",
+   "cwur": "748",
+   "leiden": "1115"
+  },
+  "university-of-ljubljana": {
+   "qs": "=530",
+   "arwu": "601-700",
+   "cwur": "444",
+   "leiden": "1069"
+  },
+  "university-of-tokyo": {
+   "qs": "39",
+   "arwu": "30",
+   "cwur": "13",
+   "leiden": "1195"
+  },
+  "kyoto-university": {
+   "qs": "64",
+   "arwu": "43",
+   "cwur": "26",
+   "leiden": "1354"
+  },
+  "osaka-university": {
+   "qs": "95",
+   "arwu": "101-150",
+   "cwur": "112",
+   "leiden": "1336"
+  },
+  "tohoku-university": {
+   "qs": "102",
+   "arwu": "201-300",
+   "cwur": "167",
+   "leiden": "1442"
+  },
+  "seoul-national-university": {
+   "qs": "38",
+   "arwu": "87",
+   "cwur": "30",
+   "leiden": "889"
+  },
+  "kaist": {
+   "qs": "65",
+   "arwu": "201-300",
+   "cwur": "254",
+   "leiden": "313"
+  },
+  "tsinghua-university": {
+   "qs": "14",
+   "arwu": "18",
+   "cwur": "36",
+   "leiden": "16"
+  },
+  "peking-university": {
+   "qs": "13",
+   "arwu": "22",
+   "cwur": "40",
+   "leiden": "102"
+  },
+  "zhejiang-university": {
+   "qs": "47",
+   "arwu": "24",
+   "cwur": "62",
+   "leiden": "74"
+  },
+  "fudan-university": {
+   "qs": "26",
+   "arwu": "41",
+   "cwur": "66",
+   "leiden": "167"
+  },
+  "university-of-hong-kong": {
+   "qs": "11",
+   "arwu": "62",
+   "cwur": "155",
+   "leiden": "40"
+  },
+  "hong-kong-university-of-science-and-technology": {
+   "qs": "33",
+   "arwu": "201-300",
+   "cwur": "192",
+   "leiden": "15"
+  },
+  "chinese-university-of-hong-kong": {
+   "qs": "18",
+   "arwu": "101-150",
+   "cwur": "173",
+   "leiden": "32"
+  },
+  "national-taiwan-university": {
+   "qs": "54",
+   "arwu": "201-300",
+   "cwur": "115",
+   "leiden": "1231"
+  },
+  "national-tsing-hua-university": {
+   "qs": "=142",
+   "arwu": "401-500",
+   "cwur": "480",
+   "leiden": "1229"
+  },
+  "national-university-of-singapore": {
+   "qs": "10",
+   "arwu": "53",
+   "cwur": "79",
+   "leiden": "22"
+  },
+  "nanyang-technological-university": {
+   "qs": "12",
+   "arwu": "84",
+   "cwur": "132",
+   "leiden": "7"
+  },
+  "universiti-malaya": {
+   "qs": "56",
+   "arwu": "601-700",
+   "cwur": "428",
+   "leiden": "868"
+  },
+  "universiti-putra-malaysia": {
+   "qs": "138",
+   "arwu": "801-900",
+   "cwur": "871",
+   "leiden": "646"
+  },
+  "universiti-sains-malaysia": {
+   "qs": "=128",
+   "arwu": "501-600",
+   "cwur": "783",
+   "leiden": "674"
+  },
+  "chulalongkorn-university": {
+   "qs": "212",
+   "arwu": "601-700",
+   "cwur": "468",
+   "leiden": "1199"
+  },
+  "mahidol-university": {
+   "qs": "=345",
+   "arwu": "501-600",
+   "cwur": "548",
+   "leiden": "1269"
+  },
+  "vietnam-national-university-hanoi": {
+   "qs": "751-760",
+   "cwur": "1219"
+  },
+  "gadjah-mada-university": {
+   "qs": "=206",
+   "cwur": "1741",
+   "leiden": "1688"
+  },
+  "university-of-the-philippines": {
+   "qs": "=402",
+   "cwur": "1747",
+   "leiden": "1700"
+  },
+  "indian-institute-of-science": {
+   "qs": "=221",
+   "arwu": "501-600",
+   "cwur": "518",
+   "leiden": "1382"
+  },
+  "indian-institute-of-technology-bombay": {
+   "qs": "=134",
+   "arwu": "801-900",
+   "cwur": "568",
+   "leiden": "1398"
+  },
+  "university-of-delhi": {
+   "qs": "=322",
+   "arwu": "601-700",
+   "cwur": "669",
+   "leiden": "1430"
+  },
+  "university-of-dhaka": {
+   "qs": "=600",
+   "cwur": "1465",
+   "leiden": "747"
+  },
+  "buet": {
+   "leiden": "409"
+  },
+  "lahore-university-of-management-sciences": {
+   "qs": "=608"
+  },
+  "university-of-colombo": {
+   "qs": "1001-1200",
+   "cwur": "1710"
+  },
+  "middle-east-technical-university": {
+   "qs": "305",
+   "arwu": "901-1000",
+   "cwur": "736",
+   "leiden": "1281"
+  },
+  "bogazici-university": {
+   "qs": "=345",
+   "cwur": "785",
+   "leiden": "905"
+  },
+  "istanbul-technical-university": {
+   "qs": "=279",
+   "arwu": "801-900",
+   "cwur": "813",
+   "leiden": "1402"
+  },
+  "king-abdullah-university-of-science-and-technology": {
+   "arwu": "201-300",
+   "cwur": "236",
+   "leiden": "8"
+  },
+  "king-fahd-university-of-petroleum-and-minerals": {
+   "qs": "63",
+   "arwu": "601-700",
+   "cwur": "606",
+   "leiden": "99"
+  },
+  "king-saud-university": {
+   "qs": "107",
+   "arwu": "151-200",
+   "cwur": "306",
+   "leiden": "828"
+  },
+  "khalifa-university": {
+   "qs": "147",
+   "arwu": "601-700",
+   "cwur": "795",
+   "leiden": "26"
+  },
+  "united-arab-emirates-university": {
+   "qs": "217",
+   "arwu": "601-700",
+   "cwur": "958",
+   "leiden": "100"
+  },
+  "qatar-university": {
+   "qs": "109",
+   "arwu": "601-700",
+   "cwur": "747",
+   "leiden": "36"
+  },
+  "hamad-bin-khalifa-university": {
+   "qs": "=213",
+   "cwur": "1156",
+   "leiden": "31"
+  },
+  "sultan-qaboos-university": {
+   "qs": "306",
+   "cwur": "1255",
+   "leiden": "1198"
+  },
+  "kuwait-university": {
+   "qs": "851-900",
+   "cwur": "1364",
+   "leiden": "1406"
+  },
+  "universiti-brunei-darussalam": {
+   "qs": "=345",
+   "leiden": "422"
+  },
+  "american-university-of-beirut": {
+   "qs": "=223",
+   "arwu": "801-900",
+   "cwur": "770",
+   "leiden": "884"
+  },
+  "hebrew-university-of-jerusalem": {
+   "qs": "=218",
+   "arwu": "89",
+   "cwur": "67",
+   "leiden": "859"
+  },
+  "cairo-university": {
+   "qs": "363",
+   "arwu": "401-500",
+   "cwur": "517",
+   "leiden": "1212"
+  },
+  "american-university-in-cairo": {
+   "qs": "=390",
+   "cwur": "1968"
+  },
+  "alexandria-university": {
+   "qs": "801-850",
+   "arwu": "601-700",
+   "cwur": "848",
+   "leiden": "926"
+  },
+  "university-of-cape-town": {
+   "qs": "184",
+   "arwu": "201-300",
+   "cwur": "276",
+   "leiden": "930"
+  },
+  "university-of-the-witwatersrand": {
+   "qs": "302",
+   "arwu": "301-400",
+   "cwur": "200",
+   "leiden": "1150"
+  },
+  "stellenbosch-university": {
+   "qs": "=296",
+   "arwu": "401-500",
+   "cwur": "461",
+   "leiden": "1330"
+  },
+  "university-of-nairobi": {
+   "qs": "1001-1200",
+   "cwur": "1425",
+   "leiden": "1687"
+  },
+  "university-of-ghana": {
+   "qs": "851-900",
+   "cwur": "1157",
+   "leiden": "1351"
+  },
+  "university-of-ibadan": {
+   "qs": "1001-1200",
+   "cwur": "1047",
+   "leiden": "1611"
+  },
+  "makerere-university": {
+   "qs": "1001-1200",
+   "cwur": "904",
+   "leiden": "1423"
+  },
+  "addis-ababa-university": {
+   "qs": "951-1000",
+   "arwu": "701-800",
+   "cwur": "789",
+   "leiden": "835"
+  },
+  "university-of-sao-paulo": {
+   "qs": "133",
+   "arwu": "101-150",
+   "cwur": "119",
+   "leiden": "1450"
+  },
+  "state-university-of-campinas": {
+   "arwu": "401-500",
+   "cwur": "379",
+   "leiden": "1291"
+  },
+  "university-of-buenos-aires": {
+   "qs": "84",
+   "arwu": "201-300",
+   "cwur": "423",
+   "leiden": "1605"
+  },
+  "national-autonomous-university-of-mexico": {
+   "arwu": "201-300",
+   "cwur": "287",
+   "leiden": "1603"
+  },
+  "tecnologico-de-monterrey": {
+   "qs": "188",
+   "cwur": "1009",
+   "leiden": "415"
+  },
+  "pontifical-catholic-university-of-chile": {
+   "qs": "=119",
+   "arwu": "501-600",
+   "cwur": "421",
+   "leiden": "1116"
+  },
+  "university-of-chile": {
+   "qs": "=185",
+   "arwu": "501-600",
+   "cwur": "465",
+   "leiden": "1188"
+  },
+  "university-of-the-andes": {
+   "qs": "=233",
+   "cwur": "919",
+   "leiden": "1221"
+  },
+  "pontifical-catholic-university-of-peru": {
+   "cwur": "1768"
+  },
+  "nazarbayev-university": {
+   "cwur": "1451",
+   "leiden": "781"
+  },
+  "ada-university": {
+   "qs": "1001-1200"
+  },
+  "lomonosov-moscow-state-university": {
+   "arwu": "151-200",
+   "cwur": "264",
+   "leiden": "1792"
+  },
+  "university-of-iceland": {
+   "qs": "=537",
+   "arwu": "601-700",
+   "cwur": "652",
+   "leiden": "1146"
+  },
+  "university-of-luxembourg": {
+   "qs": "=376",
+   "arwu": "601-700",
+   "cwur": "781",
+   "leiden": "315"
+  },
+  "university-of-malta": {
+   "qs": "=696",
+   "cwur": "1605",
+   "leiden": "1419"
+  },
+  "university-of-cyprus": {
+   "qs": "525",
+   "arwu": "801-900",
+   "cwur": "841",
+   "leiden": "856"
+  },
+  "university-of-zagreb": {
+   "qs": "721-730",
+   "arwu": "601-700",
+   "cwur": "522",
+   "leiden": "1421"
+  },
+  "sofia-university": {
+   "qs": "751-760",
+   "arwu": "901-1000",
+   "cwur": "1089",
+   "leiden": "1697"
+  },
+  "university-of-belgrade": {
+   "qs": "801-850",
+   "arwu": "501-600",
+   "cwur": "393",
+   "leiden": "1501"
+  },
+  "taras-shevchenko-national-university-of-kyiv": {
+   "qs": "791-800",
+   "cwur": "1603",
+   "leiden": "1790"
+  },
+  "university-of-the-west-indies-mona": {
+   "cwur": "1468"
+  },
+  "imperial-college-london": {
+   "qs": "=2",
+   "arwu": "29",
+   "cwur": "27",
+   "leiden": "23"
+  },
+  "university-of-warwick": {
+   "qs": "=68",
+   "arwu": "101-150",
+   "cwur": "185",
+   "leiden": "232"
+  },
+  "university-of-bristol": {
+   "qs": "57",
+   "arwu": "91",
+   "cwur": "102",
+   "leiden": "159"
+  },
+  "university-of-leeds": {
+   "qs": "=77",
+   "arwu": "151-200",
+   "cwur": "110",
+   "leiden": "174"
+  },
+  "university-of-sussex": {
+   "qs": "=273",
+   "arwu": "201-300",
+   "cwur": "270",
+   "leiden": "139"
+  },
+  "university-of-nottingham": {
+   "qs": "=97",
+   "arwu": "101-150",
+   "cwur": "149",
+   "leiden": "374"
+  },
+  "university-of-westminster": {
+   "qs": "851-900",
+   "cwur": "1916"
+  },
+  "king-s-college-london": {
+   "qs": "37",
+   "arwu": "67",
+   "cwur": "44",
+   "leiden": "86"
+  },
+  "london-school-of-economics-and-political-science": {
+   "qs": "62",
+   "arwu": "101-150",
+   "cwur": "366",
+   "leiden": "52"
+  },
+  "university-of-sheffield": {
+   "qs": "=82",
+   "arwu": "151-200",
+   "cwur": "169",
+   "leiden": "301"
+  },
+  "university-of-birmingham": {
+   "qs": "=68",
+   "arwu": "101-150",
+   "cwur": "95",
+   "leiden": "110"
+  },
+  "university-of-southampton": {
+   "qs": "=111",
+   "arwu": "201-300",
+   "cwur": "139",
+   "leiden": "263"
+  },
+  "durham-university": {
+   "qs": "85",
+   "arwu": "201-300",
+   "cwur": "362",
+   "leiden": "175"
+  },
+  "university-of-st-andrews": {
+   "qs": "=115",
+   "arwu": "301-400",
+   "cwur": "406",
+   "leiden": "379"
+  },
+  "cardiff-university": {
+   "qs": "=179",
+   "arwu": "201-300",
+   "cwur": "172",
+   "leiden": "243"
+  },
+  "queen-s-university-belfast": {
+   "qs": "=174",
+   "arwu": "201-300",
+   "cwur": "381",
+   "leiden": "109"
+  },
+  "harvard-university": {
+   "qs": "5",
+   "arwu": "1",
+   "cwur": "1",
+   "leiden": "14"
+  },
+  "yale-university": {
+   "qs": "=16",
+   "arwu": "11",
+   "cwur": "9",
+   "leiden": "48"
+  },
+  "princeton-university": {
+   "qs": "27",
+   "arwu": "6",
+   "cwur": "6",
+   "leiden": "2"
+  },
+  "columbia-university": {
+   "qs": "=43",
+   "arwu": "8",
+   "cwur": "8",
+   "leiden": "77"
+  },
+  "university-of-notre-dame": {
+   "qs": "=300",
+   "arwu": "301-400",
+   "cwur": "214",
+   "leiden": "606"
+  },
+  "brown-university": {
+   "qs": "66",
+   "arwu": "101-150",
+   "cwur": "72",
+   "leiden": "394"
+  },
+  "duke-university": {
+   "qs": "70",
+   "arwu": "48",
+   "cwur": "21",
+   "leiden": "181"
+  },
+  "bowdoin-college": {
+   "cwur": "1516"
+  },
+  "amherst-college": {
+   "arwu": "901-1000",
+   "cwur": "534"
+  },
+  "clark-university": {
+   "qs": "951-1000",
+   "cwur": "1749"
+  },
+  "carnegie-mellon-university": {
+   "qs": "55",
+   "arwu": "101-150",
+   "cwur": "94",
+   "leiden": "162"
+  },
+  "university-of-illinois-urbana-champaign": {
+   "qs": "74",
+   "arwu": "46",
+   "cwur": "22",
+   "leiden": "398"
+  },
+  "university-of-texas-at-austin": {
+   "qs": "72",
+   "arwu": "47",
+   "cwur": "35",
+   "leiden": "305"
+  },
+  "university-of-washington": {
+   "qs": "=92",
+   "arwu": "16",
+   "cwur": "25",
+   "leiden": "227"
+  },
+  "purdue-university": {
+   "qs": "=100",
+   "arwu": "100",
+   "cwur": "68",
+   "leiden": "671"
+  },
+  "york-university": {
+   "qs": "=322",
+   "arwu": "501-600",
+   "cwur": "493",
+   "leiden": "848"
+  },
+  "university-of-manitoba": {
+   "qs": "=560",
+   "arwu": "401-500",
+   "cwur": "298",
+   "leiden": "1003"
+  },
+  "mcmaster-university": {
+   "qs": "=174",
+   "arwu": "101-150",
+   "cwur": "190",
+   "leiden": "266"
+  },
+  "university-of-calgary": {
+   "qs": "249",
+   "arwu": "201-300",
+   "cwur": "203",
+   "leiden": "500"
+  },
+  "university-of-ottawa": {
+   "qs": "=228",
+   "arwu": "201-300",
+   "cwur": "226",
+   "leiden": "602"
+  },
+  "universite-de-montreal": {
+   "qs": "=162",
+   "arwu": "151-200",
+   "cwur": "126",
+   "leiden": "762"
+  },
+  "dalhousie-university": {
+   "qs": "298",
+   "arwu": "301-400",
+   "cwur": "360",
+   "leiden": "749"
+  },
+  "simon-fraser-university": {
+   "qs": "312",
+   "arwu": "401-500",
+   "cwur": "419",
+   "leiden": "717"
+  },
+  "unsw-sydney": {
+   "qs": "19",
+   "arwu": "81",
+   "cwur": "52",
+   "leiden": "90"
+  },
+  "university-of-western-australia": {
+   "qs": "=77",
+   "arwu": "101-150",
+   "cwur": "160",
+   "leiden": "443"
+  },
+  "university-of-adelaide": {
+   "qs": "79",
+   "arwu": "101-150",
+   "cwur": "215",
+   "leiden": "177"
+  },
+  "macquarie-university": {
+   "qs": "=126",
+   "arwu": "301-400",
+   "cwur": "344",
+   "leiden": "161"
+  },
+  "deakin-university": {
+   "qs": "227",
+   "arwu": "201-300",
+   "cwur": "354",
+   "leiden": "92"
+  },
+  "victoria-university-of-wellington": {
+   "qs": "=241",
+   "arwu": "501-600",
+   "cwur": "723",
+   "leiden": "710"
+  },
+  "massey-university": {
+   "qs": "215",
+   "arwu": "901-1000",
+   "cwur": "758",
+   "leiden": "841"
+  },
+  "university-college-cork": {
+   "qs": "220",
+   "arwu": "401-500",
+   "cwur": "557",
+   "leiden": "458"
+  },
+  "humboldt-university-of-berlin": {
+   "qs": "=140",
+   "cwur": "59",
+   "leiden": "240"
+  },
+  "technical-university-of-berlin": {
+   "arwu": "201-300",
+   "cwur": "401",
+   "leiden": "742"
+  },
+  "karlsruhe-institute-of-technology": {
+   "qs": "110",
+   "arwu": "201-300",
+   "cwur": "262",
+   "leiden": "1029"
+  },
+  "university-of-bonn": {
+   "qs": "=209",
+   "arwu": "69",
+   "cwur": "123",
+   "leiden": "399"
+  },
+  "university-of-gottingen": {
+   "qs": "=261",
+   "cwur": "108",
+   "leiden": "236"
+  },
+  "tu-dresden": {
+   "qs": "=185",
+   "arwu": "151-200",
+   "cwur": "238",
+   "leiden": "670"
+  },
+  "ens-de-lyon": {
+   "qs": "=235",
+   "arwu": "301-400",
+   "cwur": "560"
+  },
+  "institut-polytechnique-de-paris": {
+   "qs": "=43",
+   "arwu": "201-300",
+   "cwur": "32",
+   "leiden": "949"
+  },
+  "universite-grenoble-alpes": {
+   "qs": "387",
+   "arwu": "151-200",
+   "cwur": "170",
+   "leiden": "1091"
+  },
+  "university-of-bordeaux": {
+   "qs": "=485",
+   "arwu": "301-400",
+   "cwur": "242",
+   "leiden": "726"
+  },
+  "radboud-university": {
+   "qs": "=283",
+   "arwu": "151-200",
+   "cwur": "174",
+   "leiden": "135"
+  },
+  "university-of-twente": {
+   "qs": "=223",
+   "arwu": "501-600",
+   "cwur": "487",
+   "leiden": "479"
+  },
+  "university-of-groningen": {
+   "qs": "157",
+   "arwu": "84",
+   "cwur": "106",
+   "leiden": "138"
+  },
+  "eindhoven-university-of-technology": {
+   "qs": "152",
+   "arwu": "301-400",
+   "cwur": "371",
+   "leiden": "341"
+  },
+  "utrecht-university": {
+   "qs": "=113",
+   "arwu": "60",
+   "cwur": "80",
+   "leiden": "88"
+  },
+  "maastricht-university": {
+   "qs": "254",
+   "arwu": "301-400",
+   "cwur": "258",
+   "leiden": "223"
+  },
+  "university-of-liege": {
+   "qs": "=364",
+   "arwu": "401-500",
+   "cwur": "307",
+   "leiden": "862"
+  },
+  "university-of-lausanne": {
+   "qs": "=233",
+   "arwu": "151-200",
+   "cwur": "202",
+   "leiden": "152"
+  },
+  "university-of-graz": {
+   "qs": "=696",
+   "arwu": "401-500",
+   "cwur": "648",
+   "leiden": "610"
+  },
+  "bocconi-university": {
+   "cwur": "590"
+  },
+  "politecnico-di-torino": {
+   "qs": "=206",
+   "arwu": "701-800",
+   "cwur": "615",
+   "leiden": "808"
+  },
+  "university-of-trento": {
+   "qs": "=438",
+   "arwu": "301-400",
+   "cwur": "469",
+   "leiden": "695"
+  },
+  "pompeu-fabra-university": {
+   "qs": "263",
+   "arwu": "401-500",
+   "cwur": "448",
+   "leiden": "281"
+  },
+  "complutense-university-of-madrid": {
+   "qs": "199",
+   "arwu": "201-300",
+   "cwur": "255",
+   "leiden": "1032"
+  },
+  "university-of-valencia": {
+   "qs": "=449",
+   "arwu": "301-400",
+   "cwur": "309",
+   "leiden": "679"
+  },
+  "nova-university-lisbon": {
+   "qs": "337",
+   "arwu": "701-800",
+   "cwur": "558",
+   "leiden": "626"
+  },
+  "chalmers-university-of-technology": {
+   "qs": "=174",
+   "arwu": "301-400",
+   "cwur": "399",
+   "leiden": "395"
+  },
+  "linkoping-university": {
+   "qs": "308",
+   "arwu": "301-400",
+   "cwur": "387",
+   "leiden": "600"
+  },
+  "umea-university": {
+   "qs": "=438",
+   "arwu": "601-700",
+   "cwur": "384",
+   "leiden": "877"
+  },
+  "stockholm-university": {
+   "qs": "167",
+   "arwu": "101-150",
+   "cwur": "154",
+   "leiden": "365"
+  },
+  "tampere-university": {
+   "qs": "=436",
+   "arwu": "501-600",
+   "cwur": "447",
+   "leiden": "689"
+  },
+  "university-of-oulu": {
+   "qs": "=360",
+   "arwu": "401-500",
+   "cwur": "466",
+   "leiden": "429"
+  },
+  "aalborg-university": {
+   "qs": "=329",
+   "arwu": "301-400",
+   "cwur": "330",
+   "leiden": "497"
+  },
+  "university-of-southern-denmark": {
+   "qs": "=283",
+   "arwu": "301-400",
+   "cwur": "292",
+   "leiden": "482"
+  },
+  "agh-university-of-krakow": {
+   "qs": "761-770",
+   "arwu": "701-800",
+   "cwur": "627",
+   "leiden": "1469"
+  },
+  "warsaw-university-of-technology": {
+   "qs": "=504",
+   "arwu": "901-1000",
+   "cwur": "762",
+   "leiden": "1640"
+  },
+  "czech-technical-university-in-prague": {
+   "qs": "=432",
+   "arwu": "801-900",
+   "cwur": "714",
+   "leiden": "1593"
+  },
+  "university-of-bucharest": {
+   "qs": "801-850",
+   "cwur": "1141",
+   "leiden": "939"
+  },
+  "kaunas-university-of-technology": {
+   "qs": "=696",
+   "cwur": "1930",
+   "leiden": "1233"
+  },
+  "aristotle-university-of-thessaloniki": {
+   "qs": "=502",
+   "arwu": "601-700",
+   "cwur": "457",
+   "leiden": "822"
+  },
+  "okinawa-institute-of-science-and-technology": {
+   "arwu": "401-500",
+   "cwur": "1060"
+  },
+  "nagoya-university": {
+   "qs": "156",
+   "arwu": "101-150",
+   "cwur": "127",
+   "leiden": "1434"
+  },
+  "kyushu-university": {
+   "qs": "171",
+   "arwu": "301-400",
+   "cwur": "267",
+   "leiden": "1459"
+  },
+  "waseda-university": {
+   "qs": "=201",
+   "arwu": "601-700",
+   "cwur": "233",
+   "leiden": "1514"
+  },
+  "postech": {
+   "qs": "106",
+   "arwu": "301-400",
+   "cwur": "412",
+   "leiden": "357"
+  },
+  "unist": {
+   "qs": "299",
+   "arwu": "301-400",
+   "cwur": "485",
+   "leiden": "193"
+  },
+  "korea-university": {
+   "qs": "=52",
+   "arwu": "201-300",
+   "cwur": "158",
+   "leiden": "763"
+  },
+  "shanghai-jiao-tong-university": {
+   "qs": "36",
+   "arwu": "27",
+   "cwur": "54",
+   "leiden": "122"
+  },
+  "nanjing-university": {
+   "qs": "=90",
+   "arwu": "70",
+   "cwur": "120",
+   "leiden": "146"
+  },
+  "university-of-science-and-technology-of-china": {
+   "qs": "=134",
+   "arwu": "39",
+   "cwur": "85",
+   "leiden": "101"
+  },
+  "city-university-of-hong-kong": {
+   "qs": "=52",
+   "arwu": "95",
+   "cwur": "204",
+   "leiden": "10"
+  },
+  "hong-kong-polytechnic-university": {
+   "qs": "50",
+   "arwu": "101-150",
+   "cwur": "184",
+   "leiden": "5"
+  },
+  "singapore-management-university": {
+   "qs": "=411",
+   "cwur": "1185"
+  },
+  "universiti-kebangsaan-malaysia": {
+   "qs": "130",
+   "arwu": "701-800",
+   "cwur": "800",
+   "leiden": "449"
+  },
+  "universiti-teknologi-malaysia": {
+   "qs": "=158",
+   "cwur": "876",
+   "leiden": "797"
+  },
+  "bandung-institute-of-technology": {
+   "cwur": "1879",
+   "leiden": "1638"
+  },
+  "chiang-mai-university": {
+   "qs": "=555",
+   "arwu": "701-800",
+   "cwur": "865",
+   "leiden": "1192"
+  },
+  "ateneo-de-manila-university": {
+   "qs": "=581"
+  },
+  "indian-institute-of-technology-madras": {
+   "qs": "170",
+   "arwu": "701-800",
+   "cwur": "546",
+   "leiden": "1482"
+  },
+  "national-university-of-sciences-and-technology": {
+   "qs": "384",
+   "arwu": "801-900",
+   "cwur": "1092",
+   "leiden": "250"
+  },
+  "quaid-i-azam-university": {
+   "qs": "=381",
+   "arwu": "801-900",
+   "cwur": "793",
+   "leiden": "612"
+  },
+  "university-of-peradeniya": {
+   "qs": "1201-1400",
+   "cwur": "1695",
+   "leiden": "1301"
+  },
+  "koc-university": {
+   "qs": "=329",
+   "arwu": "701-800",
+   "cwur": "989",
+   "leiden": "759"
+  },
+  "bilkent-university": {
+   "qs": "=454",
+   "cwur": "1140",
+   "leiden": "1194"
+  },
+  "sabanci-university": {
+   "cwur": "1700"
+  },
+  "american-university-of-sharjah": {
+   "qs": "=258",
+   "leiden": "83"
+  },
+  "technion-israel-institute-of-technology": {
+   "qs": "334",
+   "arwu": "101-150",
+   "cwur": "193",
+   "leiden": "993"
+  },
+  "tel-aviv-university": {
+   "qs": "208",
+   "arwu": "151-200",
+   "cwur": "162",
+   "leiden": "907"
+  },
+  "university-of-pretoria": {
+   "qs": "=326",
+   "arwu": "501-600",
+   "cwur": "565",
+   "leiden": "1386"
+  },
+  "university-of-johannesburg": {
+   "qs": "292",
+   "arwu": "601-700",
+   "cwur": "587",
+   "leiden": "788"
+  },
+  "university-of-kwazulu-natal": {
+   "qs": "=600",
+   "arwu": "601-700",
+   "cwur": "532",
+   "leiden": "1141"
+  },
+  "kwame-nkrumah-university-of-science-and-technology": {
+   "qs": "1201-1400",
+   "cwur": "1288",
+   "leiden": "1262"
+  },
+  "university-of-dar-es-salaam": {
+   "qs": "1201-1400"
+  },
+  "university-of-zambia": {
+   "cwur": "1651"
+  },
+  "national-university-of-la-plata": {
+   "cwur": "768",
+   "leiden": "1726"
+  },
+  "national-university-of-cordoba": {
+   "cwur": "845",
+   "leiden": "1731"
+  },
+  "federal-university-of-rio-de-janeiro": {
+   "qs": "=367",
+   "arwu": "501-600",
+   "cwur": "346",
+   "leiden": "1521"
+  },
+  "national-university-of-colombia": {
+   "qs": "=293",
+   "arwu": "801-900",
+   "cwur": "757",
+   "leiden": "1672"
+  },
+  "university-of-costa-rica": {
+   "qs": "=463",
+   "cwur": "1418",
+   "leiden": "1540"
+  },
+  "university-of-the-republic": {
+   "cwur": "1000",
+   "leiden": "1604"
+  },
+  "san-francisco-university-of-quito": {
+   "qs": "771-780",
+   "cwur": "1498"
+  },
+  "national-university-of-uzbekistan": {
+   "qs": "801-850"
+  },
+  "american-university-of-central-asia": {
+   "qs": "801-850"
+  },
+  "university-of-novi-sad": {
+   "qs": "1201-1400",
+   "cwur": "1136",
+   "leiden": "1453"
+  },
+  "california-institute-of-technology": {
+   "qs": "7",
+   "arwu": "10",
+   "cwur": "11",
+   "leiden": "9"
+  },
+  "university-of-pennsylvania": {
+   "qs": "15",
+   "arwu": "14",
+   "cwur": "7",
+   "leiden": "107"
+  },
+  "cornell-university": {
+   "qs": "=16",
+   "arwu": "12",
+   "cwur": "14",
+   "leiden": "65"
+  },
+  "johns-hopkins-university": {
+   "qs": "=20",
+   "arwu": "23",
+   "cwur": "18",
+   "leiden": "158"
+  },
+  "university-of-chicago": {
+   "qs": "24",
+   "arwu": "9",
+   "cwur": "10",
+   "leiden": "114"
+  },
+  "northwestern-university": {
+   "qs": "=45",
+   "arwu": "31",
+   "cwur": "15",
+   "leiden": "119"
+  },
+  "university-of-california-los-angeles": {
+   "qs": "49",
+   "arwu": "14",
+   "cwur": "17",
+   "leiden": "93"
+  },
+  "university-of-california-san-diego": {
+   "qs": "81",
+   "arwu": "20",
+   "cwur": "34",
+   "leiden": "71"
+  },
+  "new-york-university": {
+   "qs": "58",
+   "arwu": "26",
+   "cwur": "24",
+   "leiden": "143"
+  },
+  "pennsylvania-state-university": {
+   "qs": "=92",
+   "cwur": "61",
+   "leiden": "581"
+  },
+  "boston-university": {
+   "qs": "94",
+   "arwu": "101-150",
+   "cwur": "101",
+   "leiden": "216"
+  },
+  "universite-psl": {
+   "qs": "34",
+   "arwu": "33",
+   "cwur": "20",
+   "leiden": "354"
+  },
+  "freie-universitat-berlin": {
+   "qs": "=98",
+   "cwur": "57",
+   "leiden": "300"
+  },
+  "queen-mary-university-of-london": {
+   "qs": "103",
+   "arwu": "201-300",
+   "cwur": "163",
+   "leiden": "46"
+  },
+  "university-of-technology-sydney": {
+   "qs": "=87",
+   "arwu": "201-300",
+   "cwur": "308",
+   "leiden": "37"
+  },
+  "rmit-university": {
+   "qs": "=119",
+   "arwu": "301-400",
+   "cwur": "417",
+   "leiden": "54"
+  },
+  "institute-of-science-tokyo": {
+   "qs": "=97",
+   "arwu": "151-200",
+   "cwur": "150",
+   "leiden": "1488"
+  },
+  "sungkyunkwan-university": {
+   "qs": "108",
+   "arwu": "201-300",
+   "cwur": "197",
+   "leiden": "833"
+  },
+  "university-of-wisconsin-madison": {
+   "qs": "=131",
+   "arwu": "35",
+   "cwur": "29",
+   "leiden": "448"
+  },
+  "university-of-california-san-francisco": {
+   "arwu": "21",
+   "cwur": "39",
+   "leiden": "41"
+  },
+  "university-of-north-carolina-at-chapel-hill": {
+   "qs": "=158",
+   "arwu": "40",
+   "cwur": "43",
+   "leiden": "332"
+  },
+  "washington-university-in-st-louis": {
+   "qs": "=162",
+   "arwu": "28",
+   "cwur": "46",
+   "leiden": "73"
+  },
+  "university-of-minnesota-twin-cities": {
+   "arwu": "52",
+   "cwur": "48",
+   "leiden": "526"
+  },
+  "university-of-southern-california": {
+   "qs": "153",
+   "arwu": "68",
+   "cwur": "55",
+   "leiden": "270"
+  },
+  "university-of-california-davis": {
+   "qs": "137",
+   "arwu": "101-150",
+   "cwur": "60",
+   "leiden": "369"
+  },
+  "university-of-maryland-college-park": {
+   "qs": "=252",
+   "arwu": "57",
+   "cwur": "99",
+   "leiden": "211"
+  },
+  "university-of-colorado-boulder": {
+   "qs": "=320",
+   "arwu": "49",
+   "cwur": "78",
+   "leiden": "209"
+  },
+  "ohio-state-university": {
+   "qs": "=201",
+   "cwur": "58",
+   "leiden": "539"
+  },
+  "vanderbilt-university": {
+   "qs": "265",
+   "arwu": "66",
+   "cwur": "56",
+   "leiden": "219"
+  },
+  "dartmouth-college": {
+   "qs": "=270",
+   "arwu": "201-300",
+   "cwur": "47",
+   "leiden": "430"
+  },
+  "rice-university": {
+   "qs": "122",
+   "arwu": "101-150",
+   "cwur": "195",
+   "leiden": "35"
+  },
+  "karolinska-institute": {
+   "arwu": "41",
+   "cwur": "42"
+  }
+ }
+}
