@@ -120,3 +120,11 @@ Scholarship dates change every year. Review them at least every three months.
 - Below 64rem the header shows "Find" and a "Menu" button (`src/components/Nav.tsx`). Add new sections to `LINKS` or `MORE` there.
 - Below 64rem the homepage starts with `src/components/home/Intro.tsx`: search, next deadlines, then countries. The packing story comes after that and starts at its second stop. `public/suitcase.webp` is a picture of our own 3D case.
 - `RelatedGuides` links awards, universities and countries to the guides that fit them. `after()` in `src/lib/lists.ts` picks neighbours in turn, so every page gets links.
+
+## Short answers
+
+`src/lib/answers.ts` writes the paragraph at the top of award, country, university and list pages from the checked data. Search engines and AI chats quote it alone, so each sentence must be true by itself. Never type an answer by hand: change the data instead. Tests check that an estimated or past date is never called the deadline.
+
+## Help requests
+
+`/help` turns the answers into an email that the visitor sends from their own account. Nothing is stored or sent by the site, so there is no personal data to protect here. The address is `CONTACT` in `src/lib/seo.ts`. It forwards to the owner through the registrar.

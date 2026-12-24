@@ -9,8 +9,10 @@ import { ListLinks } from "@/components/ListLinks";
 import { CountryOpportunities } from "@/components/CountryOpportunities";
 import { CurrencySelect, MoneyText } from "@/components/RatesProvider";
 import { RelatedGuides } from "@/components/RelatedGuides";
+import { ShortAnswer } from "@/components/ShortAnswer";
 import { Sources } from "@/components/Sources";
 import { Support } from "@/components/Support";
+import { countryAnswer } from "@/lib/answers";
 import { awardLists, comments, countryFacts, hasContent, hasPage, opportunities, universities } from "@/lib/data";
 import { formatMoney } from "@/lib/format";
 import { after } from "@/lib/lists";
@@ -64,6 +66,7 @@ export default async function CountryPage({ params }: Props) {
   const { code, name } = place;
   const facts = countryFacts.get(code);
   const here = opportunities.filter((o) => isHostedBy(o, code));
+  const own = here.filter((o) => o.hosts !== "ANY" && o.status === "active");
   const voices = comments.filter((c) => c.country === code);
   const unis = universities.filter((u) => u.country === code);
   const lists = awardLists.filter((l) => l.kind !== "funding" && l.code === code);
@@ -77,6 +80,7 @@ export default async function CountryPage({ params }: Props) {
         <div className="mb-4"><Breadcrumbs trail={[{ name: `Study in ${inPlace(code)}`, path: `/country/${place.slug}/` }]} /></div>
         <h1 className="flex flex-wrap items-center gap-x-5 text-[clamp(2.1rem,5.4vw,4.1rem)]"><span aria-hidden className="text-[0.8em]">{flag(code)}</span>Study in {inPlace(code)}</h1>
         <p className="mt-4 max-w-[58ch] text-lg">{facts?.summary ?? `We have not confirmed cost and visa facts for ${name} yet. Any opportunities we know of are below.`}</p>
+        {hasContent(code) && <ShortAnswer text={countryAnswer(code, facts, own, unis.length)} name={`Study in ${inPlace(code)}`} path={`/country/${place.slug}/`} sources={[...(facts?.sources ?? []), ...own.flatMap((o) => o.sources), ...unis.flatMap((u) => u.sources)]} />}
         <nav aria-label="On this page" className="mt-6 flex flex-wrap gap-2">
           {sections.map(([href, label]) => <a key={href} href={href} className="btn btn-quiet text-sm">{label}</a>)}
           {facts?.portal && <a href={facts.portal} target="_blank" rel="noreferrer" className="btn btn-quiet text-sm">Official website</a>}

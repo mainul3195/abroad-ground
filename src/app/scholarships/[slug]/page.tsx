@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { ListLinks } from "@/components/ListLinks";
 import { MoneyText } from "@/components/RatesProvider";
 import { Support } from "@/components/Support";
+import { nextToClose } from "@/lib/answers";
 import { awardLists, countryFacts, listBySlug, opportunities } from "@/lib/data";
 import { formatDate } from "@/lib/format";
 import { LEVELS, type AwardList } from "@/lib/lists";
@@ -46,6 +47,7 @@ export default async function ListPage({ params }: Props) {
   if (!list) notFound();
   const { heading, kind, slug } = list;
   const awards = inOrder(list.awards);
+  const closing = nextToClose(list.awards, process.env.BUILD_DAY ?? null);
   const place = kind === "funding" ? null : placeByCode(list.code)!;
   const facts = kind === "country" ? countryFacts.get(list.code) : undefined;
   const everyone = kind === "nationality" ? inOrder(opportunities.filter((o) => o.funding === "full" && noLimit(o))) : [];
@@ -62,6 +64,7 @@ export default async function ListPage({ params }: Props) {
       <JsonLd data={itemList(heading, awards.map((o) => ({ name: o.name, path: `/opportunity/${o.id}/` })))} />
       <h1 className="mt-4 max-w-[22ch] text-[clamp(1.9rem,4.6vw,3.4rem)]">{heading}</h1>
       <p className="mt-4 max-w-[62ch] text-lg">{intro(list)}</p>
+      {closing && <p className="mt-3 max-w-[65ch] border-l-4 border-accent pl-4">{closing}</p>}
       <p className="mt-2 text-sm text-muted">Sources last checked {formatDate(newestCheck(awards.flatMap((o) => o.sources))!)}. We do not list every award that exists.</p>
       <p className="mt-5"><Link className="btn btn-main" href={`/find?${search}`}>{kind === "nationality" ? "See everything open to you" : "Filter this list by nationality"}</Link></p>
 

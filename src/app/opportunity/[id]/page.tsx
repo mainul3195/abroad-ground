@@ -5,11 +5,13 @@ import { DeadlineText, SaveButton } from "@/components/OpportunityCard";
 import { PersonalMatch } from "@/components/PersonalMatch";
 import { CurrencySelect, MoneyText } from "@/components/RatesProvider";
 import { RelatedGuides } from "@/components/RelatedGuides";
+import { ShortAnswer } from "@/components/ShortAnswer";
 import { Sources } from "@/components/Sources";
 import { Support } from "@/components/Support";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { ListLinks } from "@/components/ListLinks";
+import { awardAnswer } from "@/lib/answers";
 import { awardLists, hasPage, opportunities, opportunityById, universities } from "@/lib/data";
 import { FUNDING_LABEL, LEVEL_LABEL, TYPE_LABEL } from "@/lib/format";
 import { hostsOf } from "@/lib/match";
@@ -46,6 +48,7 @@ export default async function OpportunityPage({ params }: Props) {
         <h1 className="text-[clamp(2rem,5vw,3.75rem)]">{o.name}</h1>
         <p className="mt-3 text-lg text-muted">{o.provider}</p>
         <p className="mt-4 max-w-[60ch] text-xl">{o.summary}</p>
+        <ShortAnswer text={awardAnswer(o, process.env.BUILD_DAY ?? null)} name={o.name} path={`/opportunity/${o.id}/`} sources={o.sources} />
       </header>
       {o.status !== "active" && <p className="mt-5 rounded-lg bg-rose px-4 py-3 font-semibold text-on-tint">{o.status === "ended" ? "This scheme has ended." : "This scheme is paused."}</p>}
       {!official && <p className="mt-5 max-w-[60ch] rounded-lg bg-butter px-4 py-3 text-on-tint">We could not read the official page, so these details come from secondary sources. Confirm them before you apply.</p>}
@@ -112,6 +115,7 @@ export default async function OpportunityPage({ params }: Props) {
       {lists.length > 0 && <section className="mt-14"><h2 className="mb-4 text-2xl">See similar awards</h2><ListLinks lists={lists} /></section>}
       <section className="mt-14">
         <h2 className="mb-4 text-2xl">Before you apply</h2>
+        {o.status === "active" && <p className="mb-4">Stuck? <Link className="link font-semibold" href={`/help?award=${encodeURIComponent(o.name)}`}>Ask us for help with this application</Link></p>}
         {research && <p className="mb-4"><Link className="link font-semibold" href={professors.href}>{professors.label}</Link></p>}
         <RelatedGuides ids={research ? ["email-a-professor", "scholarships-without-ielts"] : ["cost-to-study-abroad", "scholarships-without-ielts"]} />
       </section>

@@ -5,6 +5,7 @@ import { inPlace } from "./places";
 
 export const SITE = "https://abroadground.com";
 export const NAME = "Abroad Ground";
+export const CONTACT = "support@abroadground.com";
 export const SUPPORT_URL = "https://www.supportkori.com/ammelid";
 
 /** Results cut titles at about 60 characters, so the site name goes only where it fits. */
@@ -63,6 +64,17 @@ export const article = (a: { title: string; summary: string; checked: string; pa
   publisher: { "@id": `${SITE}/#organization` },
 });
 
+export const webPage = (p: { name: string; path: string; description: string; checked?: string }) => ({
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: p.name,
+  url: SITE + p.path,
+  description: p.description,
+  ...(p.checked && { dateModified: p.checked }),
+  isPartOf: { "@id": `${SITE}/#website` },
+  publisher: { "@id": `${SITE}/#organization` },
+});
+
 export type Crumb = { name: string; path: string };
 export const breadcrumbs = (trail: Crumb[]) => ({
   "@context": "https://schema.org",
@@ -73,7 +85,7 @@ export const breadcrumbs = (trail: Crumb[]) => ({
 export const site = {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "Organization", "@id": `${SITE}/#organization`, name: NAME, url: `${SITE}/`, logo: `${SITE}/apple-icon.png` },
+    { "@type": "Organization", "@id": `${SITE}/#organization`, name: NAME, url: `${SITE}/`, logo: `${SITE}/apple-icon.png`, description: "A free website that helps people of any nationality find scholarships, costs, visa rules and professors for studying abroad.", email: CONTACT },
     { "@type": "WebSite", "@id": `${SITE}/#website`, name: NAME, alternateName: "abroadground.com", url: `${SITE}/`, publisher: { "@id": `${SITE}/#organization` } },
   ],
 };

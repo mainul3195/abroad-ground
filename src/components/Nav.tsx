@@ -6,7 +6,7 @@ import { SUPPORT_URL } from "@/lib/seo";
 import { usePrefs } from "@/lib/store";
 
 const LINKS = [["/find", "Find", "Scholarships open to you"], ["/professors", "Professors", "People in your field"], ["/rankings", "Rankings", "World rankings compared"], ["/compare", "Compare", "Costs and visas by country"], ["/prepare", "Prepare", "Documents and steps, in order"], ["/saved", "Saved", "Your list and deadlines"]] as const;
-const MORE = [["/guides", "Guides"], ["/scholarships", "Scholarship lists"], ["/checklist", "Printable checklist"], ["/data", "Where this data comes from"]] as const;
+const MORE = [["/help", "Get help with your application"], ["/guides", "Guides"], ["/scholarships", "Scholarship lists"], ["/checklist", "Printable checklist"], ["/data", "Where this data comes from"], ["/about", "About"]] as const;
 
 export function Nav() {
   const path = usePathname().replace(/\/$/, "");

@@ -46,11 +46,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </RatesProvider>
         <footer className="print:hidden border-t border-line bg-paper py-10 text-sm text-muted">
           <div className="wrap flex flex-wrap justify-between gap-4">
-            <p className="max-w-[60ch]">Rules and dates change. Always confirm on the official page before you apply or pay.</p>
+            <p className="max-w-[60ch]">Abroad Ground is a free guide to scholarships, costs and visas for students of any nationality. Rules and dates change. Always confirm on the official page before you apply or pay.</p>
             <p className="flex flex-wrap gap-x-6 gap-y-2">
+              <Link className="link" href="/help">Get help applying</Link>
               <Link className="link" href="/guides">Guides</Link>
               <Link className="link" href="/scholarships">Scholarship lists</Link>
               <Link className="link" href="/checklist">Printable checklist</Link>
+              <Link className="link" href="/about">About</Link>
               <Link className="link" href="/data">Where this data comes from</Link>
               <a className="link" href={SUPPORT_URL} target="_blank" rel="noreferrer">Support this site</a>
             </p>

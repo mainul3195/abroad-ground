@@ -8,8 +8,10 @@ import { JsonLd } from "@/components/JsonLd";
 import { CurrencySelect, MoneyText } from "@/components/RatesProvider";
 import { ListLinks } from "@/components/ListLinks";
 import { RelatedGuides } from "@/components/RelatedGuides";
+import { ShortAnswer } from "@/components/ShortAnswer";
 import { Sources } from "@/components/Sources";
 import { Support } from "@/components/Support";
+import { universityAnswer } from "@/lib/answers";
 import { awardLists, countryFacts, hasPage, opportunities, rankings, universities } from "@/lib/data";
 import { formatMoney } from "@/lib/format";
 import { after } from "@/lib/lists";
@@ -70,6 +72,7 @@ export default async function UniversityPage({ params }: Props) {
         <p className="text-lg text-muted"><span aria-hidden>{flag(u.country)}</span> {where(u)}</p>
         <h1 className="mt-1 max-w-[24ch] text-[clamp(2rem,5vw,3.6rem)]">{u.name}</h1>
         {u.note && <p className="mt-4 max-w-[62ch] text-lg">{u.note}</p>}
+        <ShortAnswer text={universityAnswer(u, awards, ranks[0])} name={u.name} path={`/university/${u.id}/`} sources={u.sources} />
         <div className="mt-6 flex flex-wrap gap-2">
           <a className="btn btn-main" href={u.url} target="_blank" rel="noreferrer">Official website</a>
           {u.openalex && <Link className="btn btn-quiet" href={`/professors?at=${u.openalex}`}>Find professors here</Link>}
