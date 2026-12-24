@@ -104,3 +104,13 @@ Scholarship dates change every year. Review them at least every three months.
 - Rankings cover only the universities in the directory. A blank means we found no match, not that the university is unranked.
 - Ranking data belongs to its publishers. QS allows its data to be shown with its notice, for non-commercial use only. THE does not allow copying, so the site shows THE's own page in a frame. Leiden is public domain. Update `rankings.json` by hand each year.
 - Saved items stay in one browser. There are no accounts.
+
+## Support card
+
+`src/components/LandingCard.tsx` shows a small "Smooth landing?" card in the corner. The rules are in `src/lib/landing.ts` and are tested:
+
+- It appears after three opened awards, once the visitor is back at a list, and never on an award page.
+- It waits while someone is typing, and it never covers the whole page.
+- After it has been shown it stays quiet for 30 days. After a tap on any support link it never returns.
+- The counts stay in the visitor's browser. Nothing is sent to us.
+- Button text is cheerful. Do not add guilt lines, and always keep the close button.

@@ -6,6 +6,7 @@ import { Postcards } from "@/components/home/Postcards";
 import { RankingGuide } from "@/components/home/RankingGuide";
 import { StartPlanner } from "@/components/home/StartPlanner";
 import { Story } from "@/components/home/Story";
+import { Support } from "@/components/Support";
 import { comments, countryFacts, listed, rankings, universities } from "@/lib/data";
 
 /** Only amounts given by the month or year can be compared. One-off bank balances cannot. */
@@ -32,6 +33,7 @@ export default function Home() {
       <Departures opportunities={listed} />
       <RankingGuide sources={rankings.sources} />
       <StartPlanner />
+      <div className="wrap py-10"><Support title="Enjoying the flight?" action="Tip the crew" /></div>
       <Postcards comments={mixed} />
       <HomeLists opportunities={listed} withFacts={[...countryFacts.keys()]} />
     </>

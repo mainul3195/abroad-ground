@@ -3,6 +3,7 @@ import { Mona_Sans } from "next/font/google";
 import Link from "next/link";
 import Script from "next/script";
 import { JsonLd } from "@/components/JsonLd";
+import { LandingCard } from "@/components/LandingCard";
 import { Nav } from "@/components/Nav";
 import { RatesProvider } from "@/components/RatesProvider";
 import { countryFacts, rates } from "@/lib/data";
@@ -55,6 +56,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             </p>
           </div>
         </footer>
+        <LandingCard />
         {/* Cloudflare Web Analytics: visit counts without cookies. The token is public. */}
         {process.env.NODE_ENV === "production" && (
           <>
