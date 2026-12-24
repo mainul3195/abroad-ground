@@ -48,6 +48,8 @@ def collect():
             url = "https://collegescorecard.ed.gov/data/" if "collegescorecard" in s["url"] else s["url"]
             add(url, "homepage" if url == u["url"] else "tuition", u["id"], s["checked"])
     for c in records("comments"): add(c["source"]["url"], "comment", c["id"], c["source"]["checked"])
+    for g in json.loads((ROOT / "guide" / "no-ielts.json").read_text())["rules"]:
+        for s in g["sources"]: add(s["url"], "opportunity", "guide-" + g["id"], s["checked"])
     r = json.loads((ROOT / "rankings.json").read_text())
     for s in r["sources"]: add(s["url"], "ranking", "ranking-" + s["id"], r["checked"])
     return links

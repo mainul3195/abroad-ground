@@ -1,0 +1,62 @@
+{
+  "checked": "2026-12-25",
+  "rules": [
+    {
+      "id": "commonwealth",
+      "name": "Commonwealth Master's and Shared Scholarships",
+      "place": "GB",
+      "awards": ["commonwealth-masters", "commonwealth-shared"],
+      "rule": "The Commonwealth Scholarship Commission does not ask candidates to take IELTS.",
+      "still": "Your university, and sometimes the visa, can still require proof of English. The offer letter says what you need.",
+      "sources": [
+        { "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/", "title": "Commonwealth Master's Scholarships", "kind": "official", "checked": "2026-12-25" },
+        { "url": "https://cscuk.fcdo.gov.uk/about-us/faqs/", "title": "Commonwealth Scholarship Commission questions", "kind": "official", "checked": "2026-12-25" }
+      ]
+    },
+    {
+      "id": "mext",
+      "name": "MEXT research scholarship, university recommendation",
+      "place": "JP",
+      "awards": ["mext"],
+      "rule": "For English, any one of three proofs is enough: a B2 test result, a degree mainly taught in English that qualifies you for graduate school in Japan, or the accepting university judging your English to be at that level.",
+      "still": "The application needs a document that shows which condition you meet. Applying through an embassy has its own rules and exams.",
+      "sources": [
+        { "url": "https://www.mext.go.jp/content/20261209-mxt-kotokoku01-000053940_02.pdf", "title": "MEXT 2027 guidelines, university recommendation", "kind": "official", "checked": "2026-12-25" }
+      ]
+    },
+    {
+      "id": "gks",
+      "name": "Global Korea Scholarship for graduate degrees",
+      "place": "KR",
+      "awards": ["gks-graduate"],
+      "rule": "The 2026 guidelines list a Korean or English test report as optional.",
+      "still": "A good score earns points, and some universities set their own language level. Look for the 2027 guidelines before you apply.",
+      "sources": [
+        { "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf", "title": "2026 GKS-G application guidelines", "kind": "official", "checked": "2026-12-25" }
+      ]
+    },
+    {
+      "id": "sweden",
+      "name": "Universities in Sweden",
+      "place": "SE",
+      "awards": ["si-global-professionals", "kth-scholarship", "uppsala-global", "lund-global"],
+      "rule": "Most master's courses ask for English 6. A bachelor's degree from one of the African countries listed below meets it, and so can 60 credits taught in English in some other countries.",
+      "still": "Some courses ask for more, such as English 7. Check the course page.",
+      "sources": [
+        { "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/", "title": "English requirements at University Admissions in Sweden", "kind": "official", "checked": "2026-12-25" }
+      ]
+    },
+    {
+      "id": "debrecen",
+      "name": "Stipendium Hungaricum at the University of Debrecen",
+      "place": "HU",
+      "awards": ["stipendium-hungaricum"],
+      "rule": "IELTS itself is not required. Any supervised exam at the right level counts, or a letter from your last school saying you were taught in English.",
+      "still": "Other Hungarian universities set their own level, and the body that nominates you may want a certain test.",
+      "sources": [
+        { "url": "https://edu.unideb.hu/p/faq-stipendium-hungaricum-scholarship", "title": "University of Debrecen, Stipendium Hungaricum questions", "kind": "official", "checked": "2026-12-25" }
+      ]
+    }
+  ],
+  "swedenBachelor": ["BW", "ER", "ET", "GM", "GH", "KE", "LS", "LR", "MW", "NA", "NG", "SL", "ZA", "SZ", "TZ", "UG", "ZM", "ZW"]
+}

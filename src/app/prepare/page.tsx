@@ -42,7 +42,7 @@ export default function PreparePage() {
           <ol className="mt-3 grid list-decimal gap-1.5 pl-5">{guide.sop.map((q) => <li key={q}>{q}</li>)}</ol>
           <Bullets items={guide.sopTips} />
         </div>
-        <div><h2 className="text-2xl">Emailing a professor</h2><Bullets items={guide.emailTips} /></div>
+        <div><h2 className="text-2xl">Emailing a professor</h2><Bullets items={guide.emailTips} /><p className="mt-3"><Link className="link" href="/guides/email-a-professor">Email templates to copy</Link></p></div>
       </section>
 
       <section className="mt-14 grid gap-x-14 gap-y-10 md:grid-cols-2">

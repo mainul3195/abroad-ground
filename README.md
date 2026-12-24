@@ -60,6 +60,10 @@ Both are made from the data, so they grow by themselves.
 - `/university/<id>/` exists once a university has fees or an active award with its `universityId`. Set `universityId` on every award a university offers.
 - `/scholarships/<list>/` comes from `src/lib/lists.ts`: fully funded by level, country and level (three awards or more), and nationality (nine or more awards kept for certain countries). A list that nearly repeats another is skipped, because search engines treat copies as filler.
 
+## Guides
+
+`src/lib/guides.ts` lists the guides, and each has a page in `src/app/guides/<id>/`. The language rules in `knowledge/guide/no-ielts.json` come from official pages and are part of the update check. Change a rule only after reading its source, then set `checked` to that day.
+
 ## Support links and the thank-you card
 
 `SUPPORT_URL` in `src/lib/seo.ts` is the SupportKori page behind every "Support this site" link. After a payment, supporters are sent to `/thank-you/`, where they make a card in their own browser (`src/lib/card.ts`); names and photos are never uploaded. The page is unlisted, not protected: a static site cannot check payments. The printable checklist at `/checklist/` is free for everyone.

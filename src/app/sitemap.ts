@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { awardLists, countryFacts, hasContent, hasPage, opportunities, universities } from "@/lib/data";
+import { GUIDES } from "@/lib/guides";
 import { isHostedBy } from "@/lib/match";
 import { PLACES } from "@/lib/places";
 import { newestCheck, SITE } from "@/lib/seo";
@@ -9,7 +10,7 @@ export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
   const awards = newestCheck(opportunities.flatMap((o) => o.sources));
   return [
-    ...["/", "/find/", "/scholarships/", "/professors/", "/rankings/", "/compare/", "/prepare/", "/checklist/", "/data/"].map((path) => ({ url: SITE + path, lastModified: awards })),
+    ...["/", "/find/", "/scholarships/", "/professors/", "/rankings/", "/compare/", "/prepare/", "/checklist/", "/guides/", "/data/"].map((path) => ({ url: SITE + path, lastModified: awards })),
     ...PLACES.filter((p) => hasContent(p.code)).map((p) => ({
       url: `${SITE}/country/${p.slug}/`,
       lastModified: newestCheck([
@@ -18,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         ...universities.filter((u) => u.country === p.code).flatMap((u) => u.sources),
       ]),
     })),
+    ...GUIDES.map((g) => ({ url: `${SITE}/guides/${g.id}/`, lastModified: g.checked })),
     ...awardLists.map((l) => ({ url: `${SITE}/scholarships/${l.slug}/`, lastModified: newestCheck(l.awards.flatMap((o) => o.sources)) })),
     ...universities.filter(hasPage).map((u) => ({ url: `${SITE}/university/${u.id}/`, lastModified: newestCheck([...u.sources, ...opportunities.filter((o) => o.universityId === u.id).flatMap((o) => o.sources)]) })),
     ...opportunities.map((o) => ({ url: `${SITE}/opportunity/${o.id}/`, lastModified: newestCheck(o.sources) })),

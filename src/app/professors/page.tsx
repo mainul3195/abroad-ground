@@ -20,7 +20,7 @@ export default function ProfessorsPage() {
           <li><strong>Still nothing? Write to the department office.</strong> Ask who handles questions from future graduate students.</li>
           <li><strong>Don&apos;t guess an address.</strong> A guessed one may reach a stranger, or nobody at all.</li>
         </ol>
-        <p className="mt-5">Then make the first email short: who you are, which of their papers you read, why your interest fits, and one clear question. <Link className="link" href="/prepare">More on emailing a professor</Link>.</p>
+        <p className="mt-5">Then make the first email short: who you are, which of their papers you read, why your interest fits, and one clear question. <Link className="link" href="/guides/email-a-professor">Copy a template</Link>, or read <Link className="link" href="/guides/find-professor-email">more ways to find an address</Link>.</p>
         <div className="mt-12"><Support /></div>
       </section>
     </>

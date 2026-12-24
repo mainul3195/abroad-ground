@@ -448,11 +448,19 @@
    "amount 27300"
   ]
  },
+ "https://cscuk.fcdo.gov.uk/about-us/faqs/": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "guide-commonwealth"
+  ]
+ },
  "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/": {
   "last": "2026-12-24",
   "kind": "opportunity",
   "for": [
-   "commonwealth-masters"
+   "commonwealth-masters",
+   "guide-commonwealth"
   ],
   "state": "read",
   "facts": [
@@ -539,6 +547,13 @@
   ],
   "state": "read",
   "facts": []
+ },
+ "https://edu.unideb.hu/p/faq-stipendium-hungaricum-scholarship": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "guide-debrecen"
+  ]
  },
  "https://education.ec.europa.eu/nl/study-in-europe/countries/estonia": {
   "last": "2026-12-24",
@@ -4370,7 +4385,8 @@
   "last": "2026-12-24",
   "kind": "opportunity",
   "for": [
-   "gks-graduate"
+   "gks-graduate",
+   "guide-gks"
   ],
   "state": "read",
   "facts": [
@@ -5489,6 +5505,13 @@
    "middle-east-technical-university"
   ],
   "state": "read"
+ },
+ "https://www.mext.go.jp/content/20261209-mxt-kotokoku01-000053940_02.pdf": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "guide-mext"
+  ]
  },
  "https://www.mff.cuni.cz/en/admissions/costs-and-dates": {
   "last": "2026-12-25",
@@ -8773,6 +8796,13 @@
    "amount 17500",
    "amount 18500",
    "amount 19000"
+  ]
+ },
+ "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "guide-sweden"
   ]
  },
  "https://www.universityofgalway.ie/": {

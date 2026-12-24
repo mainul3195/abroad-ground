@@ -51,6 +51,18 @@ export const itemList = (name: string, items: { name: string; path: string }[]) 
   itemListElement: items.map((i, n) => ({ "@type": "ListItem", position: n + 1, name: i.name, url: SITE + i.path })),
 });
 
+export const article = (a: { title: string; summary: string; checked: string; path: string }) => ({
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: a.title,
+  description: a.summary,
+  dateModified: a.checked,
+  mainEntityOfPage: SITE + a.path,
+  image: `${SITE}/opengraph-image.png`,
+  author: { "@type": "Organization", name: NAME, url: `${SITE}/` },
+  publisher: { "@id": `${SITE}/#organization` },
+});
+
 export type Crumb = { name: string; path: string };
 export const breadcrumbs = (trail: Crumb[]) => ({
   "@context": "https://schema.org",

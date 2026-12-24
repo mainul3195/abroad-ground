@@ -47,6 +47,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <div className="wrap flex flex-wrap justify-between gap-4">
             <p className="max-w-[60ch]">Rules and dates change. Always confirm on the official page before you apply or pay.</p>
             <p className="flex flex-wrap gap-x-6 gap-y-2">
+              <Link className="link" href="/guides">Guides</Link>
               <Link className="link" href="/scholarships">Scholarship lists</Link>
               <Link className="link" href="/checklist">Printable checklist</Link>
               <Link className="link" href="/data">Where this data comes from</Link>
