@@ -1,44 +1,54 @@
 import { describe, expect, it } from "vitest";
-import { between, LAST, nearness, POSES, poseAt, STOPS, type Part } from "./case-poses";
+import { airport, arriving, casePose, handleUp, hatchOpen, ITEMS, jetPose, LAST, LAST_ITEM, lidOpen, loading, parked, rampAway, showing, stored, STOPS, zipOpen } from "./case-poses";
 
-const parts = Object.keys(POSES) as Part[];
+const items = Object.entries(ITEMS);
+const steps = Array.from({ length: LAST * 100 + 1 }, (_, i) => i / 100);
 
-describe("suitcase poses", () => {
-  it("has one resting place per stop for every part", () => {
-    for (const part of parts) expect(POSES[part]).toHaveLength(STOPS.length);
+describe("packing story", () => {
+  it("starts zipped, opens empty, and ends zipped", () => {
+    expect([zipOpen(0), lidOpen(0)]).toEqual([0, 0]);
+    expect([zipOpen(1), lidOpen(1)]).toEqual([1, 1]);
+    for (const [, item] of items) expect(arriving(1, item.stop)).toBe(0);
+    expect(zipOpen(7)).toBeCloseTo(0);
+    expect(lidOpen(7)).toBeCloseTo(0);
   });
-  it("starts and ends with everything packed in the same place", () => {
-    for (const part of parts) {
-      const end = poseAt(part, LAST);
-      const start = poseAt(part, 0);
-      [...end.p, ...end.r, end.s].forEach((v, k) => expect(v).toBeCloseTo([...start.p, ...start.r, start.s][k], 6));
+  it("never opens the lid while the zip is closed", () => {
+    for (const t of steps) if (lidOpen(t) > 0.12) expect(zipOpen(t)).toBeGreaterThan(0.9);
+  });
+  it("shows each item at its own stop with the others packed or still to come", () => {
+    for (let stop = 2; stop <= LAST_ITEM; stop++) for (const [name, item] of items) {
+      const inHand = arriving(stop, item.stop) - stored(stop, item.stop);
+      expect(inHand, `${name} at ${STOPS[stop]}`).toBe(item.stop === stop ? 1 : 0);
+      expect(showing(stop, item.stop)).toBe(item.stop === stop ? 1 : 0);
     }
   });
-  it("rests exactly on each stop", () => {
-    for (const part of parts) STOPS.forEach((_, i) => {
-      const { p } = poseAt(part, i);
-      p.forEach((v, k) => expect(v).toBeCloseTo(POSES[part][i].p[k], 6));
-    });
+  it("closes the lid only after everything is inside", () => {
+    for (const t of steps) if (t > 6 && lidOpen(t) < 0.98) for (const [, item] of items) expect(stored(t, item.stop)).toBeGreaterThan(0.95);
   });
-  it("shows only the chosen item at its stop", () => {
-    const items = STOPS.slice(2, LAST) as unknown as Part[];
-    for (let stop = 2; stop < LAST; stop++) {
-      const inFrame = items.filter((name) => Math.abs(poseAt(name, stop).p[1]) < 3);
-      expect(inFrame).toEqual([STOPS[stop]]);
+  it("loads the case only while the plane is parked with its hatch open", () => {
+    for (const t of steps) for (const wide of [true, false]) if (loading(t) > 0 && loading(t) < 1) {
+      expect(hatchOpen(t)).toBeCloseTo(1);
+      expect(rampAway(t)).toBeCloseTo(0);
+      expect(jetPose(t, wide).p).toEqual(parked(wide).p);
     }
   });
-  it("never jumps between neighbouring scroll positions", () => {
-    for (const part of parts) for (let t = 0; t < LAST; t += 0.01) {
-      const a = poseAt(part, t).p;
-      const b = poseAt(part, t + 0.01).p;
-      // The longest trip is 26 units, off screen; the easing peaks near 2.9 times average speed.
-      expect(Math.hypot(...a.map((v, k) => v - b[k]))).toBeLessThan(0.8);
+  it("takes off after the hatch is shut", () => {
+    expect(hatchOpen(8.56)).toBeCloseTo(0);
+    expect(loading(8.56)).toBe(1);
+    expect(airport(8)).toBe(1);
+    expect(airport(LAST)).toBeCloseTo(0);
+  });
+  it("moves without jumps", () => {
+    for (const wide of [true, false]) for (const t of steps.slice(1)) for (const f of [casePose, jetPose]) {
+      const [a, b] = [f(t - 0.01, wide), f(t, wide)];
+      expect(Math.hypot(...a.p.map((v, i) => v - b.p[i]))).toBeLessThan(0.3);
+      expect(Math.abs(a.s - b.s)).toBeLessThan(0.05);
     }
   });
-  it("copes with positions outside the story", () => {
-    expect(between(-3).f).toBe(0);
-    expect(between(99)).toEqual({ i: LAST - 1, f: 1 });
-    expect(nearness(4, 4)).toBe(1);
-    expect(nearness(5, 4)).toBe(0);
+  it("keeps every progress value between 0 and 1", () => {
+    for (const t of [-2, ...steps, 40]) for (const f of [zipOpen, lidOpen, handleUp, hatchOpen, airport, loading]) {
+      expect(f(t)).toBeGreaterThanOrEqual(-1e-9);
+      expect(f(t)).toBeLessThanOrEqual(1 + 1e-9);
+    }
   });
 });

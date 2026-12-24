@@ -82,7 +82,14 @@
 .story-stage[data-stop="documents"] { background: #e6e0f5; }
 .story-stage[data-stop="money"] { background: #fbeec6; }
 .story-stage[data-stop="deadline"] { background: #f9dfdb; }
+.story-stage:is([data-stop="flight"], [data-stop="away"]) { background: #cfe3f7; }
 .story-stage .text-muted { color: #505157; }
+
+.paper-pick { position: relative; min-height: 2.35rem; width: 100%; border-radius: 0.6rem; padding: 0.3rem 0.75rem 0.3rem 1.9rem; text-align: left; transition: background-color 260ms, font-weight 260ms; }
+.paper-pick::before { content: ""; position: absolute; left: 0.6rem; top: 50%; width: 0.7rem; height: 0.9rem; margin-top: -0.45rem; border-radius: 2px; background: #fff; border: 2px solid #8d7cc0; transition: background-color 260ms, transform 400ms var(--ease); }
+.paper-pick:hover { background: rgb(255 255 255 / 0.45); }
+.paper-pick[aria-pressed="true"] { background: rgb(255 255 255 / 0.8); font-weight: 650; }
+.paper-pick[aria-pressed="true"]::before { background: #8d7cc0; transform: rotate(-9deg) scale(1.15); }
 
 /* Scroll story. Only the panel for the current stop can be used; the others wait just out of place. */
 .panel { position: absolute; opacity: 0; transform: translateY(1.75rem); visibility: hidden; transition: opacity 320ms, transform 520ms var(--ease), visibility 0s 320ms; }
@@ -103,6 +110,8 @@
 .case-nav, .segments { display: flex; width: fit-content; max-width: 100%; overflow-x: auto; scrollbar-width: none; border-radius: 999px; padding: 0.25rem; background: rgb(255 255 255 / 0.72); }
 .case-nav { position: absolute; bottom: 1.25rem; inset-inline: 0; margin-inline: auto; max-width: calc(100% - 1.5rem); backdrop-filter: blur(18px) saturate(170%); opacity: 0; transform: translateY(1rem); transition: opacity 250ms, transform 400ms var(--ease); }
 .case-nav[data-on="true"] { opacity: 1; transform: none; }
+.case-nav button { display: inline-flex; align-items: center; gap: 0.35rem; }
+.case-nav [data-done="true"] { color: var(--accent); }
 :is(.case-nav, .segments) button { min-height: 2.6rem; flex: none; border-radius: 999px; padding-inline: clamp(0.7rem, 2.4vw, 1.15rem); font-weight: 560; white-space: nowrap; transition: background-color 180ms, color 180ms; }
 :is(.case-nav, .segments) button:hover { background: rgb(0 0 0 / 0.06); }
 :is(.case-nav, .segments) button:is([aria-pressed="true"], [aria-current]) { background: var(--ink); color: #fff; }

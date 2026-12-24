@@ -8,7 +8,7 @@ The palette of objects, the typeface, the 3D scenes and the components are our o
 
 1. **The objects carry the colour.** Page chrome is white, pale grey and ink. Yellow, green, lilac and red belong to the suitcase, passport, globe, stamps and charts.
 2. **One blue means "you can act on this".** `#0066cc` is for links, main buttons and sliders only.
-3. **Scroll moves things, and scrolling back undoes it.** The suitcase and the globe follow the scroll position. Nothing plays by itself or blocks the page.
+3. **Scroll moves things, and scrolling back undoes it.** The suitcase and the globe follow the scroll position. Nothing blocks the page. Only the object on show moves by itself, gently, and it stops when it leaves.
 4. **Every toy shows real data.** The passport, stickers and boarding pass use the visitor's own choices. Counts and dates come from `knowledge/`.
 5. **No shadows on interface elements.** Only 3D objects cast shadows.
 
@@ -27,9 +27,13 @@ Buttons, tabs and the floating switcher are pills. Panels use a 20 px radius, fi
 
 ## Scroll story
 
-`src/components/home/case-poses.ts` lists where each part rests at each of the eight stops.
-`CaseScene.tsx` draws the parts and blends between stops. To add an object, add a stop, a pose
-list and a panel in `Story.tsx`. The tests check that everything packs away and nothing overlaps its turn.
+The story: unzip an empty case, prepare five things and pack each one, close and zip the case,
+then load it on a plane that takes off.
+
+- `src/components/home/case-poses.ts` holds the timing and positions of all ten stops, as pure functions of the scroll position.
+- `CaseScene.tsx` draws the objects. `case-art.ts` paints the passport, stamps, documents and ticket.
+- To add an item, add a stop, an entry in `ITEMS` and a panel in `Story.tsx`.
+- The tests check the order: nothing is packed before the case opens, the lid waits for the last item, and the plane waits for the case.
 
 ## Always keep
 

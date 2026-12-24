@@ -11,7 +11,7 @@ import { useWebGL } from "@/lib/webgl";
 import guide from "../../../knowledge/guide/preparation.json";
 import { Boundary } from "../Boundary";
 import { PlacePicker } from "../PlacePicker";
-import { LAST } from "./case-poses";
+import { FIRST_ITEM, LAST, LAST_ITEM } from "./case-poses";
 
 const CaseScene = dynamic(() => import("./CaseScene"), { ssr: false });
 
@@ -22,6 +22,10 @@ export function findHref(from: string | null, to: string[]) {
   return q.size ? `/find?${q}` : "/find";
 }
 
+const PAPERS = guide.documents.map((d) => d.split(",")[0]);
+/** Shorter headings for the 3D sheets, so every one can be read. */
+const HEADINGS = PAPERS.map((p) => p.replace(" or research proposal", "").replace("Language and admission test", "Test").replace(" in academic style", ""));
+const PAPER_STOP = 4;
 const ITEMS = ["Passport", "Degree", "Documents", "Money", "Deadline"];
 
 export function Story({ opportunities, universities, countries }: { opportunities: Opportunity[]; universities: number; countries: number }) {
@@ -34,6 +38,16 @@ export function Story({ opportunities, universities, countries }: { opportunitie
   const at = useRef(0);
   const wake = useRef<(() => void) | null>(null);
   const [stop, setStop] = useState(0);
+  const [paper, setPaper] = useState(0);
+  const [chosePaper, setChosePaper] = useState(false);
+  const pickPaper = (k: number) => { setPaper(k); setChosePaper(true); };
+
+  // The stack opens at each document in turn until the visitor picks one.
+  useEffect(() => {
+    if (stop !== PAPER_STOP || still || chosePaper) return;
+    const timer = setInterval(() => setPaper((k) => (k + 1) % PAPERS.length), 1900);
+    return () => clearInterval(timer);
+  }, [stop, still, chosePaper]);
 
   useEffect(() => {
     const read = () => {
@@ -85,10 +99,13 @@ export function Story({ opportunities, universities, countries }: { opportunitie
     () => ({
       from: passport ? placeName(passport) : "Home",
       to: targets.length ? placeName(targets[targets.length - 1]) : "Abroad",
+      fromCode: passport,
+      toCode: targets.at(-1) ?? null,
       name: next?.name ?? "Your scholarship",
-      line: next?.deadline.date ? `Closes ${formatDate(next.deadline.date)}` : "Check the closing date",
+      closes: next?.deadline.date ? formatDate(next.deadline.date) : "Check the date",
+      days: next?.deadline.date && today ? daysBetween(today, next.deadline.date) : null,
     }),
-    [passport, targets, next],
+    [passport, targets, next, today],
   );
 
   const panels: { key: string; className: string; body: ReactNode }[] = [
@@ -108,12 +125,12 @@ export function Story({ opportunities, universities, countries }: { opportunitie
       ),
     },
     {
-      key: "apart",
+      key: "empty",
       className: "panel-top",
       body: (
         <>
-          <h2 className="text-[clamp(2rem,5vw,4rem)]">What it takes to get there</h2>
-          <p className="mx-auto mt-3 max-w-[46ch] text-lg text-muted">Five things go in the case. Keep scrolling, or select one.</p>
+          <h2>Start with an empty case</h2>
+          <p className="mx-auto mt-3 max-w-[46ch] text-lg text-muted">Five things go in before you can study abroad. Scroll to pack them one by one.</p>
         </>
       ),
     },
@@ -159,11 +176,10 @@ export function Story({ opportunities, universities, countries }: { opportunitie
       body: (
         <>
           <h2>{guide.documents.length} documents to gather early</h2>
-          <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-2.5 max-lg:text-sm max-lg:leading-snug lg:mt-5 lg:grid-cols-1">
-            {guide.documents.map((d) => (
-              <li key={d} className="flex items-center gap-3">
-                <svg aria-hidden width="18" height="18" viewBox="0 0 18 18" className="shrink-0"><circle cx="9" cy="9" r="9" fill="var(--leaf)" /><path d="m5.2 9.3 2.6 2.6 5-5.4" fill="none" stroke="var(--ink)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg>
-                {d.split(",")[0]}
+          <ul className="mt-4 grid max-sm:sr-only grid-cols-2 gap-x-2 gap-y-0.5 max-lg:text-sm max-lg:leading-snug lg:mt-5 lg:grid-cols-1">
+            {PAPERS.map((title, k) => (
+              <li key={title}>
+                <button type="button" aria-pressed={paper === k} onClick={() => pickPaper(k)} className="paper-pick">{title}</button>
               </li>
             ))}
           </ul>
@@ -217,7 +233,29 @@ export function Story({ opportunities, universities, countries }: { opportunitie
       className: "panel-top",
       body: (
         <>
-          <h2 className="text-[clamp(2rem,5vw,4rem)]">Packed. Now choose where to land</h2>
+          <h2>Packed and ready</h2>
+          <p className="mx-auto mt-3 max-w-[46ch] text-lg text-muted">Everything you need is inside. Time to go.</p>
+        </>
+      ),
+    },
+    {
+      key: "flight",
+      className: "panel-top",
+      body: (
+        <>
+          <h2>Your flight is here</h2>
+          <p className="mx-auto mt-3 max-w-[46ch] text-lg text-muted">
+            {names.length ? `Next stop: ${new Intl.ListFormat("en", { type: "disjunction" }).format(names)}.` : "Choose where you want to go, and it goes on your case."}
+          </p>
+        </>
+      ),
+    },
+    {
+      key: "away",
+      className: "panel-top",
+      body: (
+        <>
+          <h2>You are on your way</h2>
           <p className="mt-5"><Link href={findHref(passport, targets)} className="btn btn-main text-lg">Show my opportunities</Link></p>
         </>
       ),
@@ -225,14 +263,14 @@ export function Story({ opportunities, universities, countries }: { opportunitie
   ];
 
   if (!webgl) {
-    return <section className="wrap grid gap-16 py-10">{panels.filter((p) => p.key !== "apart").map((p) => <div key={p.key} className="panel-plain">{p.body}</div>)}</section>;
+    return <section className="wrap grid gap-16 py-10">{panels.filter((p) => !["empty", "packed", "flight", "away"].includes(p.key)).map((p) => <div key={p.key} className="panel-plain">{p.body}</div>)}</section>;
   }
   return (
-    <section ref={section} aria-label="What you need to study abroad" className="relative -mt-14" style={{ height: `${(LAST + 1) * 92}svh` }}>
+    <section ref={section} aria-label="What you need to study abroad" className="relative -mt-14" style={{ height: `${(LAST + 1) * 105}svh` }}>
       <div className="story-stage sticky top-0 h-svh overflow-clip" data-stop={panels[stop].key}>
         <div className="absolute inset-0">
           <Boundary fallback={null}>
-            <CaseScene atRef={at} wakeRef={wake} still={still} traveller={passport ? placeName(passport) : null} places={names} ticket={ticket} onPick={go} />
+            <CaseScene atRef={at} wakeRef={wake} still={still} traveller={passport ? placeName(passport) : null} places={names} ticket={ticket} papers={HEADINGS} paper={paper} onPaper={pickPaper} onPick={go} />
           </Boundary>
         </div>
         <div className="wrap pointer-events-none relative h-full">
@@ -240,9 +278,12 @@ export function Story({ opportunities, universities, countries }: { opportunitie
             <div key={p.key} className={`panel ${p.className}`} data-on={i === stop} data-past={i < stop} inert={i !== stop}>{p.body}</div>
           ))}
         </div>
-        <nav aria-label="What goes in the case" className="case-nav" data-on={stop > 0 && stop < LAST} inert={stop === 0 || stop === LAST}>
+        <nav aria-label="What goes in the case" className="case-nav" data-on={stop > 0 && stop <= LAST_ITEM} inert={stop === 0 || stop > LAST_ITEM}>
           {ITEMS.map((label, i) => (
-            <button key={label} type="button" aria-current={stop === i + 2 ? "step" : undefined} onClick={() => go(i + 2)}>{label}</button>
+            <button key={label} type="button" aria-current={stop === i + FIRST_ITEM ? "step" : undefined} data-done={stop > i + FIRST_ITEM} onClick={() => go(i + FIRST_ITEM)}>
+              {stop > i + FIRST_ITEM && <svg aria-hidden className="max-sm:hidden" width="12" height="10" viewBox="0 0 12 10"><path d="m1.5 5.2 3 3 6-6.7" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" /></svg>}
+              {label}{stop > i + FIRST_ITEM && <span className="sr-only">, packed</span>}
+            </button>
           ))}
         </nav>
       </div>
