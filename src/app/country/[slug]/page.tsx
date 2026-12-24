@@ -5,11 +5,12 @@ import type { ReactNode } from "react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CostCalculator } from "@/components/CostCalculator";
 import { CountryOutline } from "@/components/CountryOutline";
+import { ListLinks } from "@/components/ListLinks";
 import { CountryOpportunities } from "@/components/CountryOpportunities";
 import { CurrencySelect, MoneyText } from "@/components/RatesProvider";
 import { Sources } from "@/components/Sources";
 import { Support } from "@/components/Support";
-import { comments, countryFacts, hasContent, opportunities, universities } from "@/lib/data";
+import { awardLists, comments, countryFacts, hasContent, hasPage, opportunities, universities } from "@/lib/data";
 import { formatMoney } from "@/lib/format";
 import { isHostedBy } from "@/lib/match";
 import { flag, inPlace, placeBySlug, PLACES } from "@/lib/places";
@@ -63,6 +64,7 @@ export default async function CountryPage({ params }: Props) {
   const here = opportunities.filter((o) => isHostedBy(o, code));
   const voices = comments.filter((c) => c.country === code);
   const unis = universities.filter((u) => u.country === code);
+  const lists = awardLists.filter((l) => l.kind !== "funding" && l.code === code);
   const sections = [["#opportunities", "Opportunities"], ...(facts ? [["#facts", "Costs and visa"]] : []), ...(unis.length ? [["#universities", "Universities"]] : []), ...(voices.length ? [["#students", "Student experiences"]] : [])];
 
   return (
@@ -85,6 +87,7 @@ export default async function CountryPage({ params }: Props) {
         <div className="wrap [&>*]:max-w-[62rem]">
           <h2 className="mb-6 text-3xl">Who could fund you</h2>
           <CountryOpportunities code={code} all={here} />
+          {lists.length > 0 && <div className="mt-10"><h3 className="mb-3 text-xl">Ready lists</h3><ListLinks lists={lists} /></div>}
         </div>
       </section>
 
@@ -128,7 +131,7 @@ export default async function CountryPage({ params }: Props) {
                 const fees = u.sources.find((s) => s.url !== u.url);
                 return (
                 <li key={u.id} className="border-t-[1.5px] border-line py-3.5">
-                  <a className="font-semibold underline underline-offset-4" href={u.url} target="_blank" rel="noreferrer">{u.name}</a>
+                  {hasPage(u) ? <Link className="font-semibold underline underline-offset-4" href={`/university/${u.id}`}>{u.name}</Link> : <a className="font-semibold underline underline-offset-4" href={u.url} target="_blank" rel="noreferrer">{u.name}</a>}
                   <p className="text-sm text-muted">{u.city}</p>
                   {u.tuition && <p className="mt-1"><MoneyText money={u.tuition} /></p>}
                   {u.tuition && fees && <p className="text-sm"><a className="link" href={fees.url} target="_blank" rel="noreferrer">Fees: {fees.title}</a></p>}

@@ -1,4 +1,4 @@
-import type { Level, Money, Opportunity } from "./schema";
+import type { Level, Money, Opportunity, Source } from "./schema";
 import { formatDate } from "./format";
 import { hostsOf } from "./match";
 import { inPlace } from "./places";
@@ -39,6 +39,17 @@ export function opportunityDescription(o: Opportunity) {
     "See who can apply, with official sources.",
   );
 }
+
+/** The newest day we checked any of these sources. */
+export const newestCheck = (sources: Pick<Source, "checked">[]) => sources.map((s) => s.checked).sort().at(-1);
+
+export const itemList = (name: string, items: { name: string; path: string }[]) => ({
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name,
+  numberOfItems: items.length,
+  itemListElement: items.map((i, n) => ({ "@type": "ListItem", position: n + 1, name: i.name, url: SITE + i.path })),
+});
 
 export type Crumb = { name: string; path: string };
 export const breadcrumbs = (trail: Crumb[]) => ({

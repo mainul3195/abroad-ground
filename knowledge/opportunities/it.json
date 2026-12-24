@@ -42,6 +42,7 @@
     "hosts": [
       "IT"
     ],
+    "universityId": "university-of-padua",
     "levels": [
       "bachelor",
       "master"

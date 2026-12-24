@@ -9,7 +9,7 @@ import { PlacePicker } from "./PlacePicker";
 import { SearchField } from "./SearchField";
 import { WithSearchParams, type Params } from "./WithSearchParams";
 
-type Row = Pick<University, "id" | "name" | "country" | "city" | "url">;
+type Row = Pick<University, "id" | "name" | "country" | "city" | "url"> & { page: boolean };
 type Source = Rankings["sources"][number];
 const PAGE = 50;
 const fold = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
@@ -118,7 +118,9 @@ function View({ rankings, universities, awards, params }: Props & { params: Para
                     <tr key={u.id} className="border-t-[1.5px] border-line align-top">
                       <td className="py-4 pr-3 text-lg font-bold tabular-nums sm:text-2xl">{ranks[u.id][source.id]}</td>
                       <th scope="row" className="py-4 pr-3 font-normal">
-                        <a className="text-lg font-semibold underline-offset-4 hover:underline" href={u.url} target="_blank" rel="noreferrer">{u.name}</a>
+                        {u.page
+                          ? <Link className="text-lg font-semibold underline-offset-4 hover:underline" href={`/university/${u.id}`}>{u.name}</Link>
+                          : <a className="text-lg font-semibold underline-offset-4 hover:underline" href={u.url} target="_blank" rel="noreferrer">{u.name}</a>}
                         <span className="block text-muted"><span aria-hidden>{flag(u.country)}</span> {u.city}, <Link className="underline underline-offset-4" href={`/country/${placeByCode(u.country)?.slug}`}>{placeName(u.country)}</Link></span>
                         {own.length > 0 && (
                           <span className="mt-1 block">

@@ -53,6 +53,13 @@ python3 -I scripts/links.py       # finds dead source links (about a minute)
 - A country with no facts, awards or universities of its own is marked `noindex` and left out of the sitemap. It joins by itself once it has data.
 - Components that read the address bar go through `src/components/WithSearchParams.tsx`, so their full content is in the HTML. Many AI crawlers do not run JavaScript.
 
+## University pages and scholarship lists
+
+Both are made from the data, so they grow by themselves.
+
+- `/university/<id>/` exists once a university has fees or an active award with its `universityId`. Set `universityId` on every award a university offers.
+- `/scholarships/<list>/` comes from `src/lib/lists.ts`: fully funded by level, country and level (three awards or more), and nationality (nine or more awards kept for certain countries). A list that nearly repeats another is skipped, because search engines treat copies as filler.
+
 ## Support links and the thank-you card
 
 `SUPPORT_URL` in `src/lib/seo.ts` is the SupportKori page behind every "Support this site" link. After a payment, supporters are sent to `/thank-you/`, where they make a card in their own browser (`src/lib/card.ts`); names and photos are never uploaded. The page is unlisted, not protected: a static site cannot check payments. The printable checklist at `/checklist/` is free for everyone.

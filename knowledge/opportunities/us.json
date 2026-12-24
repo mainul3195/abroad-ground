@@ -50,6 +50,7 @@
     "hosts": [
       "US"
     ],
+    "universityId": "stanford-university",
     "levels": [
       "master",
       "phd"

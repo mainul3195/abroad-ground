@@ -1,6 +1,7 @@
 import "server-only";
 import fs from "node:fs";
 import path from "node:path";
+import { buildLists } from "./lists";
 import { Comment, Country, Opportunity, Rankings, University } from "./schema";
 
 const root = path.join(process.cwd(), "knowledge");
@@ -26,6 +27,13 @@ const studied = new Set(universities.map((u) => u.country));
 export const hasContent = (code: string) => countryFacts.has(code) || hosting.has(code) || studied.has(code);
 
 export const opportunityById = (id: string) => opportunities.find((o) => o.id === id);
+
+const funded = new Set(opportunities.flatMap((o) => (o.universityId && o.status === "active" ? [o.universityId] : [])));
+/** A university gets its own page once we know its fees or an award it offers. A ranking alone is not worth a page. */
+export const hasPage = (u: University) => !!u.tuition || funded.has(u.id);
+
+export const awardLists = buildLists(opportunities);
+export const listBySlug = (slug: string) => awardLists.find((l) => l.slug === slug);
 
 export type Rates = { base: string; date: string; source: string; rates: Record<string, number> };
 export const rates: Rates = JSON.parse(fs.readFileSync(path.join(root, "rates.json"), "utf8"));

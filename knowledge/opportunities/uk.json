@@ -171,6 +171,7 @@
     "hosts": [
       "GB"
     ],
+    "universityId": "university-of-cambridge",
     "levels": [
       "master",
       "phd"
@@ -278,6 +279,7 @@
     "hosts": [
       "GB"
     ],
+    "universityId": "university-of-oxford",
     "levels": [
       "master",
       "phd"
@@ -314,6 +316,7 @@
     "hosts": [
       "GB"
     ],
+    "universityId": "university-of-oxford",
     "levels": [
       "master",
       "phd"
@@ -347,6 +350,7 @@
     "hosts": [
       "GB"
     ],
+    "universityId": "university-of-edinburgh",
     "levels": [
       "bachelor"
     ],
@@ -386,6 +390,7 @@
     "hosts": [
       "GB"
     ],
+    "universityId": "university-of-edinburgh",
     "levels": [
       "phd"
     ],

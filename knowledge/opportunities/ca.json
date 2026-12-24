@@ -7,6 +7,7 @@
     "hosts": [
       "CA"
     ],
+    "universityId": "university-of-toronto",
     "levels": [
       "bachelor"
     ],
@@ -52,6 +53,7 @@
     "hosts": [
       "CA"
     ],
+    "universityId": "university-of-british-columbia",
     "levels": [
       "bachelor"
     ],

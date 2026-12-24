@@ -155,6 +155,7 @@
     "hosts": [
       "AU"
     ],
+    "universityId": "university-of-melbourne",
     "levels": [
       "phd",
       "research"
@@ -198,6 +199,7 @@
     "hosts": [
       "AU"
     ],
+    "universityId": "monash-university",
     "levels": [
       "phd",
       "research"
@@ -458,6 +460,7 @@
     "hosts": [
       "AU"
     ],
+    "universityId": "university-of-adelaide",
     "levels": [
       "bachelor",
       "master"

@@ -47,6 +47,7 @@
     "hosts": [
       "CH"
     ],
+    "universityId": "eth-zurich",
     "levels": [
       "master"
     ],
@@ -89,6 +90,7 @@
     "hosts": [
       "CH"
     ],
+    "universityId": "epfl",
     "levels": [
       "master"
     ],
@@ -132,6 +134,7 @@
     "hosts": [
       "CH"
     ],
+    "universityId": "university-of-geneva",
     "levels": [
       "master"
     ],
@@ -175,6 +178,7 @@
     "hosts": [
       "CH"
     ],
+    "universityId": "university-of-lausanne",
     "levels": [
       "master"
     ],

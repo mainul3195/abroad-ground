@@ -97,6 +97,7 @@
     "hosts": [
       "SE"
     ],
+    "universityId": "lund-university",
     "levels": [
       "bachelor",
       "master"
@@ -139,6 +140,7 @@
     "hosts": [
       "SE"
     ],
+    "universityId": "kth-royal-institute-of-technology",
     "levels": [
       "master"
     ],
@@ -184,6 +186,7 @@
     "hosts": [
       "SE"
     ],
+    "universityId": "uppsala-university",
     "levels": [
       "master"
     ],

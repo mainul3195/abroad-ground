@@ -45,6 +45,7 @@
     "hosts": [
       "NL"
     ],
+    "universityId": "leiden-university",
     "levels": [
       "master"
     ],
@@ -86,6 +87,7 @@
     "hosts": [
       "NL"
     ],
+    "universityId": "maastricht-university",
     "levels": [
       "master"
     ],

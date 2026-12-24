@@ -8,7 +8,8 @@ import { Sources } from "@/components/Sources";
 import { Support } from "@/components/Support";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
-import { opportunities, opportunityById } from "@/lib/data";
+import { ListLinks } from "@/components/ListLinks";
+import { awardLists, hasPage, opportunities, opportunityById, universities } from "@/lib/data";
 import { FUNDING_LABEL, LEVEL_LABEL, TYPE_LABEL } from "@/lib/format";
 import { hostsOf } from "@/lib/match";
 import { flag, inPlace, placeByCode, placeName } from "@/lib/places";
@@ -30,6 +31,8 @@ export default async function OpportunityPage({ params }: Props) {
   const hosts = hostsOf(o);
   const official = o.sources.some((s) => s.kind === "official");
   const { eligibility: e } = o;
+  const university = universities.find((u) => u.id === o.universityId && hasPage(u));
+  const lists = awardLists.filter((l) => l.kind !== "nationality" && l.awards.includes(o)).slice(0, 9);
   const barred = [...e.excludeRegions.map((r) => REGION_LABEL[r]), ...e.exclude.map(inPlace)];
 
   return (
@@ -78,6 +81,7 @@ export default async function OpportunityPage({ params }: Props) {
             <div><dt className="text-sm text-muted">Level</dt><dd>{o.levels.map((l) => LEVEL_LABEL[l]).join(", ")}</dd></div>
             {o.fields.length > 0 && <div><dt className="text-sm text-muted">Fields</dt><dd>{o.fields.join(", ")}</dd></div>}
             <div><dt className="text-sm text-muted">Offered by</dt><dd>{TYPE_LABEL[o.type]}</dd></div>
+            {university && <div><dt className="text-sm text-muted">University</dt><dd><Link className="link" href={`/university/${university.id}`}>{university.name}</Link></dd></div>}
             <div>
               <dt className="text-sm text-muted">Study in</dt>
               <dd>{hosts ? hosts.map((h, i) => <span key={h}>{i > 0 && ", "}<Link className="link" href={`/country/${placeByCode(h)?.slug}`}>{flag(h)} {placeName(h)}</Link></span>) : "Several countries. The official page lists them."}</dd>
@@ -89,6 +93,7 @@ export default async function OpportunityPage({ params }: Props) {
           </div>
         </aside>
       </div>
+      {lists.length > 0 && <section className="mt-14"><h2 className="mb-4 text-2xl">See similar awards</h2><ListLinks lists={lists} /></section>}
       <div className="mt-14"><Support /></div>
     </article>
   );
