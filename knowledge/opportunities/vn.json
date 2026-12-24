@@ -29,9 +29,17 @@
         "url": "https://admissions.vinuni.edu.vn/scholarship-and-financial-aid/undergraduate-programs/scholarships/",
         "title": "VinUniversity: scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
-    "universityId": "vinuniversity"
+    "universityId": "vinuniversity",
+    "requirements": [
+      "Strong grades and personal qualities",
+      "Keep the minimum results the university sets"
+    ],
+    "steps": [
+      "Apply for admission. The council decides the level of award.",
+      "Ask for financial aid as well if the rest is still too much."
+    ]
   }
 ]

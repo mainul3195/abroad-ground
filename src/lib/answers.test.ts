@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 import { awardAnswer, countryAnswer, nextToClose, universityAnswer } from "./answers";
 import { countryFacts, opportunities, universities } from "./data";
-import { matchPassport } from "./match";
+import { matchRules } from "./match";
 import { placeName, PLACES } from "./places";
 
 const TODAY = "2026-12-25";
@@ -22,7 +22,7 @@ describe("short answers", () => {
   });
   it("never say any nationality when one is refused", () => {
     for (const o of opportunities.filter((x) => awardAnswer(x, TODAY).includes("any nationality")))
-      for (const p of PLACES) expect(matchPassport(o, p.code, placeName(p.code)).verdict, `${o.id} ${p.code}`).toBe("yes");
+      for (const p of PLACES) expect(matchRules(o, p.code, placeName(p.code)).verdict, `${o.id} ${p.code}`).toBe("yes");
   });
   it("do not present an estimated or past date as the deadline", () => {
     for (const o of opportunities) {

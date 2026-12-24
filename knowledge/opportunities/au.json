@@ -90,14 +90,21 @@
         "url": "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships",
         "title": "Australia Awards Scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       },
       {
         "url": "https://www.dfat.gov.au/people-to-people/australia-awards/participating-countries",
         "title": "Australia Awards participating countries",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
+    ],
+    "requirements": [
+      "You leave Australia for at least two years after the award, or repay it"
+    ],
+    "steps": [
+      "Open your country's page. Dates and subjects differ by country.",
+      "Apply in the round for your country."
     ]
   },
   {
@@ -181,7 +188,7 @@
         "url": "https://scholarships.unimelb.edu.au/awards/melbourne-research-scholarship",
         "title": "Melbourne Research Scholarship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "stipend": {
@@ -189,7 +196,15 @@
       "currency": "AUD",
       "per": "year",
       "note": "2027 full-time rate"
-    }
+    },
+    "requirements": [
+      "Applied for, or enrolled in, a research degree at Melbourne",
+      "Ranked on grades and research potential"
+    ],
+    "steps": [
+      "Apply for the research degree by its closing date.",
+      "You are then considered automatically. There is no scholarship form."
+    ]
   },
   {
     "id": "monash-graduate",
@@ -214,7 +229,7 @@
     "deadline": {
       "status": "confirmed",
       "date": "2027-02-28",
-      "text": "International round 1 closes on 28 February 2027."
+      "text": "28 February 2027 for international students. The other international round closes on 31 August."
     },
     "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-graduate-scholarship-mgs",
     "summary": "Living allowance for research degrees. Ask about the separate tuition award for international students.",
@@ -223,7 +238,7 @@
         "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-graduate-scholarship-mgs",
         "title": "Monash Graduate Scholarship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "stipend": {
@@ -231,7 +246,16 @@
       "currency": "AUD",
       "per": "year",
       "note": "2027 rate"
-    }
+    },
+    "requirements": [
+      "Place on a research master's or PhD at a Monash campus in Australia",
+      "Strong grades and research experience",
+      "English at Monash's level"
+    ],
+    "steps": [
+      "Apply for the course in the myApp portal.",
+      "You are considered for every research scholarship. There is no separate form."
+    ]
   },
   {
     "id": "sydney-international-stipend",

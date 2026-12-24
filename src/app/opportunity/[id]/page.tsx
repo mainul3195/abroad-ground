@@ -18,6 +18,7 @@ import { FUNDING_LABEL, LEVEL_LABEL, TYPE_LABEL } from "@/lib/format";
 import { hostsOf, similarTo } from "@/lib/match";
 import { flag, inPlace, placeByCode, placeName } from "@/lib/places";
 import { REGION_LABEL } from "@/lib/regions";
+import { pauseAt } from "@/lib/visa-pauses";
 import { grant, opportunityDescription, opportunityTitle, sharePicture } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -74,6 +75,7 @@ export default async function OpportunityPage({ params }: Props) {
                 <p className="mt-1 max-w-[70ch] leading-7">{e.countries.map(placeName).sort().join(", ")}</p>
               </details>
             )}
+            {o.hosts !== "ANY" && o.hosts.every((h) => pauseAt(h)) && <p className="mt-3 max-w-[65ch] text-sm text-muted">{o.hosts[0] === "GB" ? "The UK" : "The US"} has paused new student visas for some nationalities. <Link className="link" href="/guides/student-visa-pauses">Check the list</Link>.</p>}
             {o.requirements.length > 0 && <ul className="mt-3 grid list-disc gap-1.5 pl-5">{o.requirements.map((r) => <li key={r}>{r}</li>)}</ul>}
           </section>
           {o.documents.length > 0 && (

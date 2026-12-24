@@ -38,8 +38,39 @@
         "url": "https://turkiyeburslari.gov.tr/news/turkiye-scholarships-2026-applications-121",
         "title": "Türkiye Scholarships 2026 applications",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
+        "title": "Türkiye Scholarships: criteria",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.turkiyeburslari.gov.tr/applysteps",
+        "title": "Türkiye Scholarships: application steps",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
+    ],
+    "requirements": [
+      "Under 21 for a bachelor's, under 30 for a master's, under 35 for a PhD",
+      "Average of at least 70% for a bachelor's, 75% for a master's or PhD, and 90% for medicine, dentistry or pharmacy",
+      "Graduating before August also counts",
+      "Not already studying at that level in Türkiye"
+    ],
+    "documents": [
+      "Passport or identity card",
+      "Photo taken within the last year",
+      "Diploma or temporary graduation certificate, and transcript",
+      "National exam results, if any",
+      "Language or test scores, if your chosen programme asks",
+      "For a PhD, a research proposal and a sample of your research"
+    ],
+    "steps": [
+      "Apply online in the Türkiye Scholarships system. It is free.",
+      "Pick your programmes there and check the teaching language of each.",
+      "Plan for a year of Turkish first, unless you already hold a C1 certificate."
     ]
   },
   {
@@ -74,7 +105,7 @@
         "url": "https://gsse.ku.edu.tr/en/application/financial-aid-packages/",
         "title": "Koç University: financial aid packages",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "universityId": "koc-university",
@@ -88,6 +119,10 @@
     "fields": [
       "Science",
       "Engineering"
+    ],
+    "steps": [
+      "Apply to the graduate school. There is no separate fellowship form.",
+      "For a PhD through Türkiye Scholarships, get admission first, then apply on that portal too."
     ]
   },
   {

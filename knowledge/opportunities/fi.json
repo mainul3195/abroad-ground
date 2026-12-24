@@ -118,10 +118,14 @@
         "url": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
         "title": "Tampere University: fees and scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
-    "universityId": "tampere-university"
+    "universityId": "tampere-university",
+    "steps": [
+      "Tick the scholarship in your admission application on Studyinfo.",
+      "Accept your place and pay within 21 days to get the early bird price."
+    ]
   },
   {
     "id": "turku-scholarship",

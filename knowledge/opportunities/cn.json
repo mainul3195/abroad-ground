@@ -134,13 +134,18 @@
         "url": "https://twas.org/opportunities/fellowships/phd",
         "title": "TWAS: PhD fellowships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "fields": [
       "Science",
       "Engineering",
       "Environment"
+    ],
+    "requirements": [
+      "Aged 35 or under",
+      "A master's degree",
+      "Citizen of a developing country other than China"
     ]
   },
   {

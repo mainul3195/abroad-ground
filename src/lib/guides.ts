@@ -6,5 +6,6 @@ export const GUIDES = [
   { id: "work-while-studying", title: "Work hours for international students by country", summary: "How much you can work on a student visa, and how long you can stay after graduation.", checked: "2026-12-25" },
   { id: "motivation-letter", title: "How to write a motivation letter for a scholarship", summary: "A plan to fill in, weak and strong sentences side by side, and a last check.", checked: "2026-12-25" },
   { id: "recommendation-letter", title: "How to ask for a recommendation letter", summary: "Who to ask, what to send them, and three emails to copy.", checked: "2026-12-25" },
+  { id: "student-visa-pauses", title: "Which countries cannot get a US or UK student visa?", summary: "The full lists, who is still allowed, and where to apply instead.", checked: "2026-12-25" },
 ] as const;
 export type GuideId = (typeof GUIDES)[number]["id"];

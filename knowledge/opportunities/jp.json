@@ -135,13 +135,19 @@
         "url": "https://www.oist.jp/admissions",
         "title": "OIST: admissions",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       },
       {
         "url": "https://www.oist.jp/education/student-support",
         "title": "OIST: student support",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.oist.jp/admissions/phd-program/apply-phd",
+        "title": "OIST: apply to the PhD",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
     "universityId": "okinawa-institute-of-science-and-technology",
@@ -157,6 +163,23 @@
       "Mathematics",
       "Marine science",
       "Computer science"
+    ],
+    "requirements": [
+      "A bachelor's or master's degree before you start",
+      "No minimum English score, but most people need to send one"
+    ],
+    "documents": [
+      "Transcripts and diplomas",
+      "Statement of purpose, up to 800 words",
+      "CV",
+      "Two to five recommendation letters from professors",
+      "TOEFL iBT or IELTS from the last two years, unless your degree was taught in English",
+      "Passport scan and a recent photo"
+    ],
+    "steps": [
+      "Check which research units are taking PhD students.",
+      "Apply online and pay the JPY 5,000 fee.",
+      "Shortlisted people join an online admissions workshop."
     ]
   },
   {

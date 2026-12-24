@@ -35,8 +35,15 @@
         "url": "https://www.gov.br/mre/en/subjects/culture-and-education/educational-themes/study-opportunities-for-international-applicants/pec-pg-graduate/about-the-program",
         "title": "Ministry of Foreign Affairs: PEC-PG",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
+    ],
+    "requirements": [
+      "Citizen of a country on the programme's list",
+      "For a master's or PhD at a Brazilian institution"
+    ],
+    "steps": [
+      "Check the country list and the rules. Both are in Portuguese."
     ]
   },
   {

@@ -277,8 +277,12 @@
         "url": "https://www.isdb.org/scholarships",
         "title": "IsDB Scholarship Programs 2027-2028",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
+    ],
+    "steps": [
+      "Choose the programme for your level: diploma, bachelor's, master's or PhD.",
+      "Apply through the link on the bank's scholarship page."
     ]
   },
   {

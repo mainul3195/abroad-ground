@@ -30,8 +30,16 @@
         "url": "https://anid.cl/concursos/beca-de-doctorado-nacional-ano-academico-2027/",
         "title": "ANID: Doctorado Nacional 2027",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
+    ],
+    "requirements": [
+      "Chilean or foreign, with or without permanent residence",
+      "Place at an accredited doctoral programme in Chile"
+    ],
+    "steps": [
+      "Try the agency's points simulator first.",
+      "Apply online before the call closes."
     ]
   }
 ]

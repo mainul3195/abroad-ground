@@ -33,8 +33,19 @@
         "url": "https://cancilleria.gov.co/sala-de-prensa/noticias/colombia-abre-convocatoria-de-hasta-70-becas-para-que-extranjeros-realicen-estudios-de-posgrado-y-espanol-en-nuestro-pais",
         "title": "Colombian foreign ministry: call",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
+    ],
+    "requirements": [
+      "Aged 18 to 50, and not a Colombian citizen",
+      "Living outside Colombia",
+      "A degree with an average of at least 4 out of 5",
+      "A final admission letter",
+      "No earlier Beca Colombia"
+    ],
+    "steps": [
+      "Get admission from a Colombian university in the programme.",
+      "Apply on Icetex's page before the call closes."
     ]
   }
 ]

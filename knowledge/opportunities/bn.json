@@ -88,6 +88,10 @@
       "currency": "BND",
       "per": "month",
       "note": "For 36 months, from a secondary listing"
-    }
+    },
+    "steps": [
+      "Apply for the PhD, and ask for this award in the same round.",
+      "International students can also ask about the Brunei government scholarship."
+    ]
   }
 ]

@@ -337,6 +337,13 @@
   "state": "read",
   "facts": []
  },
+ "https://cerg1.ugc.edu.hk/hkpfs/apply.html": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "hkpfs"
+  ]
+ },
  "https://cerg1.ugc.edu.hk/hkpfs/index.html": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -4504,16 +4511,30 @@
  },
  "https://www.gatescambridge.org/apply/eligibility/": {
   "last": "2026-12-24",
-  "kind": "opportunity",
+  "kind": "soon",
   "for": [
    "gates-cambridge"
   ],
   "state": "read",
   "facts": []
  },
+ "https://www.gatescambridge.org/apply/how-to-apply/": {
+  "last": null,
+  "kind": "soon",
+  "for": [
+   "gates-cambridge"
+  ]
+ },
+ "https://www.gatescambridge.org/apply/timeline/": {
+  "last": null,
+  "kind": "soon",
+  "for": [
+   "gates-cambridge"
+  ]
+ },
  "https://www.gatescambridge.org/programme/the-scholarship/": {
   "last": "2026-12-24",
-  "kind": "opportunity",
+  "kind": "soon",
   "for": [
    "gates-cambridge"
   ],
@@ -5007,6 +5028,13 @@
   ],
   "state": "read",
   "facts": []
+ },
+ "https://www.kaad.de/en/stipendien/stipendienprogramm-1/": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "kaad"
+  ]
  },
  "https://www.kaist.ac.kr/": {
   "last": "2026-12-24",
@@ -6046,6 +6074,13 @@
   ],
   "state": "read"
  },
+ "https://www.nzscholarships.govt.nz/check-eligibility-criteria/": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "manaaki-new-zealand"
+  ]
+ },
  "https://www.nzscholarships.govt.nz/check-eligible-countries/": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -6071,6 +6106,13 @@
   ],
   "state": "read",
   "facts": []
+ },
+ "https://www.oist.jp/admissions/phd-program/apply-phd": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "oist-phd"
+  ]
  },
  "https://www.oist.jp/education/student-support": {
   "last": "2026-12-24",
@@ -6525,6 +6567,13 @@
   ],
   "state": "read",
   "facts": []
+ },
+ "https://www.rhodeshouse.ox.ac.uk/scholarships/applications/global/": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "rhodes"
+  ]
  },
  "https://www.rhodeshouse.ox.ac.uk/scholarships/apply/": {
   "last": "2026-12-24",
@@ -7894,6 +7943,20 @@
    "amount 10000",
    "amount 12000",
    "amount 2000"
+  ]
+ },
+ "https://www.turkiyeburslari.gov.tr/applysteps": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "turkiye-scholarships"
+  ]
+ },
+ "https://www.turkiyeburslari.gov.tr/scholarshipsprograms": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "turkiye-scholarships"
   ]
  },
  "https://www.tuwien.at/": {
@@ -9458,6 +9521,13 @@
    "university-of-amsterdam"
   ],
   "state": "read"
+ },
+ "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/amsterdam-merit-scholarship/amsterdam-merit-scholarship.html": {
+  "last": null,
+  "kind": "soon",
+  "for": [
+   "amsterdam-merit"
+  ]
  },
  "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/scholarships": {
   "last": "2026-12-24",

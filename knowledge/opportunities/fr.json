@@ -128,7 +128,7 @@
         "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
         "title": "ENS-PSL: international selection",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "universityId": "ecole-normale-superieure-psl",
@@ -136,7 +136,24 @@
       "min": 1000,
       "currency": "EUR",
       "per": "month"
-    }
+    },
+    "requirements": [
+      "Aged 25 or under when applications open",
+      "At least three years of university study outside France",
+      "No more than 10 months in France this year or last",
+      "First time applying"
+    ],
+    "documents": [
+      "CV",
+      "Motivation letter of one to three pages, in French for most subjects",
+      "Research project of up to three pages",
+      "University transcripts and high school diploma",
+      "Two to four recommendation letters"
+    ],
+    "steps": [
+      "Create a file on the university's own platform.",
+      "Ask your referees early. They receive a link by email."
+    ]
   },
   {
     "id": "emile-boutmy",
@@ -307,13 +324,21 @@
         "url": "https://u-paris.fr/language/en/smarts-up-call-for-applications-apply-for-an-incoming-mobility-scholarship/",
         "title": "Université Paris Cité: SMARTS-UP 2027-2028",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "stipend": {
       "min": 10000,
       "currency": "EUR",
       "per": "year"
-    }
+    },
+    "requirements": [
+      "You pay the university's tuition fees yourself",
+      "For a master's in one of the university's Graduate Schools"
+    ],
+    "steps": [
+      "Pick a master's programme in a Graduate School.",
+      "Send the scholarship form before noon, Paris time, on 15 January 2027."
+    ]
   }
 ]

@@ -1,0 +1,16 @@
+[
+  {
+    "host": "US",
+    "since": "2026-01-01",
+    "countries": ["AF", "MM", "TD", "CG", "GQ", "ER", "HT", "IR", "LY", "SO", "SD", "YE", "BF", "LA", "ML", "NE", "SL", "SS", "SY", "PS", "BI", "CU", "TG", "VE", "AO", "AG", "BJ", "CI", "DM", "GA", "GM", "MW", "MR", "NG", "SN", "TZ", "TO", "ZM", "ZW"],
+    "checked": "2026-12-25",
+    "source": { "url": "https://www.whitehouse.gov/presidential-actions/2025/12/restricting-and-limiting-the-entry-of-foreign-nationals-to-protect-the-security-of-the-united-states/", "title": "White House: proclamation on entry of foreign nationals, December 2025" }
+  },
+  {
+    "host": "GB",
+    "since": "2026-03-26",
+    "countries": ["AF", "CM", "MM", "SD"],
+    "checked": "2026-12-25",
+    "source": { "url": "https://www.gov.uk/guidance/visa-brake-changes-to-the-uk-visa-system", "title": "GOV.UK: visa brake" }
+  }
+]

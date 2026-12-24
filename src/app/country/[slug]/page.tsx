@@ -10,6 +10,7 @@ import { CountryOpportunities } from "@/components/CountryOpportunities";
 import { CurrencySelect, MoneyText } from "@/components/RatesProvider";
 import { RelatedGuides } from "@/components/RelatedGuides";
 import { ShortAnswer } from "@/components/ShortAnswer";
+import { VisaPause } from "@/components/VisaPause";
 import { Sources } from "@/components/Sources";
 import { Support } from "@/components/Support";
 import { countryAnswer } from "@/lib/answers";
@@ -103,6 +104,7 @@ export default async function CountryPage({ params }: Props) {
         <section id="facts" className="wrap [&>*]:max-w-[62rem] scroll-mt-16 py-16">
           <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
             <h2 className="text-3xl">Costs and visa</h2>
+            <VisaPause host={code} />
             <CurrencySelect />
           </div>
           <dl className="border-b-[1.5px] border-line">

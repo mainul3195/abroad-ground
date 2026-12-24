@@ -3,6 +3,7 @@ import { countByHost, filterOpportunities, isPast, matchPassport, type Filters }
 import { PLACES, placeByCode, placeName } from "./places";
 import { Opportunity } from "./schema";
 import { REGION_MEMBERS } from "./regions";
+import { VISA_PAUSES } from "./visa-pauses";
 
 const make = (eligibility: object, extra: object = {}) =>
   Opportunity.parse({
@@ -12,6 +13,25 @@ const make = (eligibility: object, extra: object = {}) =>
   });
 const verdict = (e: object, code: string) => matchPassport(make(e), code, placeName(code)).verdict;
 const none: Filters = { from: null, to: [], levels: [], funding: [], types: [], query: "", confirmedOnly: false, hideClosed: false };
+
+describe("student visa pauses", () => {
+  const award = (hosts: string[] | "ANY", code: string, e: object = { mode: "open" }) => matchPassport(make(e, { hosts }), code, placeName(code));
+  it("warns when every host has stopped giving visas to a nationality", () => {
+    expect(award(["US"], "NG")).toMatchObject({ verdict: "check", reason: expect.stringContaining("paused new student visas") });
+    expect(award(["GB"], "CM").verdict).toBe("check");
+  });
+  it("leaves other nationalities, other hosts and the award's own refusals alone", () => {
+    expect(award(["GB"], "NG").verdict).toBe("yes");
+    expect(award(["US", "DE"], "NG").verdict).toBe("yes");
+    expect(award("ANY", "NG").verdict).toBe("yes");
+    expect(award(["US"], "TM").verdict).toBe("yes");
+    expect(award(["US"], "NG", { mode: "open", exclude: ["NG"] }).verdict).toBe("no");
+  });
+  it("only names places we know", () => {
+    for (const p of VISA_PAUSES) for (const code of p.countries) expect(placeByCode(code), code).toBeDefined();
+    expect(VISA_PAUSES.map((p) => new Set(p.countries).size)).toEqual([39, 4]);
+  });
+});
 
 describe("matchPassport", () => {
   it("accepts anyone when open, except exclusions", () => {

@@ -20,8 +20,9 @@
       "note": "Open to new full-time PhD applicants to eight Hong Kong universities, whatever their country of origin."
     },
     "deadline": {
-      "status": "unknown",
-      "text": "Check the scheme page for this year's date."
+      "status": "estimated",
+      "date": "2027-12-01",
+      "text": "The 2027/28 round closed on 1 December 2026. It opened on 1 September, so expect similar dates in 2027."
     },
     "url": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
     "summary": "400 fellowships for the 2027/28 academic year, paid for up to three years.",
@@ -30,7 +31,13 @@
         "url": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
         "title": "Hong Kong PhD Fellowship Scheme",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://cerg1.ugc.edu.hk/hkpfs/apply.html",
+        "title": "Research Grants Council: how to apply",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
     "stipend": {
@@ -38,7 +45,16 @@
       "currency": "HKD",
       "per": "year",
       "note": "2026/27 rate"
-    }
+    },
+    "requirements": [
+      "New full-time PhD student at one of eight Hong Kong universities",
+      "Strong grades, research ability, communication and leadership"
+    ],
+    "steps": [
+      "Make the initial application on the scheme's own system and get a reference number.",
+      "Choose up to two programmes at one or two universities.",
+      "Send full applications to those universities, quoting the reference number."
+    ]
   },
   {
     "id": "hk-belt-road",

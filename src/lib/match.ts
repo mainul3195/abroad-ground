@@ -1,5 +1,6 @@
 import { HIGH_INCOME, REGION_LABEL, REGION_MEMBERS } from "./regions";
 import type { Level, Opportunity, Region } from "./schema";
+import { isPaused } from "./visa-pauses";
 
 /** yes = the published rules include you; check = we could not settle it; no = the rules exclude you. */
 export type Verdict = "yes" | "check" | "no";
@@ -7,7 +8,15 @@ export type Match = { verdict: Verdict; reason: string };
 
 const inRegion = (region: Region, code: string) => REGION_MEMBERS[region]?.has(code) ?? null;
 
+/** The award's own rules first, then whether the only possible hosts are giving student visas to this nationality. */
 export function matchPassport(o: Opportunity, passport: string, name: string): Match {
+  const match = matchRules(o, passport, name);
+  if (match.verdict === "no" || o.hosts === "ANY" || !o.hosts.every((host) => isPaused(host, passport))) return match;
+  const hosts = o.hosts.map((h) => (h === "GB" ? "The UK" : "The US")).join(" and ");
+  return { verdict: "check", reason: `${hosts} has paused new student visas for citizens of ${name}. Read the visa rule before you apply.` };
+}
+
+export function matchRules(o: Opportunity, passport: string, name: string): Match {
   const e = o.eligibility;
 
   if (e.exclude.includes(passport)) return { verdict: "no", reason: `Citizens of ${name} cannot apply.` };

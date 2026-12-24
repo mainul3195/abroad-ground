@@ -418,10 +418,21 @@
         "url": "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/scholarships",
         "title": "University of Amsterdam: scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/amsterdam-merit-scholarship/amsterdam-merit-scholarship.html",
+        "title": "University of Amsterdam: Amsterdam Merit Scholarship",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "universityId": "university-of-amsterdam"
+    "universityId": "university-of-amsterdam",
+    "steps": [
+      "Apply for your master's at the University of Amsterdam.",
+      "Find your faculty's own rules. Each has its own form and deadline.",
+      "Send the scholarship application to that graduate school."
+    ]
   },
   {
     "id": "llams-amsterdam",

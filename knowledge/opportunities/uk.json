@@ -197,8 +197,9 @@
       "note": "Citizens of any country outside the United Kingdom."
     },
     "deadline": {
-      "status": "unknown",
-      "text": "Check the Gates Cambridge site for this year's course deadlines."
+      "status": "confirmed",
+      "date": "2027-01-06",
+      "text": "6 January 2027 for many courses. Others closed on 8 December 2026. Your course page says which. US citizens living in the US had to apply by 14 October 2026."
     },
     "url": "https://www.gatescambridge.org/apply/eligibility/",
     "summary": "Covers the full cost of a postgraduate degree at the University of Cambridge.",
@@ -207,14 +208,41 @@
         "url": "https://www.gatescambridge.org/apply/eligibility/",
         "title": "Gates Cambridge eligibility",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       },
       {
         "url": "https://www.gatescambridge.org/programme/the-scholarship/",
         "title": "Gates Cambridge funding",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.gatescambridge.org/apply/timeline/",
+        "title": "Gates Cambridge: timeline",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.gatescambridge.org/apply/how-to-apply/",
+        "title": "Gates Cambridge: how to apply",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
+    ],
+    "requirements": [
+      "Citizen of any country except the United Kingdom",
+      "Applying for a full-time PhD, MLitt or one-year postgraduate course. A part-time PhD also counts",
+      "MBA, MFin, PGCE and MASt courses are not covered"
+    ],
+    "documents": [
+      "Answers to four short questions on study, course choice, helping others and leadership",
+      "A Gates Cambridge reference, on top of two academic references",
+      "Research proposal, for some PhD courses"
+    ],
+    "steps": [
+      "Find your course's funding deadline in the Cambridge course directory.",
+      "Apply for the course and fill in the Gates Cambridge part of the same form.",
+      "Get every reference in by that deadline. Interviews are on 22 and 23 March 2027."
     ]
   },
   {
@@ -325,7 +353,7 @@
     "covers": [],
     "eligibility": {
       "mode": "open",
-      "note": "You apply through your country's constituency, or through the Global one if your country has none. Each has its own age and residence rules."
+      "note": "You apply through your country's constituency. The Global award, for countries without one, is suspended. Each constituency has its own age and residence rules."
     },
     "deadline": {
       "status": "varies",
@@ -338,8 +366,18 @@
         "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/apply/",
         "title": "Rhodes Trust: apply",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/applications/global/",
+        "title": "Rhodes Trust: Global Scholarship notice",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
+    ],
+    "steps": [
+      "Check on the Rhodes site that your country has a constituency.",
+      "Follow that constituency's own dates and rules."
     ]
   },
   {
@@ -739,7 +777,7 @@
         "url": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
         "title": "UCL Global Masters Scholarship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "universityId": "university-college-london",
@@ -747,7 +785,17 @@
       "min": 15000,
       "currency": "GBP",
       "per": "once"
-    }
+    },
+    "requirements": [
+      "Pay the overseas fee rate",
+      "From a lower-income family. UCL explains how it measures this",
+      "Offer for a full-time master's by 22 May 2027"
+    ],
+    "steps": [
+      "Send a complete course application, with references.",
+      "Apply for the award once UCL publishes the form in January 2027.",
+      "Shortlisted people send proof of income in mid-May."
+    ]
   },
   {
     "id": "warwick-chancellors",
@@ -1335,8 +1383,18 @@
         "url": "https://www.marshallscholarship.org/apply/",
         "title": "Marshall Scholarship: apply",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
+    ],
+    "documents": [
+      "Online application form",
+      "Three recommendation letters",
+      "Letter of endorsement from your US college"
+    ],
+    "steps": [
+      "Ask your college's fellowship office about its own earlier deadline.",
+      "Apply in one region, for either the one-year or the two-year award.",
+      "Your college endorses and submits the application."
     ]
   },
   {

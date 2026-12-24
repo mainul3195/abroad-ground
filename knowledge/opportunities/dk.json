@@ -133,15 +133,24 @@
         "url": "https://masters.au.dk/scholarships-and-grants",
         "title": "Aarhus University: scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       },
       {
         "url": "https://studyindenmark.dk/study-options/scholarships",
         "title": "Study in Denmark: scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
-    "universityId": "aarhus-university"
+    "universityId": "aarhus-university",
+    "requirements": [
+      "Citizen of a country outside the EU, EEA and Switzerland",
+      "For a fee waiver alone, proof that you can pay your living costs"
+    ],
+    "steps": [
+      "Apply for your master's by 15 January. You are considered automatically.",
+      "Do not upload extra papers for the scholarship.",
+      "Be ready to answer fast. Offers can come until 1 April."
+    ]
   }
 ]

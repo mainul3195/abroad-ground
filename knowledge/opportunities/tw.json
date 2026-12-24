@@ -155,7 +155,7 @@
         "url": "https://en.mofa.gov.tw/cp.aspx?n=1325",
         "title": "MOFA Taiwan Scholarship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "stipend": {
@@ -164,7 +164,16 @@
       "per": "month",
       "max": 33000,
       "note": "Language year to degree study"
-    }
+    },
+    "requirements": [
+      "High school graduate or above with a strong record and no criminal record",
+      "Not a national of Taiwan or an overseas compatriot student",
+      "Has not studied in Taiwan at the same level before"
+    ],
+    "steps": [
+      "Read the guidelines on the Taiwan Scholarship site.",
+      "Apply through Taiwan's office for your country between 1 February and 31 March."
+    ]
   },
   {
     "id": "moe-taiwan",
@@ -254,7 +263,7 @@
         "url": "https://www.roc-taiwan.org/cz_cs/post/5500.html",
         "title": "Taipei Economic and Cultural Office, Prague",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "stipend": {
@@ -264,6 +273,22 @@
     },
     "fields": [
       "Mandarin Chinese"
+    ],
+    "requirements": [
+      "Aged 18 or over, with high school finished",
+      "Good marks in your latest studies and no criminal record",
+      "Never a degree student in Taiwan, and no earlier award of this kind"
+    ],
+    "documents": [
+      "Application form",
+      "Passport copy",
+      "Highest diploma and transcript",
+      "Two signed recommendation letters",
+      "Proof that you applied to a Mandarin centre"
+    ],
+    "steps": [
+      "Apply to a Mandarin centre first.",
+      "Send your papers to Taiwan's office for your country. This list comes from the office in Prague, so check yours."
     ]
   }
 ]

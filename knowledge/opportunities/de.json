@@ -139,7 +139,7 @@
         "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
         "title": "KAS: international talent development",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "stipend": {
@@ -148,7 +148,17 @@
       "per": "month",
       "max": 1400,
       "note": "Up to these amounts for master's and PhD"
-    }
+    },
+    "requirements": [
+      "German at B2 level, with a certificate",
+      "For a master's, a four-semester programme at a German university",
+      "For a bachelor's, two semesters already finished in Germany",
+      "Active in society as well as strong in your studies"
+    ],
+    "steps": [
+      "Check that you meet every rule first. The foundation does not answer other applications.",
+      "Apply on the foundation's page."
+    ]
   },
   {
     "id": "boell-foundation",
@@ -305,8 +315,25 @@
         "url": "https://www.kaad.de/en/stipendien/",
         "title": "KAAD: scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-1/",
+        "title": "KAAD: scholarship programme 1",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
+    ],
+    "requirements": [
+      "From, and living in, a developing or emerging country",
+      "A university degree and work experience at home",
+      "Catholic, or usually another Christian church. Others need a Catholic partner to propose them",
+      "German at B1, or A2 for a degree taught in English",
+      "A plan to return home"
+    ],
+    "steps": [
+      "Find the KAAD partner committee for your country.",
+      "Apply online. The committee handles the application."
     ]
   },
   {

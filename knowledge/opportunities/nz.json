@@ -57,8 +57,30 @@
         "url": "https://www.nzscholarships.govt.nz/check-eligible-countries/",
         "title": "Manaaki: check eligible countries",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.nzscholarships.govt.nz/check-eligibility-criteria/",
+        "title": "Manaaki: eligibility criteria",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
+    ],
+    "requirements": [
+      "At least 18 years old. People under 40 are preferred",
+      "Lived in your home country for the last two years",
+      "For postgraduate study, one year of full-time work or two years part-time. Voluntary work counts",
+      "You return home to work for at least two years afterwards"
+    ],
+    "documents": [
+      "Academic transcript with its grading scale",
+      "English test score, only if you are shortlisted. IELTS 6.5 is usual for postgraduate study"
+    ],
+    "steps": [
+      "Answer the online eligibility questions.",
+      "Choose your subject from your country's list, and check the course entry rules.",
+      "Apply early. The system can close early for busy countries.",
+      "For a PhD, contact a supervisor before the interview."
     ]
   },
   {

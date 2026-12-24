@@ -214,10 +214,13 @@
         "url": "https://catalog.mit.edu/mit/undergraduate-education/financial-aid/",
         "title": "Massachusetts Institute of Technology: financial aid",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
-    "universityId": "massachusetts-institute-of-technology"
+    "universityId": "massachusetts-institute-of-technology",
+    "steps": [
+      "Apply for admission and for aid at the same time."
+    ]
   },
   {
     "id": "notre-dame-aid",
@@ -393,10 +396,14 @@
         "url": "https://www.amherst.edu/offices/financialaid/frequently-asked-questions",
         "title": "Amherst College: financial aid",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
-    "universityId": "amherst-college"
+    "universityId": "amherst-college",
+    "steps": [
+      "Apply for aid with your admission application.",
+      "The first USD 1,800 of need is met with a campus job."
+    ]
   },
   {
     "id": "berea-tuition-promise",
@@ -611,7 +618,7 @@
         "url": "https://www.aauw.org/resources/programs/fellowships-grants/aauw-international-fellowships/",
         "title": "AAUW International Fellowships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "stipend": {
@@ -625,6 +632,22 @@
       "Technology",
       "Engineering",
       "Mathematics"
+    ],
+    "requirements": [
+      "Average of at least 3.5 out of 4.0 for your highest degree",
+      "A degree equal to a US bachelor's",
+      "First master's degree, or a doctorate, in a STEM field",
+      "Not a US citizen, permanent resident or green card applicant"
+    ],
+    "documents": [
+      "Two recommendation letters",
+      "Copies of all degrees and transcripts",
+      "Proof of your average on the 4.0 scale",
+      "Certified translation for your highest degree, if it is not in English"
+    ],
+    "steps": [
+      "Start in the online portal soon after it opens.",
+      "Register your two referees early. They upload their own letters."
     ]
   },
   {
