@@ -25,6 +25,8 @@ export default function DataPage() {
         <p>We summarise them in our own words, leave out names and link to the original. Many were published by scholarship providers, so they lean positive.</p>
         <h2 className="mt-4 text-2xl">Exchange rates</h2>
         <p><a className="link" href={rates.source} target="_blank" rel="noreferrer">Rates by Exchange Rate API</a>, dated {rates.date.slice(5, 16)}. Conversions are estimates.</p>
+        <h2 className="mt-4 text-2xl">Visitor counts</h2>
+        <p>We count visits with <a className="link" href="https://www.cloudflare.com/web-analytics/" target="_blank" rel="noreferrer">Cloudflare Web Analytics</a>. It sets no cookies. It tells us which pages are read, from which countries and on what kind of device, but not what you search for or the nationality you choose.</p>
         <h2 className="mt-4 text-2xl">What we could not confirm</h2>
         <ul className="text-base">
           {facts.filter((f) => f.gaps.length).map((f) => { const p = placeByCode(f.code)!; return (

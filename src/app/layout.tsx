@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Mona_Sans } from "next/font/google";
 import Link from "next/link";
+import Script from "next/script";
 import { Nav } from "@/components/Nav";
 import { RatesProvider } from "@/components/RatesProvider";
 import { rates } from "@/lib/data";
@@ -17,6 +18,14 @@ export const viewport: Viewport = {
   colorScheme: "light",
 };
 
+/**
+ * Filters are kept in the address with replaceState, and the counter takes each such change for a new page view, so
+ * typing one word would count ten times. This listener runs first and hides changes that stay on the same page.
+ */
+const KEEP_FILTERS_OUT_OF_COUNTS = `window.navigation?.addEventListener("navigate", (e) => {
+  if (e.navigationType === "replace" && e.destination.sameDocument && new URL(e.destination.url).pathname === location.pathname) e.stopImmediatePropagation();
+});`;
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${mona.variable} h-full antialiased`}>
@@ -32,6 +41,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <Link className="link" href="/data">Where this data comes from</Link>
           </div>
         </footer>
+        {/* Cloudflare Web Analytics: visit counts without cookies. The token is public. */}
+        {process.env.NODE_ENV === "production" && (
+          <>
+            <script dangerouslySetInnerHTML={{ __html: KEEP_FILTERS_OUT_OF_COUNTS }} />
+            <Script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b1d35bd30b3c4ba580f72ec7087c2ac3"}' />
+          </>
+        )}
       </body>
     </html>
   );
