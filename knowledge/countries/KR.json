@@ -1,0 +1,31 @@
+{
+  "code": "KR",
+  "tier": 1,
+  "summary": "Embassy and university scholarship routes, with degrees in Korean and English.",
+  "portal": "https://www.studyinkorea.go.kr/",
+  "gaps": [
+    "Tuition range",
+    "Work-hour limit: sources differ (20 or 30 hours a week)"
+  ],
+  "sources": [
+    {
+      "url": "https://www.study-abroad.org/blog/kr-student-visa-guide",
+      "title": "South Korea student visa guide 2026",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  ],
+  "proofOfFunds": {
+    "min": 20000000,
+    "currency": "KRW",
+    "per": "once",
+    "note": "Bank balance for a D-2 visa, from secondary guides"
+  },
+  "visaFee": {
+    "min": 80,
+    "currency": "USD",
+    "per": "once",
+    "max": 120,
+    "note": "Single or multiple entry, from a secondary guide"
+  }
+}

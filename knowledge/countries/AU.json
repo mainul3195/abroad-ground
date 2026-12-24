@@ -1,0 +1,32 @@
+{
+  "code": "AU",
+  "tier": 1,
+  "summary": "Large research universities, coursework master's degrees and government-funded research places.",
+  "portal": "https://www.studyaustralia.gov.au/",
+  "gaps": [
+    "Typical tuition range",
+    "Funds you must show"
+  ],
+  "sources": [
+    {
+      "url": "https://www.studyaustralia.gov.au/en/Agent-Hub/agent-news-index/student-visa-application-charge-increase",
+      "title": "Student visa charge increase",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.studyaustralia.gov.au/en_in/plan-your-move/your-guide-to-visas/student-visa-subclass-500.html",
+      "title": "Student visa (subclass 500)",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "visaFee": {
+    "min": 2500,
+    "currency": "AUD",
+    "per": "once",
+    "note": "From 1 July 2026; some groups pay less"
+  },
+  "workRights": "Up to 48 hours a fortnight while your course is in session. No limit for research master's and doctoral students once the course starts.",
+  "postStudy": "Temporary Graduate visa with unlimited work rights. The charge is AUD 5,750 from 1 July 2026."
+}

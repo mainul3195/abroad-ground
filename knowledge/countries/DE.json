@@ -1,0 +1,41 @@
+{
+  "code": "DE",
+  "tier": 1,
+  "summary": "Most public universities charge no tuition, only a semester contribution. Baden-Württemberg charges non-EU students €1,500 a semester.",
+  "portal": "https://www.study-in-germany.de/en/",
+  "gaps": [
+    "Work-hour limit",
+    "Post-study rules",
+    "Living costs"
+  ],
+  "sources": [
+    {
+      "url": "https://uni-ulm.de/en/study/application-and-enrolment/tuition-fees",
+      "title": "Ulm University tuition fees",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://assist.applyboard.com/hc/en-us/articles/32833954417933-Germany-Blocked-Account-2026-Amount-How-to-Open-One",
+      "title": "Germany blocked account 2026",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  ],
+  "tuition": [
+    {
+      "label": "Baden-Württemberg, non-EU",
+      "amount": {
+        "min": 1500,
+        "currency": "EUR",
+        "per": "semester"
+      }
+    }
+  ],
+  "proofOfFunds": {
+    "min": 992,
+    "currency": "EUR",
+    "per": "month",
+    "note": "€11,904 a year in a blocked account; may change in 2027"
+  }
+}

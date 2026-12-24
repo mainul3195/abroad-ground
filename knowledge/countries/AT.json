@@ -1,0 +1,43 @@
+{
+  "code": "AT",
+  "tier": 1,
+  "summary": "Low flat tuition at public universities, with clear published funds rules.",
+  "portal": "https://oead.at/en/",
+  "gaps": [
+    "Permit fee",
+    "Post-study rules"
+  ],
+  "sources": [
+    {
+      "url": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme",
+      "title": "OeAD: Residence Permit Student",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://nomad.watch/visas/student-visas/austria-residence-permit-student",
+      "title": "Austria student permit guide",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  ],
+  "tuition": [
+    {
+      "label": "Public universities, most non-EU students",
+      "amount": {
+        "min": 726.72,
+        "currency": "EUR",
+        "per": "semester",
+        "note": "From a secondary source"
+      }
+    }
+  ],
+  "proofOfFunds": {
+    "min": 722.58,
+    "currency": "EUR",
+    "per": "month",
+    "max": 1308.39,
+    "note": "2026: €722.58 under 24, €1,308.39 from age 24"
+  },
+  "workRights": "Up to 20 hours a week, according to a secondary source."
+}

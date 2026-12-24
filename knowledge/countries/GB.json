@@ -1,0 +1,44 @@
+{
+  "code": "GB",
+  "tier": 1,
+  "summary": "Three-year bachelor's degrees and one-year taught master's degrees, with several government scholarships for Commonwealth and developing countries.",
+  "portal": "https://study-uk.britishcouncil.org/",
+  "visaFee": {
+    "min": 558,
+    "currency": "GBP",
+    "per": "once",
+    "note": "Student visa; the healthcare surcharge is extra"
+  },
+  "proofOfFunds": {
+    "min": 1203,
+    "max": 1570,
+    "currency": "GBP",
+    "per": "month",
+    "note": "For up to 9 months: £1,203 outside London, £1,570 in London, plus course fees"
+  },
+  "postStudy": "Graduate visa: 2 years if you apply by 31 December 2026, 18 months if you apply from 1 January 2027, 3 years after a doctorate. Fee £937 plus healthcare surcharge.",
+  "gaps": [
+    "Typical tuition range",
+    "Weekly work-hour limit"
+  ],
+  "sources": [
+    {
+      "url": "https://www.gov.uk/student-visa",
+      "title": "Student visa: overview",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.gov.uk/student-visa/money",
+      "title": "Student visa: money you need",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.gov.uk/graduate-visa",
+      "title": "Graduate visa",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ]
+}

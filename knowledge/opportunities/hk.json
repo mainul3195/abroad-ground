@@ -1,0 +1,43 @@
+[
+  {
+    "id": "hkpfs",
+    "name": "Hong Kong PhD Fellowship Scheme",
+    "provider": "Research Grants Council of Hong Kong",
+    "type": "government",
+    "hosts": [
+      "HK"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Annual stipend",
+      "Conference and research travel allowance"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "Open to new full-time PhD applicants to eight Hong Kong universities, whatever their country of origin."
+    },
+    "deadline": {
+      "status": "unknown",
+      "text": "Check the scheme page for this year's date."
+    },
+    "url": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+    "summary": "400 fellowships for the 2027/28 academic year, paid for up to three years.",
+    "sources": [
+      {
+        "url": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+        "title": "Hong Kong PhD Fellowship Scheme",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 344400,
+      "currency": "HKD",
+      "per": "year",
+      "note": "2026/27 rate"
+    }
+  }
+]

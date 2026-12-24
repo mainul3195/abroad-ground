@@ -1,0 +1,51 @@
+[
+  {
+    "id": "malaysia-international",
+    "name": "Malaysia International Scholarship (MIS)",
+    "provider": "Ministry of Higher Education, Malaysia",
+    "type": "government",
+    "hosts": [
+      "MY"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Monthly allowance"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "regions": [
+        "ASEAN",
+        "COMMONWEALTH"
+      ],
+      "exclude": [
+        "MY"
+      ],
+      "note": "In 2026: all ASEAN countries except Malaysia, all Commonwealth countries, and 39 other named countries and territories."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2026 round ran from 4 March to 3 April 2026. The next call had not been announced as of October 2026."
+    },
+    "url": "https://biasiswa.mohe.gov.my/INTER/index.php",
+    "summary": "Malaysian government funding for full-time master's and PhD study.",
+    "sources": [
+      {
+        "url": "https://guides.scholarshipunion.com/malaysia-scholarship/",
+        "title": "Malaysia scholarship guide",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 1500,
+      "currency": "MYR",
+      "per": "month",
+      "note": "Paid every four months after a progress report"
+    }
+  }
+]

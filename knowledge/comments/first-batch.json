@@ -1,0 +1,84 @@
+[
+  {
+    "id": "ch-geneva-anso",
+    "country": "CH",
+    "summary": "Says study there would not have been possible without the scholarship. Values the mix of theory and practice, the diverse student body and supportive teachers.",
+    "speaker": "Master's student from Bangladesh",
+    "context": "official-testimonial",
+    "source": {
+      "url": "https://www.graduateinstitute.ch/communications/news/abdullah-all-shakil-bangladesh-master-anthropology-and-sociology",
+      "title": "Geneva Graduate Institute student testimonial",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    "date": "2018-04"
+  },
+  {
+    "id": "gb-bath-chevening",
+    "country": "GB",
+    "summary": "Applied ten years after leaving university, on a former recipient's advice. Found the process well organised, liked not needing IELTS at the application stage, and had an offer from Bath in eight days.",
+    "speaker": "Chevening scholar from Bangladesh, mid-career",
+    "context": "official-testimonial",
+    "source": {
+      "url": "https://www.bath.ac.uk/case-studies/from-bangladesh-to-bath-jengis-experience-as-a-chevening-scholar/",
+      "title": "University of Bath case study",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "id": "au-flinders-awards",
+    "country": "AU",
+    "summary": "Found classes very different from home, with more weight on critical thinking and group discussion. Describes lecturers as supportive and Adelaide as safe and multicultural.",
+    "speaker": "Master of Public Policy student from Bangladesh",
+    "context": "official-testimonial",
+    "source": {
+      "url": "https://australiaawardsbangladesh.org/khin-won-nu/",
+      "title": "Australia Awards story",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    "date": "2026-03",
+    "opportunityId": "australia-awards"
+  },
+  {
+    "id": "nl-hanze-mba",
+    "country": "NL",
+    "summary": "Received the one-off €5,000 grant for an MBA after seven years in finance. Scored 7.5 in IELTS using online mock tests and advises applicants to tell their own story.",
+    "speaker": "MBA student from Bangladesh",
+    "context": "personal-blog",
+    "source": {
+      "url": "https://globalscholarships.com/scholarship-posts/tanzin-afran/",
+      "title": "Scholarship journey",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    },
+    "opportunityId": "nl-scholarship"
+  },
+  {
+    "id": "de-daad-helmut-schmidt",
+    "country": "DE",
+    "summary": "Chose Germany over a US assistantship because the funding felt more secure. Believes community work and job experience matter as much as grades for this award.",
+    "speaker": "Master's graduate from Bangladesh",
+    "context": "personal-blog",
+    "source": {
+      "url": "https://globalscholarships.com/scholarship-posts/nawshin-tabassum",
+      "title": "Scholarship journey",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "id": "kr-ewha-phd",
+    "country": "KR",
+    "summary": "Took classes in both English and Korean and got extra help in the Korean ones. Thinks studying without Korean becomes manageable after a semester or two.",
+    "speaker": "Master's and PhD graduate from Bangladesh",
+    "context": "personal-blog",
+    "source": {
+      "url": "https://globalscholarships.com/scholarship-posts/nishat-i-mowla",
+      "title": "Scholarship journey",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  }
+]

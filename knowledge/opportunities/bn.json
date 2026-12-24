@@ -1,0 +1,92 @@
+[
+  {
+    "id": "brunei-bdgs",
+    "name": "Brunei Darussalam Government Scholarship",
+    "provider": "Ministry of Foreign Affairs, Brunei",
+    "type": "government",
+    "hosts": [
+      "BN"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Campus accommodation",
+      "Personal and meals allowance",
+      "Book allowance",
+      "Economy airfare",
+      "Insurance"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "BN"
+      ],
+      "note": "Reported as open to all nationalities, except Brunei permanent residents. Confirm with the ministry. Age limits: 25 for undergraduate, 35 for master's."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Recent rounds closed around 15 February. The 2027/28 call was not published when we checked."
+    },
+    "url": "https://www.mfa.gov.bn/",
+    "summary": "Funds diplomas, bachelor's and master's degrees at five institutions in Brunei. It does not cover PhDs.",
+    "sources": [
+      {
+        "url": "https://guides.scholarshipunion.com/brunei-scholarship/index.html",
+        "title": "Brunei scholarship guide",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 650,
+      "currency": "BND",
+      "per": "month",
+      "note": "BND 500 personal plus BND 150 meals"
+    }
+  },
+  {
+    "id": "ubd-graduate-research",
+    "name": "UBD Graduate Research Scholarship",
+    "provider": "Universiti Brunei Darussalam",
+    "type": "university",
+    "hosts": [
+      "BN"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition waiver",
+      "Monthly allowance"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "note": "Check eligibility with the university."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "One listing gave 1 July 2026 for the last round."
+    },
+    "url": "https://ubd.edu.bn/admission/graduate/graduate-fees-funding",
+    "summary": "Doctoral funding at Brunei's national university.",
+    "sources": [
+      {
+        "url": "https://www.mastersportal.com/scholarships/380/ubd-graduate-research-scholarship.html",
+        "title": "UBD Graduate Research Scholarship",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 2200,
+      "currency": "BND",
+      "per": "month",
+      "note": "For 36 months, from a secondary listing"
+    }
+  }
+]

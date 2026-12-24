@@ -1,0 +1,30 @@
+{
+  "code": "EE",
+  "tier": 2,
+  "summary": "A small digital-first system with many English-taught degrees.",
+  "portal": "https://www.studyinestonia.ee/",
+  "gaps": [
+    "Living costs",
+    "Funds you must show"
+  ],
+  "sources": [
+    {
+      "url": "https://education.ec.europa.eu/nl/study-in-europe/countries/estonia",
+      "title": "European Commission: study in Estonia",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "tuition": [
+    {
+      "label": "Bachelor's and master's",
+      "amount": {
+        "min": 1500,
+        "currency": "EUR",
+        "per": "year",
+        "max": 15000
+      }
+    }
+  ],
+  "workRights": "Students can work without a separate work permit as long as it does not interfere with their studies."
+}

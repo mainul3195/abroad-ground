@@ -1,0 +1,31 @@
+{
+  "code": "AE",
+  "tier": 2,
+  "summary": "International branch campuses and well-funded research universities.",
+  "portal": "https://u.ae/en/information-and-services/education/higher-education",
+  "gaps": [
+    "Living costs",
+    "Visa fee: sources disagree"
+  ],
+  "sources": [
+    {
+      "url": "https://www.study-abroad.org/blog/uae-costs-guide/",
+      "title": "Cost of studying in the UAE 2026",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  ],
+  "tuition": [
+    {
+      "label": "Most universities",
+      "amount": {
+        "min": 30000,
+        "currency": "AED",
+        "per": "year",
+        "max": 120000,
+        "note": "Estimate from a secondary guide"
+      }
+    }
+  ],
+  "workRights": "You need work authorisation before taking a job. Ask your university first."
+}

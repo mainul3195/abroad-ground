@@ -1,0 +1,49 @@
+[
+  {
+    "id": "searca-graduate",
+    "name": "SEARCA Graduate Scholarships",
+    "provider": "SEARCA",
+    "type": "multilateral",
+    "hosts": [
+      "PH",
+      "TH",
+      "ID",
+      "MY"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Funding for the full degree"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "regions": [
+        "ASEAN"
+      ],
+      "note": "For citizens of SEAMEO member countries. Your education ministry must endorse you."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2026-10-31",
+      "text": "Applications to ministries for 2027-2028 closed on 31 October 2026. The window usually opens in September."
+    },
+    "url": "https://www.searca.org/scholarship",
+    "summary": "Agriculture, forestry and related sciences at Southeast Asian universities.",
+    "sources": [
+      {
+        "url": "https://www.searca.org/scholarship",
+        "title": "SEARCA Graduate Scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "fields": [
+      "Agriculture",
+      "Forestry",
+      "Rural development"
+    ]
+  }
+]

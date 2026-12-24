@@ -1,0 +1,40 @@
+[
+  {
+    "id": "gks-graduate",
+    "name": "Global Korea Scholarship for graduate degrees (GKS-G)",
+    "provider": "NIIED, Government of Korea",
+    "type": "government",
+    "hosts": [
+      "KR"
+    ],
+    "levels": [
+      "master",
+      "phd",
+      "research"
+    ],
+    "funding": "full",
+    "covers": [
+      "University admission fee",
+      "Economy flight",
+      "Living allowance"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "note": "Citizens of countries NIIED invites, each with a quota. The 2026 guidelines list Bangladesh. People who hold Korean citizenship cannot apply."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2026 guidelines came out in February 2026. The 2027 round is likely to open around February 2027."
+    },
+    "url": "https://www.studyinkorea.go.kr/",
+    "summary": "Korea's government scholarship, formerly called KGSP. Apply through a Korean embassy or a university.",
+    "sources": [
+      {
+        "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf",
+        "title": "2026 GKS-G application guidelines",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

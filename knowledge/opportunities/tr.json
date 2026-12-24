@@ -1,0 +1,45 @@
+[
+  {
+    "id": "turkiye-scholarships",
+    "name": "Türkiye Scholarships",
+    "provider": "Government of Türkiye",
+    "type": "government",
+    "hosts": [
+      "TR"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd",
+      "short"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Accommodation",
+      "Health insurance",
+      "University placement"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "TR"
+      ],
+      "note": "International students from all countries."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2026 round ran from 10 January to 20 February 2026. The 2027 dates were not published when we checked, but a similar window is likely."
+    },
+    "url": "https://www.turkiyeburslari.gov.tr/",
+    "summary": "Türkiye's main government award. One application covers both the scholarship and your university placement.",
+    "sources": [
+      {
+        "url": "https://turkiyeburslari.gov.tr/news/turkiye-scholarships-2026-applications-121",
+        "title": "Türkiye Scholarships 2026 applications",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

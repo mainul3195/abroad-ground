@@ -1,0 +1,220 @@
+[
+  {
+    "id": "si-global-professionals",
+    "name": "SI Scholarship for Global Professionals",
+    "provider": "Swedish Institute",
+    "type": "government",
+    "hosts": [
+      "SE"
+    ],
+    "levels": [
+      "master"
+    ],
+    "fields": [
+      "Governance",
+      "Public health",
+      "Entrepreneurship and innovation",
+      "STEM"
+    ],
+    "funding": "full",
+    "covers": [
+      "Full tuition",
+      "Monthly living allowance",
+      "Travel grant of SEK 15,000 (SEK 10,000 for six countries)"
+    ],
+    "stipend": {
+      "min": 12000,
+      "currency": "SEK",
+      "per": "month"
+    },
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "AM",
+        "AZ",
+        "BD",
+        "BY",
+        "BO",
+        "BR",
+        "CO",
+        "EC",
+        "EG",
+        "ET",
+        "GE",
+        "GT",
+        "ID",
+        "IQ",
+        "JO",
+        "KE",
+        "LR",
+        "MY",
+        "MX",
+        "MD",
+        "MA",
+        "NG",
+        "PE",
+        "PH",
+        "RW",
+        "SN",
+        "ZA",
+        "TZ",
+        "TH",
+        "UG",
+        "UA",
+        "UZ",
+        "VN",
+        "ZM"
+      ],
+      "note": "You do not need to live in your country when you apply. Public sector employees in Georgia and Belarus cannot apply."
+    },
+    "requirements": [
+      "Apply to an eligible master's programme through University Admissions by 15 January 2027",
+      "Demonstrated work experience",
+      "Demonstrated leadership experience",
+      "Be liable to pay tuition fees in Sweden"
+    ],
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-02-24",
+      "text": "Two steps: apply for the master's by 15 January 2027, then for the scholarship from 8 to 24 February 2027 (closes 14:59 CET)."
+    },
+    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    "summary": "Full funding for a one- or two-year master's in Sweden for people with work and leadership experience.",
+    "sources": [
+      {
+        "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+        "title": "SI Scholarship for Global Professionals",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "lund-global",
+    "name": "Lund University Global Scholarship",
+    "provider": "Lund University",
+    "type": "university",
+    "hosts": [
+      "SE"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "tuition",
+    "covers": [
+      "Part or all of the tuition fee"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "excludeRegions": [
+        "EEA"
+      ],
+      "exclude": [
+        "CH"
+      ],
+      "note": "For citizens of countries outside the EU, EEA and Switzerland who must pay tuition fees."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2026 round closed on 16 February. Apply for your programme by 15 January 2027 first.",
+      "date": "2027-02-16"
+    },
+    "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+    "summary": "Fee support for strong applicants to Lund programmes. Living costs are not covered.",
+    "sources": [
+      {
+        "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+        "title": "Lund University Global Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "kth-scholarship",
+    "name": "KTH Scholarship",
+    "provider": "KTH Royal Institute of Technology",
+    "type": "university",
+    "hosts": [
+      "SE"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "tuition",
+    "covers": [
+      "Full tuition fee for a one- or two-year master's"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "excludeRegions": [
+        "EEA"
+      ],
+      "exclude": [
+        "CH"
+      ],
+      "note": "For citizens of countries outside the EU, EEA and Switzerland who must pay tuition fees."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-15",
+      "text": "15 January 2027, with documents by 1 February. Results come on 1 April."
+    },
+    "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+    "summary": "Full fee waiver at KTH in Stockholm. KTH must be your first choice.",
+    "sources": [
+      {
+        "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+        "title": "KTH Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "fields": [
+      "Engineering",
+      "Technology"
+    ]
+  },
+  {
+    "id": "uppsala-global",
+    "name": "Uppsala University Global Scholarship",
+    "provider": "Uppsala University",
+    "type": "university",
+    "hosts": [
+      "SE"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "tuition",
+    "covers": [
+      "Full tuition fee"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "excludeRegions": [
+        "EEA"
+      ],
+      "exclude": [
+        "CH"
+      ],
+      "note": "For citizens of countries outside the EU, EEA and Switzerland who must pay tuition fees."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-02-01",
+      "text": "Open from 16 January to 1 February 2027."
+    },
+    "url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
+    "summary": "Full fee waiver for a master's at Uppsala. Uppsala must be your first choice.",
+    "sources": [
+      {
+        "url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
+        "title": "Uppsala University scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

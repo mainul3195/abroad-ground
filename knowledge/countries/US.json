@@ -1,0 +1,20 @@
+{
+  "code": "US",
+  "tier": 1,
+  "summary": "The widest range of universities, with graduate funding mainly through teaching, research and graduate assistantships and fellowships.",
+  "portal": "https://educationusa.state.gov/",
+  "workRights": "F-1 students may work on campus up to 20 hours a week in term. Off-campus work needs approval after one academic year.",
+  "language": "English",
+  "gaps": [
+    "Typical tuition range",
+    "Visa fee"
+  ],
+  "sources": [
+    {
+      "url": "https://studyinthestates.dhs.gov/students/work/working-in-the-united-states",
+      "title": "Working in the United States",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ]
+}

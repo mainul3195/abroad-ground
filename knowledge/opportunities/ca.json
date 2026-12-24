@@ -1,0 +1,91 @@
+[
+  {
+    "id": "pearson-toronto",
+    "name": "Lester B. Pearson International Scholarship",
+    "provider": "University of Toronto",
+    "type": "university",
+    "hosts": [
+      "CA"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Books",
+      "Incidental fees",
+      "Full residence support for four years"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CA"
+      ],
+      "note": "For non-Canadians who need a study permit."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2026-10-09",
+      "text": "For September 2027: school nomination by 9 October 2026, admission by 16 October, scholarship form by 6 November. Nominations for the next round should open in July 2027."
+    },
+    "url": "https://future.utoronto.ca/pearson/about/",
+    "summary": "About 37 full awards a year for undergraduates nominated by their school.",
+    "sources": [
+      {
+        "url": "https://future.utoronto.ca/pearson/about/",
+        "title": "University of Toronto: Pearson scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "requirements": [
+      "In your final school year, or graduated within the last few months",
+      "Nominated by your school, which may name one student a year"
+    ]
+  },
+  {
+    "id": "ubc-international-scholars",
+    "name": "UBC International Scholars Program",
+    "provider": "University of British Columbia",
+    "type": "university",
+    "hosts": [
+      "CA"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "varies",
+    "covers": [
+      "Awards up to the full cost of study and living"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CA"
+      ],
+      "note": "For international students. Some awards depend on financial need."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2026-12-02",
+      "text": "The latest listed deadline was 2 December 2026. The next round should open in autumn 2027."
+    },
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+    "summary": "A group of awards for international undergraduates, considered together.",
+    "sources": [
+      {
+        "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+        "title": "UBC International Scholars",
+        "kind": "official",
+        "checked": "2026-12-24"
+      },
+      {
+        "url": "https://you.ubc.ca/applying-ubc/dates-deadlines/",
+        "title": "UBC dates and deadlines",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

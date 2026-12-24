@@ -1,0 +1,38 @@
+[
+  {
+    "id": "daad-epos",
+    "name": "DAAD Development-Related Postgraduate Courses (EPOS)",
+    "provider": "DAAD",
+    "type": "government",
+    "hosts": [
+      "DE"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [],
+    "eligibility": {
+      "mode": "check",
+      "regions": [
+        "DEVELOPING"
+      ],
+      "note": "For professionals from developing countries, usually with at least two years of work experience. We could not open DAAD's own country list."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "2027/28 applications ran to 15 October 2026 at the latest. Each course sets its own date, about a year ahead of the start."
+    },
+    "url": "https://www.daad.de/en/information-services-for-higher-education-institutions/further-information-on-daad-programmes/epos/",
+    "summary": "Funds selected development-related courses at German universities. You apply to the course, and the university nominates you to DAAD.",
+    "sources": [
+      {
+        "url": "https://www.opportunitiesforafricans.com/daad-epos-scholarships-2027-2028-for-young-professionals-from-developing-countries/",
+        "title": "DAAD EPOS 2027/28",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

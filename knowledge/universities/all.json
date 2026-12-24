@@ -1,0 +1,2507 @@
+[
+  {
+    "id": "university-of-oxford",
+    "name": "University of Oxford",
+    "country": "GB",
+    "city": "Oxford",
+    "url": "https://www.ox.ac.uk/",
+    "sources": [
+      {
+        "url": "https://www.ox.ac.uk/",
+        "title": "University of Oxford website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-cambridge",
+    "name": "University of Cambridge",
+    "country": "GB",
+    "city": "Cambridge",
+    "url": "https://www.cam.ac.uk/",
+    "sources": [
+      {
+        "url": "https://www.cam.ac.uk/",
+        "title": "University of Cambridge website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-edinburgh",
+    "name": "University of Edinburgh",
+    "country": "GB",
+    "city": "Edinburgh",
+    "url": "https://www.ed.ac.uk/",
+    "sources": [
+      {
+        "url": "https://www.ed.ac.uk/",
+        "title": "University of Edinburgh website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-college-london",
+    "name": "University College London",
+    "country": "GB",
+    "city": "London",
+    "url": "https://www.ucl.ac.uk/",
+    "sources": [
+      {
+        "url": "https://www.ucl.ac.uk/",
+        "title": "University College London website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-manchester",
+    "name": "University of Manchester",
+    "country": "GB",
+    "city": "Manchester",
+    "url": "https://www.manchester.ac.uk/",
+    "sources": [
+      {
+        "url": "https://www.manchester.ac.uk/",
+        "title": "University of Manchester website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-glasgow",
+    "name": "University of Glasgow",
+    "country": "GB",
+    "city": "Glasgow",
+    "url": "https://www.gla.ac.uk/",
+    "sources": [
+      {
+        "url": "https://www.gla.ac.uk/",
+        "title": "University of Glasgow website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "massachusetts-institute-of-technology",
+    "name": "Massachusetts Institute of Technology",
+    "country": "US",
+    "city": "Cambridge, Massachusetts",
+    "url": "https://web.mit.edu/",
+    "sources": [
+      {
+        "url": "https://web.mit.edu/",
+        "title": "Massachusetts Institute of Technology website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "stanford-university",
+    "name": "Stanford University",
+    "country": "US",
+    "city": "Stanford, California",
+    "url": "https://www.stanford.edu/",
+    "sources": [
+      {
+        "url": "https://www.stanford.edu/",
+        "title": "Stanford University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-california-berkeley",
+    "name": "University of California, Berkeley",
+    "country": "US",
+    "city": "Berkeley, California",
+    "url": "https://www.berkeley.edu/",
+    "sources": [
+      {
+        "url": "https://www.berkeley.edu/",
+        "title": "University of California, Berkeley website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-michigan",
+    "name": "University of Michigan",
+    "country": "US",
+    "city": "Ann Arbor, Michigan",
+    "url": "https://umich.edu/",
+    "sources": [
+      {
+        "url": "https://umich.edu/",
+        "title": "University of Michigan website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "georgia-institute-of-technology",
+    "name": "Georgia Institute of Technology",
+    "country": "US",
+    "city": "Atlanta, Georgia",
+    "url": "https://www.gatech.edu/",
+    "sources": [
+      {
+        "url": "https://www.gatech.edu/",
+        "title": "Georgia Institute of Technology website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "arizona-state-university",
+    "name": "Arizona State University",
+    "country": "US",
+    "city": "Tempe, Arizona",
+    "url": "https://www.asu.edu/",
+    "sources": [
+      {
+        "url": "https://www.asu.edu/",
+        "title": "Arizona State University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-toronto",
+    "name": "University of Toronto",
+    "country": "CA",
+    "city": "Toronto",
+    "url": "https://www.utoronto.ca/",
+    "sources": [
+      {
+        "url": "https://www.utoronto.ca/",
+        "title": "University of Toronto website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-british-columbia",
+    "name": "University of British Columbia",
+    "country": "CA",
+    "city": "Vancouver",
+    "url": "https://www.ubc.ca/",
+    "sources": [
+      {
+        "url": "https://www.ubc.ca/",
+        "title": "University of British Columbia website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "mcgill-university",
+    "name": "McGill University",
+    "country": "CA",
+    "city": "Montreal",
+    "url": "https://www.mcgill.ca/",
+    "sources": [
+      {
+        "url": "https://www.mcgill.ca/",
+        "title": "McGill University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-alberta",
+    "name": "University of Alberta",
+    "country": "CA",
+    "city": "Edmonton",
+    "url": "https://www.ualberta.ca/",
+    "sources": [
+      {
+        "url": "https://www.ualberta.ca/",
+        "title": "University of Alberta website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-waterloo",
+    "name": "University of Waterloo",
+    "country": "CA",
+    "city": "Waterloo",
+    "url": "https://uwaterloo.ca/",
+    "sources": [
+      {
+        "url": "https://uwaterloo.ca/",
+        "title": "University of Waterloo website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-melbourne",
+    "name": "University of Melbourne",
+    "country": "AU",
+    "city": "Melbourne",
+    "url": "https://www.unimelb.edu.au/",
+    "sources": [
+      {
+        "url": "https://www.unimelb.edu.au/",
+        "title": "University of Melbourne website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "australian-national-university",
+    "name": "Australian National University",
+    "country": "AU",
+    "city": "Canberra",
+    "url": "https://www.anu.edu.au/",
+    "sources": [
+      {
+        "url": "https://www.anu.edu.au/",
+        "title": "Australian National University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-sydney",
+    "name": "University of Sydney",
+    "country": "AU",
+    "city": "Sydney",
+    "url": "https://www.sydney.edu.au/",
+    "sources": [
+      {
+        "url": "https://www.sydney.edu.au/",
+        "title": "University of Sydney website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "monash-university",
+    "name": "Monash University",
+    "country": "AU",
+    "city": "Melbourne",
+    "url": "https://www.monash.edu/",
+    "sources": [
+      {
+        "url": "https://www.monash.edu/",
+        "title": "Monash University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-queensland",
+    "name": "University of Queensland",
+    "country": "AU",
+    "city": "Brisbane",
+    "url": "https://www.uq.edu.au/",
+    "sources": [
+      {
+        "url": "https://www.uq.edu.au/",
+        "title": "University of Queensland website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-auckland",
+    "name": "University of Auckland",
+    "country": "NZ",
+    "city": "Auckland",
+    "url": "https://www.auckland.ac.nz/",
+    "sources": [
+      {
+        "url": "https://www.auckland.ac.nz/",
+        "title": "University of Auckland website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-otago",
+    "name": "University of Otago",
+    "country": "NZ",
+    "city": "Dunedin",
+    "url": "https://www.otago.ac.nz/",
+    "sources": [
+      {
+        "url": "https://www.otago.ac.nz/",
+        "title": "University of Otago website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-canterbury",
+    "name": "University of Canterbury",
+    "country": "NZ",
+    "city": "Christchurch",
+    "url": "https://www.canterbury.ac.nz/",
+    "sources": [
+      {
+        "url": "https://www.canterbury.ac.nz/",
+        "title": "University of Canterbury website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "trinity-college-dublin",
+    "name": "Trinity College Dublin",
+    "country": "IE",
+    "city": "Dublin",
+    "url": "https://www.tcd.ie/",
+    "sources": [
+      {
+        "url": "https://www.tcd.ie/",
+        "title": "Trinity College Dublin website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-college-dublin",
+    "name": "University College Dublin",
+    "country": "IE",
+    "city": "Dublin",
+    "url": "https://www.ucd.ie/",
+    "sources": [
+      {
+        "url": "https://www.ucd.ie/",
+        "title": "University College Dublin website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-galway",
+    "name": "University of Galway",
+    "country": "IE",
+    "city": "Galway",
+    "url": "https://www.universityofgalway.ie/",
+    "sources": [
+      {
+        "url": "https://www.universityofgalway.ie/",
+        "title": "University of Galway website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "technical-university-of-munich",
+    "name": "Technical University of Munich",
+    "country": "DE",
+    "city": "Munich",
+    "url": "https://www.tum.de/",
+    "sources": [
+      {
+        "url": "https://www.tum.de/",
+        "title": "Technical University of Munich website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "heidelberg-university",
+    "name": "Heidelberg University",
+    "country": "DE",
+    "city": "Heidelberg",
+    "url": "https://www.uni-heidelberg.de/",
+    "sources": [
+      {
+        "url": "https://www.uni-heidelberg.de/",
+        "title": "Heidelberg University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "lmu-munich",
+    "name": "LMU Munich",
+    "country": "DE",
+    "city": "Munich",
+    "url": "https://www.lmu.de/",
+    "sources": [
+      {
+        "url": "https://www.lmu.de/",
+        "title": "LMU Munich website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "rwth-aachen-university",
+    "name": "RWTH Aachen University",
+    "country": "DE",
+    "city": "Aachen",
+    "url": "https://www.rwth-aachen.de/",
+    "sources": [
+      {
+        "url": "https://www.rwth-aachen.de/",
+        "title": "RWTH Aachen University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-freiburg",
+    "name": "University of Freiburg",
+    "country": "DE",
+    "city": "Freiburg",
+    "url": "https://uni-freiburg.de/",
+    "sources": [
+      {
+        "url": "https://uni-freiburg.de/",
+        "title": "University of Freiburg website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "universite-paris-saclay",
+    "name": "Université Paris-Saclay",
+    "country": "FR",
+    "city": "Gif-sur-Yvette",
+    "url": "https://www.universite-paris-saclay.fr/",
+    "sources": [
+      {
+        "url": "https://www.universite-paris-saclay.fr/",
+        "title": "Université Paris-Saclay website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "sorbonne-university",
+    "name": "Sorbonne University",
+    "country": "FR",
+    "city": "Paris",
+    "url": "https://www.sorbonne-universite.fr/",
+    "sources": [
+      {
+        "url": "https://www.sorbonne-universite.fr/",
+        "title": "Sorbonne University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "sciences-po",
+    "name": "Sciences Po",
+    "country": "FR",
+    "city": "Paris",
+    "url": "https://www.sciencespo.fr/",
+    "sources": [
+      {
+        "url": "https://www.sciencespo.fr/",
+        "title": "Sciences Po website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-strasbourg",
+    "name": "University of Strasbourg",
+    "country": "FR",
+    "city": "Strasbourg",
+    "url": "https://www.unistra.fr/",
+    "sources": [
+      {
+        "url": "https://www.unistra.fr/",
+        "title": "University of Strasbourg website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "delft-university-of-technology",
+    "name": "Delft University of Technology",
+    "country": "NL",
+    "city": "Delft",
+    "url": "https://www.tudelft.nl/",
+    "sources": [
+      {
+        "url": "https://www.tudelft.nl/",
+        "title": "Delft University of Technology website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-amsterdam",
+    "name": "University of Amsterdam",
+    "country": "NL",
+    "city": "Amsterdam",
+    "url": "https://www.uva.nl/",
+    "sources": [
+      {
+        "url": "https://www.uva.nl/",
+        "title": "University of Amsterdam website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "wageningen-university",
+    "name": "Wageningen University",
+    "country": "NL",
+    "city": "Wageningen",
+    "url": "https://www.wur.nl/",
+    "sources": [
+      {
+        "url": "https://www.wur.nl/",
+        "title": "Wageningen University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "leiden-university",
+    "name": "Leiden University",
+    "country": "NL",
+    "city": "Leiden",
+    "url": "https://www.universiteitleiden.nl/",
+    "sources": [
+      {
+        "url": "https://www.universiteitleiden.nl/",
+        "title": "Leiden University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "ghent-university",
+    "name": "Ghent University",
+    "country": "BE",
+    "city": "Ghent",
+    "url": "https://www.ugent.be/",
+    "sources": [
+      {
+        "url": "https://www.ugent.be/",
+        "title": "Ghent University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "uclouvain",
+    "name": "UCLouvain",
+    "country": "BE",
+    "city": "Louvain-la-Neuve",
+    "url": "https://www.uclouvain.be/",
+    "sources": [
+      {
+        "url": "https://www.uclouvain.be/",
+        "title": "UCLouvain website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "eth-zurich",
+    "name": "ETH Zurich",
+    "country": "CH",
+    "city": "Zurich",
+    "url": "https://ethz.ch/",
+    "sources": [
+      {
+        "url": "https://ethz.ch/",
+        "title": "ETH Zurich website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "epfl",
+    "name": "EPFL",
+    "country": "CH",
+    "city": "Lausanne",
+    "url": "https://www.epfl.ch/",
+    "sources": [
+      {
+        "url": "https://www.epfl.ch/",
+        "title": "EPFL website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-geneva",
+    "name": "University of Geneva",
+    "country": "CH",
+    "city": "Geneva",
+    "url": "https://www.unige.ch/",
+    "sources": [
+      {
+        "url": "https://www.unige.ch/",
+        "title": "University of Geneva website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-vienna",
+    "name": "University of Vienna",
+    "country": "AT",
+    "city": "Vienna",
+    "url": "https://www.univie.ac.at/",
+    "sources": [
+      {
+        "url": "https://www.univie.ac.at/",
+        "title": "University of Vienna website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "tu-wien",
+    "name": "TU Wien",
+    "country": "AT",
+    "city": "Vienna",
+    "url": "https://www.tuwien.at/",
+    "sources": [
+      {
+        "url": "https://www.tuwien.at/",
+        "title": "TU Wien website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-innsbruck",
+    "name": "University of Innsbruck",
+    "country": "AT",
+    "city": "Innsbruck",
+    "url": "https://www.uibk.ac.at/",
+    "sources": [
+      {
+        "url": "https://www.uibk.ac.at/",
+        "title": "University of Innsbruck website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "lund-university",
+    "name": "Lund University",
+    "country": "SE",
+    "city": "Lund",
+    "url": "https://www.lunduniversity.lu.se/",
+    "sources": [
+      {
+        "url": "https://www.lunduniversity.lu.se/",
+        "title": "Lund University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "kth-royal-institute-of-technology",
+    "name": "KTH Royal Institute of Technology",
+    "country": "SE",
+    "city": "Stockholm",
+    "url": "https://www.kth.se/",
+    "sources": [
+      {
+        "url": "https://www.kth.se/",
+        "title": "KTH Royal Institute of Technology website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "uppsala-university",
+    "name": "Uppsala University",
+    "country": "SE",
+    "city": "Uppsala",
+    "url": "https://www.uu.se/",
+    "sources": [
+      {
+        "url": "https://www.uu.se/",
+        "title": "Uppsala University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-oslo",
+    "name": "University of Oslo",
+    "country": "NO",
+    "city": "Oslo",
+    "url": "https://www.uio.no/",
+    "sources": [
+      {
+        "url": "https://www.uio.no/",
+        "title": "University of Oslo website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "ntnu",
+    "name": "NTNU",
+    "country": "NO",
+    "city": "Trondheim",
+    "url": "https://www.ntnu.edu/",
+    "sources": [
+      {
+        "url": "https://www.ntnu.edu/",
+        "title": "NTNU website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-bergen",
+    "name": "University of Bergen",
+    "country": "NO",
+    "city": "Bergen",
+    "url": "https://www.uib.no/",
+    "sources": [
+      {
+        "url": "https://www.uib.no/",
+        "title": "University of Bergen website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-copenhagen",
+    "name": "University of Copenhagen",
+    "country": "DK",
+    "city": "Copenhagen",
+    "url": "https://www.ku.dk/",
+    "sources": [
+      {
+        "url": "https://www.ku.dk/",
+        "title": "University of Copenhagen website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "technical-university-of-denmark",
+    "name": "Technical University of Denmark",
+    "country": "DK",
+    "city": "Kongens Lyngby",
+    "url": "https://www.dtu.dk/",
+    "sources": [
+      {
+        "url": "https://www.dtu.dk/",
+        "title": "Technical University of Denmark website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "aarhus-university",
+    "name": "Aarhus University",
+    "country": "DK",
+    "city": "Aarhus",
+    "url": "https://www.au.dk/",
+    "sources": [
+      {
+        "url": "https://www.au.dk/",
+        "title": "Aarhus University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-helsinki",
+    "name": "University of Helsinki",
+    "country": "FI",
+    "city": "Helsinki",
+    "url": "https://www.helsinki.fi/",
+    "sources": [
+      {
+        "url": "https://www.helsinki.fi/",
+        "title": "University of Helsinki website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "aalto-university",
+    "name": "Aalto University",
+    "country": "FI",
+    "city": "Espoo",
+    "url": "https://www.aalto.fi/",
+    "sources": [
+      {
+        "url": "https://www.aalto.fi/",
+        "title": "Aalto University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-turku",
+    "name": "University of Turku",
+    "country": "FI",
+    "city": "Turku",
+    "url": "https://www.utu.fi/",
+    "sources": [
+      {
+        "url": "https://www.utu.fi/",
+        "title": "University of Turku website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-bologna",
+    "name": "University of Bologna",
+    "country": "IT",
+    "city": "Bologna",
+    "url": "https://www.unibo.it/",
+    "sources": [
+      {
+        "url": "https://www.unibo.it/",
+        "title": "University of Bologna website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "politecnico-di-milano",
+    "name": "Politecnico di Milano",
+    "country": "IT",
+    "city": "Milan",
+    "url": "https://www.polimi.it/",
+    "sources": [
+      {
+        "url": "https://www.polimi.it/",
+        "title": "Politecnico di Milano website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-padua",
+    "name": "University of Padua",
+    "country": "IT",
+    "city": "Padua",
+    "url": "https://www.unipd.it/",
+    "sources": [
+      {
+        "url": "https://www.unipd.it/",
+        "title": "University of Padua website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "sapienza-university-of-rome",
+    "name": "Sapienza University of Rome",
+    "country": "IT",
+    "city": "Rome",
+    "url": "https://www.uniroma1.it/",
+    "sources": [
+      {
+        "url": "https://www.uniroma1.it/",
+        "title": "Sapienza University of Rome website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "eotvos-lorand-university",
+    "name": "Eötvös Loránd University",
+    "country": "HU",
+    "city": "Budapest",
+    "url": "https://www.elte.hu/",
+    "sources": [
+      {
+        "url": "https://www.elte.hu/",
+        "title": "Eötvös Loránd University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-szeged",
+    "name": "University of Szeged",
+    "country": "HU",
+    "city": "Szeged",
+    "url": "https://u-szeged.hu/",
+    "sources": [
+      {
+        "url": "https://u-szeged.hu/",
+        "title": "University of Szeged website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-debrecen",
+    "name": "University of Debrecen",
+    "country": "HU",
+    "city": "Debrecen",
+    "url": "https://unideb.hu/",
+    "sources": [
+      {
+        "url": "https://unideb.hu/",
+        "title": "University of Debrecen website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-barcelona",
+    "name": "University of Barcelona",
+    "country": "ES",
+    "city": "Barcelona",
+    "url": "https://web.ub.edu/",
+    "sources": [
+      {
+        "url": "https://web.ub.edu/",
+        "title": "University of Barcelona website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "autonomous-university-of-madrid",
+    "name": "Autonomous University of Madrid",
+    "country": "ES",
+    "city": "Madrid",
+    "url": "https://www.uam.es/",
+    "sources": [
+      {
+        "url": "https://www.uam.es/",
+        "title": "Autonomous University of Madrid website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-granada",
+    "name": "University of Granada",
+    "country": "ES",
+    "city": "Granada",
+    "url": "https://www.ugr.es/",
+    "sources": [
+      {
+        "url": "https://www.ugr.es/",
+        "title": "University of Granada website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-lisbon",
+    "name": "University of Lisbon",
+    "country": "PT",
+    "city": "Lisbon",
+    "url": "https://www.ulisboa.pt/",
+    "sources": [
+      {
+        "url": "https://www.ulisboa.pt/",
+        "title": "University of Lisbon website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-porto",
+    "name": "University of Porto",
+    "country": "PT",
+    "city": "Porto",
+    "url": "https://www.up.pt/",
+    "sources": [
+      {
+        "url": "https://www.up.pt/",
+        "title": "University of Porto website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-coimbra",
+    "name": "University of Coimbra",
+    "country": "PT",
+    "city": "Coimbra",
+    "url": "https://www.uc.pt/",
+    "sources": [
+      {
+        "url": "https://www.uc.pt/",
+        "title": "University of Coimbra website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-warsaw",
+    "name": "University of Warsaw",
+    "country": "PL",
+    "city": "Warsaw",
+    "url": "https://en.uw.edu.pl/",
+    "sources": [
+      {
+        "url": "https://en.uw.edu.pl/",
+        "title": "University of Warsaw website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "jagiellonian-university",
+    "name": "Jagiellonian University",
+    "country": "PL",
+    "city": "Kraków",
+    "url": "https://en.uj.edu.pl/",
+    "sources": [
+      {
+        "url": "https://en.uj.edu.pl/",
+        "title": "Jagiellonian University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "charles-university",
+    "name": "Charles University",
+    "country": "CZ",
+    "city": "Prague",
+    "url": "https://cuni.cz/",
+    "sources": [
+      {
+        "url": "https://cuni.cz/",
+        "title": "Charles University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "masaryk-university",
+    "name": "Masaryk University",
+    "country": "CZ",
+    "city": "Brno",
+    "url": "https://www.muni.cz/",
+    "sources": [
+      {
+        "url": "https://www.muni.cz/",
+        "title": "Masaryk University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-tartu",
+    "name": "University of Tartu",
+    "country": "EE",
+    "city": "Tartu",
+    "url": "https://ut.ee/",
+    "sources": [
+      {
+        "url": "https://ut.ee/",
+        "title": "University of Tartu website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "tallinn-university-of-technology",
+    "name": "Tallinn University of Technology",
+    "country": "EE",
+    "city": "Tallinn",
+    "url": "https://taltech.ee/",
+    "sources": [
+      {
+        "url": "https://taltech.ee/",
+        "title": "Tallinn University of Technology website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-latvia",
+    "name": "University of Latvia",
+    "country": "LV",
+    "city": "Riga",
+    "url": "https://www.lu.lv/",
+    "sources": [
+      {
+        "url": "https://www.lu.lv/",
+        "title": "University of Latvia website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "vilnius-university",
+    "name": "Vilnius University",
+    "country": "LT",
+    "city": "Vilnius",
+    "url": "https://www.vu.lt/",
+    "sources": [
+      {
+        "url": "https://www.vu.lt/",
+        "title": "Vilnius University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "national-and-kapodistrian-university-of-athens",
+    "name": "National and Kapodistrian University of Athens",
+    "country": "GR",
+    "city": "Athens",
+    "url": "https://www.uoa.gr/",
+    "sources": [
+      {
+        "url": "https://www.uoa.gr/",
+        "title": "National and Kapodistrian University of Athens website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "babes-bolyai-university",
+    "name": "Babeș-Bolyai University",
+    "country": "RO",
+    "city": "Cluj-Napoca",
+    "url": "https://www.ubbcluj.ro/",
+    "sources": [
+      {
+        "url": "https://www.ubbcluj.ro/",
+        "title": "Babeș-Bolyai University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "comenius-university",
+    "name": "Comenius University",
+    "country": "SK",
+    "city": "Bratislava",
+    "url": "https://uniba.sk/",
+    "sources": [
+      {
+        "url": "https://uniba.sk/",
+        "title": "Comenius University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-ljubljana",
+    "name": "University of Ljubljana",
+    "country": "SI",
+    "city": "Ljubljana",
+    "url": "https://www.uni-lj.si/",
+    "sources": [
+      {
+        "url": "https://www.uni-lj.si/",
+        "title": "University of Ljubljana website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-tokyo",
+    "name": "University of Tokyo",
+    "country": "JP",
+    "city": "Tokyo",
+    "url": "https://www.u-tokyo.ac.jp/",
+    "sources": [
+      {
+        "url": "https://www.u-tokyo.ac.jp/",
+        "title": "University of Tokyo website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "kyoto-university",
+    "name": "Kyoto University",
+    "country": "JP",
+    "city": "Kyoto",
+    "url": "https://www.kyoto-u.ac.jp/",
+    "sources": [
+      {
+        "url": "https://www.kyoto-u.ac.jp/",
+        "title": "Kyoto University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "osaka-university",
+    "name": "Osaka University",
+    "country": "JP",
+    "city": "Osaka",
+    "url": "https://www.osaka-u.ac.jp/",
+    "sources": [
+      {
+        "url": "https://www.osaka-u.ac.jp/",
+        "title": "Osaka University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "tohoku-university",
+    "name": "Tohoku University",
+    "country": "JP",
+    "city": "Sendai",
+    "url": "https://www.tohoku.ac.jp/",
+    "sources": [
+      {
+        "url": "https://www.tohoku.ac.jp/",
+        "title": "Tohoku University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "seoul-national-university",
+    "name": "Seoul National University",
+    "country": "KR",
+    "city": "Seoul",
+    "url": "https://www.snu.ac.kr/",
+    "sources": [
+      {
+        "url": "https://www.snu.ac.kr/",
+        "title": "Seoul National University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "kaist",
+    "name": "KAIST",
+    "country": "KR",
+    "city": "Daejeon",
+    "url": "https://www.kaist.ac.kr/",
+    "sources": [
+      {
+        "url": "https://www.kaist.ac.kr/",
+        "title": "KAIST website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "tsinghua-university",
+    "name": "Tsinghua University",
+    "country": "CN",
+    "city": "Beijing",
+    "url": "https://www.tsinghua.edu.cn/",
+    "sources": [
+      {
+        "url": "https://www.tsinghua.edu.cn/",
+        "title": "Tsinghua University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "peking-university",
+    "name": "Peking University",
+    "country": "CN",
+    "city": "Beijing",
+    "url": "https://english.pku.edu.cn/",
+    "sources": [
+      {
+        "url": "https://english.pku.edu.cn/",
+        "title": "Peking University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "zhejiang-university",
+    "name": "Zhejiang University",
+    "country": "CN",
+    "city": "Hangzhou",
+    "url": "https://www.zju.edu.cn/",
+    "sources": [
+      {
+        "url": "https://www.zju.edu.cn/",
+        "title": "Zhejiang University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "fudan-university",
+    "name": "Fudan University",
+    "country": "CN",
+    "city": "Shanghai",
+    "url": "https://www.fudan.edu.cn/",
+    "sources": [
+      {
+        "url": "https://www.fudan.edu.cn/",
+        "title": "Fudan University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-hong-kong",
+    "name": "University of Hong Kong",
+    "country": "HK",
+    "city": "Hong Kong",
+    "url": "https://www.hku.hk/",
+    "sources": [
+      {
+        "url": "https://www.hku.hk/",
+        "title": "University of Hong Kong website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hong-kong-university-of-science-and-technology",
+    "name": "Hong Kong University of Science and Technology",
+    "country": "HK",
+    "city": "Hong Kong",
+    "url": "https://hkust.edu.hk/",
+    "sources": [
+      {
+        "url": "https://hkust.edu.hk/",
+        "title": "Hong Kong University of Science and Technology website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "chinese-university-of-hong-kong",
+    "name": "Chinese University of Hong Kong",
+    "country": "HK",
+    "city": "Hong Kong",
+    "url": "https://www.cuhk.edu.hk/",
+    "sources": [
+      {
+        "url": "https://www.cuhk.edu.hk/",
+        "title": "Chinese University of Hong Kong website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "national-taiwan-university",
+    "name": "National Taiwan University",
+    "country": "TW",
+    "city": "Taipei",
+    "url": "https://www.ntu.edu.tw/",
+    "sources": [
+      {
+        "url": "https://www.ntu.edu.tw/",
+        "title": "National Taiwan University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "national-tsing-hua-university",
+    "name": "National Tsing Hua University",
+    "country": "TW",
+    "city": "Hsinchu",
+    "url": "https://www.nthu.edu.tw/",
+    "sources": [
+      {
+        "url": "https://www.nthu.edu.tw/",
+        "title": "National Tsing Hua University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "national-university-of-singapore",
+    "name": "National University of Singapore",
+    "country": "SG",
+    "city": "Singapore",
+    "url": "https://nus.edu.sg/",
+    "sources": [
+      {
+        "url": "https://nus.edu.sg/",
+        "title": "National University of Singapore website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "nanyang-technological-university",
+    "name": "Nanyang Technological University",
+    "country": "SG",
+    "city": "Singapore",
+    "url": "https://www.ntu.edu.sg/",
+    "sources": [
+      {
+        "url": "https://www.ntu.edu.sg/",
+        "title": "Nanyang Technological University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "universiti-malaya",
+    "name": "Universiti Malaya",
+    "country": "MY",
+    "city": "Kuala Lumpur",
+    "url": "https://www.um.edu.my/",
+    "sources": [
+      {
+        "url": "https://www.um.edu.my/",
+        "title": "Universiti Malaya website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "universiti-putra-malaysia",
+    "name": "Universiti Putra Malaysia",
+    "country": "MY",
+    "city": "Serdang",
+    "url": "https://www.upm.edu.my/",
+    "sources": [
+      {
+        "url": "https://www.upm.edu.my/",
+        "title": "Universiti Putra Malaysia website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "universiti-sains-malaysia",
+    "name": "Universiti Sains Malaysia",
+    "country": "MY",
+    "city": "Penang",
+    "url": "https://www.usm.my/",
+    "sources": [
+      {
+        "url": "https://www.usm.my/",
+        "title": "Universiti Sains Malaysia website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "chulalongkorn-university",
+    "name": "Chulalongkorn University",
+    "country": "TH",
+    "city": "Bangkok",
+    "url": "https://www.chula.ac.th/",
+    "sources": [
+      {
+        "url": "https://www.chula.ac.th/",
+        "title": "Chulalongkorn University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "mahidol-university",
+    "name": "Mahidol University",
+    "country": "TH",
+    "city": "Nakhon Pathom",
+    "url": "https://mahidol.ac.th/",
+    "sources": [
+      {
+        "url": "https://mahidol.ac.th/",
+        "title": "Mahidol University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "asian-institute-of-technology",
+    "name": "Asian Institute of Technology",
+    "country": "TH",
+    "city": "Pathum Thani",
+    "url": "https://ait.ac.th/",
+    "sources": [
+      {
+        "url": "https://ait.ac.th/",
+        "title": "Asian Institute of Technology website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "vietnam-national-university-hanoi",
+    "name": "Vietnam National University, Hanoi",
+    "country": "VN",
+    "city": "Hanoi",
+    "url": "https://vnu.edu.vn/",
+    "sources": [
+      {
+        "url": "https://vnu.edu.vn/",
+        "title": "Vietnam National University, Hanoi website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "gadjah-mada-university",
+    "name": "Gadjah Mada University",
+    "country": "ID",
+    "city": "Yogyakarta",
+    "url": "https://ugm.ac.id/",
+    "sources": [
+      {
+        "url": "https://ugm.ac.id/",
+        "title": "Gadjah Mada University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-the-philippines",
+    "name": "University of the Philippines",
+    "country": "PH",
+    "city": "Quezon City",
+    "url": "https://up.edu.ph/",
+    "sources": [
+      {
+        "url": "https://up.edu.ph/",
+        "title": "University of the Philippines website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "indian-institute-of-science",
+    "name": "Indian Institute of Science",
+    "country": "IN",
+    "city": "Bengaluru",
+    "url": "https://iisc.ac.in/",
+    "sources": [
+      {
+        "url": "https://iisc.ac.in/",
+        "title": "Indian Institute of Science website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "indian-institute-of-technology-bombay",
+    "name": "Indian Institute of Technology Bombay",
+    "country": "IN",
+    "city": "Mumbai",
+    "url": "https://www.iitb.ac.in/",
+    "sources": [
+      {
+        "url": "https://www.iitb.ac.in/",
+        "title": "Indian Institute of Technology Bombay website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-delhi",
+    "name": "University of Delhi",
+    "country": "IN",
+    "city": "Delhi",
+    "url": "https://www.du.ac.in/",
+    "sources": [
+      {
+        "url": "https://www.du.ac.in/",
+        "title": "University of Delhi website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-dhaka",
+    "name": "University of Dhaka",
+    "country": "BD",
+    "city": "Dhaka",
+    "url": "https://www.du.ac.bd/",
+    "sources": [
+      {
+        "url": "https://www.du.ac.bd/",
+        "title": "University of Dhaka website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "buet",
+    "name": "BUET",
+    "country": "BD",
+    "city": "Dhaka",
+    "url": "https://www.buet.ac.bd/",
+    "sources": [
+      {
+        "url": "https://www.buet.ac.bd/",
+        "title": "BUET website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "lahore-university-of-management-sciences",
+    "name": "Lahore University of Management Sciences",
+    "country": "PK",
+    "city": "Lahore",
+    "url": "https://lums.edu.pk/",
+    "sources": [
+      {
+        "url": "https://lums.edu.pk/",
+        "title": "Lahore University of Management Sciences website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-colombo",
+    "name": "University of Colombo",
+    "country": "LK",
+    "city": "Colombo",
+    "url": "https://cmb.ac.lk/",
+    "sources": [
+      {
+        "url": "https://cmb.ac.lk/",
+        "title": "University of Colombo website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "middle-east-technical-university",
+    "name": "Middle East Technical University",
+    "country": "TR",
+    "city": "Ankara",
+    "url": "https://www.metu.edu.tr/",
+    "sources": [
+      {
+        "url": "https://www.metu.edu.tr/",
+        "title": "Middle East Technical University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "bogazici-university",
+    "name": "Boğaziçi University",
+    "country": "TR",
+    "city": "Istanbul",
+    "url": "https://bogazici.edu.tr/",
+    "sources": [
+      {
+        "url": "https://bogazici.edu.tr/",
+        "title": "Boğaziçi University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-technical-university",
+    "name": "Istanbul Technical University",
+    "country": "TR",
+    "city": "Istanbul",
+    "url": "https://www.itu.edu.tr/",
+    "sources": [
+      {
+        "url": "https://www.itu.edu.tr/",
+        "title": "Istanbul Technical University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "king-abdullah-university-of-science-and-technology",
+    "name": "King Abdullah University of Science and Technology",
+    "country": "SA",
+    "city": "Thuwal",
+    "url": "https://www.kaust.edu.sa/",
+    "sources": [
+      {
+        "url": "https://www.kaust.edu.sa/",
+        "title": "King Abdullah University of Science and Technology website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "king-fahd-university-of-petroleum-and-minerals",
+    "name": "King Fahd University of Petroleum and Minerals",
+    "country": "SA",
+    "city": "Dhahran",
+    "url": "https://www.kfupm.edu.sa/",
+    "sources": [
+      {
+        "url": "https://www.kfupm.edu.sa/",
+        "title": "King Fahd University of Petroleum and Minerals website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "king-saud-university",
+    "name": "King Saud University",
+    "country": "SA",
+    "city": "Riyadh",
+    "url": "https://ksu.edu.sa/",
+    "sources": [
+      {
+        "url": "https://ksu.edu.sa/",
+        "title": "King Saud University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "khalifa-university",
+    "name": "Khalifa University",
+    "country": "AE",
+    "city": "Abu Dhabi",
+    "url": "https://www.ku.ac.ae/",
+    "sources": [
+      {
+        "url": "https://www.ku.ac.ae/",
+        "title": "Khalifa University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "mbzuai",
+    "name": "MBZUAI",
+    "country": "AE",
+    "city": "Abu Dhabi",
+    "url": "https://mbzuai.ac.ae/",
+    "sources": [
+      {
+        "url": "https://mbzuai.ac.ae/",
+        "title": "MBZUAI website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "united-arab-emirates-university",
+    "name": "United Arab Emirates University",
+    "country": "AE",
+    "city": "Al Ain",
+    "url": "https://www.uaeu.ac.ae/",
+    "sources": [
+      {
+        "url": "https://www.uaeu.ac.ae/",
+        "title": "United Arab Emirates University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "qatar-university",
+    "name": "Qatar University",
+    "country": "QA",
+    "city": "Doha",
+    "url": "https://www.qu.edu.qa/",
+    "sources": [
+      {
+        "url": "https://www.qu.edu.qa/",
+        "title": "Qatar University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hamad-bin-khalifa-university",
+    "name": "Hamad Bin Khalifa University",
+    "country": "QA",
+    "city": "Doha",
+    "url": "https://www.hbku.edu.qa/",
+    "sources": [
+      {
+        "url": "https://www.hbku.edu.qa/",
+        "title": "Hamad Bin Khalifa University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "sultan-qaboos-university",
+    "name": "Sultan Qaboos University",
+    "country": "OM",
+    "city": "Muscat",
+    "url": "https://www.squ.edu.om/",
+    "sources": [
+      {
+        "url": "https://www.squ.edu.om/",
+        "title": "Sultan Qaboos University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "kuwait-university",
+    "name": "Kuwait University",
+    "country": "KW",
+    "city": "Kuwait City",
+    "url": "https://www.ku.edu.kw/",
+    "sources": [
+      {
+        "url": "https://www.ku.edu.kw/",
+        "title": "Kuwait University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "universiti-brunei-darussalam",
+    "name": "Universiti Brunei Darussalam",
+    "country": "BN",
+    "city": "Bandar Seri Begawan",
+    "url": "https://ubd.edu.bn/",
+    "sources": [
+      {
+        "url": "https://ubd.edu.bn/",
+        "title": "Universiti Brunei Darussalam website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "american-university-of-beirut",
+    "name": "American University of Beirut",
+    "country": "LB",
+    "city": "Beirut",
+    "url": "https://www.aub.edu.lb/",
+    "sources": [
+      {
+        "url": "https://www.aub.edu.lb/",
+        "title": "American University of Beirut website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "hebrew-university-of-jerusalem",
+    "name": "Hebrew University of Jerusalem",
+    "country": "IL",
+    "city": "Jerusalem",
+    "url": "https://en.huji.ac.il/",
+    "sources": [
+      {
+        "url": "https://en.huji.ac.il/",
+        "title": "Hebrew University of Jerusalem website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "cairo-university",
+    "name": "Cairo University",
+    "country": "EG",
+    "city": "Giza",
+    "url": "https://cu.edu.eg/",
+    "sources": [
+      {
+        "url": "https://cu.edu.eg/",
+        "title": "Cairo University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "american-university-in-cairo",
+    "name": "American University in Cairo",
+    "country": "EG",
+    "city": "New Cairo",
+    "url": "https://www.aucegypt.edu/",
+    "sources": [
+      {
+        "url": "https://www.aucegypt.edu/",
+        "title": "American University in Cairo website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "alexandria-university",
+    "name": "Alexandria University",
+    "country": "EG",
+    "city": "Alexandria",
+    "url": "https://alexu.edu.eg/",
+    "sources": [
+      {
+        "url": "https://alexu.edu.eg/",
+        "title": "Alexandria University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-cape-town",
+    "name": "University of Cape Town",
+    "country": "ZA",
+    "city": "Cape Town",
+    "url": "https://www.uct.ac.za/",
+    "sources": [
+      {
+        "url": "https://www.uct.ac.za/",
+        "title": "University of Cape Town website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-the-witwatersrand",
+    "name": "University of the Witwatersrand",
+    "country": "ZA",
+    "city": "Johannesburg",
+    "url": "https://www.wits.ac.za/",
+    "sources": [
+      {
+        "url": "https://www.wits.ac.za/",
+        "title": "University of the Witwatersrand website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "stellenbosch-university",
+    "name": "Stellenbosch University",
+    "country": "ZA",
+    "city": "Stellenbosch",
+    "url": "https://www.su.ac.za/",
+    "sources": [
+      {
+        "url": "https://www.su.ac.za/",
+        "title": "Stellenbosch University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-nairobi",
+    "name": "University of Nairobi",
+    "country": "KE",
+    "city": "Nairobi",
+    "url": "https://www.uonbi.ac.ke/",
+    "sources": [
+      {
+        "url": "https://www.uonbi.ac.ke/",
+        "title": "University of Nairobi website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-ghana",
+    "name": "University of Ghana",
+    "country": "GH",
+    "city": "Accra",
+    "url": "https://www.ug.edu.gh/",
+    "sources": [
+      {
+        "url": "https://www.ug.edu.gh/",
+        "title": "University of Ghana website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-ibadan",
+    "name": "University of Ibadan",
+    "country": "NG",
+    "city": "Ibadan",
+    "url": "https://www.ui.edu.ng/",
+    "sources": [
+      {
+        "url": "https://www.ui.edu.ng/",
+        "title": "University of Ibadan website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "makerere-university",
+    "name": "Makerere University",
+    "country": "UG",
+    "city": "Kampala",
+    "url": "https://www.mak.ac.ug/",
+    "sources": [
+      {
+        "url": "https://www.mak.ac.ug/",
+        "title": "Makerere University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "addis-ababa-university",
+    "name": "Addis Ababa University",
+    "country": "ET",
+    "city": "Addis Ababa",
+    "url": "https://www.aau.edu.et/",
+    "sources": [
+      {
+        "url": "https://www.aau.edu.et/",
+        "title": "Addis Ababa University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-sao-paulo",
+    "name": "University of São Paulo",
+    "country": "BR",
+    "city": "São Paulo",
+    "url": "https://www5.usp.br/",
+    "sources": [
+      {
+        "url": "https://www5.usp.br/",
+        "title": "University of São Paulo website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "state-university-of-campinas",
+    "name": "State University of Campinas",
+    "country": "BR",
+    "city": "Campinas",
+    "url": "https://unicamp.br/",
+    "sources": [
+      {
+        "url": "https://unicamp.br/",
+        "title": "State University of Campinas website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "national-autonomous-university-of-mexico",
+    "name": "National Autonomous University of Mexico",
+    "country": "MX",
+    "city": "Mexico City",
+    "url": "https://www.unam.mx/",
+    "sources": [
+      {
+        "url": "https://www.unam.mx/",
+        "title": "National Autonomous University of Mexico website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "tecnologico-de-monterrey",
+    "name": "Tecnológico de Monterrey",
+    "country": "MX",
+    "city": "Monterrey",
+    "url": "https://tec.mx/",
+    "sources": [
+      {
+        "url": "https://tec.mx/",
+        "title": "Tecnológico de Monterrey website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "pontifical-catholic-university-of-chile",
+    "name": "Pontifical Catholic University of Chile",
+    "country": "CL",
+    "city": "Santiago",
+    "url": "https://www.uc.cl/",
+    "sources": [
+      {
+        "url": "https://www.uc.cl/",
+        "title": "Pontifical Catholic University of Chile website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-chile",
+    "name": "University of Chile",
+    "country": "CL",
+    "city": "Santiago",
+    "url": "https://uchile.cl/",
+    "sources": [
+      {
+        "url": "https://uchile.cl/",
+        "title": "University of Chile website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-the-andes",
+    "name": "University of the Andes",
+    "country": "CO",
+    "city": "Bogotá",
+    "url": "https://www.uniandes.edu.co/",
+    "sources": [
+      {
+        "url": "https://www.uniandes.edu.co/",
+        "title": "University of the Andes website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "pontifical-catholic-university-of-peru",
+    "name": "Pontifical Catholic University of Peru",
+    "country": "PE",
+    "city": "Lima",
+    "url": "https://www.pucp.edu.pe/",
+    "sources": [
+      {
+        "url": "https://www.pucp.edu.pe/",
+        "title": "Pontifical Catholic University of Peru website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "nazarbayev-university",
+    "name": "Nazarbayev University",
+    "country": "KZ",
+    "city": "Astana",
+    "url": "https://nu.edu.kz/",
+    "sources": [
+      {
+        "url": "https://nu.edu.kz/",
+        "title": "Nazarbayev University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "ada-university",
+    "name": "ADA University",
+    "country": "AZ",
+    "city": "Baku",
+    "url": "https://www.ada.edu.az/",
+    "sources": [
+      {
+        "url": "https://www.ada.edu.az/",
+        "title": "ADA University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "lomonosov-moscow-state-university",
+    "name": "Lomonosov Moscow State University",
+    "country": "RU",
+    "city": "Moscow",
+    "url": "https://www.msu.ru/",
+    "sources": [
+      {
+        "url": "https://www.msu.ru/",
+        "title": "Lomonosov Moscow State University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-iceland",
+    "name": "University of Iceland",
+    "country": "IS",
+    "city": "Reykjavik",
+    "url": "https://english.hi.is/",
+    "sources": [
+      {
+        "url": "https://english.hi.is/",
+        "title": "University of Iceland website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-luxembourg",
+    "name": "University of Luxembourg",
+    "country": "LU",
+    "city": "Esch-sur-Alzette",
+    "url": "https://www.uni.lu/",
+    "sources": [
+      {
+        "url": "https://www.uni.lu/",
+        "title": "University of Luxembourg website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-malta",
+    "name": "University of Malta",
+    "country": "MT",
+    "city": "Msida",
+    "url": "https://www.um.edu.mt/",
+    "sources": [
+      {
+        "url": "https://www.um.edu.mt/",
+        "title": "University of Malta website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-cyprus",
+    "name": "University of Cyprus",
+    "country": "CY",
+    "city": "Nicosia",
+    "url": "https://www.ucy.ac.cy/",
+    "sources": [
+      {
+        "url": "https://www.ucy.ac.cy/",
+        "title": "University of Cyprus website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-zagreb",
+    "name": "University of Zagreb",
+    "country": "HR",
+    "city": "Zagreb",
+    "url": "https://www.unizg.hr/",
+    "sources": [
+      {
+        "url": "https://www.unizg.hr/",
+        "title": "University of Zagreb website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "sofia-university",
+    "name": "Sofia University",
+    "country": "BG",
+    "city": "Sofia",
+    "url": "https://www.uni-sofia.bg/",
+    "sources": [
+      {
+        "url": "https://www.uni-sofia.bg/",
+        "title": "Sofia University website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-belgrade",
+    "name": "University of Belgrade",
+    "country": "RS",
+    "city": "Belgrade",
+    "url": "https://bg.ac.rs/",
+    "sources": [
+      {
+        "url": "https://bg.ac.rs/",
+        "title": "University of Belgrade website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "taras-shevchenko-national-university-of-kyiv",
+    "name": "Taras Shevchenko National University of Kyiv",
+    "country": "UA",
+    "city": "Kyiv",
+    "url": "https://knu.ua/",
+    "sources": [
+      {
+        "url": "https://knu.ua/",
+        "title": "Taras Shevchenko National University of Kyiv website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-the-south-pacific",
+    "name": "University of the South Pacific",
+    "country": "FJ",
+    "city": "Suva",
+    "url": "https://www.usp.ac.fj/",
+    "sources": [
+      {
+        "url": "https://www.usp.ac.fj/",
+        "title": "University of the South Pacific website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "university-of-the-west-indies-mona",
+    "name": "University of the West Indies, Mona",
+    "country": "JM",
+    "city": "Kingston",
+    "url": "https://www.mona.uwi.edu/",
+    "sources": [
+      {
+        "url": "https://www.mona.uwi.edu/",
+        "title": "University of the West Indies, Mona website",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "id": "fundacion-carolina",
+    "name": "Fundación Carolina Scholarships",
+    "provider": "Fundación Carolina",
+    "type": "foundation",
+    "hosts": [
+      "ES"
+    ],
+    "levels": [
+      "master",
+      "phd",
+      "research"
+    ],
+    "funding": "varies",
+    "covers": [],
+    "eligibility": {
+      "mode": "listed",
+      "regions": [
+        "LATIN_AMERICA"
+      ],
+      "countries": [
+        "PT",
+        "AD"
+      ],
+      "note": "For citizens of the Ibero-American Community who do not live in Spain."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Postgraduate applications for 2026-2027 ran from 12 January to 2 March 2026. Expect similar dates in 2027."
+    },
+    "url": "https://www.fundacioncarolina.es/",
+    "summary": "736 awards last year across 203 academic programmes in Spain.",
+    "sources": [
+      {
+        "url": "https://www.fundacioncarolina.es/wp-content/uploads/2026/01/NDP-Convocatoria-Becas-26-27.pdf",
+        "title": "Fundación Carolina 2026-2027 call",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

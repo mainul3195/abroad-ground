@@ -1,0 +1,83 @@
+[
+  {
+    "id": "hbku-graduate",
+    "name": "HBKU Graduate Scholarships",
+    "provider": "Hamad Bin Khalifa University",
+    "type": "university",
+    "hosts": [
+      "QA"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "varies",
+    "covers": [
+      "Tuition waiver of 60% to 100% on many programmes",
+      "Monthly allowance for selected full-time students",
+      "One return flight for international students"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Reported as 1 February 2027 for international applicants to the Fall 2027 intake.",
+      "date": "2027-02-01"
+    },
+    "url": "https://hbku.edu.qa/scholarship",
+    "summary": "Fee waivers and research assistant allowances at a university in Doha. Students pay for their own housing.",
+    "sources": [
+      {
+        "url": "https://hbku.edu.qa/scholarship",
+        "title": "HBKU scholarship guidelines",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 7000,
+      "currency": "QAR",
+      "per": "month",
+      "max": 9000,
+      "note": "International master's to international PhD"
+    },
+    "requirements": [
+      "Full-time study",
+      "10 hours a week as a research assistant if you receive an allowance"
+    ]
+  },
+  {
+    "id": "qatar-university-graduate",
+    "name": "Qatar University Graduate Scholarships",
+    "provider": "Qatar University",
+    "type": "university",
+    "hosts": [
+      "QA"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [],
+    "eligibility": {
+      "mode": "open",
+      "note": "International students can apply only for the full package, according to news reports."
+    },
+    "deadline": {
+      "status": "unknown",
+      "text": "Applications for Fall 2027 opened in December 2026. We could not confirm the closing date."
+    },
+    "url": "https://www.qu.edu.qa/en-us/newsroom/newsdetails/33938",
+    "summary": "Scholarships on selected master's and PhD programmes for 2027-2028.",
+    "sources": [
+      {
+        "url": "https://qna.org.qa/en/News-Area/News/2026-12/8/qu-opens-applications-for-fall-2027-graduate-scholarships-targeting-3-categories-of-outstanding-students",
+        "title": "Qatar News Agency",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

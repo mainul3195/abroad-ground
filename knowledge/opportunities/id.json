@@ -1,0 +1,46 @@
+[
+  {
+    "id": "knb-indonesia",
+    "name": "KNB Scholarship",
+    "provider": "Government of Indonesia",
+    "type": "government",
+    "hosts": [
+      "ID"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Monthly allowance",
+      "One year of Indonesian language study"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "regions": [
+        "DEVELOPING"
+      ],
+      "exclude": [
+        "ID"
+      ],
+      "note": "For citizens of developing countries. You need a letter from the Indonesian embassy."
+    },
+    "deadline": {
+      "status": "unknown",
+      "text": "We could not confirm the 2027 dates. Ask the Indonesian embassy."
+    },
+    "url": "https://knb.kemdiktisaintek.go.id/",
+    "summary": "Degrees at Indonesian universities after a language year.",
+    "sources": [
+      {
+        "url": "https://mofa.gov.bs/government-of-indonesia-knb-scholarship-2026-2027-applications-open/",
+        "title": "Bahamas foreign ministry notice",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

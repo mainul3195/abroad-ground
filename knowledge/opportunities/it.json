@@ -1,0 +1,79 @@
+[
+  {
+    "id": "maeci-italy",
+    "name": "Italian Government (MAECI) Scholarships",
+    "provider": "Italian Ministry of Foreign Affairs",
+    "type": "government",
+    "hosts": [
+      "IT"
+    ],
+    "levels": [
+      "master",
+      "phd",
+      "research",
+      "short"
+    ],
+    "funding": "varies",
+    "covers": [],
+    "eligibility": {
+      "mode": "check",
+      "note": "The call includes a list of eligible countries, which we could not confirm."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2026-2027 call closed on 26 March 2026. The next call is likely to follow a similar pattern."
+    },
+    "url": "https://studyinitaly.esteri.it/",
+    "summary": "Awards for degrees, arts programmes, research and Italian language courses. You apply only through the Study in Italy portal.",
+    "sources": [
+      {
+        "url": "https://conshochiminh.esteri.it/en/news/dal_consolato/2026/03/bando-per-lassegnazione-di-borse-di-studio-offerte-dal-governo-italiano-a-studenti-stranieri-per-la-a-2026-2027/",
+        "title": "Italian Government scholarships 2026-2027",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "padua-excellence",
+    "name": "Padua International Excellence Scholarship",
+    "provider": "University of Padua",
+    "type": "university",
+    "hosts": [
+      "IT"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "EUR 8,000 a year",
+      "Tuition waiver"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "note": "For international applicants to degrees taught in English. Check who counts as international."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Most awards go to the first admission round, which closed on 15 November 2026. The second round closes on 1 March 2027.",
+      "date": "2027-03-01"
+    },
+    "url": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+    "summary": "Up to 76 awards reported for 2027/28. You are considered when you apply for admission.",
+    "sources": [
+      {
+        "url": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+        "title": "University of Padua: excellence scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 8000,
+      "currency": "EUR",
+      "per": "year"
+    }
+  }
+]

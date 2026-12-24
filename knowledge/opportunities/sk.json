@@ -1,0 +1,91 @@
+[
+  {
+    "id": "slovakia-talent",
+    "name": "Scholarships for Talented Students from Abroad",
+    "provider": "Ministry of Education of the Slovak Republic",
+    "type": "government",
+    "hosts": [
+      "SK"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "EUR 5,000 an academic year"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "SK"
+      ],
+      "note": "For applicants who finished their earlier education outside Slovakia. Slovaks living abroad can also apply."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The scheme will launch again in 2027. No date has been published."
+    },
+    "url": "https://scholarships.portalvs.sk/",
+    "summary": "Up to EUR 15,000 for full-time study in selected fields at a Slovak university.",
+    "sources": [
+      {
+        "url": "https://scholarships.portalvs.sk/",
+        "title": "Scholarships for talented students",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 5000,
+      "currency": "EUR",
+      "per": "year"
+    }
+  },
+  {
+    "id": "slovakia-nsp",
+    "name": "National Scholarship Programme",
+    "provider": "SAIA, for the Slovak government",
+    "type": "government",
+    "hosts": [
+      "SK"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd",
+      "research"
+    ],
+    "funding": "partial",
+    "covers": [
+      "Monthly allowance"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "SK"
+      ],
+      "note": "For study or research stays, not full degrees in Slovakia."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2026/2027 deadline was 30 April 2026. Expect a similar date in 2027."
+    },
+    "url": "https://www.scholarships.sk/",
+    "summary": "Funded semesters and research visits at Slovak universities.",
+    "sources": [
+      {
+        "url": "https://www.global.uzh.ch/en/global_university/funding-instruments/open_calls/scholarship-program-slovak-republic.html",
+        "title": "University of Zurich: Slovak programme",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 620,
+      "currency": "EUR",
+      "per": "month",
+      "note": "Bachelor's and master's level, 2026/27"
+    }
+  }
+]

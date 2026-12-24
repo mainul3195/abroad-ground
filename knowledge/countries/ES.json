@@ -1,0 +1,32 @@
+{
+  "code": "ES",
+  "tier": 2,
+  "summary": "Large public universities with regional fee levels, mostly taught in Spanish.",
+  "portal": "https://www.universidades.gob.es/",
+  "gaps": [
+    "Living costs",
+    "Funds you must show",
+    "Work rights"
+  ],
+  "sources": [
+    {
+      "url": "https://www.study.eu/article/tuition-fees-in-europe",
+      "title": "Study.eu: tuition fees in Europe",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  ],
+  "tuition": [
+    {
+      "label": "Public universities, non-EU",
+      "amount": {
+        "min": 1500,
+        "currency": "EUR",
+        "per": "year",
+        "max": 8000,
+        "note": "Estimate; set by each region and subject"
+      }
+    }
+  ],
+  "language": "Spanish, with regional languages and some degrees in English"
+}

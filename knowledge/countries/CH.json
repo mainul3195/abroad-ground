@@ -1,0 +1,31 @@
+{
+  "code": "CH",
+  "tier": 1,
+  "summary": "Top technical universities, research scholarships, and high living costs.",
+  "portal": "https://www.studyinswitzerland.plus/",
+  "gaps": [
+    "Tuition: fee rules changed at ETH in 2025",
+    "Visa fee"
+  ],
+  "sources": [
+    {
+      "url": "https://www.unibe.ch/studies/mobility/incoming/general_information/financial_matters/index_eng.html",
+      "title": "University of Bern: financial matters",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "living": {
+    "min": 1500,
+    "currency": "CHF",
+    "per": "month",
+    "note": "Minimum for housing and food, University of Bern"
+  },
+  "proofOfFunds": {
+    "min": 1500,
+    "currency": "CHF",
+    "per": "month",
+    "note": "University of Bern figure; other cantons may ask for more"
+  },
+  "workRights": "Up to 15 hours a week. Non-EU/EFTA students can start only after six months in the country."
+}

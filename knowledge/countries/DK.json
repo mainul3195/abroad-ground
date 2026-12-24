@@ -1,0 +1,30 @@
+{
+  "code": "DK",
+  "tier": 1,
+  "summary": "English-taught degrees with fees for non-EU/EEA students.",
+  "portal": "https://studyindenmark.dk/",
+  "gaps": [
+    "Typical tuition range",
+    "Work rights: official pages differ by programme and application date"
+  ],
+  "sources": [
+    {
+      "url": "https://nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education",
+      "title": "SIRI: higher education (read through search results)",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  ],
+  "visaFee": {
+    "min": 3060,
+    "currency": "DKK",
+    "per": "once",
+    "note": "Residence permit processing fee"
+  },
+  "proofOfFunds": {
+    "min": 7426,
+    "currency": "DKK",
+    "per": "month",
+    "note": "2026 level"
+  }
+}

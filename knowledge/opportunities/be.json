@@ -1,0 +1,147 @@
+[
+  {
+    "id": "vlir-uos-icp",
+    "name": "VLIR-UOS ICP Connect Scholarships",
+    "provider": "VLIR-UOS (Flanders)",
+    "type": "government",
+    "hosts": [
+      "BE"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "full",
+    "covers": [],
+    "eligibility": {
+      "mode": "check",
+      "note": "Nationals and residents of 25 listed countries in Africa, Asia and Latin America. We could not confirm the full list, so check it before applying. Age limit 35, or 45 for advanced master's."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "The 2027-2028 call is open. Each programme has its own deadline."
+    },
+    "url": "https://www.vliruos.be/en/scholarships",
+    "summary": "Scholarships for development-related programmes taught in English at Flemish universities. Only one application a year is allowed.",
+    "sources": [
+      {
+        "url": "https://www.vliruos.be/en/scholarships",
+        "title": "VLIR-UOS scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "ghent-master-mind",
+    "name": "Master Mind Scholarships, Ghent",
+    "provider": "Ghent University",
+    "type": "university",
+    "hosts": [
+      "BE"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "BE"
+      ],
+      "note": "For new international students admitted to an English-taught master's. Programme coordinators nominate candidates. Rules for 2027-2028 are still being finalised."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Apply for admission before 1 April 2027.",
+      "date": "2027-04-01"
+    },
+    "url": "https://www.ugent.be/en/research/funding/globalsouth/master-mind",
+    "summary": "You cannot apply directly. Coordinators choose from admission applications.",
+    "sources": [
+      {
+        "url": "https://www.ugent.be/en/research/funding/globalsouth/master-mind",
+        "title": "Ghent University: Master Mind",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "science-leuven",
+    "name": "Science@Leuven Scholarship",
+    "provider": "KU Leuven, Faculty of Science",
+    "type": "university",
+    "hosts": [
+      "BE"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "EUR 12,000 an academic year, for up to two years"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "BE"
+      ]
+    },
+    "deadline": {
+      "status": "unknown",
+      "text": "We could not confirm the closing date. Check the page."
+    },
+    "url": "https://www.kuleuven.be/scholarships/year/2027-2028/science-leuven-scholarship",
+    "summary": "For international master's programmes in the Faculty of Science.",
+    "sources": [
+      {
+        "url": "https://www.kuleuven.be/scholarships/year/2027-2028/science-leuven-scholarship",
+        "title": "KU Leuven: Science@Leuven 2027-2028",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 12000,
+      "currency": "EUR",
+      "per": "year"
+    },
+    "fields": [
+      "Science"
+    ]
+  },
+  {
+    "id": "kuleuven-outstanding",
+    "name": "Inspiring the Outstanding Scholarship",
+    "provider": "KU Leuven",
+    "type": "university",
+    "hosts": [
+      "BE"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "varies",
+    "covers": [],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-15",
+      "text": "15 January 2027."
+    },
+    "url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+    "summary": "An award for master's applicants of all nationalities.",
+    "sources": [
+      {
+        "url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+        "title": "KU Leuven: Inspiring the Outstanding 2027-2028",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

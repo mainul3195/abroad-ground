@@ -1,0 +1,20 @@
+{
+  "code": "AR",
+  "tier": 2,
+  "summary": "Public undergraduate study is free for citizens and permanent residents. Universities may now charge other foreigners.",
+  "portal": "https://www.argentina.gob.ar/educacion",
+  "gaps": [
+    "Tuition for non-residents: ask the university",
+    "Living costs",
+    "Work rights"
+  ],
+  "sources": [
+    {
+      "url": "https://magazine.qs.com/qs-insights-magazine-44/argentinas-university-gamble",
+      "title": "QS Insights: Argentina's universities",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  ],
+  "language": "Spanish"
+}

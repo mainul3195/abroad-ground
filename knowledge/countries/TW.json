@@ -1,0 +1,43 @@
+{
+  "code": "TW",
+  "tier": 1,
+  "summary": "Moderate fees, English-taught programmes and longer stay-back rules since 2026.",
+  "portal": "https://www.studyintaiwan.org/",
+  "gaps": [
+    "Funds you must show"
+  ],
+  "sources": [
+    {
+      "url": "https://galvanizetestprep.com/blogs/cost-of-studying-in-taiwan/",
+      "title": "Cost of studying in Taiwan",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.mastersportal.com/articles/2899/tuition-fees-and-living-costs-in-taiwan.html",
+      "title": "Tuition fees and living costs in Taiwan",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  ],
+  "tuition": [
+    {
+      "label": "Undergraduate examples",
+      "amount": {
+        "min": 53200,
+        "currency": "TWD",
+        "per": "semester",
+        "max": 53450,
+        "note": "Two universities; fees vary"
+      }
+    }
+  ],
+  "living": {
+    "min": 20000,
+    "currency": "TWD",
+    "per": "month",
+    "max": 35000
+  },
+  "workRights": "Up to 20 hours a week in term with a work permit.",
+  "postStudy": "Graduates can apply to extend their residence for up to two years and work without a permit, under rules in force since January 2026."
+}

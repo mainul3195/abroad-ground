@@ -1,0 +1,49 @@
+{
+  "code": "HK",
+  "tier": 1,
+  "summary": "Eight publicly funded universities teaching largely in English, with a well-paid PhD fellowship.",
+  "portal": "https://www.studyinhongkong.edu.hk/en/",
+  "gaps": [
+    "Work rights during study",
+    "Visa fee"
+  ],
+  "sources": [
+    {
+      "url": "https://www.admissions.hku.hk/fees-and-scholarships/tuition-and-living-expenses",
+      "title": "HKU tuition and living expenses",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+      "title": "CityU fees for non-local students",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://scmp.com/news/hong-kong/education/article/3369662/hong-kong-public-universities-non-local-fees-jump-26-quota-expands",
+      "title": "SCMP on 2027-28 fee rises",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  ],
+  "tuition": [
+    {
+      "label": "Bachelor's, non-local, most subjects",
+      "amount": {
+        "min": 190000,
+        "currency": "HKD",
+        "per": "year",
+        "max": 249000,
+        "note": "CityU to HKU STEM, 2026-27. Fees rise by 17% on average for 2027-28."
+      }
+    }
+  ],
+  "living": {
+    "min": 50000,
+    "currency": "HKD",
+    "per": "year",
+    "max": 60000,
+    "note": "University estimates; housing costs vary widely"
+  }
+}

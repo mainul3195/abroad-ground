@@ -1,0 +1,24 @@
+{
+  "code": "BE",
+  "tier": 1,
+  "summary": "Dutch-, French- and English-taught degrees, with development scholarships for selected countries.",
+  "portal": "https://www.studyinflanders.be/",
+  "gaps": [
+    "Typical tuition range",
+    "Work-hour limit"
+  ],
+  "sources": [
+    {
+      "url": "https://dofi.ibz.be/en/themes/ressortissants-dun-pays-tiers/etudes/favoris/sufficient-means-subsistence",
+      "title": "Immigration Office: sufficient means",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "proofOfFunds": {
+    "min": 1062,
+    "currency": "EUR",
+    "per": "month",
+    "note": "Net, 2026-2027 academic year, usually shown for 12 months"
+  }
+}

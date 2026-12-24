@@ -1,0 +1,49 @@
+{
+  "code": "NO",
+  "tier": 1,
+  "summary": "Research-focused public universities. Students from outside the EU/EEA now pay tuition, which varies widely by university.",
+  "portal": "https://studyinnorway.no/",
+  "gaps": [
+    "Permit fee",
+    "Post-study rules"
+  ],
+  "sources": [
+    {
+      "url": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/?c=bgd",
+      "title": "UDI: study permit",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.nord.no/en/study-programmes/admission/tuition-fees",
+      "title": "Nord University tuition fees",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www4.uib.no/en/studies/admission-and-application/tuition-fee-for-international-students",
+      "title": "University of Bergen tuition fees",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "tuition": [
+    {
+      "label": "Examples, non-EU/EEA",
+      "amount": {
+        "min": 60000,
+        "currency": "NOK",
+        "per": "year",
+        "max": 234000,
+        "note": "From Nord University humanities to University of Bergen science, 2026/27"
+      }
+    }
+  ],
+  "proofOfFunds": {
+    "min": 170368,
+    "currency": "NOK",
+    "per": "year",
+    "note": "NOK 15,488 a month; tuition is extra"
+  },
+  "workRights": "Up to 20 hours a week during studies and full-time in holidays."
+}

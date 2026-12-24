@@ -1,0 +1,38 @@
+import fs from "node:fs";
+import path from "node:path";
+import { z } from "zod";
+import { Comment, Country, Opportunity, University } from "../src/lib/schema";
+
+const root = path.join(import.meta.dirname, "..", "knowledge");
+let failures = 0;
+const counts: Record<string, number> = {};
+const ids = new Set<string>();
+
+function check(dir: string, schema: z.ZodType, many: boolean) {
+  const folder = path.join(root, dir);
+  for (const file of fs.readdirSync(folder).filter((f) => f.endsWith(".json"))) {
+    const data = JSON.parse(fs.readFileSync(path.join(folder, file), "utf8"));
+    for (const item of many ? data : [data]) {
+      const result = schema.safeParse(item);
+      const label = `${dir}/${file} ${item.id ?? item.code ?? ""}`;
+      if (!result.success) {
+        failures++;
+        console.error(`✗ ${label}\n${z.prettifyError(result.error)}`);
+      }
+      const key = `${dir}:${item.id ?? item.code}`;
+      if (ids.has(key)) {
+        failures++;
+        console.error(`✗ duplicate id ${label}`);
+      }
+      ids.add(key);
+      counts[dir] = (counts[dir] ?? 0) + 1;
+    }
+  }
+}
+
+check("countries", Country, false);
+check("opportunities", Opportunity, true);
+check("universities", University, true);
+check("comments", Comment, true);
+console.log(counts, failures ? `${failures} problem(s)` : "all valid");
+process.exit(failures ? 1 : 0);

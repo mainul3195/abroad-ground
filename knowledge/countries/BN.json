@@ -1,0 +1,31 @@
+{
+  "code": "BN",
+  "tier": 1,
+  "summary": "A few government-linked institutions and a full government scholarship.",
+  "portal": "https://ubd.edu.bn/",
+  "gaps": [
+    "Living costs",
+    "Work rights",
+    "Visa details"
+  ],
+  "sources": [
+    {
+      "url": "https://ubd.edu.bn/admission/undergraduate/undergraduate-why-ubd/gennext-degree-programme/undergraduate-fees-funding/",
+      "title": "UBD undergraduate fees",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "tuition": [
+    {
+      "label": "Bachelor's at UBD, international",
+      "amount": {
+        "min": 16500,
+        "currency": "BND",
+        "per": "year",
+        "max": 18500,
+        "note": "2026-27 intake, non-laboratory to laboratory courses"
+      }
+    }
+  ]
+}

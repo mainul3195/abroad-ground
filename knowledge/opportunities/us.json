@@ -1,0 +1,90 @@
+[
+  {
+    "id": "fulbright-foreign-student",
+    "name": "Fulbright Foreign Student Program",
+    "provider": "U.S. Department of State",
+    "type": "government",
+    "hosts": [
+      "US"
+    ],
+    "levels": [
+      "master",
+      "phd",
+      "research"
+    ],
+    "funding": "varies",
+    "covers": [],
+    "eligibility": {
+      "mode": "check",
+      "exclude": [
+        "US"
+      ],
+      "note": "Rules, levels and dates vary by country and are set by the local Fulbright commission or US embassy. If your country is not in the official menu, you cannot apply. Past Bangladesh calls covered master's degrees for people living in Bangladesh."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Set per country. For Bangladesh, a secondary listing gave 11 July 2026 for the latest round."
+    },
+    "url": "https://foreign.fulbrightonline.org/about/foreign-fulbright",
+    "summary": "The US government's flagship exchange for graduate students, run separately in each country.",
+    "sources": [
+      {
+        "url": "https://foreign.fulbrightonline.org/about/foreign-fulbright",
+        "title": "About Foreign Fulbright",
+        "kind": "official",
+        "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www2.fundsforngos.org/individuals/fulbright-foreign-student-program-bangladesh/",
+        "title": "Fulbright Bangladesh call",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "knight-hennessy",
+    "name": "Knight-Hennessy Scholars",
+    "provider": "Stanford University",
+    "type": "university",
+    "hosts": [
+      "US"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Up to three years of funding"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "No citizenship limit. You must also be admitted to a full-time Stanford graduate programme."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2026-10-06",
+      "text": "Closed on 6 October 2026. The next round opens in June 2027."
+    },
+    "url": "https://knight-hennessy.stanford.edu/admission/before-you-apply/eligibility",
+    "summary": "Funding and leadership training for graduate students in any Stanford school.",
+    "sources": [
+      {
+        "url": "https://knight-hennessy.stanford.edu/admission/before-you-apply/eligibility",
+        "title": "Knight-Hennessy: eligibility",
+        "kind": "official",
+        "checked": "2026-12-24"
+      },
+      {
+        "url": "https://knight-hennessy.stanford.edu/admission",
+        "title": "Knight-Hennessy: admission",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "requirements": [
+      "A first degree from the last few years; check the exact cut-off for your cohort"
+    ]
+  }
+]

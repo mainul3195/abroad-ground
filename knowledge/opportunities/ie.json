@@ -1,0 +1,56 @@
+[
+  {
+    "id": "goi-ies",
+    "name": "Government of Ireland International Education Scholarships",
+    "provider": "Higher Education Authority",
+    "type": "government",
+    "hosts": [
+      "IE"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Full tuition fee waiver",
+      "€10,000 stipend for one year"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "excludeRegions": [
+        "EEA"
+      ],
+      "exclude": [
+        "CH",
+        "GB"
+      ],
+      "note": "Your domicile of origin must be outside the EU/EEA, Switzerland and the UK. You need an offer from an Irish institution when you apply."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2026 call ran from 29 January to 12 March 2026. The 2027 call had not been published when we checked."
+    },
+    "url": "https://hea.ie/policy/internationalisation/goi-ies/",
+    "summary": "Sixty one-year scholarships a year for master's and doctoral study in Ireland.",
+    "sources": [
+      {
+        "url": "https://hea.ie/policy/internationalisation/goi-ies/",
+        "title": "GOI-IES",
+        "kind": "official",
+        "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www2.fundsforngos.org/education/cfas-government-of-ireland-international-education-scholarships/",
+        "title": "2026 call summary",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 10000,
+      "currency": "EUR",
+      "per": "year"
+    }
+  }
+]

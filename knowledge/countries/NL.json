@@ -1,0 +1,62 @@
+{
+  "code": "NL",
+  "tier": 1,
+  "summary": "Many English-taught degrees at research universities and universities of applied sciences.",
+  "portal": "https://www.studyinnl.org/",
+  "gaps": [
+    "Work-hour limit"
+  ],
+  "sources": [
+    {
+      "url": "https://www.studyinnl.org/finances/tuition-fees",
+      "title": "Study in NL: tuition fees",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://ind.nl/en/fees-costs-of-an-application",
+      "title": "IND: application fees",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://ind.nl/en/required-amounts-income-requirements",
+      "title": "IND: required amounts",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "tuition": [
+    {
+      "label": "Bachelor's, non-EU/EEA average",
+      "amount": {
+        "min": 9000,
+        "currency": "EUR",
+        "per": "year",
+        "max": 20000
+      }
+    },
+    {
+      "label": "Master's, non-EU/EEA average",
+      "amount": {
+        "min": 12000,
+        "currency": "EUR",
+        "per": "year",
+        "max": 30000
+      }
+    }
+  ],
+  "visaFee": {
+    "min": 254,
+    "currency": "EUR",
+    "per": "once",
+    "note": "Residence permit for study"
+  },
+  "proofOfFunds": {
+    "min": 1130.77,
+    "currency": "EUR",
+    "per": "month",
+    "note": "University level, 1 July to 31 December 2026; new amounts follow"
+  },
+  "postStudy": "An orientation year permit lets graduates look for work. The application fee is €254."
+}

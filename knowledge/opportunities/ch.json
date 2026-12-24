@@ -1,0 +1,213 @@
+[
+  {
+    "id": "swiss-government-excellence",
+    "name": "Swiss Government Excellence Scholarships",
+    "provider": "Swiss Confederation",
+    "type": "government",
+    "hosts": [
+      "CH"
+    ],
+    "levels": [
+      "phd",
+      "research"
+    ],
+    "funding": "varies",
+    "covers": [
+      "Monthly payment"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "note": "Scholarships and deadlines are set by country of origin. Maximum age 35. You need a supervisor in Switzerland who backs your research."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Applications opened 20 August 2026. The deadline depends on your country."
+    },
+    "url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
+    "summary": "Research scholarships for postgraduates at Swiss universities and federal research institutes.",
+    "sources": [
+      {
+        "url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
+        "title": "Swiss Government Excellence Scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 2450,
+      "currency": "CHF",
+      "per": "month"
+    }
+  },
+  {
+    "id": "eth-excellence",
+    "name": "ETH Excellence Scholarship (ESOP)",
+    "provider": "ETH Zurich",
+    "type": "university",
+    "hosts": [
+      "CH"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "Living and study costs",
+      "Tuition fee waiver"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "Not open to people already enrolled in, or holding, a master's degree."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Applications run 1 to 30 November each year, in the first application window."
+    },
+    "url": "https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html",
+    "summary": "Covers living and study costs plus a tuition waiver for the regular length of an ETH master's.",
+    "sources": [
+      {
+        "url": "https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html",
+        "title": "Excellence Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 12000,
+      "max": 13500,
+      "currency": "CHF",
+      "per": "semester",
+      "note": "CHF 13,500 from autumn semester 2027"
+    }
+  },
+  {
+    "id": "epfl-excellence",
+    "name": "EPFL Master Excellence Fellowships",
+    "provider": "EPFL",
+    "type": "university",
+    "hosts": [
+      "CH"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "CHF 10,000 a semester"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2026-12-15",
+      "text": "15 December for applications through IS-Academia. The page gives 31 January for its separate route."
+    },
+    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+    "summary": "Support for outstanding master's students in Lausanne.",
+    "sources": [
+      {
+        "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+        "title": "EPFL excellence fellowships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 10000,
+      "currency": "CHF",
+      "per": "semester"
+    },
+    "fields": [
+      "Science",
+      "Engineering"
+    ]
+  },
+  {
+    "id": "geneva-excellence",
+    "name": "Geneva Excellence Master Fellowships",
+    "provider": "University of Geneva, Faculty of Science",
+    "type": "university",
+    "hosts": [
+      "CH"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "Yearly grant with no teaching duties"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2026 round closed on 28 February. The 2027 date is not confirmed.",
+      "date": "2027-02-28"
+    },
+    "url": "https://www.unige.ch/sciences/en/enseignements/formations/masters/excellencemasterfellowships",
+    "summary": "Grants for master's study in the Faculty of Science.",
+    "sources": [
+      {
+        "url": "https://www.unige.ch/sciences/en/enseignements/formations/masters/excellencemasterfellowships",
+        "title": "University of Geneva fellowships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 10000,
+      "currency": "CHF",
+      "per": "year",
+      "max": 15000
+    },
+    "fields": [
+      "Science"
+    ]
+  },
+  {
+    "id": "unil-master",
+    "name": "UNIL Master's Scholarship",
+    "provider": "University of Lausanne",
+    "type": "university",
+    "hosts": [
+      "CH"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "CHF 1,600 a month"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CH"
+      ],
+      "note": "For graduates of universities outside Switzerland."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2026-11-01",
+      "text": "Closed on 1 November 2026 for 2027/2028. The next window opens in September 2027."
+    },
+    "url": "https://www.unil.ch/unil/en/home/menuinst/etudier/mobilite-et-echange/etudiantes-et-etudiants-internationaux/etudiantes-internationaux-reguliers/bourse-de-master.html",
+    "summary": "About ten awards a year.",
+    "sources": [
+      {
+        "url": "https://www.unil.ch/unil/en/home/menuinst/etudier/mobilite-et-echange/etudiantes-et-etudiants-internationaux/etudiantes-internationaux-reguliers/bourse-de-master.html",
+        "title": "UNIL Master's Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 1600,
+      "currency": "CHF",
+      "per": "month"
+    }
+  }
+]

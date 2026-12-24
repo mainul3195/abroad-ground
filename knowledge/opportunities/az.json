@@ -1,0 +1,42 @@
+[
+  {
+    "id": "heydar-aliyev-grant",
+    "name": "Heydar Aliyev International Education Grant",
+    "provider": "Government of Azerbaijan",
+    "type": "government",
+    "hosts": [
+      "AZ"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [],
+    "eligibility": {
+      "mode": "check",
+      "regions": [
+        "OIC"
+      ],
+      "exclude": [
+        "AZ"
+      ],
+      "note": "For citizens of member states of the Organisation of Islamic Cooperation or the Non-Aligned Movement."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2026-2027 round ran from 16 February to 15 April 2026. Expect similar dates in 2027."
+    },
+    "url": "https://studyinazerbaijan.edu.az/financial-support",
+    "summary": "100 grants a year at universities in Azerbaijan.",
+    "sources": [
+      {
+        "url": "https://brussels.mfa.gov.az/en/news/heydar-aliyev-international-education-grant-program",
+        "title": "Embassy of Azerbaijan in Brussels",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

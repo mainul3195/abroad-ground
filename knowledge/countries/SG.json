@@ -1,0 +1,25 @@
+{
+  "code": "SG",
+  "tier": 1,
+  "summary": "Highly ranked universities, with subsidised fees in return for working in Singapore after graduation.",
+  "portal": "https://www.moe.gov.sg/",
+  "gaps": [
+    "Fee amounts",
+    "Work rights during study"
+  ],
+  "sources": [
+    {
+      "url": "https://www.moe.gov.sg/financial-matters/tuition-grant-scheme",
+      "title": "MOE Tuition Grant Scheme",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees",
+      "title": "NTU tuition fees and grants",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "postStudy": "International students who take the MOE Tuition Grant must work for a Singapore entity for three years after graduating."
+}

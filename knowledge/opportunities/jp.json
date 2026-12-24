@@ -1,0 +1,100 @@
+[
+  {
+    "id": "mext",
+    "name": "Japanese Government (MEXT) Scholarship",
+    "provider": "Ministry of Education, Japan",
+    "type": "government",
+    "hosts": [
+      "JP"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd",
+      "research"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition exemption",
+      "Round-trip airfare",
+      "Monthly allowance"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "note": "Research students must be under 35. Apply through a Japanese embassy, or through a university that has a recommendation quota. Check that your embassy is recruiting."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Each embassy and university sets its own dates."
+    },
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "summary": "Tuition is waived, airfare is paid and you get a monthly allowance. Research awards can include language training.",
+    "sources": [
+      {
+        "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+        "title": "MEXT scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 117000,
+      "max": 145000,
+      "currency": "JPY",
+      "per": "month",
+      "note": "¥117,000 for undergraduates, ¥143,000 to ¥145,000 for research students"
+    }
+  },
+  {
+    "id": "adb-jsp",
+    "name": "ADB-Japan Scholarship Program",
+    "provider": "Asian Development Bank",
+    "type": "multilateral",
+    "hosts": [
+      "JP"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Monthly allowance including housing",
+      "Books"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "countries": [
+        "BD",
+        "IN",
+        "ID",
+        "NP",
+        "PK",
+        "PH",
+        "LK",
+        "VN",
+        "MN",
+        "UZ",
+        "BT"
+      ],
+      "note": "For citizens of ADB borrowing member countries. Apply through a partner university."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Each partner university sets its own date, often about a year before study starts."
+    },
+    "url": "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+    "summary": "Postgraduate study at partner universities for people who will work on development in Asia and the Pacific.",
+    "sources": [
+      {
+        "url": "https://www4.gsid.nagoya-u.ac.jp/_wp/wp-content/uploads/2026/02/ADB_JSP_information2027-1.pdf",
+        "title": "Nagoya University: ADB-JSP 2027",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "requirements": [
+      "Return home to work after the degree"
+    ]
+  }
+]

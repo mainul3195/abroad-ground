@@ -1,0 +1,32 @@
+{
+  "code": "IT",
+  "tier": 1,
+  "summary": "Old public universities, English-taught degrees and government awards for foreign students.",
+  "portal": "https://www.universitaly.it/",
+  "gaps": [
+    "Tuition range",
+    "Living costs",
+    "Visa fee"
+  ],
+  "sources": [
+    {
+      "url": "https://ambbucarest.esteri.it/wp-content/uploads/2026/07/University-Sudy.doc",
+      "title": "Embassy of Italy in Bucharest: university study visa",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://leapscholar.com/blog/italy-student-visa/",
+      "title": "Italy student visa 2026-27",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  ],
+  "proofOfFunds": {
+    "min": 10179.85,
+    "currency": "EUR",
+    "per": "year",
+    "note": "From the 2026/2027 academic year, excluding tuition"
+  },
+  "workRights": "Up to 20 hours a week, according to a secondary source."
+}

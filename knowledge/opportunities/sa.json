@@ -1,0 +1,78 @@
+[
+  {
+    "id": "kaust-fellowship",
+    "name": "KAUST graduate funding",
+    "provider": "King Abdullah University of Science and Technology",
+    "type": "university",
+    "hosts": [
+      "SA"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Monthly stipend",
+      "Housing",
+      "Medical coverage",
+      "Relocation assistance"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "KAUST says over 90% of admitted students receive this support."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "See the KAUST admissions timeline for each intake."
+    },
+    "url": "https://admissions.kaust.edu.sa/",
+    "summary": "Funding that comes with admission to KAUST's science and engineering degrees.",
+    "sources": [
+      {
+        "url": "https://admissions.kaust.edu.sa/",
+        "title": "KAUST admissions",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "study-in-saudi",
+    "name": "Study in Saudi Arabia scholarships",
+    "provider": "Saudi Ministry of Education and universities",
+    "type": "government",
+    "hosts": [
+      "SA"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "varies",
+    "covers": [],
+    "eligibility": {
+      "mode": "check",
+      "exclude": [
+        "SA"
+      ],
+      "note": "Reported as open to all nationalities for full-time students living outside Saudi Arabia. Each university adds its own rules."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Sources gave May and June 2026 for the last round. Check the platform for the next."
+    },
+    "url": "https://studyinsaudi.moe.gov.sa/",
+    "summary": "One national platform for full, partial and self-funded places at Saudi universities.",
+    "sources": [
+      {
+        "url": "https://www.univ-msila.dz/site/announcement-of-the-study-in-saudi-arabia-scholarship-for-the-academic-year-2026-2027/",
+        "title": "University of M'sila notice, 2026-2027",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

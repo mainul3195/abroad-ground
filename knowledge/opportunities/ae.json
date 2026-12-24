@@ -1,0 +1,53 @@
+[
+  {
+    "id": "mbzuai-graduate",
+    "name": "MBZUAI Graduate Scholarship",
+    "provider": "Mohamed bin Zayed University of Artificial Intelligence",
+    "type": "university",
+    "hosts": [
+      "AE"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Full tuition",
+      "Monthly allowance",
+      "UAE visa sponsorship"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "Not automatic for master's students. The Master in Applied AI is fee-paying."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2026-12-15",
+      "text": "15 December 2026 for most funded programmes. Computational Biology closes on 22 January 2027."
+    },
+    "url": "https://mbzuai.ac.ae/study/graduate-admission-process/",
+    "summary": "Funded research degrees in artificial intelligence and computing in Abu Dhabi.",
+    "sources": [
+      {
+        "url": "https://opportunityinside.com/scholarships/mbzuai-graduate-scholarship-uae-2027.html",
+        "title": "MBZUAI Graduate Scholarship 2027 guide",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 15500,
+      "currency": "AED",
+      "per": "month",
+      "max": 17500,
+      "note": "International MSc to international PhD, housing included"
+    },
+    "fields": [
+      "Artificial intelligence",
+      "Computer science",
+      "Robotics",
+      "Computational biology"
+    ]
+  }
+]

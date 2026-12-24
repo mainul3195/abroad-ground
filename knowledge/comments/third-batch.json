@@ -1,0 +1,128 @@
+[
+  {
+    "id": "se-nigeria-isolation",
+    "country": "SE",
+    "summary": "Enjoys the changing seasons, quiet buses and courteous drivers, but misses the closeness of life at home. Days can pass without meeting a neighbour in a 19-storey building, and brief contact is normal.",
+    "speaker": "Master's student from Nigeria",
+    "context": "personal-blog",
+    "date": "2025-03",
+    "source": {
+      "url": "https://blogg.lnu.se/adecolonialview/?p=433",
+      "title": "A Decolonial View, Linnaeus University student blog",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "id": "se-kenya-arrival",
+    "country": "SE",
+    "summary": "A misheard bus number turned a ten-minute trip from the station into three hours and a costly taxi. Save your address in writing and learn to say your street name before you land.",
+    "speaker": "Swedish Institute scholar from Kenya",
+    "context": "official-testimonial",
+    "date": "2023-10",
+    "source": {
+      "url": "https://studyinsweden.se/blogs/2023/10/17/from-nairobi-warmth-to-swedish-winters-my-first-months",
+      "title": "Study in Sweden student blog",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    },
+    "opportunityId": "si-global-professionals"
+  },
+  {
+    "id": "fi-greece-first-year",
+    "country": "FI",
+    "summary": "The first supermarket trip took three hours and left them drained. Felt torn between two homes and guilty about missing events, so they set aside time each week to call family.",
+    "speaker": "Master's student from Greece",
+    "context": "official-testimonial",
+    "source": {
+      "url": "https://www.oulu.fi/en/apply/unioulu-ambassador-blog/emotional-experiences-first-year-international-student",
+      "title": "University of Oulu ambassador blog",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "id": "fi-portugal-paperwork",
+    "country": "FI",
+    "summary": "Very happy overall, but housing, registration, a bank account and tax all landed while classes began. Older student tutors helped. You still have to book everything yourself, and non-EU students have more to do.",
+    "speaker": "Third-year design student from Portugal",
+    "context": "official-testimonial",
+    "source": {
+      "url": "https://ourblogs.aalto.fi/more-than-the-degree/small-struggles-of-an-international-student-moving-to-finland-for-the-first-time",
+      "title": "Aalto University student blog",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "id": "fi-turku-grades",
+    "country": "FI",
+    "summary": "Expected constant pressure over marks and found trust instead. Asking for more time or retaking an exam carried no shame, which made room to learn for its own sake.",
+    "speaker": "Master's student in education",
+    "context": "official-testimonial",
+    "date": "2025-09",
+    "source": {
+      "url": "https://blogit.utu.fi/studentlife/five-lessons-about-studying-in-finland/",
+      "title": "University of Turku student blog",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "id": "ca-india-work",
+    "country": "CA",
+    "summary": "Found the first weeks physically and mentally tiring, and money a constant worry. Limits on work for international students made it hard to find a part-time job. Meeting others in the same position helped.",
+    "speaker": "College student who moved from abroad to Canada",
+    "context": "personal-blog",
+    "source": {
+      "url": "https://www.mheducation.ca/blog/student-perspective-my-experience-as-an-international-student",
+      "title": "McGraw Hill Canada student blog",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "id": "us-tunisia-kent",
+    "country": "US",
+    "summary": "Describes a mix of discovery, all-nighters, stress and joy. A pre-academic programme with scholars from 31 countries eased the start, and joining campus life made an unfamiliar town feel like home.",
+    "speaker": "Fulbright master's student from Tunisia",
+    "context": "official-testimonial",
+    "source": {
+      "url": "https://www.kent.edu/globaleducation/news/home-away-home-journey-nadim-boukhdhir-tunisian-fulbright-scholar-kent-state",
+      "title": "Kent State University",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    },
+    "opportunityId": "fulbright-foreign-student"
+  },
+  {
+    "id": "hk-phd-review",
+    "country": "HK",
+    "summary": "Rates Hong Kong's universities highly and thinks they are underrated abroad. Writes openly about daily life for applicants weighing an offer. The post is from 2014, so treat its prices as out of date.",
+    "speaker": "PhD student on the Hong Kong PhD Fellowship",
+    "context": "personal-blog",
+    "date": "2014-04",
+    "source": {
+      "url": "https://victordibia.github.io/blog/post-grad-life-hongkong/",
+      "title": "Personal blog on PhD life in Hong Kong",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    },
+    "opportunityId": "hkpfs"
+  },
+  {
+    "id": "fr-eiffel-australia",
+    "country": "FR",
+    "summary": "Heard about the award from the course website while choosing a master's. Picked Paris for a specialism in neuroscience and the chance to learn from researchers with a different outlook.",
+    "speaker": "Eiffel scholar from Australia",
+    "context": "official-testimonial",
+    "date": "2023",
+    "source": {
+      "url": "https://u-paris.fr/en/meet-the-2023-eiffel-scholarship-recipients",
+      "title": "Université Paris Cité",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    },
+    "opportunityId": "eiffel"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "romania-mfa",
+    "name": "Romanian Government Scholarships",
+    "provider": "Romanian Ministry of Foreign Affairs",
+    "type": "government",
+    "hosts": [
+      "RO"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "varies",
+    "covers": [],
+    "eligibility": {
+      "mode": "open",
+      "excludeRegions": [
+        "EU"
+      ],
+      "note": "Citizens of non-EU countries. People of Romanian origin and those with protection status in Romania use other routes."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2026 round closed on 31 March 2026. The next is expected from mid-February to the end of March 2027."
+    },
+    "url": "https://studyinromania.gov.ro/",
+    "summary": "State scholarships for non-EU citizens at Romanian universities.",
+    "sources": [
+      {
+        "url": "https://guides.scholarshipunion.com/romanian-scholarship/",
+        "title": "Romanian scholarship guide",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

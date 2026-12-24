@@ -1,0 +1,94 @@
+[
+  {
+    "id": "moe-tuition-grant",
+    "name": "MOE Tuition Grant",
+    "provider": "Ministry of Education, Singapore",
+    "type": "government",
+    "hosts": [
+      "SG"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "partial",
+    "covers": [
+      "Part of tuition"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "For full-time undergraduates admitted on a subsidised basis. International students sign an agreement to work for a Singapore entity for three years."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "You decide when you accept your admission offer."
+    },
+    "url": "https://www.moe.gov.sg/financial-matters/tuition-grant-scheme",
+    "summary": "A government fee subsidy with a three-year work bond after graduation.",
+    "sources": [
+      {
+        "url": "https://www.moe.gov.sg/financial-matters/tuition-grant-scheme",
+        "title": "Tuition Grant Scheme",
+        "kind": "official",
+        "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees",
+        "title": "NTU tuition fees and grants",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "singa",
+    "name": "Singapore International Graduate Award (SINGA)",
+    "provider": "A*STAR with Singapore universities",
+    "type": "government",
+    "hosts": [
+      "SG"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Monthly allowance",
+      "Airfare grant",
+      "Settling-in allowance"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "SG"
+      ]
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Usually 1 June for January entry and 1 December for August entry.",
+      "date": "2027-06-01"
+    },
+    "url": "https://singaporetech.edu.sg/admissions/scholarships/singapore-international-graduate-award-singa",
+    "summary": "Up to four years of PhD research in science and engineering.",
+    "sources": [
+      {
+        "url": "https://singaporetech.edu.sg/admissions/scholarships/singapore-international-graduate-award-singa",
+        "title": "Singapore Institute of Technology: SINGA",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 2700,
+      "currency": "SGD",
+      "per": "month",
+      "max": 3200,
+      "note": "Rises after the qualifying examination"
+    },
+    "fields": [
+      "Science",
+      "Engineering",
+      "Biomedical sciences"
+    ]
+  }
+]

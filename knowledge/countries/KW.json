@@ -1,0 +1,21 @@
+{
+  "code": "KW",
+  "tier": 1,
+  "summary": "Public and private universities. We could not confirm terms for the government scholarship named in guides.",
+  "portal": "https://www.mohe.edu.kw/",
+  "gaps": [
+    "Tuition range",
+    "Living costs",
+    "Work rights",
+    "Visa details",
+    "Scholarship rules"
+  ],
+  "sources": [
+    {
+      "url": "https://scholarshipspace.org/?p=229",
+      "title": "Kuwait Government Scholarship listing",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  ]
+}

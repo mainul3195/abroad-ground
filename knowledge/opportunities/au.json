@@ -1,0 +1,234 @@
+[
+  {
+    "id": "australia-awards",
+    "name": "Australia Awards Scholarships",
+    "provider": "Australian Department of Foreign Affairs and Trade",
+    "type": "government",
+    "hosts": [
+      "AU"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "DZ",
+        "AO",
+        "BW",
+        "CI",
+        "CD",
+        "EG",
+        "ET",
+        "GM",
+        "GH",
+        "GN",
+        "KE",
+        "MG",
+        "MW",
+        "MU",
+        "MA",
+        "MZ",
+        "NA",
+        "NG",
+        "RW",
+        "SL",
+        "ZA",
+        "TZ",
+        "UG",
+        "ZM",
+        "ZW",
+        "BD",
+        "BT",
+        "BN",
+        "KH",
+        "ID",
+        "LA",
+        "MY",
+        "MV",
+        "MN",
+        "MM",
+        "NP",
+        "PK",
+        "PH",
+        "SG",
+        "LK",
+        "TH",
+        "VN",
+        "FM",
+        "PF",
+        "FJ",
+        "KI",
+        "NR",
+        "NC",
+        "NU",
+        "PW",
+        "PG",
+        "MH",
+        "WS",
+        "SB",
+        "TL",
+        "TO",
+        "TV",
+        "VU",
+        "WF"
+      ],
+      "note": "Levels, fields and priority groups differ by country, and not every listed country offers long-term awards each year."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Opening and closing dates are set per country."
+    },
+    "url": "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships",
+    "summary": "Long-term awards for people from developing partner countries, mainly in the Indo-Pacific, to study full time in Australia.",
+    "sources": [
+      {
+        "url": "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships",
+        "title": "Australia Awards Scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.dfat.gov.au/people-to-people/australia-awards/participating-countries",
+        "title": "Australia Awards participating countries",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "australia-rtp",
+    "name": "Research Training Program (RTP)",
+    "provider": "Australian Government, awarded by universities",
+    "type": "government",
+    "hosts": [
+      "AU"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "varies",
+    "covers": [
+      "Tuition fee offset",
+      "Living stipend",
+      "Research-related allowances"
+    ],
+    "stipend": {
+      "min": 35550,
+      "currency": "AUD",
+      "per": "year",
+      "note": "Full-time base rate for 2027"
+    },
+    "eligibility": {
+      "mode": "open",
+      "note": "Domestic and overseas research students. Universities choose recipients and what each award includes."
+    },
+    "requirements": [
+      "Admission to a research master's or research doctorate",
+      "Apply directly to the university, not to the department"
+    ],
+    "deadline": {
+      "status": "varies",
+      "text": "Each university sets its own scholarship rounds."
+    },
+    "url": "https://www.education.gov.au/research-block-grants/research-training-program",
+    "summary": "Government research funding that replaced the former IPRS in 2017.",
+    "sources": [
+      {
+        "url": "https://www.education.gov.au/research-block-grants/research-training-program",
+        "title": "Research Training Program",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "melbourne-research",
+    "name": "Melbourne Research Scholarship",
+    "provider": "University of Melbourne",
+    "type": "university",
+    "hosts": [
+      "AU"
+    ],
+    "levels": [
+      "phd",
+      "research"
+    ],
+    "funding": "full",
+    "covers": [
+      "Fee remission",
+      "Living allowance",
+      "AUD 3,000 to relocate from overseas",
+      "Health cover for student visa holders"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Dates depend on your graduate research course."
+    },
+    "url": "https://scholarships.unimelb.edu.au/awards/melbourne-research-scholarship",
+    "summary": "For graduate research degrees at Melbourne.",
+    "sources": [
+      {
+        "url": "https://scholarships.unimelb.edu.au/awards/melbourne-research-scholarship",
+        "title": "Melbourne Research Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 41100,
+      "currency": "AUD",
+      "per": "year",
+      "note": "2027 full-time rate"
+    }
+  },
+  {
+    "id": "monash-graduate",
+    "name": "Monash Graduate Scholarship",
+    "provider": "Monash University",
+    "type": "university",
+    "hosts": [
+      "AU"
+    ],
+    "levels": [
+      "phd",
+      "research"
+    ],
+    "funding": "partial",
+    "covers": [
+      "Living allowance"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-02-28",
+      "text": "International round 1 closes on 28 February 2027."
+    },
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-graduate-scholarship-mgs",
+    "summary": "Living allowance for research degrees. Ask about the separate tuition award for international students.",
+    "sources": [
+      {
+        "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-graduate-scholarship-mgs",
+        "title": "Monash Graduate Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 41100,
+      "currency": "AUD",
+      "per": "year",
+      "note": "2027 rate"
+    }
+  }
+]

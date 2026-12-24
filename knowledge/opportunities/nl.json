@@ -1,0 +1,121 @@
+[
+  {
+    "id": "nl-scholarship",
+    "name": "NL Scholarship",
+    "provider": "Dutch Ministry of Education and Dutch universities",
+    "type": "government",
+    "hosts": [
+      "NL"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "€5,000 in the first year"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "excludeRegions": [
+        "EEA"
+      ],
+      "note": "Your nationality must be from outside the European Economic Area."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Open for 2027-2028. Each institution sets its own deadline."
+    },
+    "url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "summary": "A one-off €5,000 in your first year. It does not cover full tuition.",
+    "sources": [
+      {
+        "url": "https://www.studyinnl.org/finances/nl-scholarship",
+        "title": "NL Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "leiden-lexs",
+    "name": "Leiden University Excellence Scholarship (LExS)",
+    "provider": "Leiden University",
+    "type": "university",
+    "hosts": [
+      "NL"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "Part of the tuition fee"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "excludeRegions": [
+        "EEA"
+      ],
+      "exclude": [
+        "CH"
+      ],
+      "note": "For applicants from outside the EEA and EFTA, with exceptions for Advanced LLM programmes and the MSc in International Relations and Diplomacy."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2026-12-01",
+      "text": "The page lists 1 December 2026."
+    },
+    "url": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+    "summary": "Fee reduction for master's students. It does not cover all your costs.",
+    "sources": [
+      {
+        "url": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+        "title": "Leiden University: LExS",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "maastricht-high-potential",
+    "name": "Maastricht NL-High Potential Scholarship",
+    "provider": "Maastricht University",
+    "type": "university",
+    "hosts": [
+      "NL"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [],
+    "eligibility": {
+      "mode": "open",
+      "excludeRegions": [
+        "EEA"
+      ],
+      "exclude": [
+        "CH",
+        "SR"
+      ],
+      "note": "For citizens of countries outside the EU, EEA, Switzerland and Surinam. You cannot hold a second nationality from an EU or EEA country or Switzerland."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-02-01",
+      "text": "Scholarship form by 1 February 2027. Your admission application had to be complete by 10 December 2026."
+    },
+    "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+    "summary": "Awards for master's students from outside Europe.",
+    "sources": [
+      {
+        "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+        "title": "Maastricht University: NL-High Potential",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

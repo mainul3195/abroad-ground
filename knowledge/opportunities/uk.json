@@ -1,0 +1,413 @@
+[
+  {
+    "id": "commonwealth-masters",
+    "name": "Commonwealth Master's Scholarships",
+    "provider": "Commonwealth Scholarship Commission in the UK",
+    "type": "government",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "BD",
+        "BZ",
+        "BW",
+        "DM",
+        "SZ",
+        "FJ",
+        "GA",
+        "GM",
+        "GH",
+        "GD",
+        "GY",
+        "IN",
+        "JM",
+        "KE",
+        "KI",
+        "LS",
+        "MW",
+        "MY",
+        "MV",
+        "MU",
+        "MS",
+        "MZ",
+        "NA",
+        "NR",
+        "NG",
+        "PK",
+        "PG",
+        "RW",
+        "SH",
+        "LC",
+        "VC",
+        "WS",
+        "SL",
+        "SB",
+        "ZA",
+        "LK",
+        "TZ",
+        "TG",
+        "TO",
+        "TV",
+        "UG",
+        "VU",
+        "ZM"
+      ],
+      "note": "Low and middle income Commonwealth countries named by the Commission. You must apply through a national nominating agency or selected charity, not only to the Commission."
+    },
+    "requirements": [
+      "Two references on letterhead or from an identifiable email",
+      "Full transcripts, with certified translations if not in English",
+      "Commit to return home after the scholarship"
+    ],
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2027/28 round closed on 20 October 2026. The next round is likely to close around October 2027; nominators may set earlier dates."
+    },
+    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+    "summary": "UK government funding for a full-time taught master's, aimed at people who could not otherwise afford to study in the UK.",
+    "sources": [
+      {
+        "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+        "title": "Commonwealth Master's Scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "commonwealth-shared",
+    "name": "Commonwealth Shared Scholarships",
+    "provider": "Commonwealth Scholarship Commission and UK universities",
+    "type": "government",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "BD",
+        "BZ",
+        "BW",
+        "DM",
+        "SZ",
+        "FJ",
+        "GA",
+        "GM",
+        "GH",
+        "GD",
+        "GY",
+        "IN",
+        "JM",
+        "KE",
+        "KI",
+        "LS",
+        "MW",
+        "MY",
+        "MV",
+        "MU",
+        "MS",
+        "MZ",
+        "NA",
+        "NR",
+        "NG",
+        "PK",
+        "PG",
+        "RW",
+        "SH",
+        "LC",
+        "VC",
+        "WS",
+        "SL",
+        "SB",
+        "ZA",
+        "LK",
+        "TZ",
+        "TG",
+        "TO",
+        "TV",
+        "UG",
+        "VU",
+        "ZM"
+      ],
+      "note": "You must also live in an eligible Commonwealth country and must not have studied in person in a high income country."
+    },
+    "requirements": [
+      "References uploaded before the deadline",
+      "Full transcripts",
+      "Available to start in the UK in September"
+    ],
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2027/28 round closed on 10 December 2026. The next round is likely to close around December 2027."
+    },
+    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+    "summary": "Master's funding shared between the UK government and the host university.",
+    "sources": [
+      {
+        "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+        "title": "Commonwealth Shared Scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "gates-cambridge",
+    "name": "Gates Cambridge Scholarship",
+    "provider": "Gates Cambridge Trust",
+    "type": "foundation",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Full University Composition Fee",
+      "Living allowance",
+      "Economy airfare at the start and end of the course",
+      "Visa costs and health surcharge"
+    ],
+    "stipend": {
+      "min": 23152,
+      "currency": "GBP",
+      "per": "year",
+      "note": "12-month rate for 2026-27"
+    },
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "GB"
+      ],
+      "note": "Citizens of any country outside the United Kingdom."
+    },
+    "deadline": {
+      "status": "unknown",
+      "text": "Check the Gates Cambridge site for this year's course deadlines."
+    },
+    "url": "https://www.gatescambridge.org/apply/eligibility/",
+    "summary": "Covers the full cost of a postgraduate degree at the University of Cambridge.",
+    "sources": [
+      {
+        "url": "https://www.gatescambridge.org/apply/eligibility/",
+        "title": "Gates Cambridge eligibility",
+        "kind": "official",
+        "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.gatescambridge.org/programme/the-scholarship/",
+        "title": "Gates Cambridge funding",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "chevening",
+    "name": "Chevening Scholarships",
+    "provider": "UK Foreign, Commonwealth and Development Office",
+    "type": "government",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Living allowance",
+      "Travel"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "exclude": [
+        "GB"
+      ],
+      "excludeRegions": [
+        "EU"
+      ],
+      "note": "For citizens of Chevening-eligible countries and territories. Dual British citizens cannot apply, with limited exceptions for Overseas Territories and BN(O) holders in Hong Kong."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2028/29 round is expected to open in August 2027."
+    },
+    "url": "https://www.chevening.org/scholarships/who-can-apply/eligibility/",
+    "summary": "A one-year master's in any subject at a UK university, for people with work experience and leadership potential.",
+    "sources": [
+      {
+        "url": "https://www.chevening.org/scholarships/who-can-apply/eligibility/",
+        "title": "Chevening eligibility criteria",
+        "kind": "official",
+        "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.kent.ac.uk/scholarships/search/FNADCHEVEN02",
+        "title": "University of Kent: Chevening",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ],
+    "requirements": [
+      "An undergraduate degree finished at least two years before the deadline",
+      "Two years of work experience, or 2,800 hours",
+      "Applications to three eligible UK courses",
+      "Return home for at least two years afterwards"
+    ]
+  },
+  {
+    "id": "clarendon-oxford",
+    "name": "Clarendon Scholarships",
+    "provider": "University of Oxford",
+    "type": "university",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Course fees",
+      "Living grant"
+    ],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "Apply for your course by its December or January deadline. Several departments use 7 January 2027.",
+      "date": "2027-01-07"
+    },
+    "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon",
+    "summary": "Over 200 awards a year for Oxford graduate courses in any subject. There is no separate application.",
+    "sources": [
+      {
+        "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon",
+        "title": "University of Oxford: Clarendon Fund",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "rhodes",
+    "name": "Rhodes Scholarships",
+    "provider": "Rhodes Trust",
+    "type": "foundation",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [],
+    "eligibility": {
+      "mode": "open",
+      "note": "You apply through your country's constituency, or through the Global one if your country has none. Each has its own age and residence rules."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Each constituency sets its own date. Most open around June."
+    },
+    "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/apply/",
+    "summary": "Postgraduate study at the University of Oxford.",
+    "sources": [
+      {
+        "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/apply/",
+        "title": "Rhodes Trust: apply",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "edinburgh-maths",
+    "name": "Edinburgh Global Undergraduate Mathematics Scholarships",
+    "provider": "University of Edinburgh",
+    "type": "university",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "partial",
+    "covers": [],
+    "eligibility": {
+      "mode": "check",
+      "exclude": [
+        "GB"
+      ],
+      "note": "For international undergraduates in mathematics. Check the fee status rules."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-03-31",
+      "text": "31 March 2027, 23:59 UK time."
+    },
+    "url": "https://registryservices.ed.ac.uk/student-funding/undergraduate/international/mathematics",
+    "summary": "For new mathematics undergraduates at Edinburgh.",
+    "sources": [
+      {
+        "url": "https://registryservices.ed.ac.uk/student-funding/undergraduate/international/mathematics",
+        "title": "University of Edinburgh: mathematics scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "fields": [
+      "Mathematics"
+    ]
+  },
+  {
+    "id": "edinburgh-doctoral",
+    "name": "Edinburgh Doctoral College Scholarship",
+    "provider": "University of Edinburgh",
+    "type": "university",
+    "hosts": [
+      "GB"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [],
+    "eligibility": {
+      "mode": "open"
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-02-02",
+      "text": "Scholarship by 2 February 2027, after a PhD application by 19 January 2027. Schools may set earlier dates."
+    },
+    "url": "https://www.eca.ed.ac.uk/scholarship/edinburgh-doctoral-college-scholarship",
+    "summary": "PhD funding for UK and overseas applicants.",
+    "sources": [
+      {
+        "url": "https://www.eca.ed.ac.uk/scholarship/edinburgh-doctoral-college-scholarship",
+        "title": "University of Edinburgh: Doctoral College Scholarship",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

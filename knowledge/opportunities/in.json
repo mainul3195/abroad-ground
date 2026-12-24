@@ -1,0 +1,54 @@
+[
+  {
+    "id": "iccr-india",
+    "name": "ICCR Scholarships",
+    "provider": "Indian Council for Cultural Relations",
+    "type": "government",
+    "hosts": [
+      "IN"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Monthly allowance",
+      "Rent allowance"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "exclude": [
+        "IN"
+      ],
+      "note": "Twenty-one schemes for foreign students from about 180 countries. Each scheme has its own country list."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2026-27 portal opened on 23 February 2026, and the general scheme closed on 30 April. Expect similar dates in 2027."
+    },
+    "url": "https://a2ascholarships.iccr.gov.in/",
+    "summary": "About 3,000 places a year at Indian universities, through one online portal.",
+    "sources": [
+      {
+        "url": "https://www.cgichicago.gov.in/content/applicant_guidelines_beforefilling-ICCR.pdf",
+        "title": "Consulate General of India, Chicago: guidelines",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 18000,
+      "currency": "INR",
+      "per": "month",
+      "max": 20000,
+      "note": "Bachelor's to master's, from a secondary guide"
+    },
+    "requirements": [
+      "Usually aged 18 to 35 for bachelor's and master's study",
+      "Health insurance of at least INR 500,000"
+    ]
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "czech-government",
+    "name": "Czech Government Scholarships for Developing Countries",
+    "provider": "Ministry of Education, Youth and Sports",
+    "type": "government",
+    "hosts": [
+      "CZ"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Monthly allowance",
+      "Study at a public university"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "BA",
+        "GE",
+        "UA",
+        "BY",
+        "ET",
+        "GA",
+        "MR",
+        "ZM",
+        "BD",
+        "KH",
+        "PS",
+        "GT",
+        "HN"
+      ],
+      "note": "For citizens of 13 named countries in 2027/2028. Belarus is limited to democratic forces. EU citizens and Czech permanent residents cannot apply. Study in Czech is offered only to applicants from Bosnia and Herzegovina, Georgia, Ukraine and Belarus."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2026-09-30",
+      "text": "Applications for 2027/2028 ran from 21 August to 30 September 2026. Expect the next round in late summer 2027."
+    },
+    "url": "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries",
+    "summary": "Selected English-taught master's and doctoral programmes, or Czech-taught study with a preparatory year.",
+    "sources": [
+      {
+        "url": "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries",
+        "title": "MEYS: Government Scholarships, Developing Countries",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "requirements": [
+      "Finished bachelor's degree for a master's, or master's degree for a PhD",
+      "Online English entrance test for programmes in English"
+    ]
+  }
+]

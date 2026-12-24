@@ -1,0 +1,42 @@
+{
+  "code": "IN",
+  "tier": 2,
+  "summary": "A very large system taught widely in English, with thousands of government places for foreign students.",
+  "portal": "https://studyinindia.gov.in/",
+  "gaps": [
+    "Visa fee"
+  ],
+  "sources": [
+    {
+      "url": "https://studyinindia.gov.in/",
+      "title": "Study in India: plan your budget",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.study-abroad.org/study-in-india/costs-and-funding/",
+      "title": "Study in India costs",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  ],
+  "tuition": [
+    {
+      "label": "Public universities",
+      "amount": {
+        "min": 2000,
+        "currency": "USD",
+        "per": "year",
+        "max": 10000,
+        "note": "Estimate from a secondary guide"
+      }
+    }
+  ],
+  "living": {
+    "min": 400,
+    "currency": "USD",
+    "per": "month",
+    "note": "Official Study in India estimate, without tuition"
+  },
+  "workRights": "Paid part-time work off campus is generally not allowed on a student visa."
+}

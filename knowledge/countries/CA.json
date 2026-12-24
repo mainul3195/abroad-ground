@@ -1,0 +1,32 @@
+{
+  "code": "CA",
+  "tier": 1,
+  "summary": "Public universities and colleges teaching in English and French, with much graduate funding paid through assistantships and supervisors.",
+  "portal": "https://www.educanada.ca/",
+  "proofOfFunds": {
+    "min": 23448,
+    "currency": "CAD",
+    "per": "year",
+    "note": "One person, outside Quebec, plus tuition and travel"
+  },
+  "workRights": "Up to 24 hours a week off campus in term, unlimited in scheduled breaks.",
+  "language": "English or French",
+  "gaps": [
+    "Typical tuition range",
+    "Post-graduation work permit details"
+  ],
+  "sources": [
+    {
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
+      "title": "Study permit: proof of financial support",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html",
+      "title": "Work off campus",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ]
+}

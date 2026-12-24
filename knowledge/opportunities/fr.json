@@ -1,0 +1,81 @@
+[
+  {
+    "id": "eiffel",
+    "name": "France Excellence Eiffel Scholarship",
+    "provider": "French Ministry for Europe and Foreign Affairs",
+    "type": "government",
+    "hosts": [
+      "FR"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "varies",
+    "covers": [],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "FR"
+      ],
+      "note": "Foreign applicants up to 29 years old for a master's and up to 35 for a PhD. The French institution submits the application for you."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-06",
+      "text": "Institutions must submit by 6 January 2027, so their internal deadlines are earlier. Results from 12 April 2027."
+    },
+    "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+    "summary": "French government award that helps institutions recruit strong foreign students into master's and PhD programmes.",
+    "sources": [
+      {
+        "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+        "title": "France Excellence Eiffel scholarship program",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "paris-saclay-masters",
+    "name": "Paris-Saclay International Master's Scholarships",
+    "provider": "Université Paris-Saclay",
+    "type": "university",
+    "hosts": [
+      "FR"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "partial",
+    "covers": [
+      "EUR 10,000 a year"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "FR"
+      ],
+      "note": "For foreign nationals. You cannot combine it with Eiffel or Erasmus Mundus."
+    },
+    "deadline": {
+      "status": "unknown",
+      "text": "You must first be admitted to a master's before the university's internal date, which we could not confirm."
+    },
+    "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+    "summary": "Support for one or two years of a master's at Paris-Saclay.",
+    "sources": [
+      {
+        "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+        "title": "Université Paris-Saclay: international master's scholarships",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 10000,
+      "currency": "EUR",
+      "per": "year"
+    }
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "brazil-pec-pg",
+    "name": "PEC-PG",
+    "provider": "Government of Brazil",
+    "type": "government",
+    "hosts": [
+      "BR"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Free place at a Brazilian university",
+      "Monthly scholarship",
+      "Help with the flight home"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "exclude": [
+        "BR"
+      ],
+      "note": "For citizens of countries with an education, culture or science agreement with Brazil. The ministry publishes the list in Portuguese."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Enrolment for 2027 was reported to open in December 2026. Check the ministry's page for the closing date."
+    },
+    "url": "https://www.gov.br/mre/en/subjects/culture-and-education/educational-themes/study-opportunities-for-international-applicants/pec-pg-graduate/about-the-program",
+    "summary": "Postgraduate places with a monthly scholarship.",
+    "sources": [
+      {
+        "url": "https://www.gov.br/mre/en/subjects/culture-and-education/educational-themes/study-opportunities-for-international-applicants/pec-pg-graduate/about-the-program",
+        "title": "Ministry of Foreign Affairs: PEC-PG",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "brazil-pec-g",
+    "name": "PEC-G",
+    "provider": "Government of Brazil",
+    "type": "government",
+    "hosts": [
+      "BR"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "tuition",
+    "covers": [
+      "Free place at a Brazilian university"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "exclude": [
+        "BR"
+      ],
+      "note": "For citizens of countries with an education, culture or science agreement with Brazil. The ministry publishes the list in Portuguese."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2027 round opened in March 2026. Expect the next notice around March 2027."
+    },
+    "url": "https://www.gov.br/mre/en/subjects/culture-and-education/educational-themes/study-opportunities-for-international-applicants",
+    "summary": "Undergraduate places at Brazilian universities.",
+    "sources": [
+      {
+        "url": "https://www.mof.gov.jm/wp-content/uploads/EMBASSY-OF-BRAZIL-PEC-G-2027-APPLICATION-GUIDE-Call-Notice-of-25-Mar-2026.pdf",
+        "title": "Embassy of Brazil PEC-G 2027 guide",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

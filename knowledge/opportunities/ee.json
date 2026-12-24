@@ -1,0 +1,42 @@
+[
+  {
+    "id": "estonia-scholarships",
+    "name": "Estonian Scholarship Programme",
+    "provider": "Education and Youth Board of Estonia",
+    "type": "government",
+    "hosts": [
+      "EE"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd",
+      "research",
+      "short"
+    ],
+    "funding": "partial",
+    "covers": [],
+    "eligibility": {
+      "mode": "check",
+      "exclude": [
+        "RU",
+        "BY"
+      ],
+      "note": "Based on agreements between Estonia and other countries. Citizens of Russia and Belarus could not apply for 2026/2027."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2026 round ran from 1 April to 1 May for summer schools and staff grants. Expect similar dates in 2027."
+    },
+    "url": "https://www.harno.ee/en/scholarships-and-grants/scholarships-studying-and-working-estonia/scholarships-international",
+    "summary": "Support for degree study, exchanges, summer schools and research in Estonia.",
+    "sources": [
+      {
+        "url": "https://www.harno.ee/en/scholarships-and-grants/scholarships-studying-and-working-estonia/scholarships-international",
+        "title": "Harno: scholarships for international students",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

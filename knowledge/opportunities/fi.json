@@ -1,0 +1,43 @@
+[
+  {
+    "id": "aalto-excellence",
+    "name": "Aalto University Excellence Scholarship",
+    "provider": "Aalto University",
+    "type": "university",
+    "hosts": [
+      "FI"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "tuition",
+    "covers": [
+      "Tuition fee waiver"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "excludeRegions": [
+        "EEA"
+      ],
+      "exclude": [
+        "CH"
+      ],
+      "note": "For applicants who must pay tuition fees."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Apply inside your admission application."
+    },
+    "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "summary": "Fee waivers for strong applicants. Living costs are not covered.",
+    "sources": [
+      {
+        "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+        "title": "Aalto University: scholarships and fees",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

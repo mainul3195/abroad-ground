@@ -1,0 +1,51 @@
+[
+  {
+    "id": "banach-nawa",
+    "name": "Banach NAWA Programme",
+    "provider": "Polish National Agency for Academic Exchange",
+    "type": "government",
+    "hosts": [
+      "PL"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition waiver",
+      "Monthly allowance"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "countries": [
+        "AL",
+        "BR",
+        "IN",
+        "MX",
+        "UA",
+        "VN"
+      ],
+      "note": "The last round covered 36 developing countries. We have confirmed only some of them."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The last round closed on 8 May 2026. Expect a similar date in 2027."
+    },
+    "url": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme/landing",
+    "summary": "Master's study at Polish universities.",
+    "sources": [
+      {
+        "url": "https://globalscholarships.com/external/banach-nawa-scholarship-programme/",
+        "title": "Banach NAWA programme",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 2500,
+      "currency": "PLN",
+      "per": "month",
+      "note": "From a secondary guide"
+    }
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "id": "study-in-kazakhstan",
+    "name": "Study in Kazakhstan Scholarship",
+    "provider": "Ministry of Science and Higher Education of Kazakhstan",
+    "type": "government",
+    "hosts": [
+      "KZ"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Monthly allowance"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "KZ"
+      ],
+      "note": "For foreign citizens, and ethnic Kazakhs who are not citizens of Kazakhstan."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "One university gave 30 March to 31 May for the last round. Expect the next in spring 2027."
+    },
+    "url": "https://www.gov.kz/org/kazaid/activities/30352?lang=en",
+    "summary": "550 funded places a year: 490 bachelor's, 50 master's and 10 PhD.",
+    "sources": [
+      {
+        "url": "https://www.gov.kz/org/kazaid/activities/30352?lang=en",
+        "title": "KazAID: Study in Kazakhstan programme",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "requirements": [
+      "First degree at that level",
+      "GPA of at least 3.0 out of 4.0 for a master's",
+      "Motivation essay",
+      "Medical certificate"
+    ]
+  }
+]

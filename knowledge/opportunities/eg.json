@@ -1,0 +1,41 @@
+[
+  {
+    "id": "egyaid",
+    "name": "EGYAID",
+    "provider": "Egyptian Ministry of Higher Education",
+    "type": "government",
+    "hosts": [
+      "EG"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "partial",
+    "covers": [
+      "Reduced tuition and registration fees"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "exclude": [
+        "EG"
+      ],
+      "note": "For international students. Living costs are not covered, according to a secondary summary."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2025 round closed on 15 September 2025. We could not confirm the next date."
+    },
+    "url": "https://study-in-egypt.gov.eg/",
+    "summary": "Fee reductions for international students, handled through the Study in Egypt platform.",
+    "sources": [
+      {
+        "url": "https://nairametrics.com/2023/09/08/egypt-unveils-egyaid-an-international-student-visa-program/",
+        "title": "Nairametrics on EGYAID",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

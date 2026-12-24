@@ -1,0 +1,61 @@
+[
+  {
+    "id": "jp-toyama-robotics",
+    "country": "JP",
+    "summary": "Found a supervisor by email first, then revised the research plan with him several times. Had two interviews and waited about two months for the result.",
+    "speaker": "MEXT scholar from Bangladesh, robotics",
+    "context": "official-testimonial",
+    "source": {
+      "url": "https://www.bd.emb-japan.go.jp/files/000474070.pdf",
+      "title": "Embassy of Japan in Bangladesh: MEXT experience",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    "opportunityId": "mext"
+  },
+  {
+    "id": "jp-kobe-linguistics",
+    "country": "JP",
+    "summary": "Used past exam papers to prepare for the English and Japanese tests. Says the hardest step was finding a professor willing to supervise.",
+    "speaker": "MEXT scholar from Kenya, linguistics",
+    "context": "official-testimonial",
+    "source": {
+      "url": "https://www.ke.emb-japan.go.jp/itpr_en/MonicaKahumburu.html",
+      "title": "Embassy of Japan in Kenya: MEXT experience",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    "date": "2020-03",
+    "opportunityId": "mext"
+  },
+  {
+    "id": "tr-omu-environment",
+    "country": "TR",
+    "summary": "Calls it hard to win, estimating that at most 60 to 70 people from Bangladesh are chosen each year across all levels. Advises starting the application early.",
+    "speaker": "Undergraduate from Bangladesh",
+    "context": "news-interview",
+    "source": {
+      "url": "https://tbsgraduates.net/?p=30255",
+      "title": "TBS Graduates interview",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    },
+    "date": "2026-04",
+    "opportunityId": "turkiye-scholarships"
+  },
+  {
+    "id": "hu-elte-education",
+    "country": "HU",
+    "summary": "Expected the compulsory one-year Hungarian course to be tough, but it brought more confidence and a closer link to the culture, even without fluency.",
+    "speaker": "Bachelor's student, almost three years in",
+    "context": "official-testimonial",
+    "source": {
+      "url": "https://www.elte.hu/en/content/from-scholarship-to-success-my-stipendium-hungaricum-journey-part-3-my-experience-so-far.t.3614",
+      "title": "ELTE student blog",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    "date": "2024-12",
+    "opportunityId": "stipendium-hungaricum"
+  }
+]

@@ -1,0 +1,99 @@
+{
+  "source": {
+    "title": "Higher Study Abroad: University Selection, Necessary Information and Early-Stage Preparation",
+    "author": "Masud Alam, PhD, SUST",
+    "note": "Restated in our own words. Advice, not official rules."
+  },
+  "sarc": [
+    {
+      "letter": "S",
+      "name": "Stipend or scholarship",
+      "ask": "Is there funding, and does it cover living costs?"
+    },
+    {
+      "letter": "A",
+      "name": "Area of research",
+      "ask": "Does someone there work on what you want to study?"
+    },
+    {
+      "letter": "R",
+      "name": "Rank",
+      "ask": "How strong is the department in your subject, not only the university?"
+    },
+    {
+      "letter": "C",
+      "name": "Climate",
+      "ask": "Can you live with the weather and location for years?"
+    }
+  ],
+  "shortlist": {
+    "size": "20 to 25 universities to research",
+    "mix": "For 10 applications: 3 top-ranked, 4 medium, 3 lower-ranked"
+  },
+  "funding": [
+    {
+      "name": "Fellowship",
+      "work": "No work duty"
+    },
+    {
+      "name": "Teaching or graduate assistantship",
+      "work": "About 20 hours a week, from the department or graduate school"
+    },
+    {
+      "name": "Research assistantship",
+      "work": "Paid from a professor's project"
+    }
+  ],
+  "documents": [
+    "Passport, with names, dates and parents' details matching your certificates",
+    "Statement of purpose",
+    "CV in academic style",
+    "Recommendation letters, with referees told about each deadline",
+    "Transcripts, with seal, address and course names checked",
+    "Writing sample or research proposal",
+    "Language and admission test scores",
+    "Credential evaluation, sent early if the university asks for one"
+  ],
+  "sop": [
+    "Who are you, academically and professionally?",
+    "What have you done in study, research and work?",
+    "Why this programme in particular?",
+    "Why are you a strong fit?",
+    "How will you use the degree?"
+  ],
+  "sopTips": [
+    "Keep it to one page if you can, two at most",
+    "Name courses, labs or research that match your aims",
+    "Ask permission before naming a professor",
+    "Avoid copied language and claims you cannot support"
+  ],
+  "emailTips": [
+    "Read the professor's page and recent papers first",
+    "Address them by last name",
+    "Mention the specific work you read",
+    "Check whether they are taking students or hold an administrative role",
+    "Keep the tone calm and plain"
+  ],
+  "steps": [
+    "Open an account on the application portal",
+    "Look through every section before you start",
+    "Gather what each section needs",
+    "Fill in and save as you go",
+    "Add referees with correct emails",
+    "Tell your referees to expect the request",
+    "Pay the application fee",
+    "Check the portal's checklist for missing items",
+    "Submit"
+  ],
+  "track": [
+    "Exact start, end and result dates of each degree",
+    "Student and registration numbers",
+    "Deadline, fee and payment method for each university",
+    "Coordinator's name and email",
+    "Number of recommendation letters",
+    "Test score codes",
+    "Annual stipend, tax and health insurance",
+    "Estimated rent and mandatory fees"
+  ],
+  "security": "The slides suggest keeping passwords in a spreadsheet. Use a password manager instead."
+}

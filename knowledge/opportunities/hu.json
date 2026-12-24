@@ -1,0 +1,49 @@
+[
+  {
+    "id": "stipendium-hungaricum",
+    "name": "Stipendium Hungaricum",
+    "provider": "Government of Hungary",
+    "type": "government",
+    "hosts": [
+      "HU"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd",
+      "short"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition exemption",
+      "Monthly stipend",
+      "Accommodation contribution",
+      "Medical insurance"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "note": "Only citizens of partner countries, who must also be nominated by their country's sending authority. Bangladesh is listed with its Ministry of Education as the authority."
+    },
+    "deadline": {
+      "status": "estimated",
+      "date": "2027-01-15",
+      "text": "15 January 2027, 14:00 CET, according to two secondary sites. We could not open the official call, so confirm it now. Your sending authority may have an earlier date."
+    },
+    "url": "https://stipendiumhungaricum.hu/",
+    "summary": "One of Europe's largest government scholarships, covering every degree level at Hungarian universities.",
+    "sources": [
+      {
+        "url": "https://opportunitiescorners.com/stipendium-hungaricum-scholarship-2027/",
+        "title": "Stipendium Hungaricum 2027/28",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      },
+      {
+        "url": "https://opportunitiesforyouth.org/2026/12/15/stipendium-hungaricum-scholarship-2027-2028-in-hungary-fully-funded-bachelors-masters-and-phd-scholarships/",
+        "title": "Stipendium Hungaricum 2027/2028",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

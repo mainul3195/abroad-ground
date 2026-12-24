@@ -1,0 +1,45 @@
+[
+  {
+    "id": "ernst-mach-asea",
+    "name": "Ernst Mach Grant: ASEA-UNINET",
+    "provider": "OeAD, Austria",
+    "type": "government",
+    "hosts": [
+      "AT"
+    ],
+    "levels": [
+      "phd",
+      "research"
+    ],
+    "funding": "varies",
+    "covers": [],
+    "eligibility": {
+      "mode": "check",
+      "regions": [
+        "ASEAN"
+      ],
+      "note": "For applicants from Southeast Asia. Sources differ on whether Cambodia, Laos and Myanmar qualify for the full PhD grant."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-03-01",
+      "text": "1 March 2027 for the full PhD and postdoc grants, according to member universities."
+    },
+    "url": "https://oead.at/en/to-austria/grants-and-scholarships",
+    "summary": "Up to 36 months of PhD funding, or 4 to 6 months for postdocs, in Austria.",
+    "sources": [
+      {
+        "url": "https://hcmus.edu.vn/wp-content/uploads/2026/08/INFO-Ernst-Mach-Grant-ASEA-UNINET-Call-2027_28.pdf",
+        "title": "Ernst Mach ASEA-UNINET call 2027/28",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 1300,
+      "currency": "EUR",
+      "per": "month",
+      "note": "2025/26 rate"
+    }
+  }
+]

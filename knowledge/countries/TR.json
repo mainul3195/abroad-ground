@@ -1,0 +1,39 @@
+{
+  "code": "TR",
+  "tier": 1,
+  "summary": "State universities with low fees and a full government scholarship open to all nationalities.",
+  "portal": "https://www.studyinturkiye.gov.tr/",
+  "gaps": [
+    "Work rights during study",
+    "Living costs"
+  ],
+  "sources": [
+    {
+      "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/turkiye",
+      "title": "European Commission: study in Türkiye",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "tuition": [
+    {
+      "label": "Bachelor's, public",
+      "amount": {
+        "min": 250,
+        "currency": "EUR",
+        "per": "year",
+        "max": 700
+      }
+    },
+    {
+      "label": "Master's, public",
+      "amount": {
+        "min": 500,
+        "currency": "EUR",
+        "per": "year",
+        "max": 1200,
+        "note": "Some guides quote higher fees, especially for medicine"
+      }
+    }
+  ]
+}

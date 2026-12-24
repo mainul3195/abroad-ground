@@ -1,0 +1,30 @@
+{
+  "code": "HU",
+  "tier": 1,
+  "summary": "Degrees in English across many fields and one of Europe's largest government scholarships.",
+  "portal": "https://studyinhungary.hu/",
+  "gaps": [
+    "Tuition range"
+  ],
+  "sources": [
+    {
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en",
+      "title": "EU Immigration Portal: student in Hungary",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.study-abroad.org/blog/hu-student-visa-guide/",
+      "title": "Hungary student visa guide 2026",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  ],
+  "proofOfFunds": {
+    "min": 200000,
+    "currency": "HUF",
+    "per": "month",
+    "note": "Approximate, from a secondary guide"
+  },
+  "workRights": "Up to 30 hours a week."
+}

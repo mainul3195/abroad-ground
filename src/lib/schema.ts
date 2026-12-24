@@ -1,0 +1,130 @@
+import { z } from "zod";
+
+/** ISO 3166-1 alpha-2, upper case. */
+export const Iso2 = z.string().regex(/^[A-Z]{2}$/);
+const IsoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
+
+export const Source = z.object({
+  url: z.url(),
+  title: z.string().min(1),
+  /** official = the body that runs the scheme, university or visa system. */
+  kind: z.enum(["official", "secondary"]),
+  checked: IsoDate,
+});
+
+export const Level = z.enum(["bachelor", "master", "phd", "research", "short"]);
+
+/** Amounts stay in the currency the source quotes. Omit a value rather than guess it. */
+export const Money = z.object({
+  min: z.number().nonnegative(),
+  max: z.number().nonnegative().optional(),
+  currency: z.string().regex(/^[A-Z]{3}$/),
+  per: z.enum(["month", "year", "semester", "programme", "once"]),
+  note: z.string().optional(),
+});
+
+export const Region = z.enum([
+  "EU",
+  "EEA",
+  "COMMONWEALTH",
+  "OIC",
+  "ASEAN",
+  "AFRICA",
+  "LATIN_AMERICA",
+  "DEVELOPING",
+]);
+
+/**
+ * Who may apply, by citizenship.
+ * open   = any nationality except `exclude`
+ * listed = only `countries` and `regions`, minus `exclude`
+ * check  = restricted, but the full list could not be confirmed
+ */
+export const Eligibility = z.object({
+  mode: z.enum(["open", "listed", "check"]),
+  countries: z.array(Iso2).default([]),
+  regions: z.array(Region).default([]),
+  exclude: z.array(Iso2).default([]),
+  excludeRegions: z.array(Region).default([]),
+  note: z.string().optional(),
+});
+
+export const Deadline = z.object({
+  /** confirmed = published for the coming cycle; estimated = based on a past cycle. */
+  status: z.enum(["confirmed", "estimated", "varies", "unknown"]),
+  date: IsoDate.optional(),
+  text: z.string(),
+});
+
+export const Opportunity = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  name: z.string(),
+  provider: z.string(),
+  type: z.enum(["government", "university", "multilateral", "foundation"]),
+  hosts: z.union([z.literal("ANY"), z.array(Iso2).min(1)]),
+  universityId: z.string().optional(),
+  levels: z.array(Level).min(1),
+  fields: z.array(z.string()).default([]),
+  funding: z.enum(["full", "partial", "tuition", "varies"]),
+  covers: z.array(z.string()),
+  stipend: Money.optional(),
+  eligibility: Eligibility,
+  requirements: z.array(z.string()).default([]),
+  deadline: Deadline,
+  url: z.url(),
+  summary: z.string(),
+  status: z.enum(["active", "paused", "ended"]).default("active"),
+  sources: z.array(Source).min(1),
+});
+
+export const University = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  name: z.string(),
+  country: Iso2,
+  city: z.string(),
+  url: z.url(),
+  tuition: Money.optional(),
+  note: z.string().optional(),
+  sources: z.array(Source).min(1),
+});
+
+export const Country = z.object({
+  code: Iso2,
+  tier: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+  summary: z.string(),
+  portal: z.url().optional(),
+  tuition: z.array(z.object({ label: z.string(), amount: Money })).default([]),
+  living: Money.optional(),
+  visaFee: Money.optional(),
+  proofOfFunds: Money.optional(),
+  workRights: z.string().optional(),
+  postStudy: z.string().optional(),
+  intakes: z.array(z.string()).default([]),
+  language: z.string().optional(),
+  /** Fields we looked for and could not confirm. Shown to visitors. */
+  gaps: z.array(z.string()).default([]),
+  sources: z.array(Source).default([]),
+});
+
+export const Comment = z.object({
+  id: z.string(),
+  country: Iso2,
+  opportunityId: z.string().optional(),
+  /** Our own short summary of what the student said. Not a quotation; the source has the original words. */
+  summary: z.string().min(20).max(320),
+  /** Role only, such as "Master's student from Bangladesh". No names. */
+  speaker: z.string(),
+  context: z.enum(["official-testimonial", "personal-blog", "forum", "news-interview"]),
+  date: z.string().optional(),
+  source: Source,
+});
+
+export type Source = z.infer<typeof Source>;
+export type Level = z.infer<typeof Level>;
+export type Money = z.infer<typeof Money>;
+export type Region = z.infer<typeof Region>;
+export type Eligibility = z.infer<typeof Eligibility>;
+export type Opportunity = z.infer<typeof Opportunity>;
+export type University = z.infer<typeof University>;
+export type Country = z.infer<typeof Country>;
+export type Comment = z.infer<typeof Comment>;

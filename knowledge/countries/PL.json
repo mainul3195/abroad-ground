@@ -1,0 +1,37 @@
+{
+  "code": "PL",
+  "tier": 2,
+  "summary": "Many English-taught degrees at moderate fees, and a government master's award for developing countries.",
+  "portal": "https://study.gov.pl/",
+  "gaps": [
+    "Living costs",
+    "Funds you must show"
+  ],
+  "sources": [
+    {
+      "url": "https://www.study.eu/article/tuition-fees-in-europe",
+      "title": "Study.eu: tuition fees in Europe",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-poland_en",
+      "title": "EU Immigration Portal: student in Poland",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "tuition": [
+    {
+      "label": "Non-EU students",
+      "amount": {
+        "min": 2000,
+        "currency": "EUR",
+        "per": "year",
+        "max": 8000,
+        "note": "Estimate from secondary guides"
+      }
+    }
+  ],
+  "workRights": "Students with a student visa or permit can work without a work permit. The EU portal gives no hour limit."
+}

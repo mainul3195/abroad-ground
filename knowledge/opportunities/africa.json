@@ -1,0 +1,45 @@
+[
+  {
+    "id": "pan-african-university",
+    "name": "Pan African University Scholarships",
+    "provider": "African Union",
+    "type": "multilateral",
+    "hosts": [
+      "KE",
+      "NG",
+      "CM",
+      "DZ"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [],
+    "eligibility": {
+      "mode": "check",
+      "regions": [
+        "AFRICA"
+      ],
+      "note": "For applicants from African countries and the diaspora."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The last round closed on 15 December 2025. We could not confirm the current one."
+    },
+    "url": "https://pau-au.africa/",
+    "summary": "Postgraduate study at African Union institutes in Kenya, Nigeria, Cameroon and Algeria.",
+    "sources": [
+      {
+        "url": "https://au.int/en/announcements/20251115/pan-african-university-call-scholarships-applications-academic-year-2026-2027",
+        "title": "African Union call 2026-2027",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "requirements": [
+      "Master's: up to 25 for men and 28 for women",
+      "At least a second-class upper degree or equivalent"
+    ]
+  }
+]

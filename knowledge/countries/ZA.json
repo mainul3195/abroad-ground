@@ -1,0 +1,32 @@
+{
+  "code": "ZA",
+  "tier": 2,
+  "summary": "Leading research universities in Africa, taught in English.",
+  "portal": "https://www.dha.gov.za/",
+  "gaps": [
+    "Tuition range",
+    "Living costs",
+    "Visa fee"
+  ],
+  "sources": [
+    {
+      "url": "https://www.wits.ac.za/internationalstudents/immigration-information/faqs/",
+      "title": "University of the Witwatersrand: immigration questions",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.study-abroad.org/blog/za-student-visa-guide/",
+      "title": "South Africa study visa guide 2026",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  ],
+  "proofOfFunds": {
+    "min": 120000,
+    "currency": "ZAR",
+    "per": "year",
+    "note": "From a secondary guide; confirm with the mission"
+  },
+  "workRights": "Part-time work up to 20 hours a week."
+}

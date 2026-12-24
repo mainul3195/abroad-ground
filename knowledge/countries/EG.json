@@ -1,0 +1,37 @@
+{
+  "code": "EG",
+  "tier": 1,
+  "summary": "Low public fees, Arabic- and English-taught degrees, and a national application platform.",
+  "portal": "https://study-in-egypt.gov.eg/",
+  "gaps": [
+    "Living costs",
+    "Work rights",
+    "Visa details"
+  ],
+  "sources": [
+    {
+      "url": "https://ufe.edu.eg/",
+      "title": "UFE tuition fees",
+      "kind": "official",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://enterpriseam.com/egypt/blackboards/egypts-higher-education-export-strategy-comes-with-both-low-prices-and-low-bars-for-admission/",
+      "title": "Enterprise: Egypt's higher education exports",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  ],
+  "tuition": [
+    {
+      "label": "Bachelor's on the national platform",
+      "amount": {
+        "min": 3500,
+        "currency": "USD",
+        "per": "year",
+        "max": 8000,
+        "note": "Medicine is at the higher end; reported by the press"
+      }
+    }
+  ]
+}

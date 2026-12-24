@@ -1,0 +1,109 @@
+[
+  {
+    "id": "taiwan-icdf",
+    "name": "TaiwanICDF Higher Education Scholarship",
+    "provider": "TaiwanICDF",
+    "type": "government",
+    "hosts": [
+      "TW"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition and compulsory fees",
+      "Accommodation",
+      "Insurance",
+      "Airfare",
+      "Monthly allowance"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "BZ",
+        "GT",
+        "MX",
+        "HT",
+        "KN",
+        "LC",
+        "VC",
+        "AR",
+        "BO",
+        "BR",
+        "CO",
+        "EC",
+        "PY",
+        "PE",
+        "UY",
+        "AL",
+        "BA",
+        "HU",
+        "XK",
+        "LV",
+        "ME",
+        "MK",
+        "PL",
+        "RS",
+        "CI",
+        "DJ",
+        "SZ",
+        "ET",
+        "KE",
+        "SN",
+        "ZA",
+        "TZ",
+        "UG",
+        "FJ",
+        "IN",
+        "ID",
+        "LA",
+        "MY",
+        "MH",
+        "MM",
+        "PW",
+        "PH",
+        "LK",
+        "TH",
+        "TL",
+        "TV",
+        "VN",
+        "JO",
+        "MN",
+        "RU",
+        "TR"
+      ],
+      "note": "The list comes from a secondary site, and the official 2027 announcement decides. It also names Somaliland. Bangladesh, Pakistan and Nepal are not on it."
+    },
+    "deadline": {
+      "status": "estimated",
+      "date": "2027-03-15",
+      "text": "1 December 2026 to 15 March 2027 according to secondary sites. Your university may close earlier, and you apply to it separately."
+    },
+    "url": "https://www.icdf.org.tw/",
+    "summary": "English-taught degrees in Taiwan for partner countries.",
+    "sources": [
+      {
+        "url": "https://scholarshipunion.com/taiwanicdf-higher-education-scholarship-2027/",
+        "title": "TaiwanICDF scholarship 2027",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      },
+      {
+        "url": "https://roc-taiwan.org/uploads/sites/93/2025/01/ICDF.pdf",
+        "title": "TaiwanICDF briefing, 2025",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 18000,
+      "max": 20000,
+      "currency": "TWD",
+      "per": "month",
+      "note": "2025 briefing: NT$18,000 for master's, NT$20,000 for PhD"
+    }
+  }
+]

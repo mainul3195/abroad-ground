@@ -1,0 +1,41 @@
+[
+  {
+    "id": "russia-quota",
+    "name": "Russian Government Quota",
+    "provider": "Government of the Russian Federation",
+    "type": "government",
+    "hosts": [
+      "RU"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "funding": "tuition",
+    "covers": [
+      "Tuition"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "exclude": [
+        "RU"
+      ],
+      "note": "Quotas are set by country."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Universities give January to February 2027 for the 2027/2028 quota. Your country's selection may close earlier."
+    },
+    "url": "https://education-in-russia.com/",
+    "summary": "State-funded places at Russian universities. Check your government's travel advice before you apply.",
+    "sources": [
+      {
+        "url": "https://en.misis.ru/applicants/scholarships/quota/",
+        "title": "MISIS University: quota admission",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

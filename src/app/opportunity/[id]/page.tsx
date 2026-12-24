@@ -1,0 +1,85 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { DeadlineText, SaveButton } from "@/components/OpportunityCard";
+import { PersonalMatch } from "@/components/PersonalMatch";
+import { CurrencySelect, MoneyText } from "@/components/RatesProvider";
+import { Sources } from "@/components/Sources";
+import { opportunities, opportunityById } from "@/lib/data";
+import { FUNDING_LABEL, LEVEL_LABEL, TYPE_LABEL } from "@/lib/format";
+import { hostsOf } from "@/lib/match";
+import { flag, placeByCode, placeName } from "@/lib/places";
+
+export const dynamicParams = false;
+export const generateStaticParams = () => opportunities.map(({ id }) => ({ id }));
+type Props = { params: Promise<{ id: string }> };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const o = opportunityById((await params).id);
+  return o ? { title: o.name, description: o.summary } : {};
+}
+
+export default async function OpportunityPage({ params }: Props) {
+  const o = opportunityById((await params).id);
+  if (!o) notFound();
+  const hosts = hostsOf(o);
+  const official = o.sources.some((s) => s.kind === "official");
+  const { eligibility: e } = o;
+
+  return (
+    <article className="arrive wrap pt-8">
+      <p><Link className="link" href="/find">All opportunities</Link></p>
+      <header className="mt-4 max-w-[60rem]">
+        <h1 className="text-[clamp(2rem,5vw,3.75rem)]">{o.name}</h1>
+        <p className="mt-3 text-lg text-muted">{o.provider}</p>
+        <p className="mt-4 max-w-[60ch] text-xl">{o.summary}</p>
+      </header>
+      {o.status !== "active" && <p className="mt-5 rounded-lg bg-rose px-4 py-3 font-semibold text-on-tint">{o.status === "ended" ? "This scheme has ended." : "This scheme is paused."}</p>}
+      {!official && <p className="mt-5 max-w-[60ch] rounded-lg bg-butter px-4 py-3 text-on-tint">We could not read the official page, so these details come from secondary sources. Confirm them before you apply.</p>}
+
+      <div className="mt-8 grid items-start gap-10 lg:grid-cols-[1fr_21rem]">
+        <div className="grid gap-9">
+          <section>
+            <h2 className="text-2xl">What you get</h2>
+            <p className="mt-2 text-lg font-semibold">{FUNDING_LABEL[o.funding]}</p>
+            {o.stipend && <div className="mt-2 flex flex-wrap items-center justify-between gap-3"><p>Living allowance: <MoneyText money={o.stipend} /></p><CurrencySelect /></div>}
+            {o.covers.length > 0 ? <ul className="mt-3 grid list-disc gap-1 pl-5 sm:grid-cols-2">{o.covers.map((c) => <li key={c}>{c}</li>)}</ul> : <p className="mt-2 text-muted">We could not confirm what the award covers.</p>}
+          </section>
+          <section>
+            <h2 className="text-2xl">Who can apply</h2>
+            {e.note && <p className="mt-2 max-w-[65ch]">{e.note}</p>}
+            {e.countries.length > 0 && (
+              <details className="mt-3" open={e.countries.length <= 12}>
+                <summary className="min-h-9 font-semibold">{e.mode === "listed" ? "Published country list" : "Countries we know are included"} ({e.countries.length})</summary>
+                <p className="mt-1 max-w-[70ch] leading-7">{e.countries.map(placeName).sort().join(", ")}</p>
+              </details>
+            )}
+            {o.requirements.length > 0 && <ul className="mt-3 grid list-disc gap-1.5 pl-5">{o.requirements.map((r) => <li key={r}>{r}</li>)}</ul>}
+          </section>
+          <section>
+            <h2 className="mb-3 text-2xl">Sources</h2>
+            <Sources sources={o.sources} />
+          </section>
+        </div>
+
+        <aside className="grid gap-5 rounded-xl bg-sunk p-5 lg:sticky lg:top-6">
+          <PersonalMatch o={o} />
+          <dl className="grid gap-3 border-t-[1.5px] border-line pt-4">
+            <div><dt className="text-sm text-muted">Deadline</dt><dd className="text-lg"><DeadlineText o={o} /></dd><dd className="text-sm">{o.deadline.text}</dd></div>
+            <div><dt className="text-sm text-muted">Level</dt><dd>{o.levels.map((l) => LEVEL_LABEL[l]).join(", ")}</dd></div>
+            {o.fields.length > 0 && <div><dt className="text-sm text-muted">Fields</dt><dd>{o.fields.join(", ")}</dd></div>}
+            <div><dt className="text-sm text-muted">Offered by</dt><dd>{TYPE_LABEL[o.type]}</dd></div>
+            <div>
+              <dt className="text-sm text-muted">Study in</dt>
+              <dd>{hosts ? hosts.map((h, i) => <span key={h}>{i > 0 && ", "}<Link className="link" href={`/country/${placeByCode(h)?.slug}`}>{flag(h)} {placeName(h)}</Link></span>) : "Several countries. The official page lists them."}</dd>
+            </div>
+          </dl>
+          <div className="flex flex-wrap gap-2">
+            <a className="btn btn-main flex-1" href={o.url} target="_blank" rel="noreferrer">Open official page</a>
+            <SaveButton id={o.id} name={o.name} />
+          </div>
+        </aside>
+      </div>
+    </article>
+  );
+}

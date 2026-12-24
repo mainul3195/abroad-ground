@@ -1,0 +1,64 @@
+[
+  {
+    "id": "manaaki-new-zealand",
+    "name": "Manaaki New Zealand Scholarships",
+    "provider": "New Zealand Government",
+    "type": "government",
+    "hosts": [
+      "NZ"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd",
+      "short"
+    ],
+    "funding": "full",
+    "covers": [],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "FJ",
+        "NC",
+        "PF",
+        "WF",
+        "KI",
+        "NR",
+        "NU",
+        "FM",
+        "PW",
+        "MH",
+        "PG",
+        "WS",
+        "SB",
+        "TO",
+        "TV",
+        "VU",
+        "KH",
+        "ID",
+        "LA",
+        "MY",
+        "NP",
+        "PH",
+        "TH",
+        "TL",
+        "VN"
+      ],
+      "note": "Levels differ by country. In Asia, bachelor's awards are for Timor-Leste only. Fiji and the French Pacific are postgraduate only."
+    },
+    "deadline": {
+      "status": "unknown",
+      "text": "The latest round has closed. The system may close early for countries with many applicants."
+    },
+    "url": "https://www.nzscholarships.govt.nz/",
+    "summary": "New Zealand's main government scholarship for partner countries in the Pacific and Asia. Bangladesh, India and Pakistan are not on the published list.",
+    "sources": [
+      {
+        "url": "https://www.nzscholarships.govt.nz/check-eligible-countries/",
+        "title": "Manaaki: check eligible countries",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

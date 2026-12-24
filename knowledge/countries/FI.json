@@ -1,0 +1,35 @@
+{
+  "code": "FI",
+  "tier": 1,
+  "summary": "English-taught degrees with tuition for non-EU students, university scholarships, and tuition-free doctoral study.",
+  "portal": "https://www.studyinfinland.fi/",
+  "tuition": [
+    {
+      "label": "English-taught bachelor's and master's, non-EU/EEA",
+      "amount": {
+        "min": 9000,
+        "max": 20000,
+        "currency": "EUR",
+        "per": "year"
+      }
+    }
+  ],
+  "living": {
+    "min": 900,
+    "max": 1200,
+    "currency": "EUR",
+    "per": "month"
+  },
+  "workRights": "Up to 30 hours a week on average with a student residence permit.",
+  "gaps": [
+    "Visa fee"
+  ],
+  "sources": [
+    {
+      "url": "https://www.studyinfinland.fi/scholarships",
+      "title": "Study in Finland: scholarships",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "code": "CN",
+  "tier": 1,
+  "summary": "A very large university system with government, provincial and university scholarships.",
+  "portal": "https://www.campuschina.org/",
+  "gaps": [
+    "Tuition: sources differ widely",
+    "Work rights: sources differ",
+    "Living costs"
+  ],
+  "sources": [
+    {
+      "url": "https://wentchina.com/china-student-visa-requirements-2026-x1-and-x2-visa-process-document-checklist-fees-and-step-by-step-application-guide-updated-july/",
+      "title": "China student visa requirements 2026",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    },
+    {
+      "url": "https://nomad.watch/visas/student-visas/china-x1-student-visa",
+      "title": "China X1 student visa",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  ],
+  "workRights": "A student visa does not give a general right to work. Ask your university and the local police bureau first."
+}

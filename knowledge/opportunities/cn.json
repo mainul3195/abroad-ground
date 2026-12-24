@@ -1,0 +1,90 @@
+[
+  {
+    "id": "china-csc",
+    "name": "Chinese Government Scholarship",
+    "provider": "China Scholarship Council",
+    "type": "government",
+    "hosts": [
+      "CN"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd",
+      "research"
+    ],
+    "funding": "varies",
+    "covers": [
+      "Monthly living allowance"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "exclude": [
+        "CN"
+      ],
+      "note": "Non-Chinese citizens. Quotas and routes depend on your country's agreement with China and on the university."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Usually between November and April. Your embassy or university sets the date."
+    },
+    "url": "https://www.campuschina.org/",
+    "summary": "China's main national scholarship. Apply through your country's sending authority, a Chinese embassy or a university.",
+    "sources": [
+      {
+        "url": "https://wentchina.com/csc-scholarship-2027-guide/",
+        "title": "CSC Scholarship 2027 guide",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "canada-china-exchange",
+    "name": "Canada-China Scholars' Exchange Program",
+    "provider": "Global Affairs Canada and China's Ministry of Education",
+    "type": "government",
+    "hosts": [
+      "CN"
+    ],
+    "levels": [
+      "master",
+      "phd",
+      "research",
+      "short"
+    ],
+    "funding": "varies",
+    "covers": [
+      "Monthly living allowance"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "CA"
+      ],
+      "note": "For Canadian students, staff and professionals."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-01-12",
+      "text": "12 January 2027 on the EduCanada portal, then 28 February 2027 on the Chinese portal."
+    },
+    "url": "https://www.educanada.ca/scholarships-bourses/can/ccsep-peucc.aspx",
+    "summary": "Study, research or language training in China for Canadians.",
+    "sources": [
+      {
+        "url": "https://www.educanada.ca/scholarships-bourses/can/ccsep-peucc.aspx",
+        "title": "CCSEP",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ],
+    "stipend": {
+      "min": 2500,
+      "currency": "CNY",
+      "per": "month",
+      "max": 3000,
+      "note": "Undergraduate to master's level"
+    }
+  }
+]

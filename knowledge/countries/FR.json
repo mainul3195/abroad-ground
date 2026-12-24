@@ -1,0 +1,47 @@
+{
+  "code": "FR",
+  "tier": 1,
+  "summary": "Low public tuition, even at the higher rate for non-EU students, and PhD fees of about €400 a year for everyone.",
+  "portal": "https://www.campusfrance.org/en",
+  "tuition": [
+    {
+      "label": "Bachelor's, non-EU",
+      "amount": {
+        "min": 2902,
+        "currency": "EUR",
+        "per": "year",
+        "note": "Public universities, 2026-2027"
+      }
+    },
+    {
+      "label": "Master's, non-EU",
+      "amount": {
+        "min": 3950,
+        "currency": "EUR",
+        "per": "year",
+        "note": "Public universities, 2026-2027"
+      }
+    },
+    {
+      "label": "PhD, all nationalities",
+      "amount": {
+        "min": 398,
+        "currency": "EUR",
+        "per": "year",
+        "note": "Public universities, 2026-2027"
+      }
+    }
+  ],
+  "gaps": [
+    "Living costs",
+    "Visa fee"
+  ],
+  "sources": [
+    {
+      "url": "https://www.campusfrance.org/en/tuition-fees-France",
+      "title": "Tuition fees at public higher education institutions",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ]
+}

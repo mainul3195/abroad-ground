@@ -1,0 +1,20 @@
+{
+  "code": "OM",
+  "tier": 1,
+  "summary": "A small system with an official cultural exchange scholarship at private institutions.",
+  "portal": "https://www.moheri.gov.om/",
+  "gaps": [
+    "Tuition range",
+    "Living costs",
+    "Work rights",
+    "Visa details"
+  ],
+  "sources": [
+    {
+      "url": "https://www.thestar.com.my/news/education/2026/07/19/oman-scholarship",
+      "title": "The Star: Oman scholarship",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  ]
+}

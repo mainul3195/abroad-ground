@@ -1,0 +1,26 @@
+{
+  "code": "SE",
+  "tier": 1,
+  "summary": "English-taught master's degrees and a major scholarship open to 34 countries.",
+  "portal": "https://studyinsweden.se/",
+  "gaps": [
+    "Typical tuition range",
+    "Permit fee"
+  ],
+  "sources": [
+    {
+      "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+      "title": "Swedish Migration Agency: higher education",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "proofOfFunds": {
+    "min": 10656,
+    "currency": "SEK",
+    "per": "month",
+    "note": "For applications made in 2026"
+  },
+  "workRights": "Up to 15 hours a week for bachelor's and master's students with permits granted on or after 11 June 2026. June to August and study-related work are exempt.",
+  "postStudy": "Up to 12 months to look for work or start a business after at least two semesters of completed study."
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "oman-cultural-scientific",
+    "name": "Omani Programme for Cultural and Scientific Cooperation",
+    "provider": "Government of Oman",
+    "type": "government",
+    "hosts": [
+      "OM"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "full",
+    "covers": [],
+    "eligibility": {
+      "mode": "check",
+      "exclude": [
+        "OM"
+      ],
+      "note": "We could not confirm which nationalities are invited. Ask the Omani embassy that covers your country."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The 2026/2027 round closed on 15 August 2026. The next is likely to follow a similar date."
+    },
+    "url": "https://www.thestar.com.my/news/education/2026/07/19/oman-scholarship",
+    "summary": "Fully funded bachelor's degrees at private higher education institutions in Oman.",
+    "sources": [
+      {
+        "url": "https://www.thestar.com.my/news/education/2026/07/19/oman-scholarship",
+        "title": "The Star: Oman scholarship",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

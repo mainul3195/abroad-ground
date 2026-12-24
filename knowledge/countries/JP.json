@@ -1,0 +1,40 @@
+{
+  "code": "JP",
+  "tier": 1,
+  "summary": "National, public and private universities with a growing number of English-taught degrees and a large government scholarship.",
+  "portal": "https://www.studyinjapan.go.jp/en/",
+  "tuition": [
+    {
+      "label": "Graduate school, first year",
+      "amount": {
+        "min": 820000,
+        "max": 1100000,
+        "currency": "JPY",
+        "per": "year",
+        "note": "Average including admission fee"
+      }
+    },
+    {
+      "label": "Undergraduate, first year",
+      "amount": {
+        "min": 820000,
+        "max": 3800000,
+        "currency": "JPY",
+        "per": "year",
+        "note": "Average including admission fee; private medical and dental courses cost the most"
+      }
+    }
+  ],
+  "gaps": [
+    "Living costs",
+    "Work-hour limit"
+  ],
+  "sources": [
+    {
+      "url": "https://www.studyinjapan.go.jp/en/planning/academic-fees/",
+      "title": "Academic fees",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "code": "MY",
+  "tier": 1,
+  "summary": "Lower-cost English-taught degrees, including branch campuses of foreign universities.",
+  "portal": "https://educationmalaysia.gov.my/",
+  "gaps": [
+    "Tuition range",
+    "Work rights during study"
+  ],
+  "sources": [
+    {
+      "url": "https://educationmalaysia.gov.my/",
+      "title": "Education Malaysia",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ],
+  "postStudy": "A Graduate Pass gives 12 more months to work without an employer sponsor. Check which nationalities qualify."
+}

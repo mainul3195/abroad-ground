@@ -1,0 +1,20 @@
+{
+  "code": "SA",
+  "tier": 1,
+  "summary": "Funded graduate study at KAUST and other universities, and a national application platform.",
+  "portal": "https://studyinsaudi.moe.gov.sa/",
+  "gaps": [
+    "Tuition range",
+    "Living costs",
+    "Work rights",
+    "Visa details"
+  ],
+  "sources": [
+    {
+      "url": "https://admissions.kaust.edu.sa/",
+      "title": "KAUST admissions",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ]
+}

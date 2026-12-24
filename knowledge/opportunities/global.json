@@ -1,0 +1,165 @@
+[
+  {
+    "id": "jj-wbgsp",
+    "name": "Joint Japan/World Bank Graduate Scholarship Program",
+    "provider": "World Bank and Government of Japan",
+    "type": "multilateral",
+    "hosts": "ANY",
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Monthly living stipend",
+      "Round-trip airfare",
+      "Health insurance",
+      "Travel allowance"
+    ],
+    "eligibility": {
+      "mode": "check",
+      "regions": [
+        "DEVELOPING"
+      ],
+      "note": "Nationals of World Bank member developing countries on the programme's list. Needs a bachelor's degree earned at least 3 years earlier, at least 3 years of paid development work, and a current full-time development job."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-02-26",
+      "text": "Window 1: 18 January to 26 February 2027. Window 2: 29 March to 21 May 2027."
+    },
+    "url": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
+    "summary": "Funds 44 participating master's programmes at 24 universities in the US, Europe, Africa, Oceania and Japan. You need admission to one of them first.",
+    "sources": [
+      {
+        "url": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
+        "title": "JJ/WBGSP",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "erasmus-mundus",
+    "name": "Erasmus Mundus Joint Masters",
+    "provider": "European Union, awarded by university consortia",
+    "type": "multilateral",
+    "hosts": [
+      "AT",
+      "BE",
+      "BG",
+      "HR",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "FI",
+      "FR",
+      "DE",
+      "GR",
+      "HU",
+      "IE",
+      "IT",
+      "LV",
+      "LT",
+      "LU",
+      "MT",
+      "NL",
+      "PL",
+      "PT",
+      "RO",
+      "SK",
+      "SI",
+      "ES",
+      "SE",
+      "NO",
+      "IS"
+    ],
+    "levels": [
+      "master"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Travel and visa",
+      "Living allowance"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "note": "Students from all over the world. Each consortium sets its own entry rules."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Each programme sets its own deadline. Most for the 2027 intake close between October 2026 and January 2027, according to secondary guides."
+    },
+    "url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters",
+    "summary": "One- or two-year master's degrees delivered by at least three institutions in at least three countries. You apply straight to the programme, not to the EU.",
+    "sources": [
+      {
+        "url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters",
+        "title": "Erasmus Mundus Joint Masters (students)",
+        "kind": "official",
+        "checked": "2026-12-24"
+      },
+      {
+        "url": "https://scholarships365.info/erasmus-mundus-scholarship-guide",
+        "title": "Erasmus Mundus scholarship guide",
+        "kind": "secondary",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "mastercard-scholars",
+    "name": "Mastercard Foundation Scholars Program",
+    "provider": "Mastercard Foundation and partner universities",
+    "type": "foundation",
+    "hosts": [
+      "GB",
+      "CA",
+      "ZA",
+      "EG",
+      "RW",
+      "GH"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "funding": "full",
+    "covers": [],
+    "eligibility": {
+      "mode": "listed",
+      "regions": [
+        "AFRICA"
+      ],
+      "note": "For African citizens. Each partner university adds its own age, residence and income rules."
+    },
+    "deadline": {
+      "status": "varies",
+      "text": "Each partner sets its own dates. Edinburgh and McGill have closed for 2027. There is no central application."
+    },
+    "url": "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/",
+    "summary": "Funded degrees for young Africans at partner universities in Africa, the UK and Canada. Apply to the university, not the foundation.",
+    "sources": [
+      {
+        "url": "https://edinburgh-global.ed.ac.uk/stories/202728-mastercard-foundation-scholars-program-application-process-change",
+        "title": "University of Edinburgh: 2027/28 process",
+        "kind": "official",
+        "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.aucegypt.edu/admissions/fellowships/mastercard-foundation-scholars-program",
+        "title": "American University in Cairo",
+        "kind": "official",
+        "checked": "2026-12-24"
+      },
+      {
+        "url": "https://uct.ac.za/node/648803",
+        "title": "University of Cape Town",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

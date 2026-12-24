@@ -1,0 +1,36 @@
+{
+  "code": "TH",
+  "tier": 2,
+  "summary": "International programmes at public and private universities with modest living costs.",
+  "portal": "https://www.studyinthailand.org/",
+  "gaps": [
+    "Work rights",
+    "Visa fee"
+  ],
+  "sources": [
+    {
+      "url": "https://www.thailandwithmonchai.com/blogs/study-in-thailand-2026-the-complete-guide-to-8-top-universities-with-real-costs-amp-student-life",
+      "title": "Study in Thailand 2026 guide",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  ],
+  "tuition": [
+    {
+      "label": "Public universities",
+      "amount": {
+        "min": 2000,
+        "currency": "USD",
+        "per": "year",
+        "max": 5500,
+        "note": "Estimate; medicine costs more"
+      }
+    }
+  ],
+  "living": {
+    "min": 400,
+    "currency": "USD",
+    "per": "month",
+    "max": 800
+  }
+}

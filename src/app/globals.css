@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+/* A classroom political globe: painted sea, tinted countries, one red map pin. */
+:root {
+  --paper: #e6f1f4;
+  --surface: #ffffff;
+  --sunk: #d6e7ec;
+  --ink: #10303d;
+  --muted: #45616d;
+  --line: #bcd3da;
+  --sea: #2e86a8;
+  --sea-deep: #1a5f7c;
+  --pin: #c2352b;
+  --rose: #e9a09c;
+  --butter: #f1cd6c;
+  --leaf: #93cb9f;
+  --lilac: #b8a8da;
+  --apricot: #eeae78;
+  --on-tint: #10303d;
+  --focus: #10303d;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0d2733;
+    --surface: #153643;
+    --sunk: #0a1f29;
+    --ink: #e7f1f3;
+    --muted: #a3bfc9;
+    --line: #2b5363;
+    --sea: #6bbad6;
+    --sea-deep: #8fcfe6;
+    --pin: #ff8a7d;
+    --focus: #f1cd6c;
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-sunk: var(--sunk);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-sea: var(--sea);
+  --color-sea-deep: var(--sea-deep);
+  --color-pin: var(--pin);
+  --color-rose: var(--rose);
+  --color-butter: var(--butter);
+  --color-leaf: var(--leaf);
+  --color-lilac: var(--lilac);
+  --color-apricot: var(--apricot);
+  --color-on-tint: var(--on-tint);
+  --font-sans: var(--font-mona);
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { background: var(--paper); color: var(--ink); font-family: var(--font-mona), system-ui, sans-serif; line-height: 1.55; }
+  h1, h2, h3 { font-stretch: 118%; font-weight: 720; line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance; }
+  h3 { line-height: 1.2; letter-spacing: -0.01em; }
+  p, li { text-wrap: pretty; }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+  button, select, summary, label { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+}
+
+@layer components {
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 2.75rem; padding: 0.55rem 1.15rem; border-radius: 0.6rem; font-weight: 640; transition: transform 140ms var(--ease), background-color 140ms; }
+  .btn:active { transform: scale(0.97); }
+  .btn-main { background: var(--ink); color: var(--paper); }
+  .btn-main:hover { background: var(--sea-deep); }
+  .btn-quiet { background: var(--surface); color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--line); }
+  .btn-quiet:hover { box-shadow: inset 0 0 0 1.5px var(--ink); }
+  .field { width: 100%; min-height: 2.9rem; border-radius: 0.6rem; background: var(--surface); padding: 0.55rem 0.85rem; box-shadow: inset 0 0 0 1.5px var(--line); }
+  .field:focus { outline: none; box-shadow: inset 0 0 0 2.5px var(--focus); }
+  .link { color: var(--sea-deep); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .link:hover { text-decoration-thickness: 2px; }
+  .wrap { width: 100%; max-width: 76rem; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2.5rem); }
+}
+
+.pop { animation: pop 160ms var(--ease); transform-origin: top; }
+@keyframes pop { from { opacity: 0; transform: scale(0.98) translateY(-4px); } }
+
+/* The country and opportunity pages arrive as if the globe had stopped on them. */
+.arrive { animation: arrive 480ms var(--ease); }
+@keyframes arrive { from { opacity: 0; transform: translateY(14px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 1ms !important; transition-duration: 1ms !important; }
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "latvia-state",
+    "name": "Latvian State Scholarships",
+    "provider": "State Education Development Agency (VIAA)",
+    "type": "government",
+    "hosts": [
+      "LV"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd",
+      "research",
+      "short"
+    ],
+    "funding": "partial",
+    "covers": [
+      "Monthly allowance"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "AZ",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "EG",
+        "FI",
+        "FR",
+        "GE",
+        "IL",
+        "IT",
+        "KZ",
+        "KG",
+        "LT",
+        "MX",
+        "MD",
+        "MN",
+        "PE",
+        "PL",
+        "KR",
+        "ES",
+        "TJ",
+        "CN",
+        "TR",
+        "TM",
+        "UA",
+        "UZ",
+        "VN",
+        "AT",
+        "CA",
+        "CZ",
+        "EE",
+        "DE",
+        "HU",
+        "IS",
+        "ID",
+        "JP",
+        "SK",
+        "CH",
+        "US"
+      ],
+      "note": "For citizens of countries with an education agreement with Latvia, or that fund Latvian students. For Belgium, the agreement covers the Wallonia-Brussels Federation."
+    },
+    "deadline": {
+      "status": "estimated",
+      "text": "The next call is reported to run from 1 February to 1 April 2027.",
+      "date": "2027-04-01"
+    },
+    "url": "https://www.viaa.gov.lv/en/latvian-state-scholarships",
+    "summary": "Support for degree study, research and summer schools at Latvian universities.",
+    "sources": [
+      {
+        "url": "https://www.viaa.gov.lv/en/latvian-state-scholarships",
+        "title": "VIAA: Latvian state scholarships 2027/2028",
+        "kind": "official",
+        "checked": "2026-12-24"
+      }
+    ]
+  }
+]

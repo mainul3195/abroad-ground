@@ -1,0 +1,31 @@
+{
+  "code": "NZ",
+  "tier": 1,
+  "summary": "Eight public universities offering bachelor's, master's and doctoral degrees taught in English.",
+  "portal": "https://www.studywithnewzealand.govt.nz/",
+  "visaFee": {
+    "min": 850,
+    "currency": "NZD",
+    "per": "once",
+    "note": "Listed as a starting price"
+  },
+  "proofOfFunds": {
+    "min": 20000,
+    "currency": "NZD",
+    "per": "year",
+    "note": "Tertiary study of 1 year or more; NZD 1,667 a month if shorter"
+  },
+  "workRights": "Up to 25 hours a week while studying and full-time in holidays, depending on visa conditions.",
+  "gaps": [
+    "Typical tuition range",
+    "Post-study work visa length"
+  ],
+  "sources": [
+    {
+      "url": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+      "title": "Fee Paying Student Visa",
+      "kind": "official",
+      "checked": "2026-12-24"
+    }
+  ]
+}

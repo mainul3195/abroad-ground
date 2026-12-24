@@ -1,0 +1,30 @@
+{
+  "code": "BR",
+  "tier": 2,
+  "summary": "Public universities do not charge tuition. Places are competitive and teaching is mostly in Portuguese.",
+  "portal": "https://www.gov.br/mre/en/subjects/culture-and-education/educational-themes/study-opportunities-for-international-applicants",
+  "gaps": [
+    "Living costs",
+    "Work rights",
+    "Visa fee"
+  ],
+  "sources": [
+    {
+      "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/studying-brazil-key-facts",
+      "title": "Times Higher Education: studying in Brazil",
+      "kind": "secondary",
+      "checked": "2026-12-24"
+    }
+  ],
+  "tuition": [
+    {
+      "label": "Public universities",
+      "amount": {
+        "min": 0,
+        "currency": "BRL",
+        "per": "year"
+      }
+    }
+  ],
+  "language": "Portuguese"
+}
