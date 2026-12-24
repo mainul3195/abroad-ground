@@ -1,18 +1,20 @@
 "use client";
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
 import type { ReactNode } from "react";
 import { isHostedBy, matchPassport } from "@/lib/match";
 import { flag, placeByCode, placeName } from "@/lib/places";
 import type { Country, Opportunity } from "@/lib/schema";
 import { usePrefs } from "@/lib/store";
 import { PlacePicker } from "./PlacePicker";
+import { WithSearchParams, type Params } from "./WithSearchParams";
 import { CurrencySelect, MoneyText } from "./RatesProvider";
 
 const MAX = 4;
 
-export function Compare({ facts, opportunities }: { facts: Record<string, Country>; opportunities: Opportunity[] }) {
-  const params = useSearchParams();
+type Props = { facts: Record<string, Country>; opportunities: Opportunity[] };
+export const Compare = (props: Props) => <WithSearchParams>{(params) => <View {...props} params={params} />}</WithSearchParams>;
+
+function View({ facts, opportunities, params }: Props & { params: Params }) {
   const { prefs } = usePrefs();
   const fromUrl = params.get("c");
   const codes = [...new Set((fromUrl ?? prefs.targets.join(",")).split(",").filter((c) => placeByCode(c)))].slice(0, MAX);
@@ -35,7 +37,7 @@ export function Compare({ facts, opportunities }: { facts: Record<string, Countr
 
   return (
     <div className="wrap pt-6">
-      <h1 className="text-[clamp(1.9rem,4vw,3rem)]">Compare countries</h1>
+      <h1 className="text-[clamp(1.9rem,4vw,3rem)]">Compare countries to study in</h1>
       <div className="mt-6 flex flex-wrap items-end justify-between gap-4">
         <div className="w-full max-w-xl"><PlacePicker multiple max={MAX} label="Countries to compare" placeholder="Add a country" value={codes} onChange={set} /></div>
         <CurrencySelect />

@@ -1,17 +1,19 @@
 "use client";
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { flag, placeByCode, placeName } from "@/lib/places";
 import { emailSearch, FIELDS, findProfessors, keywords, SearchError, type Match, type Search } from "@/lib/professors";
 import { PlacePicker } from "./PlacePicker";
+import { WithStartParams, type Params } from "./WithSearchParams";
 
 type Uni = { name: string; country: string; url: string; openalex: string };
 type Result = { state: "idle" } | { state: "busy" } | { state: "done"; list: Match[] } | { state: "failed"; reason: "limit" | "down" };
 const PAGE = 15;
 
-export function ProfessorSearch({ universities }: { universities: Uni[] }) {
-  const params = useSearchParams();
+type Props = { universities: Uni[] };
+export const ProfessorSearch = (props: Props) => <WithStartParams>{(params) => <View {...props} params={params} />}</WithStartParams>;
+
+function View({ universities, params }: Props & { params: Params }) {
   const [text, setText] = useState(params.get("q") ?? "");
   const [countries, setCountries] = useState(() => (params.get("to") ?? "").split(",").filter((c) => placeByCode(c)));
   const [institution, setInstitution] = useState(params.get("at") ?? "");
@@ -64,7 +66,7 @@ export function ProfessorSearch({ universities }: { universities: Uni[] }) {
 
   return (
     <div className="wrap pt-6">
-      <h1 className="text-[clamp(1.9rem,4vw,3rem)]">Find a professor</h1>
+      <h1 className="text-[clamp(1.9rem,4vw,3rem)]">Find a professor by research interest</h1>
       <p className="mt-3 max-w-[62ch] text-lg">Describe what you want to research, or paste the title of your paper. You get people who published on it in the last few years, with the papers that match.</p>
 
       <form onSubmit={submit} className="mt-6 grid items-start gap-4 rounded-xl bg-sunk p-5 sm:p-6 md:grid-cols-3">

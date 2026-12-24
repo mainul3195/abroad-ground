@@ -3,7 +3,7 @@ import Link from "next/link";
 import { comments, countryFacts, opportunities, rates, universities } from "@/lib/data";
 import { placeByCode, PLACES } from "@/lib/places";
 
-export const metadata: Metadata = { title: "Where this data comes from" };
+export const metadata: Metadata = { title: "Where this data comes from", description: "How we check scholarships, fees and visa rules, which sources we use, and what we could not confirm." };
 
 export default function DataPage() {
   const official = opportunities.filter((o) => o.sources.some((s) => s.kind === "official")).length;

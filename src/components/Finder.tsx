@@ -1,5 +1,4 @@
 "use client";
-import { useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
 import { FUNDING_LABEL, LEVEL_LABEL, TYPE_LABEL } from "@/lib/format";
 import { filterOpportunities, type Filters } from "@/lib/match";
@@ -8,6 +7,8 @@ import type { Opportunity } from "@/lib/schema";
 import { useMedia, usePrefs, useToday } from "@/lib/store";
 import { OpportunityCard } from "./OpportunityCard";
 import { PlacePicker } from "./PlacePicker";
+import { SearchField } from "./SearchField";
+import { WithSearchParams, type Params } from "./WithSearchParams";
 
 const listParam = <T extends string>(value: string | null, allowed: Record<T, string>) =>
   (value ?? "").split(",").filter((v): v is T => Object.hasOwn(allowed, v));
@@ -31,11 +32,17 @@ function Choices<T extends string>({ legend, options, value, onChange }: { legen
   );
 }
 
-export function Finder({ opportunities }: { opportunities: Opportunity[] }) {
-  const params = useSearchParams();
+const PAGE = 30;
+/** Puts closed rounds last in the prebuilt page too, so the list does not jump once the browser knows the date. */
+const BUILD_DAY = process.env.BUILD_DAY ?? null;
+type Props = { opportunities: Opportunity[] };
+export const Finder = (props: Props) => <WithSearchParams>{(params) => <View {...props} params={params} />}</WithSearchParams>;
+
+function View({ opportunities, params }: Props & { params: Params }) {
   const { prefs, update } = usePrefs();
   const today = useToday();
   const wide = useMedia("(min-width: 64rem)", false);
+  const [shown, setShown] = useState(PAGE);
   const [copied, setCopied] = useState<"yes" | "failed" | null>(null);
 
   // The address bar holds the search, so a link reproduces it. Saved nationality fills in when the link has none.
@@ -62,9 +69,10 @@ export function Finder({ opportunities }: { opportunities: Opportunity[] }) {
     }
     window.history.replaceState(null, "", q.size ? `?${q}` : window.location.pathname);
     setCopied(null);
+    setShown(PAGE);
   }
 
-  const results = useMemo(() => filterOpportunities(opportunities, filters, placeName, today), [opportunities, filters, today]);
+  const results = useMemo(() => filterOpportunities(opportunities, filters, placeName, today ?? BUILD_DAY), [opportunities, filters, today]);
   const narrowed = filters.levels.length + filters.funding.length + filters.types.length + (filters.query ? 1 : 0) + (filters.confirmedOnly ? 1 : 0) + (filters.hideClosed ? 1 : 0);
   const sure = results.filter((r) => r.match?.verdict === "yes").length;
 
@@ -81,7 +89,8 @@ export function Finder({ opportunities }: { opportunities: Opportunity[] }) {
 
   return (
     <div className="wrap pt-6">
-      <h1 className="text-[clamp(1.9rem,4vw,3rem)]">Find an opportunity</h1>
+      <h1 className="text-[clamp(1.9rem,4vw,3rem)]">Find scholarships you can apply for</h1>
+      <p className="mt-3 max-w-[62ch] text-lg">Set your nationality and destination to see the funding open to you. Each award links to its official page.</p>
       <div className="mt-6 grid items-start gap-4 rounded-xl bg-sunk p-4 sm:p-5 md:grid-cols-2">
         <PlacePicker
           label="Your nationality"
@@ -105,7 +114,7 @@ export function Finder({ opportunities }: { opportunities: Opportunity[] }) {
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-1">
             <label className="block font-semibold">
               Search
-              <input type="search" className="field mt-1.5 font-normal" placeholder="Name, field or provider" value={filters.query} onChange={(e) => set({ q: e.target.value })} />
+              <SearchField placeholder="Name, field or provider" value={filters.query} onChange={(v) => set({ q: v })} />
             </label>
             <Choices legend="Level" options={LEVEL_LABEL} value={filters.levels} onChange={(v) => set({ level: v.join(",") })} />
             <Choices legend="Funding" options={FUNDING_LABEL} value={filters.funding} onChange={(v) => set({ funding: v.join(",") })} />
@@ -136,7 +145,8 @@ export function Finder({ opportunities }: { opportunities: Opportunity[] }) {
           {!filters.from && (
             <p className="mb-4 rounded-lg bg-butter px-4 py-3 text-on-tint">Add your nationality to hide what you cannot apply for.</p>
           )}
-          {results.map(({ opportunity, match }) => <OpportunityCard key={opportunity.id} o={opportunity} match={match} />)}
+          {results.slice(0, shown).map(({ opportunity, match }) => <OpportunityCard key={opportunity.id} o={opportunity} match={match} />)}
+          {results.length > shown && <button type="button" className="btn btn-quiet mt-5" onClick={() => setShown(shown + PAGE)}>Show {Math.min(PAGE, results.length - shown)} more</button>}
           {!results.length && (
             <div className="border-t-[1.5px] border-line py-8">
               <h2 className="text-xl">Nothing matches all of that</h2>

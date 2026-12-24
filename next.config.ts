@@ -10,7 +10,7 @@ const nextConfig: NextConfig = {
   output: "export",
   basePath,
   trailingSlash: true,
-  env: { NEXT_PUBLIC_BASE_PATH: basePath },
+  env: { NEXT_PUBLIC_BASE_PATH: basePath, BUILD_DAY: new Date().toISOString().slice(0, 10) },
   cacheComponents: false,
   partialPrefetching: false,
   turbopack: {

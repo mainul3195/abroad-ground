@@ -46,6 +46,13 @@ python3 -I scripts/links.py       # finds dead source links (about a minute)
 
 `/professors` searches [OpenAlex](https://openalex.org) from the visitor's browser (`src/lib/professors.ts`), so there is no list of people to store or refresh. Each university carries its OpenAlex number in `openalex`. Without a key, OpenAlex gives each internet connection $0.10 of searches a day, which is about 90 searches. No email addresses are stored: "Find official email" opens a web search limited to the university's own site.
 
+## Search engines and AI chats
+
+- `src/lib/seo.ts` holds the site address, title and description rules, and structured data. Every page gets a canonical address and the share image `src/app/opengraph-image.png`.
+- `sitemap.xml` and `robots.txt` are built from the data. Change dates are the days sources were checked, not the build date.
+- A country with no facts, awards or universities of its own is marked `noindex` and left out of the sitemap. It joins by itself once it has data.
+- Components that read the address bar go through `src/components/WithSearchParams.tsx`, so their full content is in the HTML. Many AI crawlers do not run JavaScript.
+
 ## Keep the information current
 
 ```bash

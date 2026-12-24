@@ -5,11 +5,14 @@ import { DeadlineText, SaveButton } from "@/components/OpportunityCard";
 import { PersonalMatch } from "@/components/PersonalMatch";
 import { CurrencySelect, MoneyText } from "@/components/RatesProvider";
 import { Sources } from "@/components/Sources";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { JsonLd } from "@/components/JsonLd";
 import { opportunities, opportunityById } from "@/lib/data";
 import { FUNDING_LABEL, LEVEL_LABEL, TYPE_LABEL } from "@/lib/format";
 import { hostsOf } from "@/lib/match";
-import { flag, placeByCode, placeName } from "@/lib/places";
+import { flag, inPlace, placeByCode, placeName } from "@/lib/places";
 import { REGION_LABEL } from "@/lib/regions";
+import { grant, opportunityDescription, opportunityTitle } from "@/lib/seo";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => opportunities.map(({ id }) => ({ id }));
@@ -17,7 +20,7 @@ type Props = { params: Promise<{ id: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const o = opportunityById((await params).id);
-  return o ? { title: o.name, description: o.summary } : {};
+  return o ? { title: opportunityTitle(o), description: opportunityDescription(o) } : {};
 }
 
 export default async function OpportunityPage({ params }: Props) {
@@ -26,11 +29,12 @@ export default async function OpportunityPage({ params }: Props) {
   const hosts = hostsOf(o);
   const official = o.sources.some((s) => s.kind === "official");
   const { eligibility: e } = o;
-  const barred = [...e.excludeRegions.map((r) => REGION_LABEL[r]), ...e.exclude.map(placeName)];
+  const barred = [...e.excludeRegions.map((r) => REGION_LABEL[r]), ...e.exclude.map(inPlace)];
 
   return (
     <article className="arrive wrap pt-8">
-      <p><Link className="link" href="/find">All opportunities</Link></p>
+      <Breadcrumbs trail={[hosts?.length === 1 ? { name: `Study in ${inPlace(hosts[0])}`, path: `/country/${placeByCode(hosts[0])?.slug}/` } : { name: "Scholarships", path: "/find/" }, { name: o.name, path: `/opportunity/${o.id}/` }]} />
+      <JsonLd data={grant(o)} />
       <header className="mt-4 max-w-[60rem]">
         <h1 className="text-[clamp(2rem,5vw,3.75rem)]">{o.name}</h1>
         <p className="mt-3 text-lg text-muted">{o.provider}</p>
@@ -45,7 +49,7 @@ export default async function OpportunityPage({ params }: Props) {
             <h2 className="text-2xl">What you get</h2>
             <p className="mt-2 text-lg font-semibold">{FUNDING_LABEL[o.funding]}</p>
             {o.stipend && <div className="mt-2 flex flex-wrap items-center justify-between gap-3"><p>Living allowance: <MoneyText money={o.stipend} /></p><CurrencySelect /></div>}
-            {o.covers.length > 0 ? <ul className="mt-3 grid list-disc gap-1 pl-5 sm:grid-cols-2">{o.covers.map((c) => <li key={c}>{c}</li>)}</ul> : <p className="mt-2 text-muted">We could not confirm what the award covers.</p>}
+            {o.covers.length > 0 ? <ul className="mt-3 grid list-disc gap-x-10 gap-y-1 pl-5 sm:grid-cols-2">{o.covers.map((c) => <li key={c}>{c}</li>)}</ul> : <p className="mt-2 text-muted">We could not confirm what the award covers.</p>}
           </section>
           <section>
             <h2 className="text-2xl">Who can apply</h2>

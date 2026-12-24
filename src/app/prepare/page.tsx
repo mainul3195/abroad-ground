@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import { Checklist } from "@/components/Checklist";
 import guide from "../../../knowledge/guide/preparation.json";
 
-export const metadata: Metadata = { title: "Prepare your application", description: "Choose universities, gather documents, write a statement and contact professors." };
+export const metadata: Metadata = { title: "How to apply to study abroad", description: "Step by step: choose universities, gather documents, write a statement of purpose and email professors. With a checklist you can tick off." };
 
 const Bullets = ({ items }: { items: string[] }) => <ul className="mt-3 grid list-disc gap-1.5 pl-5">{items.map((i) => <li key={i}>{i}</li>)}</ul>;
 
 export default function PreparePage() {
   return (
     <div className="wrap [&>*]:max-w-[66rem] pt-6">
-      <h1 className="text-[clamp(1.9rem,4vw,3rem)]">Prepare your application</h1>
+      <h1 className="text-[clamp(1.9rem,4vw,3rem)]">How to apply to study abroad</h1>
       <p className="mt-3 max-w-[60ch] text-lg text-muted">Practical advice for a first application, from choosing universities to pressing submit.</p>
 
       <section className="mt-12">

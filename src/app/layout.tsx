@@ -2,16 +2,23 @@ import type { Metadata, Viewport } from "next";
 import { Mona_Sans } from "next/font/google";
 import Link from "next/link";
 import Script from "next/script";
+import { JsonLd } from "@/components/JsonLd";
 import { Nav } from "@/components/Nav";
 import { RatesProvider } from "@/components/RatesProvider";
-import { rates } from "@/lib/data";
+import { countryFacts, rates } from "@/lib/data";
+import { NAME, SITE, site } from "@/lib/seo";
 import "./globals.css";
 
 const mona = Mona_Sans({ variable: "--font-mona", subsets: ["latin", "latin-ext"], axes: ["wdth"] });
 
 export const metadata: Metadata = {
-  title: { default: "Abroad Ground: find where you can study and who will pay", template: "%s | Abroad Ground" },
-  description: "Pick your nationality and see the scholarships, costs and visa rules open to you around the world, each with its source.",
+  metadataBase: new URL(SITE),
+  applicationName: NAME,
+  title: { default: "Study abroad: scholarships, costs and visas | Abroad Ground", template: `%s | ${NAME}` },
+  description: `Find scholarships open to your nationality, compare study costs and visa rules in ${countryFacts.size} countries, and find professors in your field. Every fact has a source.`,
+  alternates: { canonical: "./" },
+  openGraph: { type: "website", siteName: NAME, locale: "en_GB", url: "./" },
+  twitter: { card: "summary_large_image" },
 };
 export const viewport: Viewport = {
   themeColor: "#f5f5f7",
@@ -32,6 +39,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-full flex-col">
         <a href="#main" className="btn btn-main fixed left-3 top-3 z-[60] -translate-y-20 focus:translate-y-0">Skip to content</a>
         <RatesProvider value={rates}>
+          <JsonLd data={site} />
           <Nav />
           <main id="main" className="flex-1">{children}</main>
         </RatesProvider>

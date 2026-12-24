@@ -1,0 +1,69 @@
+import type { Level, Money, Opportunity } from "./schema";
+import { formatDate } from "./format";
+import { hostsOf } from "./match";
+import { inPlace } from "./places";
+
+export const SITE = "https://abroadground.com";
+export const NAME = "Abroad Ground";
+
+/** Results cut titles at about 60 characters, so the site name goes only where it fits. */
+export const pageTitle = (title: string) => ({ absolute: `${title} | ${NAME}`.length <= 62 ? `${title} | ${NAME}` : title });
+
+/** Joins whole sentences until the length that results show. */
+export function describe(...sentences: (string | false | undefined)[]) {
+  let text = "";
+  for (const s of sentences) if (s && (!text || text.length + s.length < 160)) text += `${text && " "}${s}`;
+  return text;
+}
+
+export const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+
+export function opportunityTitle(o: Opportunity) {
+  const long = `${o.name}: eligibility and deadline`;
+  return pageTitle(long.length <= 65 ? long : o.name);
+}
+
+const FUNDS: Record<Opportunity["funding"], string> = { full: "Full funding", partial: "Partial funding", tuition: "Tuition funding", varies: "Funding" };
+const STUDY: Record<Level, string> = { bachelor: "bachelor's", master: "master's", phd: "PhD", research: "research stays", short: "short courses" };
+const list = new Intl.ListFormat("en-GB");
+
+export function opportunityDescription(o: Opportunity) {
+  const hosts = hostsOf(o);
+  const where = hosts?.length === 1 ? ` in ${inPlace(hosts[0])}` : "";
+  const { date, status } = o.deadline;
+  return describe(
+    o.summary,
+    `${FUNDS[o.funding]} for ${list.format(o.levels.map((l) => STUDY[l]))}${where}.`,
+    date !== undefined && status === "confirmed" && `Deadline ${formatDate(date)}.`,
+    "See who can apply, with official sources.",
+  );
+}
+
+export type Crumb = { name: string; path: string };
+export const breadcrumbs = (trail: Crumb[]) => ({
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: trail.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: SITE + c.path })),
+});
+
+export const site = {
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "Organization", "@id": `${SITE}/#organization`, name: NAME, url: `${SITE}/`, logo: `${SITE}/apple-icon.png` },
+    { "@type": "WebSite", "@id": `${SITE}/#website`, name: NAME, alternateName: "abroadground.com", url: `${SITE}/`, publisher: { "@id": `${SITE}/#organization` } },
+  ],
+};
+
+export function grant(o: Opportunity) {
+  const amount = (m: Money) => ({ "@type": "MonetaryAmount", currency: m.currency, minValue: m.min, maxValue: m.max ?? m.min });
+  return {
+    "@context": "https://schema.org",
+    "@type": "MonetaryGrant",
+    name: o.name,
+    description: o.summary,
+    url: `${SITE}/opportunity/${o.id}/`,
+    sameAs: o.url,
+    funder: { "@type": "Organization", name: o.provider },
+    ...(o.stipend && { amount: amount(o.stipend) }),
+  };
+}

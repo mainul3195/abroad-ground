@@ -36,6 +36,10 @@ export const placeBySlug = (slug: string) => bySlug.get(slug);
 export const placeName = (code: string) =>
   byCode.get(code)?.name ?? countries.getName(code, "en") ?? code;
 
+const WITH_THE = new Set("US GB NL PH AE DO CF MV MH SB KM CD CG SC".split(" "));
+/** The name as it reads in a sentence: "in the United States". */
+export const inPlace = (code: string) => (WITH_THE.has(code) ? "the " : "") + placeName(code).replace(/^The /, "the ");
+
 /** Regional indicator letters, which render as a flag on most systems. */
 export const flag = (code: string) =>
   String.fromCodePoint(...[...code].map((c) => 0x1f1a5 + c.charCodeAt(0)));

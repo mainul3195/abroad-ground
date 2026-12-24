@@ -1,12 +1,13 @@
 "use client";
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
 import { formatDate } from "@/lib/format";
 import { flag, placeByCode, placeName } from "@/lib/places";
 import { rankedIds } from "@/lib/rankings";
 import type { Rankings, University } from "@/lib/schema";
 import { PlacePicker } from "./PlacePicker";
+import { SearchField } from "./SearchField";
+import { WithSearchParams, type Params } from "./WithSearchParams";
 
 type Row = Pick<University, "id" | "name" | "country" | "city" | "url">;
 type Source = Rankings["sources"][number];
@@ -27,8 +28,10 @@ function Original({ source }: { source: Source }) {
   );
 }
 
-export function UniversityRankings({ rankings, universities, awards }: { rankings: Rankings; universities: Row[]; awards: Record<string, { id: string; name: string }[]> }) {
-  const params = useSearchParams();
+type Props = { rankings: Rankings; universities: Row[]; awards: Record<string, { id: string; name: string }[]> };
+export const UniversityRankings = (props: Props) => <WithSearchParams>{(params) => <View {...props} params={params} />}</WithSearchParams>;
+
+function View({ rankings, universities, awards, params }: Props & { params: Params }) {
   const { sources, ranks } = rankings;
   const source = sources.find((s) => s.id === params.get("by")) ?? sources[0];
   const others = sources.filter((s) => s.table && s.id !== source.id);
@@ -88,7 +91,7 @@ export function UniversityRankings({ rankings, universities, awards }: { ranking
           <div className="mt-8 grid items-start gap-4 md:grid-cols-2">
             <label className="block font-semibold">
               Search
-              <input type="search" className="field mt-1.5 font-normal" placeholder="University or city" value={query} onChange={(e) => set("q", e.target.value)} />
+              <SearchField placeholder="University or city" value={query} onChange={(v) => set("q", v)} />
             </label>
             <PlacePicker multiple max={8} label="Countries" placeholder="Anywhere. Add countries to narrow it" value={countries} onChange={(codes) => set("to", codes.join(","))} />
           </div>

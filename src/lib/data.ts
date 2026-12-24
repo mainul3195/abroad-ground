@@ -20,6 +20,11 @@ export const comments = load("comments", (v) => Comment.parse(v));
 
 export const rankings = Rankings.parse(JSON.parse(fs.readFileSync(path.join(root, "rankings.json"), "utf8")));
 
+const hosting = new Set(opportunities.flatMap((o) => (o.hosts === "ANY" ? [] : o.hosts)));
+const studied = new Set(universities.map((u) => u.country));
+/** Whether we know anything of our own about a country. Pages without it stay out of search results. */
+export const hasContent = (code: string) => countryFacts.has(code) || hosting.has(code) || studied.has(code);
+
 export const opportunityById = (id: string) => opportunities.find((o) => o.id === id);
 
 export type Rates = { base: string; date: string; source: string; rates: Record<string, number> };

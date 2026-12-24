@@ -2,14 +2,17 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CostCalculator } from "@/components/CostCalculator";
 import { CountryOutline } from "@/components/CountryOutline";
 import { CountryOpportunities } from "@/components/CountryOpportunities";
 import { CurrencySelect, MoneyText } from "@/components/RatesProvider";
 import { Sources } from "@/components/Sources";
-import { comments, countryFacts, opportunities, universities } from "@/lib/data";
+import { comments, countryFacts, hasContent, opportunities, universities } from "@/lib/data";
+import { formatMoney } from "@/lib/format";
 import { isHostedBy } from "@/lib/match";
-import { flag, placeBySlug, PLACES } from "@/lib/places";
+import { flag, inPlace, placeBySlug, PLACES } from "@/lib/places";
+import { describe, pageTitle, plural } from "@/lib/seo";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => PLACES.map(({ slug }) => ({ slug }));
@@ -18,7 +21,21 @@ type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const place = placeBySlug((await params).slug);
-  return place ? { title: `Study in ${place.name}`, description: `Scholarships, costs, visa facts and student experiences for ${place.name}, each with its source.` } : {};
+  if (!place) return {};
+  const { code } = place;
+  const where = inPlace(code);
+  const facts = countryFacts.get(code);
+  const awards = opportunities.filter((o) => o.hosts !== "ANY" && isHostedBy(o, code)).length;
+  const unis = universities.filter((u) => u.country === code).length;
+  return {
+    title: pageTitle(facts ? `Study in ${where}: scholarships, costs, visa` : `Study in ${where}`),
+    description: describe(
+      `Study in ${where} as an international student${awards || unis ? `: ${[awards && plural(awards, "scholarship"), unis && plural(unis, "university", "universities")].filter(Boolean).join(" and ")}` : ""}.`,
+      facts?.living && `Living costs ${formatMoney(facts.living)}.`,
+      facts ? "Fees, visa and work rules, each with its source." : "See who could fund you, who can apply and where.",
+    ),
+    ...(!hasContent(code) && { robots: { index: false, follow: true } }),
+  };
 }
 
 const CONTEXT = {
@@ -51,8 +68,8 @@ export default async function CountryPage({ params }: Props) {
     <div className="arrive">
       <header className="wrap grid items-center gap-x-12 gap-y-6 pb-14 pt-8 lg:grid-cols-[1fr_26rem]">
         <div>
-        <p className="mb-4"><Link className="link" href="/">Back to the globe</Link></p>
-        <h1 className="flex flex-wrap items-center gap-x-5 text-[clamp(2.3rem,6.5vw,5rem)]"><span aria-hidden className="text-[0.8em]">{flag(code)}</span>{name}</h1>
+        <div className="mb-4"><Breadcrumbs trail={[{ name: `Study in ${inPlace(code)}`, path: `/country/${place.slug}/` }]} /></div>
+        <h1 className="flex flex-wrap items-center gap-x-5 text-[clamp(2.1rem,5.4vw,4.1rem)]"><span aria-hidden className="text-[0.8em]">{flag(code)}</span>Study in {inPlace(code)}</h1>
         <p className="mt-4 max-w-[58ch] text-lg">{facts?.summary ?? `We have not confirmed cost and visa facts for ${name} yet. Any opportunities we know of are below.`}</p>
         <nav aria-label="On this page" className="mt-6 flex flex-wrap gap-2">
           {sections.map(([href, label]) => <a key={href} href={href} className="btn btn-quiet text-sm">{label}</a>)}
