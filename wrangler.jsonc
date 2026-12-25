@@ -1,0 +1,12 @@
+{
+  // The site is plain files from out/. Cloudflare serves them without running any code.
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  "name": "abroad-ground",
+  "compatibility_date": "2026-12-17",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./out",
+    "html_handling": "force-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

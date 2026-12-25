@@ -16,7 +16,7 @@ npm run build && npm start   # http://localhost:3210
 
 ## Publish it
 
-The build writes a fully static site to `out/`, so any static host works. Pushing to `main` runs the checks, then builds and publishes to GitHub Pages (`.github/workflows/deploy.yml`). The live site is https://abroadground.com, set as the custom domain in the repository's Pages settings. Set `BASE_PATH` only for a host that serves the site from a subfolder.
+The build writes a fully static site to `out/`, so any static host works. Pushing to `main` runs the checks, then builds and publishes to GitHub Pages (`.github/workflows/deploy.yml`). The live site is https://abroadground.com, set as the custom domain in the repository's Pages settings. The same run also sends the files to Cloudflare (`wrangler.jsonc`, `public/_headers`) once the `CLOUDFLARE_API_TOKEN` secret is set. Set `BASE_PATH` only for a host that serves the site from a subfolder.
 
 ## Check it
 
