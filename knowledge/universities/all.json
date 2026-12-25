@@ -497,8 +497,21 @@
         "title": "University of Melbourne website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://study.unimelb.edu.au/find/courses/undergraduate/bachelor-of-arts/fees/",
+        "title": "Melbourne Bachelor of Arts fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 44356,
+      "max": 57764,
+      "currency": "AUD",
+      "per": "year",
+      "note": "Bachelor of Arts, first year, 2027"
+    },
     "openalex": "I165779595"
   },
   {
@@ -872,8 +885,20 @@
         "title": "RWTH Aachen University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/internationale-studieninteressierte/organisation-des-studienaufenthaltes/~bqmn/internationale-studierende/?lidx=1",
+        "title": "RWTH Aachen: tuition policy",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 0,
+      "currency": "EUR",
+      "per": "semester",
+      "note": "No tuition, also for non-EU students. Everyone pays a semester fee"
+    },
     "openalex": "I887968799"
   },
   {
@@ -888,8 +913,20 @@
         "title": "University of Freiburg website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://uni-freiburg.de/en/studies/during-your-studies/semester-fees-and-tuition/",
+        "title": "Freiburg semester fees and tuition",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 1500,
+      "currency": "EUR",
+      "per": "semester",
+      "note": "Non-EU. The regular semester fee is extra"
+    },
     "openalex": "I161046081"
   },
   {
@@ -1162,8 +1199,20 @@
         "title": "UCLouvain website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://uclouvain.be/en/enrolment/registration-fee-amount",
+        "title": "UCLouvain tuition fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 5369,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Most non-EU students, 2026-27. Some countries and cases pay EUR 1,194"
+    },
     "openalex": "I95674353"
   },
   {
@@ -1278,8 +1327,20 @@
         "title": "TU Wien website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.tuwien.at/en/studies/admission/students-union-fee-and-tuition-fee/tuition-fee",
+        "title": "TU Wien tuition fee",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 726.72,
+      "currency": "EUR",
+      "per": "semester",
+      "note": "Most non-EU students. The small student union fee is extra"
+    },
     "openalex": "I145847075"
   },
   {
@@ -1511,8 +1572,21 @@
         "title": "Aarhus University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://masters.au.dk/tuitionfees/current-tuition-fee-rates",
+        "title": "Aarhus tuition fee rates 2027/28",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 13000,
+      "max": 17300,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Master's, non-EU, 2027/28. Sciences and engineering are at the top"
+    },
     "openalex": "I204337017"
   },
   {
@@ -1729,8 +1803,27 @@
         "title": "Eötvös Loránd University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.elte.hu/en/international-relations-ba",
+        "title": "ELTE International Relations BA",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.elte.hu/en/psychology-ba",
+        "title": "ELTE Psychology BA",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 2700,
+      "max": 4700,
+      "currency": "EUR",
+      "per": "semester",
+      "note": "Bachelor's in English, non-EU: international relations and psychology"
+    },
     "openalex": "I106118109"
   },
   {
@@ -1773,8 +1866,21 @@
         "title": "University of Debrecen website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://edu.unideb.hu/p/tuition-fee-application-entrance-fee",
+        "title": "University of Debrecen tuition fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 7000,
+      "max": 19500,
+      "currency": "USD",
+      "per": "year",
+      "note": "Many engineering bachelor's 7,000 to 7,500. Medicine 19,500"
+    },
     "openalex": "I132735039"
   },
   {
@@ -1877,8 +1983,21 @@
         "title": "University of Porto website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.up.pt/portal/en/study/international-students/special-call-for-applications/",
+        "title": "University of Porto: international applications",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 3500,
+      "max": 16500,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Bachelor's and integrated master's for non-EU students"
+    },
     "openalex": "I182534213"
   },
   {
@@ -1981,8 +2100,21 @@
         "title": "Masaryk University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.muni.cz/en/admissions/bachelors-and-masters-studies/tuition-fees-and-financial-aid",
+        "title": "Masaryk tuition fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 3200,
+      "max": 4500,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Most science and informatics programmes in English. Medicine is CZK 380,000"
+    },
     "openalex": "I21449261"
   },
   {
@@ -2041,8 +2173,27 @@
         "title": "University of Latvia website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/business-administration-en/",
+        "title": "University of Latvia: Business Administration",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/medicine-en/",
+        "title": "University of Latvia: Medicine",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 4000,
+      "max": 13600,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Non-EU, 2027/28. Business bachelor's 4,000, medicine 13,600"
+    },
     "openalex": "I91123046"
   },
   {
@@ -2521,8 +2672,21 @@
         "title": "National Tsing Hua University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://academic-en.site.nthu.edu.tw/var/file/21/1021/img/4746/372346501.pdf",
+        "title": "NTHU international student fees 2026-27",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 46100,
+      "max": 53200,
+      "currency": "TWD",
+      "per": "semester",
+      "note": "Bachelor's, international students, 2026-27"
+    },
     "openalex": "I25846049"
   },
   {
@@ -2640,8 +2804,21 @@
         "title": "Universiti Sains Malaysia website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+        "title": "USM undergraduate fees for non-citizens",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 1562.5,
+      "max": 3125,
+      "currency": "USD",
+      "per": "semester",
+      "note": "Most bachelor's. Medicine is 13,750"
+    },
     "openalex": "I139322472"
   },
   {
@@ -2656,8 +2833,27 @@
         "title": "Chulalongkorn University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.bistech.sc.chula.ac.th/inter-admission/",
+        "title": "Chulalongkorn BISTech admission",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.econ.chula.ac.th/en/eba-international/",
+        "title": "Chulalongkorn economics bachelor's",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 87000,
+      "max": 149500,
+      "currency": "THB",
+      "per": "semester",
+      "note": "International bachelor's: economics, and BISTech for foreign students"
+    },
     "openalex": "I158708052"
   },
   {
@@ -2793,8 +2989,20 @@
         "title": "Indian Institute of Technology Bombay website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://acad.iitb.ac.in/sites/default/files/Final%20SignedFee_circular_2026-27.pdf",
+        "title": "IIT Bombay fee circular 2026-27",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 300000,
+      "currency": "INR",
+      "per": "semester",
+      "note": "Bachelor's, foreign nationals, 2026-27. Other fees are extra"
+    },
     "openalex": "I162827531"
   },
   {
@@ -2857,8 +3065,20 @@
         "title": "Lahore University of Management Sciences website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://lums.edu.pk/programmes/bs-computer-science",
+        "title": "LUMS BS Computer Science",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 1557200,
+      "currency": "PKR",
+      "per": "year",
+      "note": "Computer science, first year, 2026-27. Other fees are extra"
+    },
     "openalex": "I207789805"
   },
   {
@@ -2889,8 +3109,21 @@
         "title": "Middle East Technical University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://iso.metu.edu.tr/en/system/files/2026-2027_tuition_fees_14092026.pdf",
+        "title": "METU international tuition 2026-2027",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 800,
+      "max": 1200,
+      "currency": "USD",
+      "per": "semester",
+      "note": "Bachelor's, 2026-2027. Master's and PhD 375"
+    },
     "openalex": "I201799495"
   },
   {
@@ -2985,8 +3218,20 @@
         "title": "Khalifa University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.ku.ac.ae/fee-and-payment-guidelines",
+        "title": "Khalifa University fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 81250,
+      "currency": "AED",
+      "per": "year",
+      "note": "Bachelor's estimate, at AED 2,500 per credit"
+    },
     "openalex": "I176601375"
   },
   {
@@ -3113,8 +3358,21 @@
         "title": "American University of Beirut website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.aub.edu.lb/comptroller/Documents/Students/Tuition%20Fees.pdf",
+        "title": "AUB tuition 2026-27",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 32970,
+      "max": 38430,
+      "currency": "USD",
+      "per": "year",
+      "note": "Our sum for 30 credits, 2026-27. Humanities to engineering"
+    },
     "openalex": "I98635879"
   },
   {
@@ -3269,8 +3527,21 @@
         "title": "University of Ghana website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.ug.edu.gh/aad/sites/academic.ug.edu.gh/files/2026-10/2026-27_CBAS_Fees.pdf",
+        "title": "University of Ghana science fees 2026/27",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 4908,
+      "max": 8229,
+      "currency": "USD",
+      "per": "year",
+      "note": "Science bachelor's, first year, 2026/27. African nationals pay less"
+    },
     "openalex": "I138690464"
   },
   {
@@ -3413,8 +3684,20 @@
         "title": "Tecnológico de Monterrey website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://studyinmexico.tec.mx/en/faq",
+        "title": "Tec de Monterrey international FAQ",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 183600,
+      "currency": "MXN",
+      "per": "semester",
+      "note": "Our sum for a full load of 18 credits, at about MXN 10,200 each"
+    },
     "openalex": "I98461037"
   },
   {
@@ -3461,8 +3744,21 @@
         "title": "University of the Andes website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://matriculas.uniandes.edu.co/pregrado/valores-pregrado",
+        "title": "Universidad de los Andes: 2027 tuition",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 28690000,
+      "max": 40823000,
+      "currency": "COP",
+      "per": "semester",
+      "note": "Bachelor's, 2027. Medicine is highest"
+    },
     "openalex": "I162096671"
   },
   {
@@ -3582,8 +3878,20 @@
         "title": "University of Luxembourg website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.uni.lu/fdef-en/study-programs/bachelor-in-law/",
+        "title": "University of Luxembourg: Bachelor in Law",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 400,
+      "currency": "EUR",
+      "per": "semester",
+      "note": "Example: Bachelor in Law, 2027 entry"
+    },
     "openalex": "I186903577"
   },
   {
@@ -3687,8 +3995,21 @@
         "title": "University of Belgrade website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.mas.bg.ac.rs/en/upis/oas",
+        "title": "Belgrade Mechanical Engineering enrolment",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 1800,
+      "max": 5000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Mechanical engineering, 2026/27. Taught in Serbian 1,800, in English 5,000"
+    },
     "openalex": "I4068193"
   },
   {
@@ -3735,8 +4056,20 @@
         "title": "University of the West Indies, Mona website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.mona.uwi.edu/sites/default/files/uwi/uwi-mona_2026-2027_undergraduate_fee_schedule_may_2026.pdf",
+        "title": "UWI Mona undergraduate fees 2026/27",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 15000,
+      "currency": "USD",
+      "per": "year",
+      "note": "Most bachelor's, students from outside the region, 2026/27"
+    },
     "openalex": "I4210129319"
   },
   {
@@ -4763,8 +5096,21 @@
         "title": "University of Calgary website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://calendar.ucalgary.ca/pages/b15b7e973a234197aded0daf61f34b9a",
+        "title": "University of Calgary undergraduate tuition",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 30782,
+      "max": 41487,
+      "currency": "CAD",
+      "per": "year",
+      "note": "Our sum for ten courses at 2026 rates. Most faculties to engineering"
+    },
     "openalex": "I168635309"
   },
   {
@@ -4779,8 +5125,20 @@
         "title": "University of Ottawa website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.uottawa.ca/study/fees-financial-support/university-fees/estimating-total-university-fees",
+        "title": "University of Ottawa: estimating total fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 63164.3,
+      "currency": "CAD",
+      "per": "year",
+      "note": "The university's example for a first-year bachelor's student, 2026-27"
+    },
     "openalex": "I153718931"
   },
   {
@@ -4811,8 +5169,21 @@
         "title": "Dalhousie University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.dal.ca/admissions/cost-and-payment/tuition/undergraduate-program-tuition.html",
+        "title": "Dalhousie undergraduate tuition",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 33091,
+      "max": 51503,
+      "currency": "CAD",
+      "per": "year",
+      "note": "Bachelor's, tuition and student fees for fall and winter, estimated"
+    },
     "openalex": "I129902397"
   },
   {
@@ -4827,8 +5198,20 @@
         "title": "Simon Fraser University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.sfu.ca/students/admission/fees-scholarships.html",
+        "title": "SFU fees and scholarships",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 38944,
+      "currency": "CAD",
+      "per": "year",
+      "note": "The university's bachelor's estimate, with student fees and transit pass"
+    },
     "openalex": "I18014758"
   },
   {
@@ -4871,8 +5254,21 @@
         "title": "University of Western Australia website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.assethub.uwa.edu.au/api/public/content/6c9d60476b3d4e75afe43f5efb9b9373?v=0781fb37",
+        "title": "UWA international course guide",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 42500,
+      "max": 52000,
+      "currency": "AUD",
+      "per": "year",
+      "note": "First year at 2026 rates. Arts 42,500, commerce 50,700, science 52,000"
+    },
     "openalex": "I177877127"
   },
   {
@@ -5001,8 +5397,21 @@
         "title": "Massey University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.massey.ac.nz/study/fees-and-funding/tuition-fees-for-international-students/",
+        "title": "Massey international tuition fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 35250,
+      "max": 46950,
+      "currency": "NZD",
+      "per": "year",
+      "note": "Most bachelor's, 2027 estimate. Aviation and veterinary cost more"
+    },
     "openalex": "I51158804"
   },
   {
@@ -5062,8 +5471,20 @@
         "title": "Technical University of Berlin website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.tu.berlin/en/studying/organizing-your-studies/financing-your-studies",
+        "title": "TU Berlin: financing your studies",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 0,
+      "currency": "EUR",
+      "per": "semester",
+      "note": "No tuition, apart from continuing education. Everyone pays a semester fee"
+    },
     "openalex": "I4577782"
   },
   {
@@ -5106,8 +5527,20 @@
         "title": "University of Bonn website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.uni-bonn.de/en/studying/application-admission-and-enrollment/applications-from-international-students",
+        "title": "University of Bonn: international applications",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 0,
+      "currency": "EUR",
+      "per": "semester",
+      "note": "No tuition. Everyone pays a semester fee of about EUR 300"
+    },
     "openalex": "I135140700"
   },
   {
@@ -5507,8 +5940,21 @@
         "title": "Politecnico di Torino website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.polito.it/sites/default/files/2026-10/ENG_Regolamento%20L%20imma%2025_26%20+%20LM_LS.pdf",
+        "title": "Politecnico di Torino fee rules 2026/27",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 761,
+      "max": 3761,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Non-EU families with income abroad, 2026/27. The amount depends on your country"
+    },
     "openalex": "I177477856"
   },
   {
@@ -5555,8 +6001,20 @@
         "title": "Complutense University of Madrid website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.ucm.es/informacion/tuition-fees-precios-publicos",
+        "title": "Complutense tuition fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 5044.2,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Master's, our sum for 60 credits at EUR 84.07, for non-EU students without residence"
+    },
     "openalex": "I121748325"
   },
   {
@@ -5571,8 +6029,20 @@
         "title": "University of Valencia website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.uv.es/uvweb/master-environmental-territorial-management-techniques/en/presentation/cost-1286419441663.html",
+        "title": "University of Valencia: master's cost",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 4441.02,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Example for one master's, first year, non-EU students without residence"
+    },
     "openalex": "I16097986"
   },
   {
@@ -5632,8 +6102,27 @@
         "title": "Linköping University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://liu.se/en/education/program/6mdes",
+        "title": "Linköping: Design master's",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://liu.se/en/education/program/f7msf",
+        "title": "Linköping: political science master's",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 214800,
+      "max": 332000,
+      "currency": "SEK",
+      "per": "programme",
+      "note": "Two-year master's examples, non-EU: political science and design"
+    },
     "openalex": "I102134673"
   },
   {
@@ -5751,8 +6240,21 @@
         "title": "Aalborg University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.en.aau.dk/education/apply/master/non-eu-applicants",
+        "title": "Aalborg: non-EU applicants",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 56700,
+      "max": 118100,
+      "currency": "DKK",
+      "per": "year",
+      "note": "Master's, non-EU, 2027. Engineering is at the top"
+    },
     "openalex": "I891191580"
   },
   {
@@ -5767,8 +6269,27 @@
         "title": "University of Southern Denmark website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.sdu.dk/en/om-sdu/fakulteterne/teknik/uddannelse/tuitionteknik",
+        "title": "SDU engineering tuition",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.sdu.dk/en/uddannelse/fees_and_funding/tuition/hum_tuition",
+        "title": "SDU humanities tuition",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 10800,
+      "max": 17300,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Non-EU. Humanities master's 10,800, engineering 17,300"
+    },
     "openalex": "I177969490"
   },
   {
@@ -5799,8 +6320,21 @@
         "title": "Warsaw University of Technology website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.students.pw.edu.pl/Studies-Offer/B.Sc.-offer",
+        "title": "Warsaw University of Technology bachelor's offer",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 2340,
+      "max": 6830,
+      "currency": "EUR",
+      "per": "semester",
+      "note": "Bachelor's in English, non-EU. Architecture is highest"
+    },
     "openalex": "I108403487"
   },
   {
@@ -5815,8 +6349,21 @@
         "title": "Czech Technical University in Prague website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.fs.cvut.cz/en/prospective-students/application-process/basic-information/",
+        "title": "CTU Mechanical Engineering: fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 110000,
+      "max": 132000,
+      "currency": "CZK",
+      "per": "year",
+      "note": "Mechanical engineering in English, bachelor's to master's"
+    },
     "openalex": "I44504214"
   },
   {
@@ -5847,8 +6394,27 @@
         "title": "Kaunas University of Technology website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://admissions.ktu.edu/bachelor/",
+        "title": "KTU bachelor's admissions and fees",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://admissions.ktu.edu/master/",
+        "title": "KTU master's admissions and fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 3250,
+      "max": 5676,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Bachelor's. Business is lowest, architecture highest. Master's 4,690 to 7,116"
+    },
     "openalex": "I172574986"
   },
   {
@@ -5923,8 +6489,20 @@
         "title": "Kyushu University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.kyushu-u.ac.jp/en/admission/fees/payment/",
+        "title": "Kyushu University tuition",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 267900,
+      "currency": "JPY",
+      "per": "semester",
+      "note": "Bachelor's and most graduate study"
+    },
     "openalex": "I135598925"
   },
   {
@@ -5939,8 +6517,21 @@
         "title": "Waseda University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.waseda.jp/inst/admission/en/undergraduate/faq/",
+        "title": "Waseda undergraduate FAQ",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 1200000,
+      "max": 1800000,
+      "currency": "JPY",
+      "per": "year",
+      "note": "Bachelor's, approximate. It depends on the school"
+    },
     "openalex": "I150744194"
   },
   {
@@ -5955,8 +6546,20 @@
         "title": "POSTECH website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://adm-iu.postech.ac.kr/user/comm/menu/4a69b7aee6a156d3c2ddb7413544ab2c/content/index.do",
+        "title": "POSTECH international undergraduate admissions",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 2924000,
+      "currency": "KRW",
+      "per": "semester",
+      "note": "Bachelor's, first semester of 2026. The page says it is waived automatically"
+    },
     "openalex": "I123900574"
   },
   {
@@ -6044,8 +6647,21 @@
         "title": "Nanjing University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://hwxy.nju.edu.cn/English/StudyatNJU/Admissions/BachelorsPrograms/index.html",
+        "title": "Nanjing University bachelor's programmes",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 21000,
+      "max": 32000,
+      "currency": "CNY",
+      "per": "year",
+      "note": "Bachelor's in Chinese. Medicine is 42,000"
+    },
     "openalex": "I881766915"
   },
   {
@@ -6133,8 +6749,21 @@
         "title": "Singapore Management University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://admissions.smu.edu.sg/financial-matters/tuition-fees-grant",
+        "title": "SMU tuition fees and grant",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 47700,
+      "max": 56150,
+      "currency": "SGD",
+      "per": "year",
+      "note": "Bachelor's without the tuition grant, 2026/27. Law is highest"
+    },
     "openalex": "I79891267"
   },
   {
@@ -6379,8 +7008,20 @@
         "title": "Sabancı University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://iro.sabanciuniv.edu/en/tuition-fee",
+        "title": "Sabancı tuition fee",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 36500,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, students who started in 2025 or 2026"
+    },
     "openalex": "I134235054"
   },
   {
@@ -6411,8 +7052,20 @@
         "title": "Technion - Israel Institute of Technology website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://int.technion.ac.il/current-students/payments-2/",
+        "title": "Technion International payments",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 15000,
+      "currency": "USD",
+      "per": "year",
+      "note": "International undergraduate programmes in English"
+    },
     "openalex": "I174306211"
   },
   {
@@ -6427,8 +7080,21 @@
         "title": "Tel Aviv University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://international.tau.ac.il/fees_and_expenses",
+        "title": "Tel Aviv University fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 15500,
+      "max": 17500,
+      "currency": "USD",
+      "per": "year",
+      "note": "Liberal arts bachelor's in English, 2026/27"
+    },
     "openalex": "I16391192"
   },
   {
@@ -7207,8 +7873,21 @@
         "title": "University of Technology Sydney website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.uts.edu.au/for-students/international/guides-for-international-students/contentassets/utsi-listing-grid-international-undergraduate-course-summary-table.pdf",
+        "title": "UTS international undergraduate courses 2027",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 17628,
+      "max": 28620,
+      "currency": "AUD",
+      "per": "semester",
+      "note": "Bachelor's, 2027. Engineering and computing are at the top"
+    },
     "openalex": "I114017466"
   },
   {
@@ -7279,8 +7958,21 @@
         "title": "Sungkyunkwan University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.skku.edu/eng/International/StudySKKU/BulletinBoard.do?mode=download&articleNo=135564&attachNo=112745",
+        "title": "SKKU fact sheet, fall 2026",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 5200000,
+      "max": 8100000,
+      "currency": "KRW",
+      "per": "semester",
+      "note": "2026 estimate. It depends on the major"
+    },
     "openalex": "I848706"
   },
   {
@@ -7647,8 +8339,21 @@
         "title": "Karolinska Institute website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://education.ki.se/bachelors-masters-studies/tuition-fees",
+        "title": "Karolinska tuition fees 2027",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 330000,
+      "max": 400000,
+      "currency": "SEK",
+      "per": "programme",
+      "note": "Two-year master's, non-EU, 2027. The biomedicine bachelor's is 540,000 for three years"
+    },
     "openalex": "I28166907"
   }
 ]

@@ -24,6 +24,12 @@
       "title": "StudyMalaysia: student cost of living",
       "kind": "secondary",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf",
+      "title": "USM undergraduate fees for non-citizens",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "postStudy": "A Graduate Pass gives 12 more months to work without an employer sponsor. Check which nationalities qualify.",
@@ -33,5 +39,17 @@
     "currency": "MYR",
     "per": "month",
     "note": "A comfortable student budget, from an education guide"
-  }
+  },
+  "tuition": [
+    {
+      "label": "Universiti Sains Malaysia, bachelor's",
+      "amount": {
+        "min": 1562.5,
+        "max": 3125,
+        "currency": "USD",
+        "per": "semester",
+        "note": "Most bachelor's. Medicine is 13,750"
+      }
+    }
+  ]
 }

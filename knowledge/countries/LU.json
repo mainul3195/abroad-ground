@@ -3,7 +3,17 @@
   "tier": 2,
   "summary": "One public university, in a small country with high living costs.",
   "portal": "https://www.uni.lu/en/",
-  "tuition": [],
+  "tuition": [
+    {
+      "label": "University of Luxembourg, bachelor's",
+      "amount": {
+        "min": 400,
+        "currency": "EUR",
+        "per": "semester",
+        "note": "Example: Bachelor in Law, 2027 entry"
+      }
+    }
+  ],
   "proofOfFunds": {
     "min": 18652,
     "currency": "EUR",
@@ -11,7 +21,6 @@
     "note": "2026 figure"
   },
   "gaps": [
-    "Tuition",
     "Visa fee"
   ],
   "sources": [
@@ -30,6 +39,12 @@
     {
       "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/luxembourg",
       "title": "European Commission: Study in Luxembourg",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.uni.lu/fdef-en/study-programs/bachelor-in-law/",
+      "title": "University of Luxembourg: Bachelor in Law",
       "kind": "official",
       "checked": "2026-12-25"
     }

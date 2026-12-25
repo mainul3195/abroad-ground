@@ -2,7 +2,18 @@
   "code": "RS",
   "tier": 3,
   "summary": "Low living costs outside the EU, with fees set by each faculty.",
-  "tuition": [],
+  "tuition": [
+    {
+      "label": "University of Belgrade, mechanical engineering",
+      "amount": {
+        "min": 1800,
+        "max": 5000,
+        "currency": "EUR",
+        "per": "year",
+        "note": "Mechanical engineering, 2026/27. Taught in Serbian 1,800, in English 5,000"
+      }
+    }
+  ],
   "living": {
     "min": 750,
     "max": 2000,
@@ -25,6 +36,12 @@
     {
       "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/serbia",
       "title": "European Commission: Study in Serbia",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.mas.bg.ac.rs/en/upis/oas",
+      "title": "Belgrade Mechanical Engineering enrolment",
       "kind": "official",
       "checked": "2026-12-25"
     }

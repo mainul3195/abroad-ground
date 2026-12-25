@@ -44,6 +44,12 @@
       "title": "EduCanada: prepare your budget",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://calendar.ucalgary.ca/pages/b15b7e973a234197aded0daf61f34b9a",
+      "title": "University of Calgary undergraduate tuition",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "postStudy": "A post-graduation work permit is valid from 8 months to 3 years, depending on your programme.",
@@ -59,5 +65,17 @@
     "currency": "CAD",
     "per": "month",
     "note": "Added up from the official list of housing, food, transport, phone, insurance and fun"
-  }
+  },
+  "tuition": [
+    {
+      "label": "University of Calgary, bachelor's",
+      "amount": {
+        "min": 30782,
+        "max": 41487,
+        "currency": "CAD",
+        "per": "year",
+        "note": "Our sum for ten courses at 2026 rates. Most faculties to engineering"
+      }
+    }
+  ]
 }

@@ -30,6 +30,18 @@
       "title": "Study Australia: cost of living calculator",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.assethub.uwa.edu.au/api/public/content/6c9d60476b3d4e75afe43f5efb9b9373?v=0781fb37",
+      "title": "UWA international course guide",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://study.unimelb.edu.au/find/courses/undergraduate/bachelor-of-arts/fees/",
+      "title": "Melbourne Bachelor of Arts fees",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "visaFee": {
@@ -52,5 +64,27 @@
     "currency": "AUD",
     "per": "month",
     "note": "Room in a suburban share house, food and public transport. Adelaide is AUD 365 a week and Sydney AUD 559"
-  }
+  },
+  "tuition": [
+    {
+      "label": "University of Melbourne, Bachelor of Arts",
+      "amount": {
+        "min": 44356,
+        "max": 57764,
+        "currency": "AUD",
+        "per": "year",
+        "note": "Bachelor of Arts, first year, 2027"
+      }
+    },
+    {
+      "label": "University of Western Australia, bachelor's",
+      "amount": {
+        "min": 42500,
+        "max": 52000,
+        "currency": "AUD",
+        "per": "year",
+        "note": "First year at 2026 rates. Arts 42,500, commerce 50,700, science 52,000"
+      }
+    }
+  ]
 }
