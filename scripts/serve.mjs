@@ -1,4 +1,4 @@
-// Serves out/ the way GitHub Pages does, including the BASE_PATH subfolder and 404.html.
+// Serves out/ the way the live host does, including the BASE_PATH subfolder and 404.html.
 import { createReadStream, existsSync, statSync } from "node:fs";
 import { createServer } from "node:http";
 import { extname, join, resolve, sep } from "node:path";
