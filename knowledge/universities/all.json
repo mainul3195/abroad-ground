@@ -40,9 +40,22 @@
         "title": "University of Cambridge website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.undergraduate.study.cam.ac.uk/international-students/international-fees-and-costs",
+        "title": "Cambridge: international fees 2027",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I241749"
+    "openalex": "I241749",
+    "tuition": {
+      "min": 30798,
+      "currency": "GBP",
+      "per": "year",
+      "note": "Bachelor's, 2027 entry. Most sciences are GBP 46,872 and medicine is the highest. You usually pay a college fee as well",
+      "max": 70554
+    }
   },
   {
     "id": "university-of-edinburgh",
@@ -114,9 +127,22 @@
         "title": "University of Manchester website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.alliancembs.manchester.ac.uk/study/undergraduate/fees-and-scholarships/",
+        "title": "Manchester business school: undergraduate fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I28407311"
+    "openalex": "I28407311",
+    "tuition": {
+      "min": 34800,
+      "max": 37000,
+      "currency": "GBP",
+      "per": "year",
+      "note": "Business school bachelor's, 2027/28. Other subjects differ"
+    }
   },
   {
     "id": "university-of-glasgow",
@@ -384,9 +410,22 @@
         "title": "McGill University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.mcgill.ca/student-accounts/files/student-accounts/new_intl_ugrad_degree_students_admitted_2026-27_0.pdf",
+        "title": "McGill: international undergraduate fees 2026-27",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I5023651"
+    "openalex": "I5023651",
+    "tuition": {
+      "min": 31837,
+      "currency": "CAD",
+      "per": "year",
+      "note": "Tuition for a bachelor's started in 2026/27, before other fees. Arts is CAD 54,000",
+      "max": 74678
+    }
   },
   {
     "id": "university-of-alberta",
@@ -865,9 +904,22 @@
         "title": "Université Paris-Saclay website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18927?lang=en",
+        "title": "Service-Public: fees for non-European students",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I277688954"
+    "openalex": "I277688954",
+    "tuition": {
+      "min": 2902,
+      "currency": "EUR",
+      "per": "year",
+      "note": "National rate for students from outside the EU: bachelor's to master's, 2026/27. Ask the university about a waiver",
+      "max": 3950
+    }
   },
   {
     "id": "sorbonne-university",
@@ -939,9 +991,22 @@
         "title": "University of Strasbourg website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18927?lang=en",
+        "title": "Service-Public: fees for non-European students",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I68947357"
+    "openalex": "I68947357",
+    "tuition": {
+      "min": 2902,
+      "currency": "EUR",
+      "per": "year",
+      "note": "National rate for students from outside the EU: bachelor's to master's, 2026/27. Ask the university about a waiver",
+      "max": 3950
+    }
   },
   {
     "id": "delft-university-of-technology",
@@ -1606,9 +1671,22 @@
         "title": "University of Padua website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.unipd.it/en/tuition-fees",
+        "title": "University of Padua: tuition fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I138689650"
+    "openalex": "I138689650",
+    "tuition": {
+      "min": 2790,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Fixed fee for non-EU students whose family lives outside Italy. Citizens of the poorest countries pay EUR 930 to 997",
+      "max": 2990
+    }
   },
   {
     "id": "sapienza-university-of-rome",
@@ -2227,9 +2305,22 @@
         "title": "Tsinghua University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://international.join-tsinghua.edu.cn/Admission1/Fees.htm",
+        "title": "Tsinghua: undergraduate fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I99065089"
+    "openalex": "I99065089",
+    "tuition": {
+      "min": 26000,
+      "currency": "CNY",
+      "per": "year",
+      "note": "Bachelor's taught in Chinese and English. Later stages of clinical medicine cost more",
+      "max": 40000
+    }
   },
   {
     "id": "peking-university",
@@ -2446,9 +2537,22 @@
         "title": "National University of Singapore website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://nus.edu.sg/registrar/docs/default-source/administrative-policies-procedures/ugtuitioncurrent.pdf",
+        "title": "NUS: undergraduate tuition fees 2026/27",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I165932596"
+    "openalex": "I165932596",
+    "tuition": {
+      "min": 18050,
+      "currency": "SGD",
+      "per": "year",
+      "note": "Computing or engineering bachelor's, 2026/27. The lower fee is with the government Tuition Grant. Without it, ASEAN citizens pay SGD 21,400 and others SGD 39,700",
+      "max": 39700
+    }
   },
   {
     "id": "nanyang-technological-university",
@@ -3881,9 +3985,22 @@
         "title": "London School of Economics and Political Science website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-27-28-final-and-PGR-Structure-Oct-26.pdf",
+        "title": "LSE: table of fees 2027/28",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I909854389"
+    "openalex": "I909854389",
+    "tuition": {
+      "min": 30400,
+      "currency": "GBP",
+      "per": "year",
+      "note": "Bachelor's, started in 2027/28",
+      "max": 41900
+    }
   },
   {
     "id": "university-of-sheffield",
@@ -4770,9 +4887,22 @@
         "title": "University of Adelaide website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://adelaide.edu.au/content/dam/adelaideuniversity/documents/about/pdfs/au-program-table-brochure-ne-asia.pdf",
+        "title": "Adelaide University: 2027 programmes and fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I5681781"
+    "openalex": "I5681781",
+    "tuition": {
+      "min": 43400,
+      "currency": "AUD",
+      "per": "year",
+      "note": "Bachelor's, 2027. Most cost AUD 45,000 to 62,000. The university is now called Adelaide University",
+      "max": 108300
+    }
   },
   {
     "id": "macquarie-university",
@@ -5072,9 +5202,22 @@
         "title": "Université Grenoble Alpes website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18927?lang=en",
+        "title": "Service-Public: fees for non-European students",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I899635006"
+    "openalex": "I899635006",
+    "tuition": {
+      "min": 2902,
+      "currency": "EUR",
+      "per": "year",
+      "note": "National rate for students from outside the EU: bachelor's to master's, 2026/27. Ask the university about a waiver",
+      "max": 3950
+    }
   },
   {
     "id": "university-of-bordeaux",
@@ -5088,9 +5231,22 @@
         "title": "University of Bordeaux website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18927?lang=en",
+        "title": "Service-Public: fees for non-European students",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I15057530"
+    "openalex": "I15057530",
+    "tuition": {
+      "min": 2902,
+      "currency": "EUR",
+      "per": "year",
+      "note": "National rate for students from outside the EU: bachelor's to master's, 2026/27. Ask the university about a waiver",
+      "max": 3950
+    }
   },
   {
     "id": "radboud-university",
@@ -5860,9 +6016,21 @@
         "title": "Shanghai Jiao Tong University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/387",
+        "title": "SJTU: undergraduate programmes in Chinese",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I183067930"
+    "openalex": "I183067930",
+    "tuition": {
+      "min": 50000,
+      "currency": "CNY",
+      "per": "year",
+      "note": "Bachelor's taught in Chinese. Other programmes differ"
+    }
   },
   {
     "id": "nanjing-university",
@@ -6983,9 +7151,21 @@
         "title": "Freie Universität Berlin website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.fu-berlin.de/en/studium/studieren/studienorganisation/gebuehren",
+        "title": "FU Berlin: fees and dues",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "openalex": "I75951250"
+    "openalex": "I75951250",
+    "tuition": {
+      "min": 0,
+      "currency": "EUR",
+      "per": "semester",
+      "note": "No tuition, apart from continuing education. Everyone pays semester fees and contributions"
+    }
   },
   {
     "id": "queen-mary-university-of-london",

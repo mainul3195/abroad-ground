@@ -1,4 +1,11 @@
 {
+ "https://adelaide.edu.au/content/dam/adelaideuniversity/documents/about/pdfs/au-program-table-brochure-ne-asia.pdf": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-adelaide"
+  ]
+ },
  "https://adelaide.edu.au/study/scholarships/int/adelaide-merit-scholarship-15/": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -576,6 +583,13 @@
   "state": "read",
   "facts": []
  },
+ "https://edu.law.moe.gov.tw/EngLawContent.aspx?id=20492&lan=E": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "moe-taiwan"
+  ]
+ },
  "https://edu.unideb.hu/p/faq-stipendium-hungaricum-scholarship": {
   "last": null,
   "kind": "opportunity",
@@ -692,6 +706,13 @@
    "shanghai-jiao-tong-university"
   ],
   "state": "read"
+ },
+ "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/387": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "shanghai-jiao-tong-university"
+  ]
  },
  "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/846": {
   "last": "2026-12-24",
@@ -1160,6 +1181,13 @@
    "2027-03-01"
   ]
  },
+ "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-Call-Document.pdf": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "goi-ies"
+  ]
+ },
  "https://hea.ie/policy/internationalisation/goi-ies/": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -1203,6 +1231,20 @@
   "kind": "country",
   "for": [
    "HR"
+  ]
+ },
+ "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-czechia_en": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "CZ"
+  ]
+ },
+ "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-germany_en": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "DE"
   ]
  },
  "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-greece_en": {
@@ -1275,6 +1317,13 @@
    "amount 776"
   ]
  },
+ "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-portugal_en": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "PT"
+  ]
+ },
  "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-slovenia_en": {
   "last": null,
   "kind": "country",
@@ -1296,6 +1345,13 @@
    "dartmouth-college"
   ],
   "state": "by hand"
+ },
+ "https://hust.edu.vn/uploads/sys/cooperation/2024_10/singa-brochure_11-oct-2024.pdf": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "singa"
+  ]
  },
  "https://iisc.ac.in/": {
   "last": "2026-12-24",
@@ -1440,6 +1496,13 @@
    "amount 928"
   ]
  },
+ "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-27-28-final-and-PGR-Structure-Oct-26.pdf": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "london-school-of-economics-and-political-science"
+  ]
+ },
  "https://inlaksfoundation.org/opportunities/scholarship/": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -1449,6 +1512,13 @@
   "state": "read",
   "facts": [
    "amount 120000"
+  ]
+ },
+ "https://international.join-tsinghua.edu.cn/Admission1/Fees.htm": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "tsinghua-university"
   ]
  },
  "https://international.ku.edu.tr/undergraduate-programs/admitted-students/": {
@@ -1507,6 +1577,13 @@
    "amount 26000",
    "amount 30000",
    "amount 800"
+  ]
+ },
+ "https://iso.metu.edu.tr/en/node/261": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "TR"
   ]
  },
  "https://join.hkust.edu.hk/fees-and-scholarships": {
@@ -1796,6 +1873,13 @@
    "national-university-of-singapore"
   ],
   "state": "read"
+ },
+ "https://nus.edu.sg/registrar/docs/default-source/administrative-policies-procedures/ugtuitioncurrent.pdf": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "national-university-of-singapore"
+  ]
  },
  "https://nusgs.nus.edu.sg/scholarships/nus-research-scholarship": {
   "last": "2026-12-24",
@@ -2348,6 +2432,13 @@
    "amount 50925",
    "amount 51380",
    "amount 55000"
+  ]
+ },
+ "https://si.se/?p=48592": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "si-pioneering-women-stem"
   ]
  },
  "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/": {
@@ -2931,6 +3022,13 @@
    "amount 7200"
   ]
  },
+ "https://utp.ac.pa/sites/default/files/knb_scholarship_guidelines_2026_-_master_degree.pdf": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "knb-indonesia"
+  ]
+ },
  "https://uwaterloo.ca/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -3362,6 +3460,13 @@
    "agh-university-of-krakow"
   ],
   "state": "read"
+ },
+ "https://www.alliancembs.manchester.ac.uk/study/undergraduate/fees-and-scholarships/": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-manchester"
+  ]
  },
  "https://www.amherst.edu/": {
   "last": "2026-12-24",
@@ -4515,6 +4620,13 @@
    "2027-12-15"
   ]
  },
+ "https://www.enseignementsup-recherche.gouv.fr/fr/faq-droits-d-inscription-differencies-pour-les-etudiants-extra-communautaires-103043": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "FR"
+  ]
+ },
  "https://www.epfl.ch/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -4602,6 +4714,13 @@
    "freie-universitat-berlin"
   ],
   "state": "read"
+ },
+ "https://www.fu-berlin.de/en/studium/studieren/studienorganisation/gebuehren": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "freie-universitat-berlin"
+  ]
  },
  "https://www.fudan.edu.cn/": {
   "last": "2026-12-24",
@@ -4856,12 +4975,26 @@
  },
  "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students": {
   "last": "2026-12-24",
-  "kind": "opportunity",
+  "kind": "soon",
   "for": [
    "gothenburg-axel-adler"
   ],
   "state": "read",
   "facts": []
+ },
+ "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/axel-adler-scholarship": {
+  "last": null,
+  "kind": "soon",
+  "for": [
+   "gothenburg-axel-adler"
+  ]
+ },
+ "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/scholarships-for-students-at-the-school-of-business-economics-and-law": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "gothenburg-malmsten"
+  ]
  },
  "https://www.harno.ee/en/scholarships-and-grants/scholarships-studying-and-working-estonia/scholarships-international": {
   "last": "2026-12-24",
@@ -5118,12 +5251,20 @@
  },
  "https://www.isdb.org/scholarships": {
   "last": "2026-12-24",
-  "kind": "opportunity",
+  "kind": "soon",
   "for": [
    "isdb-scholarships"
   ],
   "state": "read",
   "facts": []
+ },
+ "https://www.isdb.org/scholarships/scholarship-programs": {
+  "last": null,
+  "kind": "soon",
+  "for": [
+   "isdb-scholarships",
+   "isdb-muslim-communities"
+  ]
  },
  "https://www.itb.ac.id/": {
   "last": "2026-12-24",
@@ -5399,7 +5540,7 @@
  },
  "https://www.kuleuven.be/scholarships/year/2027-2028/science-leuven-scholarship": {
   "last": "2026-12-24",
-  "kind": "opportunity",
+  "kind": "soon",
   "for": [
    "science-leuven"
   ],
@@ -5678,6 +5819,13 @@
   ],
   "state": "read"
  },
+ "https://www.massey.ac.nz/study/scholarships-and-awards/manaaki-new-zealand-scholarships/": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "manaaki-new-zealand"
+  ]
+ },
  "https://www.mastersportal.com/articles/2899/tuition-fees-and-living-costs-in-taiwan.html": {
   "last": "2026-12-24",
   "kind": "country",
@@ -5749,6 +5897,13 @@
    "mcgill-university"
   ],
   "state": "read"
+ },
+ "https://www.mcgill.ca/student-accounts/files/student-accounts/new_intl_ugrad_degree_students_admitted_2026-27_0.pdf": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "mcgill-university"
+  ]
  },
  "https://www.mcmaster.ca/": {
   "last": "2026-12-24",
@@ -6319,6 +6474,14 @@
   "state": "read",
   "facts": []
  },
+ "https://www.opportunitiesforafricans.com/islamic-development-bank-isdb-undergraduate-masters-phd-scholarship-programme-2027-2028/": {
+  "last": null,
+  "kind": "soon",
+  "for": [
+   "isdb-scholarships",
+   "isdb-muslim-communities"
+  ]
+ },
  "https://www.osaka-u.ac.jp/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -6364,6 +6527,13 @@
    "university-of-otago"
   ],
   "state": "read"
+ },
+ "https://www.otago.ac.nz/graduate-research/scholarships/university-of-otago-doctoral-scholarship": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "otago-doctoral"
+  ]
  },
  "https://www.otago.ac.nz/international/future-students/fees-scholarships/international-scholarships": {
   "last": "2026-12-24",
@@ -6983,6 +7153,13 @@
    "amount 2450"
   ]
  },
+ "https://www.scholars4dev.com/3222/science-scholarships-for-international-students-at-ku-leuven/": {
+  "last": null,
+  "kind": "soon",
+  "for": [
+   "science-leuven"
+  ]
+ },
  "https://www.scholarships.unsw.edu.au/international-student-award": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -7054,6 +7231,17 @@
    "2027-01-15",
    "2027-04-15",
    "2027-05-31"
+  ]
+ },
+ "https://www.service-public.gouv.fr/particuliers/actualites/A18927?lang=en": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "FR",
+   "universite-paris-saclay",
+   "university-of-strasbourg",
+   "universite-grenoble-alpes",
+   "university-of-bordeaux"
   ]
  },
  "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319?lang=en": {
@@ -8819,6 +9007,13 @@
   ],
   "state": "read"
  },
+ "https://www.undergraduate.study.cam.ac.uk/international-students/international-fees-and-costs": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-cambridge"
+  ]
+ },
  "https://www.uni-bonn.de/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -9088,6 +9283,13 @@
   "facts": [
    "amount 4000",
    "amount 8000"
+  ]
+ },
+ "https://www.unipd.it/en/tuition-fees": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-padua"
   ]
  },
  "https://www.uniroma1.it/": {
@@ -9804,6 +10006,13 @@
    "vilnius-university"
   ],
   "state": "read"
+ },
+ "https://www.vub.be/sites/default/files/2025-12/2.General%20Requirements%20of%202026-2027%20Chinese%20Government%20Scholarship%20Application.pdf": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "china-csc"
+  ]
  },
  "https://www.waseda.jp/": {
   "last": "2026-12-24",

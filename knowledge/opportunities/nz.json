@@ -47,8 +47,9 @@
       "note": "Levels differ by country. In Asia, bachelor's awards are for Timor-Leste only. Fiji and the French Pacific are postgraduate only."
     },
     "deadline": {
-      "status": "unknown",
-      "text": "The latest round has closed. The system may close early for countries with many applicants."
+      "status": "estimated",
+      "date": "2027-04-10",
+      "text": "Massey University lists 1 March to 10 April 2027 for the next round. The system may close early for countries with many applicants."
     },
     "url": "https://www.nzscholarships.govt.nz/",
     "summary": "New Zealand's main government scholarship for partner countries in the Pacific and Asia. Bangladesh, India and Pakistan are not on the published list.",
@@ -62,6 +63,12 @@
       {
         "url": "https://www.nzscholarships.govt.nz/check-eligibility-criteria/",
         "title": "Manaaki: eligibility criteria",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.massey.ac.nz/study/scholarships-and-awards/manaaki-new-zealand-scholarships/",
+        "title": "Massey University: Manaaki New Zealand Scholarships",
         "kind": "official",
         "checked": "2026-12-25"
       }
@@ -151,9 +158,9 @@
     },
     "deadline": {
       "status": "varies",
-      "text": "Check the scholarship page for the next round."
+      "text": "Rounds are held in March, June, September and November. Apply by the first day of the month. Otago is reviewing the programme, so check the page first."
     },
-    "url": "https://www.otago.ac.nz/international/future-students/fees-scholarships/international-scholarships",
+    "url": "https://www.otago.ac.nz/graduate-research/scholarships/university-of-otago-doctoral-scholarship",
     "summary": "Merit funding for doctoral students in any subject.",
     "sources": [
       {
@@ -161,14 +168,24 @@
         "title": "University of Otago: international scholarships",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.otago.ac.nz/graduate-research/scholarships/university-of-otago-doctoral-scholarship",
+        "title": "University of Otago Doctoral Scholarship",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
     "universityId": "university-of-otago",
     "stipend": {
-      "min": 34128,
+      "min": 34980,
       "currency": "NZD",
       "per": "year"
-    }
+    },
+    "requirements": [
+      "Your first doctoral degree",
+      "Strong marks and research potential"
+    ]
   },
   {
     "id": "wellington-doctoral",
@@ -209,6 +226,14 @@
       "min": 32000,
       "currency": "NZD",
       "per": "year"
-    }
+    },
+    "requirements": [
+      "Your first doctoral degree, studied full time",
+      "A strong academic record and references, or publications, or clear research potential"
+    ],
+    "steps": [
+      "Apply for the PhD and the scholarship in the same round.",
+      "Offers come about six weeks after each closing date."
+    ]
   }
 ]

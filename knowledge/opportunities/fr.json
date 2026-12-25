@@ -65,8 +65,9 @@
       "note": "For foreign nationals."
     },
     "deadline": {
-      "status": "unknown",
-      "text": "You must first be admitted to a master's before the university's internal date, which we could not confirm."
+      "status": "estimated",
+      "date": "2027-03-25",
+      "text": "The 2027 date is not published. In 2026, programme coordinators chose candidates by 25 March, and the form closed on 31 March."
     },
     "stipend": {
       "min": 10000,

@@ -45,13 +45,33 @@
         "title": "2026 call summary",
         "kind": "secondary",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-Call-Document.pdf",
+        "title": "Higher Education Authority: 2026 call document",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
     "stipend": {
       "min": 10000,
       "currency": "EUR",
       "per": "year"
-    }
+    },
+    "requirements": [
+      "Your origin is outside the EU, EEA, Switzerland and the UK",
+      "An offer for a full-time master's, postgraduate diploma or PhD in Ireland of at least one year",
+      "No earlier award from this programme",
+      "Not a citizen of Russia or Belarus"
+    ],
+    "documents": [
+      "An offer letter or email from the Irish institution. A conditional offer is accepted"
+    ],
+    "steps": [
+      "Apply to an Irish institution early, because you need the offer first.",
+      "Watch the page of the Higher Education Authority from January for the 2027 call.",
+      "Submit the online form with your offer."
+    ]
   },
   {
     "id": "ucd-global-excellence",

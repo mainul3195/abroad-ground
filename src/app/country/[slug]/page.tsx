@@ -107,6 +107,7 @@ export default async function CountryPage({ params }: Props) {
             <VisaPause host={code} />
             <CurrencySelect />
           </div>
+          {code === "FR" && <p className="mb-6 max-w-[65ch]"><Link className="link font-semibold" href="/guides/france-tuition-fees">France tuition fees for non-EU students</Link>: who still pays the lower rate, and how to ask for a waiver.</p>}
           <dl className="border-b-[1.5px] border-line">
             {facts.tuition.length > 0 && (
               <Fact term="Tuition">

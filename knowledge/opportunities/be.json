@@ -109,8 +109,9 @@
       ]
     },
     "deadline": {
-      "status": "unknown",
-      "text": "We could not confirm the closing date. Check the page."
+      "status": "estimated",
+      "date": "2027-02-15",
+      "text": "Two scholarship sites give 15 February 2027. The official page did not open for us, so confirm it there."
     },
     "url": "https://www.kuleuven.be/scholarships/year/2027-2028/science-leuven-scholarship",
     "summary": "For international master's programmes in the Faculty of Science.",
@@ -120,6 +121,12 @@
         "title": "KU Leuven: Science@Leuven 2027-2028",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.scholars4dev.com/3222/science-scholarships-for-international-students-at-ku-leuven/",
+        "title": "Scholars4Dev: Science@Leuven scholarships",
+        "kind": "secondary",
+        "checked": "2026-12-25"
       }
     ],
     "stipend": {
@@ -129,6 +136,15 @@
     },
     "fields": [
       "Science"
+    ],
+    "requirements": [
+      "A bachelor's degree from outside Belgium, and no master's or PhD yet",
+      "No earlier study or work at KU Leuven",
+      "Excellent results and very good English"
+    ],
+    "steps": [
+      "Apply for an English-taught master's at the Faculty of Science.",
+      "Apply for the scholarship separately before the closing date."
     ]
   },
   {

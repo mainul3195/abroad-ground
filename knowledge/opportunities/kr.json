@@ -144,16 +144,20 @@
       }
     ],
     "stipend": {
-      "min": 9600000,
+      "min": 15000000,
       "currency": "KRW",
       "per": "year",
-      "max": 14040000,
-      "note": "Minimum for master's and PhD"
+      "max": 22000000,
+      "note": "Minimum for a master's and for a PhD on the DGIST scholarship"
     },
     "fields": [
       "Science",
       "Engineering",
       "Technology"
+    ],
+    "steps": [
+      "Apply for the graduate programme. Admission includes the scholarship, with no extra form.",
+      "Ask the department which of the two scholarships it offers, because fees and allowances differ."
     ]
   }
 ]

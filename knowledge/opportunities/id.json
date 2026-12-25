@@ -30,7 +30,7 @@
     },
     "deadline": {
       "status": "unknown",
-      "text": "We could not confirm the 2027 dates. Ask the Indonesian embassy."
+      "text": "The 2027 dates are not published yet. Ask the Indonesian embassy early, because you need its letter."
     },
     "url": "https://knb.kemdiktisaintek.go.id/",
     "summary": "Degrees at Indonesian universities after a language year.",
@@ -40,7 +40,31 @@
         "title": "Bahamas foreign ministry notice",
         "kind": "secondary",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://utp.ac.pa/sites/default/files/knb_scholarship_guidelines_2026_-_master_degree.pdf",
+        "title": "KNB Scholarship guidelines 2026, copy on a university site",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
+    ],
+    "requirements": [
+      "Up to 21 years old for a bachelor's, 35 for a master's and 40 for a PhD, in the 2026 rules",
+      "English: IELTS 5.5 for a bachelor's, 6.0 for a master's or PhD, or an equal test",
+      "Not already holding a degree at the level you apply for"
+    ],
+    "documents": [
+      "Passport that is valid for at least two more years",
+      "Letter from the Indonesian embassy in your country",
+      "Letters from your employer and your last school",
+      "Legalised certificates and transcripts",
+      "Medical report",
+      "A video of up to 5 minutes about you and your choice"
+    ],
+    "steps": [
+      "Ask the Indonesian embassy in your home country for the recommendation letter.",
+      "Choose a university and programme in the KNB online system.",
+      "Upload your documents and the link to your video."
     ]
   }
 ]

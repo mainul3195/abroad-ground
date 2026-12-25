@@ -4,7 +4,6 @@
   "summary": "State universities with low fees and a full government scholarship open to all nationalities.",
   "portal": "https://www.studyinturkiye.gov.tr/",
   "gaps": [
-    "Work rights during study",
     "Living costs"
   ],
   "sources": [
@@ -13,6 +12,12 @@
       "title": "European Commission: study in Türkiye",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://iso.metu.edu.tr/en/node/261",
+      "title": "Middle East Technical University: work permits for students",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -35,5 +40,7 @@
         "note": "Some guides quote higher fees, especially for medicine"
       }
     }
-  ]
+  ],
+  "workRights": "You need a work permit, and the employer applies for it. Bachelor's students can get one after their first year, for part-time jobs only. Graduate students can apply from their first year.",
+  "postStudy": "Graduates can apply within six months for a one-year residence permit to look for work."
 }

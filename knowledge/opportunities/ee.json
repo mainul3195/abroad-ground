@@ -37,6 +37,15 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
+    ],
+    "requirements": [
+      "An admission to an Estonian university for the year",
+      "Citizenship of a country on the programme's list",
+      "For a bachelor's, a field about Estonian language and culture"
+    ],
+    "steps": [
+      "Get your admission confirmation.",
+      "Send the form in the yearly period. In 2026 it was 1 April to 1 May."
     ]
   }
 ]

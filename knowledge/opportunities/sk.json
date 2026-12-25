@@ -73,7 +73,8 @@
     },
     "deadline": {
       "status": "estimated",
-      "text": "The 2026/2027 deadline was 30 April 2026. Expect a similar date in 2027."
+      "date": "2027-04-30",
+      "text": "Calls closed on 30 April and 31 October in 2026. Expect similar dates in 2027."
     },
     "url": "https://www.scholarships.sk/",
     "summary": "Funded semesters and research visits at Slovak universities.",

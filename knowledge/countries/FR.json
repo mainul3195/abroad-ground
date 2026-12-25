@@ -1,7 +1,7 @@
 {
   "code": "FR",
   "tier": 1,
-  "summary": "Low public tuition, even at the higher rate for non-EU students, and PhD fees of about €400 a year for everyone.",
+  "summary": "Non-EU students pay €2,902 a year for a public bachelor's and €3,950 for a master's. Waivers were common, but a rule of May 2026 limits them. PhD fees are about €400 for everyone.",
   "portal": "https://www.campusfrance.org/en",
   "tuition": [
     {
@@ -58,6 +58,18 @@
     {
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319?lang=en",
       "title": "Service-Public: Job search or business creation card",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18927?lang=en",
+      "title": "Service-Public: fees for non-European students",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.enseignementsup-recherche.gouv.fr/fr/faq-droits-d-inscription-differencies-pour-les-etudiants-extra-communautaires-103043",
+      "title": "French ministry: questions about fees for non-EU students",
       "kind": "official",
       "checked": "2026-12-25"
     }

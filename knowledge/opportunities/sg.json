@@ -76,6 +76,12 @@
         "title": "Singapore Institute of Technology: SINGA",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://hust.edu.vn/uploads/sys/cooperation/2024_10/singa-brochure_11-oct-2024.pdf",
+        "title": "A*STAR: SINGA brochure 2024, copy on a university site",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
     "stipend": {
@@ -89,6 +95,16 @@
       "Science",
       "Engineering",
       "Biomedical sciences"
+    ],
+    "requirements": [
+      "First time studying in Singapore",
+      "Excellent results in science, engineering or computing",
+      "Good written and spoken English",
+      "Strong academic references"
+    ],
+    "steps": [
+      "Choose a PhD project at A*STAR or a partner university.",
+      "Apply online by 1 June for January, or by 1 December for August."
     ]
   },
   {

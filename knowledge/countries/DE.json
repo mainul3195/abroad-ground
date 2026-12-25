@@ -4,7 +4,6 @@
   "summary": "Most public universities charge no tuition, only a semester contribution. Baden-Württemberg charges non-EU students €1,500 a semester.",
   "portal": "https://www.study-in-germany.de/en/",
   "gaps": [
-    "Post-study rules",
     "Living costs"
   ],
   "sources": [
@@ -25,6 +24,12 @@
       "title": "Make it in Germany: Study and Work",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-germany_en",
+      "title": "EU Immigration Portal: student in Germany",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -43,5 +48,6 @@
     "per": "month",
     "note": "€11,904 a year in a blocked account; may change in 2027"
   },
-  "workRights": "Up to 140 full days or 280 half days a year. The other option is 20 hours a week in term, with no limit in the semester break."
+  "workRights": "Up to 140 full days or 280 half days a year. The other option is 20 hours a week in term, with no limit in the semester break.",
+  "postStudy": "You can stay for up to 18 months to look for a job that fits your degree."
 }

@@ -348,7 +348,20 @@
         "checked": "2026-12-24"
       }
     ],
-    "universityId": "linkoping-university"
+    "universityId": "linkoping-university",
+    "requirements": [
+      "Linköping is your first choice at universityadmissions.se, and you are admitted to it in the first round",
+      "A GPA of at least 3.5 out of 4, or an equal result. Linköping gives 75% in India and 80 to 85% in China as examples",
+      "You have to pay tuition fees in Sweden"
+    ],
+    "documents": [
+      "No extra documents"
+    ],
+    "steps": [
+      "Apply for the master's at universityadmissions.se by 15 January 2027 and rank Linköping first.",
+      "Wait for the admission result at the end of March.",
+      "Fill in the scholarship form between 1 and 5 April 2027."
+    ]
   },
   {
     "id": "umea-scholarship",
@@ -411,6 +424,7 @@
       "SE"
     ],
     "levels": [
+      "bachelor",
       "master"
     ],
     "funding": "tuition",
@@ -428,17 +442,159 @@
       "note": "For students from outside the EU, EEA and Switzerland who pay tuition."
     },
     "deadline": {
-      "status": "unknown",
-      "text": "We could not confirm the 2027 dates."
+      "status": "confirmed",
+      "date": "2027-01-15",
+      "text": "Apply for your programme by 15 January 2027, with the fee and documents by 1 February. Eligible applicants then get an email around 10 February."
     },
-    "url": "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students",
-    "summary": "A tuition waiver for fee-paying master's students.",
+    "url": "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/axel-adler-scholarship",
+    "summary": "A tuition waiver for fee-paying students, one for each master's and each eligible bachelor's programme.",
     "sources": [
       {
         "url": "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students",
         "title": "University of Gothenburg: scholarships",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/axel-adler-scholarship",
+        "title": "University of Gothenburg: Axel Adler Scholarship 2027",
+        "kind": "official",
+        "checked": "2026-12-25"
+      }
+    ],
+    "requirements": [
+      "The Gothenburg programme is your first choice",
+      "It is taught on campus",
+      "You have to pay tuition fees in Sweden"
+    ],
+    "documents": [
+      "A CV and a motivation letter, typed into the scholarship form. You cannot upload files"
+    ],
+    "steps": [
+      "Apply at universityadmissions.se by 15 January 2027.",
+      "Pay the application fee and send your documents by 1 February 2027.",
+      "Fill in the scholarship form from the link in the email around 10 February."
+    ]
+  },
+  {
+    "id": "si-pioneering-women-stem",
+    "name": "SI Scholarship: Pioneering Women in STEM",
+    "provider": "Swedish Institute",
+    "type": "government",
+    "hosts": [
+      "SE"
+    ],
+    "levels": [
+      "master"
+    ],
+    "fields": [
+      "STEM"
+    ],
+    "funding": "full",
+    "covers": [
+      "Full tuition",
+      "SEK 12,000 a month",
+      "Travel grant of SEK 15,000"
+    ],
+    "stipend": {
+      "min": 12000,
+      "currency": "SEK",
+      "per": "month"
+    },
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "BD",
+        "ID",
+        "KE",
+        "MY",
+        "NG",
+        "PH",
+        "RW",
+        "ZA",
+        "TH",
+        "VN"
+      ],
+      "note": "For women. You do not need to live in your country when you apply."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-02-24",
+      "text": "Two steps: apply for the master's by 15 January 2027, then for the scholarship from 8 to 24 February 2027 (closes 14:59 CET)."
+    },
+    "requirements": [
+      "At least 3,000 hours of work experience before February 2027, from up to three employers",
+      "Leadership experience from work, a business or civil society",
+      "Have to pay tuition fees in Sweden",
+      "No earlier SI study scholarship and no Swedish degree"
+    ],
+    "steps": [
+      "Apply for an eligible STEM master's at universityadmissions.se by 15 January 2027, and pay the fee.",
+      "Get your work experience certified on the form from the Swedish Institute.",
+      "Apply for the scholarship between 8 and 24 February 2027. Results come on 22 April."
+    ],
+    "url": "https://si.se/?p=48592",
+    "summary": "Full funding for women from ten countries in Africa and Asia who want a science or technology master's in Sweden.",
+    "sources": [
+      {
+        "url": "https://si.se/?p=48592",
+        "title": "Swedish Institute: Pioneering Women in STEM",
+        "kind": "official",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "gothenburg-malmsten",
+    "name": "Richard C. Malmsten Memorial Foundation Scholarship",
+    "provider": "University of Gothenburg",
+    "type": "university",
+    "hosts": [
+      "SE"
+    ],
+    "levels": [
+      "master"
+    ],
+    "fields": [
+      "Business and economics"
+    ],
+    "funding": "partial",
+    "covers": [
+      "SEK 100,000 off a two-year master's",
+      "SEK 50,000 off the one-year finance master's"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CH"
+      ],
+      "excludeRegions": [
+        "EEA"
+      ],
+      "note": "For students who have to pay tuition in Sweden."
+    },
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-03-17",
+      "text": "Applications open on 1 February and close on 17 March 2027."
+    },
+    "requirements": [
+      "An application for a master's at the School of Business, Economics and Law",
+      "A GMAT score or a motivation application",
+      "No other award from the Swedish Institute or the University of Gothenburg"
+    ],
+    "steps": [
+      "Apply for the master's at universityadmissions.se by 15 January 2027.",
+      "Apply for the scholarship between 1 February and 17 March 2027."
+    ],
+    "url": "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/scholarships-for-students-at-the-school-of-business-economics-and-law",
+    "summary": "Part of the tuition fee for business, economics, finance and logistics master's in Gothenburg.",
+    "sources": [
+      {
+        "url": "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/scholarships-for-students-at-the-school-of-business-economics-and-law",
+        "title": "University of Gothenburg: Malmsten scholarship 2027",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ]
   }

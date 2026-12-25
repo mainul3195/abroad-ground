@@ -5,8 +5,7 @@
   "portal": "https://studyin.gov.cz/",
   "gaps": [
     "Living costs",
-    "Funds you must show",
-    "Work rights"
+    "Funds you must show"
   ],
   "sources": [
     {
@@ -14,6 +13,12 @@
       "title": "Study.eu: tuition fees in Europe",
       "kind": "secondary",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-czechia_en",
+      "title": "EU Immigration Portal: student in Czechia",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -35,5 +40,7 @@
         "note": "Estimate; varies by university"
       }
     }
-  ]
+  ],
+  "workRights": "You can work without a work permit while your study visa or permit is valid.",
+  "postStudy": "Graduates have free access to the job market. You still need a residence permit to stay."
 }

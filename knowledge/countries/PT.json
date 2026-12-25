@@ -25,7 +25,14 @@
       "title": "University of Lisbon: science faculty fees",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-portugal_en",
+      "title": "EU Immigration Portal: student in Portugal",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
-  "intakes": []
+  "intakes": [],
+  "postStudy": "You can work or start a business after your studies, once you get the right residence permit."
 }

@@ -54,7 +54,11 @@
       "master"
     ],
     "funding": "full",
-    "covers": [],
+    "covers": [
+      "Tuition",
+      "Accommodation",
+      "Travel"
+    ],
     "eligibility": {
       "mode": "listed",
       "countries": [
@@ -83,7 +87,7 @@
     },
     "deadline": {
       "status": "unknown",
-      "text": "We could not confirm the next window."
+      "text": "The official page shows no dates for the next round. About one student per country is chosen each year."
     },
     "url": "https://www.ashinaga.org/en/our-work/ashinaga-africa-initiative/apply-to-the-aai/",
     "summary": "Funded master's study in France for French-speaking African orphans with strong results.",
@@ -96,9 +100,23 @@
       }
     ],
     "requirements": [
+      "Lost one or both parents",
+      "A finished bachelor's degree, or in the last year of one",
       "Fluent French",
-      "Average above 14 out of 20 at school-leaving level",
-      "No means to pay for the degree"
+      "Average above 14 out of 20 in the baccalauréat, or above 75% in the state exam",
+      "No means to pay for a master's in France, and no dependants"
+    ],
+    "documents": [
+      "Passport or identity card, and a photo",
+      "Birth certificate",
+      "Death certificate of the parent, or another official document that proves it",
+      "Baccalauréat certificate with marks",
+      "University enrolment and transcripts"
+    ],
+    "steps": [
+      "Apply online on the Ashinaga page. It is free, and nobody should ask you for money.",
+      "If you are selected, attend an interview with your original documents.",
+      "Join online orientation from October to December."
     ]
   },
   {

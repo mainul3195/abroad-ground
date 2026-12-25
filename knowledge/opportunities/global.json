@@ -247,7 +247,7 @@
   },
   {
     "id": "isdb-scholarships",
-    "name": "Islamic Development Bank Scholarships",
+    "name": "Islamic Development Bank Scholarships for Member Countries",
     "provider": "Islamic Development Bank",
     "type": "multilateral",
     "hosts": "ANY",
@@ -258,31 +258,54 @@
       "research"
     ],
     "funding": "varies",
-    "covers": [],
+    "covers": [
+      "Tuition",
+      "Monthly stipend",
+      "Medical care",
+      "Return flights if you study abroad"
+    ],
     "eligibility": {
       "mode": "check",
       "regions": [
         "OIC"
       ],
-      "note": "For citizens of member countries, and for Muslim communities in non-member countries. Each programme has its own country list."
+      "note": "Bachelor's, diploma and master's awards are for the 20 least developed member countries. PhD and postdoctoral awards are for all member countries, through your institution."
     },
     "deadline": {
-      "status": "unknown",
-      "text": "Applications for 2027-2028 are open. The page does not show the closing date in the part we could read."
+      "status": "estimated",
+      "date": "2027-01-08",
+      "text": "Open now for 2027-2028. Other scholarship sites report 8 January 2027 as the last day. The bank's own page shows no date, so apply early."
     },
     "url": "https://www.isdb.org/scholarships",
-    "summary": "Four programmes, from technical diplomas to postdoctoral research.",
+    "summary": "From diplomas to postdoctoral research. The diploma and bachelor's award is an interest-free loan that you repay after graduation.",
     "sources": [
       {
         "url": "https://www.isdb.org/scholarships",
         "title": "IsDB Scholarship Programs 2027-2028",
         "kind": "official",
         "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.isdb.org/scholarships/scholarship-programs",
+        "title": "IsDB: programme booklets 2027-2028",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.opportunitiesforafricans.com/islamic-development-bank-isdb-undergraduate-masters-phd-scholarship-programme-2027-2028/",
+        "title": "Opportunities for Africans: IsDB closing date",
+        "kind": "secondary",
+        "checked": "2026-12-25"
       }
     ],
     "steps": [
       "Choose the programme for your level: diploma, bachelor's, master's or PhD.",
       "Apply through the link on the bank's scholarship page."
+    ],
+    "requirements": [
+      "Diploma or bachelor's: up to 24 years old and in financial need",
+      "Master's: up to 30 years old, with a science degree, work experience and an admission",
+      "PhD: up to 35 years old, with a master's, two years of experience and a nomination from your institution"
     ]
   },
   {
@@ -475,6 +498,91 @@
       "Physics",
       "Computer science",
       "Mathematics"
+    ]
+  },
+  {
+    "id": "isdb-muslim-communities",
+    "name": "IsDB Scholarship for Muslim Communities in Non-Member Countries",
+    "provider": "Islamic Development Bank",
+    "type": "multilateral",
+    "hosts": "ANY",
+    "levels": [
+      "bachelor"
+    ],
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Monthly stipend",
+      "Books and clothing allowance",
+      "Medical care",
+      "Return flights if you study abroad"
+    ],
+    "eligibility": {
+      "mode": "listed",
+      "countries": [
+        "AU",
+        "KH",
+        "PH",
+        "US",
+        "ET",
+        "FJ",
+        "HR",
+        "GH",
+        "IN",
+        "KE",
+        "LR",
+        "MK",
+        "ZM",
+        "MW",
+        "MU",
+        "MM",
+        "NA",
+        "NP",
+        "VN",
+        "RU",
+        "RW",
+        "SG",
+        "ZA",
+        "LK",
+        "TZ",
+        "TH",
+        "TT"
+      ],
+      "note": "For Muslim students in financial need from these countries."
+    },
+    "deadline": {
+      "status": "estimated",
+      "date": "2027-01-08",
+      "text": "Open now for 2027-2028. Other scholarship sites report 8 January 2027 as the last day. The bank's own page shows no date, so apply early."
+    },
+    "requirements": [
+      "Up to 24 years old",
+      "Finished secondary school with good grades in the main science subjects",
+      "Proof of the language your course is taught in"
+    ],
+    "documents": [
+      "School certificates, with certified English or French translations",
+      "A language certificate"
+    ],
+    "steps": [
+      "Read the programme booklet on the bank's page.",
+      "Apply through the online portal linked there."
+    ],
+    "url": "https://www.isdb.org/scholarships/scholarship-programs",
+    "summary": "Bachelor's funding for Muslim students from 27 countries that are not members of the bank.",
+    "sources": [
+      {
+        "url": "https://www.isdb.org/scholarships/scholarship-programs",
+        "title": "IsDB: programme booklet 2027-2028",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.opportunitiesforafricans.com/islamic-development-bank-isdb-undergraduate-masters-phd-scholarship-programme-2027-2028/",
+        "title": "Opportunities for Africans: IsDB closing date",
+        "kind": "secondary",
+        "checked": "2026-12-25"
+      }
     ]
   }
 ]

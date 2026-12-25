@@ -459,7 +459,15 @@
         "checked": "2026-12-24"
       }
     ],
-    "universityId": "australian-national-university"
+    "universityId": "australian-national-university",
+    "requirements": [
+      "An offer for an eligible ANU programme",
+      "No sponsor that pays part of your tuition",
+      "No earlier award of this scholarship at the same level"
+    ],
+    "steps": [
+      "Apply for admission. There is no scholarship form, because ANU considers every eligible applicant."
+    ]
   },
   {
     "id": "unsw-international-award",

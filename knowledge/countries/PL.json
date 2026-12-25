@@ -33,5 +33,11 @@
       }
     }
   ],
-  "workRights": "Students with a student visa or permit can work without a work permit. The EU portal gives no hour limit."
+  "workRights": "Students with a student visa or permit can work without a work permit. The EU portal gives no hour limit.",
+  "visaFee": {
+    "min": 80,
+    "currency": "EUR",
+    "per": "once",
+    "note": "National visa. A residence permit in Poland costs PLN 440 in total"
+  }
 }

@@ -36,7 +36,33 @@
         "title": "CSC Scholarship 2027 guide",
         "kind": "secondary",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.vub.be/sites/default/files/2025-12/2.General%20Requirements%20of%202026-2027%20Chinese%20Government%20Scholarship%20Application.pdf",
+        "title": "China Scholarship Council: general requirements 2026-2027, copy on a university site",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
+    ],
+    "requirements": [
+      "Under 25 with a high school diploma for a bachelor's",
+      "Under 35 with a bachelor's degree for a master's",
+      "Under 40 with a master's degree for a PhD",
+      "HSK level 4 for a master's or PhD taught in Chinese",
+      "CSCA exam score for a bachelor's"
+    ],
+    "documents": [
+      "Passport",
+      "Highest certificate and transcripts, with notarised translations",
+      "HSK, IELTS or TOEFL result, as the programme asks",
+      "Pre-admission letter from the university",
+      "Study plan or research proposal",
+      "Physical examination form and a police clearance, each no older than 6 months"
+    ],
+    "steps": [
+      "Check on campuschina.org which route is open for your country.",
+      "Contact universities and get a pre-admission letter.",
+      "Apply online, then send the documents to your embassy or university, not to the China Scholarship Council."
     ]
   },
   {

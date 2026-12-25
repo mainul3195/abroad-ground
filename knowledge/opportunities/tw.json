@@ -190,8 +190,9 @@
     ],
     "funding": "full",
     "covers": [
-      "Tuition support",
-      "Monthly allowance"
+      "Up to NTD 40,000 a semester for tuition",
+      "NTD 15,000 a month for a bachelor's",
+      "NTD 20,000 a month for a master's or PhD"
     ],
     "eligibility": {
       "mode": "check",
@@ -216,6 +217,12 @@
         "title": "Taipei Economic and Cultural Office, Prague",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://edu.law.moe.gov.tw/EngLawContent.aspx?id=20492&lan=E",
+        "title": "Taiwan Ministry of Education: scholarship rules",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
     "stipend": {
@@ -224,7 +231,17 @@
       "per": "month",
       "max": 20000,
       "note": "Undergraduate to graduate, 2026 rates"
-    }
+    },
+    "requirements": [
+      "At least a high school diploma, with excellent results",
+      "Not a citizen of Taiwan and not already studying for a degree there, unless you are in the final year",
+      "No earlier Taiwan Scholarship for a total of five years"
+    ],
+    "steps": [
+      "Find your Taiwan office abroad and read its own guide. Dates and forms differ by country.",
+      "Apply to that office for the scholarship.",
+      "Apply to the university yourself, before its own closing date."
+    ]
   },
   {
     "id": "huayu-enrichment",

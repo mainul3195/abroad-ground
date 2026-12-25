@@ -112,7 +112,9 @@
     ],
     "funding": "full",
     "covers": [
-      "Up to four years of funding"
+      "Salary costs for up to four years",
+      "Research costs",
+      "Doctoral tuition fees"
     ],
     "eligibility": {
       "mode": "open",
@@ -132,6 +134,17 @@
         "kind": "official",
         "checked": "2026-12-24"
       }
+    ],
+    "requirements": [
+      "Lived, worked or studied in Spain or Portugal for more than 12 months in the last three years",
+      "Not started a PhD yet, and no more than four years of research experience",
+      "A PhD at a different university from your bachelor's",
+      "An English certificate from the list in the rules"
+    ],
+    "steps": [
+      "Read the rules for participation on the official page.",
+      "Apply on the foundation's portal by 2 March 2027, 2pm in mainland Spain.",
+      "Shortlisted people hear on 28 May. Interviews are on 15 and 16 June 2027."
     ]
   }
 ]
