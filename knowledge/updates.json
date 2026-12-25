@@ -266,6 +266,13 @@
   ],
   "state": "read"
  },
+ "https://alumni.uq.edu.au/contact-magazine/sh/2022/10/purple-patch-where-find-uqs-best-locations-for-jacaranda-photos": {
+  "last": null,
+  "kind": "homepage",
+  "for": [
+   "scene-jacaranda"
+  ]
+ },
  "https://ambaddisabeba.esteri.it/en/?p=4403": {
   "last": null,
   "kind": "opportunity",
@@ -967,6 +974,13 @@
   ],
   "state": "by hand"
  },
+ "https://en.ilmatieteenlaitos.fi/auroras-in-finland": {
+  "last": null,
+  "kind": "homepage",
+  "for": [
+   "scene-aurora"
+  ]
+ },
  "https://en.interel.uoa.gr/fileadmin/depts/interel.uoa.gr/www/uploads/erasmus_en/2024-2025/Visa_and_Residence_Permit_Guide_for_students.pdf": {
   "last": "2026-12-25",
   "kind": "country",
@@ -1196,6 +1210,13 @@
   "kind": "country",
   "for": [
    "ID"
+  ]
+ },
+ "https://fabinet.up.ac.za/index.php/news-item?id=1650": {
+  "last": null,
+  "kind": "homepage",
+  "for": [
+   "scene-jacaranda"
   ]
  },
  "https://fgp.msu.ru/admission/eng": {
@@ -2265,6 +2286,13 @@
    "national-and-kapodistrian-university-of-athens"
   ]
  },
+ "https://mhnsw.au/stories/general/dream-tree-jacaranda-sydney-icon": {
+  "last": null,
+  "kind": "homepage",
+  "for": [
+   "scene-jacaranda"
+  ]
+ },
  "https://mofa.gov.bs/government-of-indonesia-knb-scholarship-2026-2027-applications-open/": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -2332,6 +2360,13 @@
    "2026-12-24",
    "amount 15000",
    "amount 7000"
+  ]
+ },
+ "https://newengland.com/seasons/fall/foliage/peak-fall-foliage-map/": {
+  "last": null,
+  "kind": "homepage",
+  "for": [
+   "scene-autumn"
   ]
  },
  "https://nomad.watch/visas/student-visas/austria-residence-permit-student": {
@@ -3869,6 +3904,13 @@
    "amount 93812"
   ]
  },
+ "https://vcbf.ca/": {
+  "last": null,
+  "kind": "homepage",
+  "for": [
+   "scene-cherry"
+  ]
+ },
  "https://victordibia.github.io/blog/post-grad-life-hongkong/": {
   "last": "2026-12-24",
   "kind": "comment",
@@ -3884,6 +3926,13 @@
    "VN"
   ]
  },
+ "https://view.asiae.co.kr/en/article/2021032110431141001": {
+  "last": null,
+  "kind": "homepage",
+  "for": [
+   "scene-cherry"
+  ]
+ },
  "https://vinuni.edu.vn/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -3897,6 +3946,20 @@
   "kind": "country",
   "for": [
    "MY"
+  ]
+ },
+ "https://visitreykjavik.is/northern-lights": {
+  "last": null,
+  "kind": "homepage",
+  "for": [
+   "scene-aurora"
+  ]
+ },
+ "https://visitumea.se/en/northenlightsguide-umea": {
+  "last": null,
+  "kind": "homepage",
+  "for": [
+   "scene-aurora"
   ]
  },
  "https://vistos.mne.gov.pt/en/national-visas/general-information/fees": {
@@ -4228,6 +4291,13 @@
   "kind": "tuition",
   "for": [
    "university-of-manchester"
+  ]
+ },
+ "https://www.almanac.com/fall-foliage-color-map-when-peak-foliage": {
+  "last": null,
+  "kind": "homepage",
+  "for": [
+   "scene-autumn"
   ]
  },
  "https://www.amherst.edu/": {
@@ -5110,6 +5180,13 @@
   "kind": "tuition",
   "for": [
    "dalhousie-university"
+  ]
+ },
+ "https://www.data.jma.go.jp/sakura/data/sakura003_06.html": {
+  "last": null,
+  "kind": "homepage",
+  "for": [
+   "scene-cherry"
   ]
  },
  "https://www.dcu.ie/students/financial-survival-university": {
@@ -6642,6 +6719,13 @@
    "amount 8000"
   ]
  },
+ "https://www.leideninternationalcentre.nl/get-advice/blogs/flower-fields-around-leiden": {
+  "last": null,
+  "kind": "homepage",
+  "for": [
+   "scene-tulip"
+  ]
+ },
  "https://www.lmu.de/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -7369,6 +7453,13 @@
    "amount 10050",
    "amount 26200",
    "amount 47800"
+  ]
+ },
+ "https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm": {
+  "last": null,
+  "kind": "homepage",
+  "for": [
+   "scene-cherry"
   ]
  },
  "https://www.nthu.edu.tw/": {
@@ -11460,6 +11551,13 @@
    "university-of-washington"
   ],
   "state": "read"
+ },
+ "https://www.washington.edu/cherryblossoms/": {
+  "last": null,
+  "kind": "homepage",
+  "for": [
+   "scene-cherry"
+  ]
  },
  "https://www.westminster.ac.uk/": {
   "last": "2026-12-24",

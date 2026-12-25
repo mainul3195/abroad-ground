@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { z } from "zod";
-import { Comment, Country, Opportunity, Rankings, University } from "../src/lib/schema";
+import { Climate, Comment, Country, Opportunity, Rankings, Scenes, University } from "../src/lib/schema";
 
 const root = path.join(import.meta.dirname, "..", "knowledge");
 let failures = 0;
@@ -51,6 +51,24 @@ if (!rankings.success) {
     }
   }
   counts.rankings = Object.keys(rankings.data.ranks).length;
+}
+const read = (file: string) => JSON.parse(fs.readFileSync(path.join(root, file), "utf8"));
+const climates = z.record(z.string(), Climate).safeParse(read("climate.json")), scenes = Scenes.safeParse(read("scenes.json"));
+for (const [file, result] of [["climate.json", climates], ["scenes.json", scenes]] as const) {
+  if (result.success) continue;
+  failures++;
+  console.error(`✗ ${file}\n${z.prettifyError(result.error)}`);
+}
+if (climates.success && scenes.success) {
+  const cities = new Set(fs.readdirSync(path.join(root, "universities")).filter((f) => f.endsWith(".json")).flatMap((f) => read(`universities/${f}`) as University[]).map((u) => `${u.country}/${u.city}`));
+  const problems = [
+    ...[...cities].filter((c) => !climates.data[c] || !scenes.data.lands[c]).map((c) => `${c} has no weather or land`),
+    ...scenes.data.special.flatMap((s) => s.cities).filter((c) => !cities.has(c)).map((c) => `scenes.json names a city without a university: ${c}`),
+    ...Object.entries(climates.data).filter(([, c]) => c.hi.some((h, i) => h < c.lo[i])).map(([c]) => `${c} has a high below its low`),
+  ];
+  failures += problems.length;
+  for (const p of problems) console.error(`✗ ${p}`);
+  counts.climates = Object.keys(climates.data).length;
 }
 for (const [label, id] of links) {
   if (!ids.has(`universities:${id}`)) {

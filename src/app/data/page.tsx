@@ -23,6 +23,10 @@ export default function DataPage() {
         <p>“Open to you” means the published rules include your nationality. “Check first” means the rules limit nationality and we could not confirm the full list. We match on nationality only, so age, grades, residence and language rules still apply.</p>
         <h2 className="mt-4 text-2xl">Student experiences</h2>
         <p>We summarise them in our own words, leave out names and link to the original. Many were published by scholarship providers, so they lean positive.</p>
+        <h2 className="mt-4 text-2xl">Weather</h2>
+        <p>Each university page shows the average year in its city, from daily records for 2001 to 2025. These data were obtained from the <a className="link" href="https://power.larc.nasa.gov/" target="_blank" rel="noreferrer">NASA Langley Research Center POWER project</a>, funded through the NASA Earth Science Division (Daily API, read in December 2026). We correct temperatures for the height of the city. Against official averages for 183 cities from the <a className="link" href="https://worldweather.wmo.int/" target="_blank" rel="noreferrer">World Meteorological Organization</a>, monthly averages differ by about 1°C. For ten cities with difficult terrain we use the official highs and lows instead.</p>
+        <p>We count seasons by temperature and rain, not by the calendar. The landscapes are our own drawings, not photos of the campus.</p>
+        <p>“Right now” asks <a className="link" href="https://open-meteo.com/" target="_blank" rel="noreferrer">Open-Meteo.com</a> (<a className="link" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>) for the weather in that city, and only after you press it. The request carries the position of the city, not yours. As with any website, that service can see your internet address.</p>
         <h2 className="mt-4 text-2xl">Exchange rates</h2>
         <p><a className="link" href={rates.source} target="_blank" rel="noreferrer">Rates by Exchange Rate API</a>, dated {rates.date.slice(5, 16)}. Conversions are estimates.</p>
         <h2 className="mt-4 text-2xl">Visitor counts</h2>

@@ -164,6 +164,35 @@
 .arrive { animation: arrive 480ms var(--ease); }
 @keyframes arrive { from { opacity: 0; transform: translateY(14px); } }
 
+/* A university's weather. The scene stays behind the page; the heading stands in it and the rest slides over it on a sheet. */
+.weather { position: relative; isolation: isolate; overflow-x: clip; --word: var(--ink); --glow: 255 255 255; }
+.weather[data-ink="light"] { --word: #fff; --glow: 8 14 28; }
+.weather-sky { position: fixed; inset: 0; z-index: -1; pointer-events: none; }
+.weather-sky canvas { width: 100%; height: 100%; opacity: 0; transition: opacity 900ms ease; }
+.weather-sky canvas[data-drawn="true"] { opacity: 1; }
+.weather-hero { display: flex; min-height: max(34rem, calc(100svh - 3.5rem)); padding-bottom: 1.5rem; }
+.weather-words { position: relative; max-width: 46rem; padding-bottom: 2rem; color: var(--word); transition: color 700ms ease; }
+/* Soft light behind the words keeps them readable on any sky. */
+.weather-words::before { content: ""; position: absolute; z-index: -1; inset: -6rem -8rem -2rem -12rem; background: radial-gradient(closest-side, rgb(var(--glow) / 0.42), rgb(var(--glow) / 0.3) 45%, rgb(var(--glow) / 0)); }
+.weather-words :is(.text-muted, .link) { color: inherit; }
+.weather-panel { border-radius: 1.25rem; padding: 1.1rem clamp(0.75rem, 2vw, 1.4rem) 0.75rem; background: rgb(255 255 255 / 0.8); backdrop-filter: blur(22px) saturate(170%); }
+.weather-panel .text-muted { color: #505157; }
+.weather-panel .segments { background: rgb(0 0 0 / 0.07); }
+.weather-pause { display: grid; place-items: center; width: 2.9rem; height: 2.9rem; flex: none; border-radius: 50%; background: rgb(0 0 0 / 0.07); }
+.weather-pause:hover { background: rgb(0 0 0 / 0.13); }
+.weather-year { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); margin-top: 0.6rem; }
+.weather-year button { display: grid; justify-items: center; gap: 0.25rem; padding: 0.4rem 0; border-radius: 0.8rem; font-size: 0.875rem; font-weight: 560; font-variant-numeric: tabular-nums; transition: background-color 180ms; }
+.weather-year button:hover { background: rgb(0 0 0 / 0.06); }
+.weather-year button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.weather-bar { position: relative; width: 0.6rem; height: 3.6rem; border-radius: 99px; background: rgb(0 0 0 / 0.08); }
+.weather-year [aria-pressed="true"] .weather-bar { background: rgb(255 255 255 / 0.25); }
+.weather-bar i { position: absolute; inset-inline: 0; bottom: calc(var(--from) * 100%); top: calc((1 - var(--to)) * 100%); min-height: 0.6rem; border-radius: 99px; background: var(--season); }
+.weather-sheet { max-width: 84rem; margin-inline: auto; background: var(--paper); border-radius: 1.25rem 1.25rem 0 0; padding-block: 2.5rem 5rem; }
+@media (min-width: 64rem) { .weather-sheet { width: calc(100% - 5rem); border-radius: 1.25rem; margin-bottom: 4rem; } }
+@media (max-width: 30rem) { .weather-year button { font-size: 0.75rem; } .weather-bar { height: 2.8rem; } }
+@media (max-height: 44rem) and (min-width: 64rem) { .weather-bar { height: 2.4rem; } }
+@media (prefers-reduced-transparency: reduce) { .weather-panel { background: #fff; backdrop-filter: none; } }
+
 /* The support card. It lands in a corner and leaves the page usable. */
 .landing-card { position: fixed; z-index: 40; right: 1rem; bottom: 1rem; width: min(25rem, calc(100vw - 2rem)); overflow: hidden; border-radius: 1.25rem; background: var(--surface); box-shadow: 0 0 0 1px rgb(0 0 0 / 0.06), 0 18px 50px rgb(0 0 0 / 0.2); animation: land 620ms var(--ease); }
 .landing-sky { background: linear-gradient(#0066cc, #4a9be0); }

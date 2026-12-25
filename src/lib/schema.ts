@@ -160,3 +160,41 @@ export type RankingId = (typeof RANKINGS)[number];
 export type University = z.infer<typeof University>;
 export type Country = z.infer<typeof Country>;
 export type Comment = z.infer<typeof Comment>;
+
+const Twelve = z.array(z.number()).length(12);
+/** An average year in one city, January first. Written by scripts/climate_build.py. */
+export const Climate = z.object({
+  lat: z.number().min(-90).max(90),
+  lon: z.number().min(-180).max(180),
+  height: z.number(),
+  /** Average daily high and low, °C. */
+  hi: Twelve,
+  lo: Twelve,
+  /** Millimetres of rain and melted snow. */
+  rain: Twelve,
+  /** Days with 2 mm or more. */
+  wet: Twelve,
+  /** Days with snowfall. */
+  snow: Twelve,
+  cloud: Twelve,
+  humid: Twelve,
+  wind: Twelve,
+  /** Highs and lows come from the city's own weather service through the WMO. */
+  wmo: z.boolean().optional(),
+});
+export type Climate = z.infer<typeof Climate>;
+
+export const Scenes = z.object({
+  /** The land around each city, chosen by hand. It only shapes the drawing. */
+  lands: z.record(z.string(), z.enum(["mountain", "hills", "plain", "coast", "desert", "tropic", "city"])),
+  /** Sights a city is known for, which weather figures cannot show. */
+  special: z.array(z.object({
+    cities: z.array(z.string()).min(1),
+    month: z.number().int().min(1).max(12),
+    scene: z.enum(["cherry", "tulip", "jacaranda", "aurora", "autumn"]),
+    text: z.string().min(1),
+    source: Source,
+  })),
+});
+export type Scenes = z.infer<typeof Scenes>;
+export type Sight = Scenes["special"][number];

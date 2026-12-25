@@ -1,8 +1,9 @@
 import "server-only";
 import fs from "node:fs";
 import path from "node:path";
+import { z } from "zod";
 import { buildLists } from "./lists";
-import { Comment, Country, Opportunity, Rankings, University } from "./schema";
+import { Climate, Comment, Country, Opportunity, Rankings, Scenes, University } from "./schema";
 
 const root = path.join(process.cwd(), "knowledge");
 
@@ -22,6 +23,14 @@ export const universities = load("universities", (v) => University.parse(v)).sor
 export const comments = load("comments", (v) => Comment.parse(v));
 
 export const rankings = Rankings.parse(JSON.parse(fs.readFileSync(path.join(root, "rankings.json"), "utf8")));
+
+const climates = z.record(z.string(), Climate).parse(JSON.parse(fs.readFileSync(path.join(root, "climate.json"), "utf8")));
+const scenes = Scenes.parse(JSON.parse(fs.readFileSync(path.join(root, "scenes.json"), "utf8")));
+/** The average year where a university stands, and how to draw it. The validate script makes sure every city has both. */
+export function weatherAt({ country, city }: University) {
+  const key = `${country}/${city}`;
+  return { climate: climates[key], land: scenes.lands[key], sight: scenes.special.find((s) => s.cities.includes(key)) };
+}
 
 const hosting = new Set(opportunities.flatMap((o) => (o.hosts === "ANY" ? [] : o.hosts)));
 const studied = new Set(universities.map((u) => u.country));

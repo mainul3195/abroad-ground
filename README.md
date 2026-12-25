@@ -37,6 +37,8 @@ python3 -I scripts/links.py       # finds dead source links (about a minute)
 | `knowledge/universities` | University directory, built by `scripts/universities.py` |
 | `knowledge/updates.json` | Update ledger: every source link, when it was last checked and what changed. Fills itself |
 | `knowledge/rankings.json` | World positions of the listed universities in four rankings, with each publisher's credit line |
+| `knowledge/climate.json` | Average year in each university city, built by `scripts/climate_fetch.py` and `scripts/climate_build.py` from NASA POWER |
+| `knowledge/scenes.json` | Land around each city, and famous sights such as cherry blossom, each with its source |
 | `knowledge/comments` | Student experiences, summarised in our own words with links |
 | `knowledge/guide` | Application advice, based on a higher-study guide that is not included in this repository |
 | `knowledge/rates.json` | Exchange rates from exchangerate-api.com, with their date |

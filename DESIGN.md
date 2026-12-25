@@ -35,8 +35,21 @@ then load it on a plane that takes off.
 - To add an item, add a stop, an entry in `ITEMS` and a panel in `Story.tsx`.
 - The tests check the order: nothing is packed before the case opens, the lid waits for the last item, and the plane waits for the case.
 
+## Weather scenes
+
+Each university page stands in a landscape that shows its weather.
+
+- `src/lib/climate.ts` turns monthly averages into seasons, a scene for each month and the month that represents the city. It is pure and tested.
+- `src/components/weather/look.ts` describes one moment as plain numbers and picks the sky and text colours from them.
+- `paint.ts` paints the land once. `shaders.ts` adds sky, clouds, haze and particles on every frame. `engine.ts` runs them and lowers the resolution on slow devices.
+- Text on the sky is dark or white, whichever reads better, with a soft glow behind it. The rest of the page sits on a plain sheet.
+- A famous sight needs a source in `scenes.json`. The drawing is never presented as a photo of the campus.
+- Lightning glows and fades, at most once in seven seconds. Nothing flashes.
+- Live weather loads only after a press.
+
 ## Always keep
 
 - With reduced motion on, the scenes change stop to stop without travel, and the globe stays whole.
 - Without WebGL, the story becomes plain sections and the globe becomes a flat map.
+- University pages show a still scene with reduced motion, and a plain coloured sky without WebGL. The moving scene can be paused.
 - Every 3D choice can also be made with a normal button or link.

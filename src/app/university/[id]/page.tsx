@@ -11,8 +11,11 @@ import { RelatedGuides } from "@/components/RelatedGuides";
 import { ShortAnswer } from "@/components/ShortAnswer";
 import { Sources } from "@/components/Sources";
 import { Support } from "@/components/Support";
+import { WeatherStage } from "@/components/weather/WeatherStage";
+import { YearWeather } from "@/components/weather/YearWeather";
 import { universityAnswer } from "@/lib/answers";
-import { awardLists, countryFacts, hasPage, opportunities, rankings, universities } from "@/lib/data";
+import { seasonCounts, SEASON } from "@/lib/climate";
+import { awardLists, countryFacts, hasPage, opportunities, rankings, universities, weatherAt } from "@/lib/data";
 import { formatMoney, isFree } from "@/lib/format";
 import { after } from "@/lib/lists";
 import { isHostedBy } from "@/lib/match";
@@ -37,7 +40,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!u) return {};
   const [ranks, awards] = [ranksOf(u), awardsAt(u).length];
   const topics = [u.tuition && "fees", awards && "scholarships", ranks.length && "ranking"].filter(Boolean);
-  const long = `${u.name}: ${topics.join(", ")}`;
+  // Weather joins the title only where it fits.
+  const title = (words: unknown[]) => `${u.name}: ${words.join(", ")}`;
+  const long = title(title([...topics, "weather"]).length <= 60 ? [...topics, "weather"] : topics);
   return {
     title: pageTitle(long.length <= 65 ? long : u.name),
     description: describe(
@@ -45,6 +50,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       u.tuition && (isFree(u.tuition) ? "No tuition fees." : `Tuition, for example ${formatMoney(u.tuition)}.`),
       awards > 0 && `${plural(awards, "scholarship")}.`,
       ranks[0] && `${ranks[0].name} rank ${ranks[0].rank}.`,
+      `Weather: ${seasonCounts(weatherAt(u).climate).slice(0, 2).map((s) => `${plural(s.months, "month")} of ${SEASON[s.season].name.toLowerCase()}`).join(", ")}.`,
       "With official sources and professors by topic.",
     ),
     ...(hasPage(u) && sharePicture(`university-${u.id}`, u.name)),
@@ -63,24 +69,33 @@ export default async function UniversityPage({ params }: Props) {
   const ranks = ranksOf(u);
   const national = opportunities.filter((o) => o.status === "active" && o.hosts !== "ANY" && isHostedBy(o, u.country) && o.type !== "university" && !o.universityId).slice(0, 8);
   const lists = awardLists.filter((l) => l.kind === "country" && l.code === u.country);
+  const weather = weatherAt(u), city = u.city.split(",")[0];
   const nearby = after(universities.filter((x) => x.country === u.country && hasPage(x)), u, 12);
 
   return (
-    <article className="wrap pt-6">
-      <Breadcrumbs trail={[{ name: `Study in ${country}`, path: `/country/${place.slug}/` }, { name: u.name, path: `/university/${u.id}/` }]} />
+    <article>
       <JsonLd data={{ "@context": "https://schema.org", "@type": "CollegeOrUniversity", name: u.name, url: u.url, mainEntityOfPage: `${SITE}/university/${u.id}/`, address: { "@type": "PostalAddress", addressLocality: u.city, addressCountry: u.country } }} />
-      <header className="mt-4">
-        <p className="text-lg text-muted"><span aria-hidden>{flag(u.country)}</span> {where(u)}</p>
-        <h1 className="mt-1 max-w-[24ch] text-[clamp(2rem,5vw,3.6rem)]">{u.name}</h1>
-        {u.note && <p className="mt-4 max-w-[62ch] text-lg">{u.note}</p>}
-        <ShortAnswer text={universityAnswer(u, awards, ranks[0])} name={u.name} path={`/university/${u.id}/`} sources={u.sources} />
-        <div className="mt-6 flex flex-wrap gap-2">
-          <a className="btn btn-main" href={u.url} target="_blank" rel="noreferrer">Official website</a>
-          {u.openalex && <Link className="btn btn-quiet" href={`/professors?at=${u.openalex}`}>Find professors here</Link>}
-        </div>
-      </header>
+      <WeatherStage
+        city={city} {...weather}
+        heading={
+          <>
+            <Breadcrumbs trail={[{ name: `Study in ${country}`, path: `/country/${place.slug}/` }, { name: u.name, path: `/university/${u.id}/` }]} />
+            <p className="mt-6 text-lg font-medium"><span aria-hidden>{flag(u.country)}</span> {where(u)}</p>
+            <h1 className="mt-1 max-w-[20ch] text-[clamp(2.1rem,5vw,3.9rem)]">{u.name}</h1>
+            <div className="mt-6 flex flex-wrap gap-2">
+              <a className="btn btn-main" href={u.url} target="_blank" rel="noreferrer">Official website</a>
+              {u.openalex && <Link className="btn btn-quiet" href={`/professors?at=${u.openalex}`}>Find professors here</Link>}
+            </div>
+          </>
+        }
+      >
+      <div className="wrap">
+      {u.note && <p className="max-w-[62ch] text-lg">{u.note}</p>}
+      <ShortAnswer text={universityAnswer(u, awards, ranks[0])} name={u.name} path={`/university/${u.id}/`} sources={u.sources} />
 
-      <section className="mt-12 max-w-[62rem]">
+      <YearWeather city={city} climate={weather.climate} sight={weather.sight} />
+
+      <section className="mt-14 max-w-[62rem]">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-3"><h2 className="text-2xl">Costs for international students</h2><CurrencySelect /></div>
         <dl className="border-b-[1.5px] border-line">
           <Fact term="Tuition">{u.tuition ? <><MoneyText money={u.tuition} /><span className="block text-sm text-muted">Courses differ, so check the page for yours.</span></> : <span className="text-muted">We have not confirmed fees yet. See the official website.</span>}</Fact>
@@ -133,6 +148,8 @@ export default async function UniversityPage({ params }: Props) {
       {lists.length > 0 && <section className="mt-14"><h2 className="mb-4 text-2xl">Scholarship lists for {country}</h2><ListLinks lists={lists} /></section>}
       <section className="mt-14"><h2 className="mb-4 text-2xl">Before you apply</h2><RelatedGuides ids={["email-a-professor", "cost-to-study-abroad"]} /></section>
       <div className="mt-14"><Support /></div>
+      </div>
+      </WeatherStage>
     </article>
   );
 }

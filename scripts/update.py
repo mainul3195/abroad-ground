@@ -50,6 +50,8 @@ def collect():
     for c in records("comments"): add(c["source"]["url"], "comment", c["id"], c["source"]["checked"])
     for g in json.loads((ROOT / "guide" / "no-ielts.json").read_text())["rules"]:
         for s in g["sources"]: add(s["url"], "opportunity", "guide-" + g["id"], s["checked"])
+    for v in json.loads((ROOT / "scenes.json").read_text())["special"]:
+        add(v["source"]["url"], "homepage", "scene-" + v["scene"], v["source"]["checked"])
     r = json.loads((ROOT / "rankings.json").read_text())
     for s in r["sources"]: add(s["url"], "ranking", "ranking-" + s["id"], r["checked"])
     return links
