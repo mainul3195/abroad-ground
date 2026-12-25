@@ -15,7 +15,6 @@
     }
   ],
   "gaps": [
-    "Living costs",
     "Visa fee",
     "Funds you must show",
     "Work rights"
@@ -26,7 +25,26 @@
       "title": "Gadjah Mada University: tuition for foreign applicants",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://partnership.itb.ac.id/accommodation-and-living-costs/",
+      "title": "ITB accommodation and living costs",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://international.binus.ac.id/2026/06/03/student-living-cost-simulation-in-jakarta-senayan-vs-bsd-vs-kemanggisan/",
+      "title": "BINUS living costs in Jakarta 2026",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
-  "intakes": []
+  "intakes": [],
+  "living": {
+    "min": 3000000,
+    "max": 6000000,
+    "currency": "IDR",
+    "per": "month",
+    "note": "Bandung, with rent. Central Jakarta is about 7,600,000"
+  }
 }

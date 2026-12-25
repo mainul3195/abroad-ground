@@ -135,6 +135,13 @@
   "state": "read",
   "facts": []
  },
+ "https://admissions.kaust.edu.sa/about-kaust/cost-of-living": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "SA"
+  ]
+ },
  "https://admissions.ktu.edu/bachelor/": {
   "last": null,
   "kind": "tuition",
@@ -354,6 +361,13 @@
    "american-university-of-central-asia"
   ],
   "state": "read"
+ },
+ "https://austral.edu.ar/wp-content/uploads/2026/08/Factsheet-March-July-2027-Universidad-Austral.pdf": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "AR"
+  ]
  },
  "https://australiaawardsbangladesh.org/khin-won-nu/": {
   "last": "2026-12-24",
@@ -1678,6 +1692,13 @@
    "nanjing-university"
   ]
  },
+ "https://ibs.iscte-iul.pt/assets/files/2024/12/19/ISCTE_PLISBOA07_FactSheet_2025.pdf": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "PT"
+  ]
+ },
  "https://iisc.ac.in/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -1844,6 +1865,13 @@
   "kind": "tuition",
   "for": [
    "technion-israel-institute-of-technology"
+  ]
+ },
+ "https://international.binus.ac.id/2026/06/03/student-living-cost-simulation-in-jakarta-senayan-vs-bsd-vs-kemanggisan/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "ID"
   ]
  },
  "https://international.join-tsinghua.edu.cn/Admission1/Fees.htm": {
@@ -2044,6 +2072,13 @@
    "amount 6947"
   ]
  },
+ "https://leverageedu.com/learn/cost-of-living-in-oman": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "OM"
+  ]
+ },
  "https://liu.se/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -2073,6 +2108,13 @@
   "kind": "tuition",
   "for": [
    "linkoping-university"
+  ]
+ },
+ "https://lkyspp.nus.edu.sg/graduate-admissions/fees-and-funding": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "SG"
   ]
  },
  "https://lums.edu.pk/": {
@@ -2471,6 +2513,13 @@
   ],
   "state": "read",
   "facts": []
+ },
+ "https://partnership.itb.ac.id/accommodation-and-living-costs/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "ID"
+  ]
  },
  "https://pau-au.africa/fileadmin/Calls_for_Scholarships/2026_call_eng.pdf": {
   "last": null,
@@ -3110,6 +3159,13 @@
    "amount 700"
   ]
  },
+ "https://studyinlatvia.lv/survival-guide/cost-of-living-in-latvia": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "LV"
+  ]
+ },
  "https://studyinmexico.tec.mx/en/faq": {
   "last": null,
   "kind": "tuition",
@@ -3322,6 +3378,13 @@
    "amount 5000",
    "amount 54000",
    "amount 60000"
+  ]
+ },
+ "https://ubd.edu.bn/admission/undergraduate/undergraduate-why-ubd/undergraduate-living-in-brunei": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "BN"
   ]
  },
  "https://uchile.cl/": {
@@ -5375,6 +5438,13 @@
    "comenius-university"
   ]
  },
+ "https://www.fm.usp.br/fmusp/visa-e-outros-documentos-faq/duvidas-frequentes-": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "BR"
+  ]
+ },
  "https://www.freiheit.org/scholarships": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -6412,6 +6482,13 @@
   ],
   "state": "read"
  },
+ "https://www.lu.lv/en/admissions/exchange-studies/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "LV"
+  ]
+ },
  "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/business-administration-en/": {
   "last": null,
   "kind": "tuition",
@@ -7167,6 +7244,13 @@
    "amount 9500"
   ]
  },
+ "https://www.ntu.edu.sg/orientation/international-student-resources/readying-yourself": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "SG"
+  ]
+ },
  "https://www.ntu.edu.tw/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -7827,6 +7911,13 @@
    "amount 83520"
   ]
  },
+ "https://www.rmit.edu.vn/study-at-rmit/international-students/living-in-vietnam": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "VN"
+  ]
+ },
  "https://www.roc-taiwan.org/cz_cs/post/5500.html": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -8315,6 +8406,13 @@
   "kind": "tuition",
   "for": [
    "warsaw-university-of-technology"
+  ]
+ },
+ "https://www.study-abroad.org/blog/eg-costs-guide/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "EG"
   ]
  },
  "https://www.study-abroad.org/blog/hu-student-visa-guide/": {

@@ -4,7 +4,6 @@
   "summary": "Public universities do not charge tuition. Places are competitive and teaching is mostly in Portuguese.",
   "portal": "https://www.gov.br/mre/en/subjects/culture-and-education/educational-themes/study-opportunities-for-international-applicants",
   "gaps": [
-    "Living costs",
     "Work rights",
     "Visa fee"
   ],
@@ -14,6 +13,12 @@
       "title": "Times Higher Education: studying in Brazil",
       "kind": "secondary",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.fm.usp.br/fmusp/visa-e-outros-documentos-faq/duvidas-frequentes-",
+      "title": "USP Faculty of Medicine: frequent questions",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -26,5 +31,11 @@
       }
     }
   ],
-  "language": "Portuguese"
+  "language": "Portuguese",
+  "living": {
+    "min": 3300,
+    "currency": "BRL",
+    "per": "month",
+    "note": "One person in São Paulo city. Smaller cities cost less"
+  }
 }

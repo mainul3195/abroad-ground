@@ -16,7 +16,6 @@
   "gaps": [
     "Visa fee",
     "Funds you must show",
-    "Living costs",
     "Work rights"
   ],
   "sources": [
@@ -31,8 +30,21 @@
       "title": "EU Immigration Portal: student in Portugal",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://ibs.iscte-iul.pt/assets/files/2024/12/19/ISCTE_PLISBOA07_FactSheet_2025.pdf",
+      "title": "Iscte fact sheet 2025",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "intakes": [],
-  "postStudy": "You can work or start a business after your studies, once you get the right residence permit."
+  "postStudy": "You can work or start a business after your studies, once you get the right residence permit.",
+  "living": {
+    "min": 800,
+    "max": 1000,
+    "currency": "EUR",
+    "per": "month",
+    "note": "Basic costs in Lisbon, with housing at 400 to 600. Smaller cities cost less"
+  }
 }

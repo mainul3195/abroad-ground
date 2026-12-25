@@ -21,9 +21,7 @@
     "note": "From January 2026"
   },
   "postStudy": "Four months after graduation. Master's and doctoral graduates can ask for nine more to look for work.",
-  "gaps": [
-    "Living costs: official pages disagree"
-  ],
+  "gaps": [],
   "sources": [
     {
       "url": "https://www.studyinlatvia.lv/admission/fees-costs/tuition-fees",
@@ -48,8 +46,27 @@
       "title": "EU Immigration Portal: student in Latvia",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.lu.lv/en/admissions/exchange-studies/",
+      "title": "University of Latvia: exchange studies",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://studyinlatvia.lv/survival-guide/cost-of-living-in-latvia",
+      "title": "Study in Latvia: cost of living",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "intakes": [],
-  "workRights": "Up to 20 hours a week in term and 40 in the holidays. Master's and PhD students can work up to 40."
+  "workRights": "Up to 20 hours a week in term and 40 in the holidays. Master's and PhD students can work up to 40.",
+  "living": {
+    "min": 610,
+    "max": 860,
+    "currency": "EUR",
+    "per": "month",
+    "note": "University of Latvia estimate, with rent. The national study site says 700 to 800"
+  }
 }

@@ -4,7 +4,6 @@
   "summary": "A few government-linked institutions and a full government scholarship.",
   "portal": "https://ubd.edu.bn/",
   "gaps": [
-    "Living costs",
     "Work rights",
     "Visa details"
   ],
@@ -14,6 +13,12 @@
       "title": "UBD undergraduate fees",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://ubd.edu.bn/admission/undergraduate/undergraduate-why-ubd/undergraduate-living-in-brunei",
+      "title": "University of Brunei Darussalam: living in Brunei",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -27,5 +32,11 @@
         "note": "2026-27 intake, non-laboratory to laboratory courses"
       }
     }
-  ]
+  ],
+  "living": {
+    "min": 500,
+    "currency": "BND",
+    "per": "month",
+    "note": "What the University of Brunei Darussalam tells students to set aside"
+  }
 }

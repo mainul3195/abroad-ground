@@ -5,7 +5,6 @@
   "portal": "https://www.argentina.gob.ar/educacion",
   "gaps": [
     "Tuition for non-residents: ask the university",
-    "Living costs",
     "Work rights"
   ],
   "sources": [
@@ -14,7 +13,19 @@
       "title": "QS Insights: Argentina's universities",
       "kind": "secondary",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://austral.edu.ar/wp-content/uploads/2026/08/Factsheet-March-July-2027-Universidad-Austral.pdf",
+      "title": "Universidad Austral fact sheet 2027",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
-  "language": "Spanish"
+  "language": "Spanish",
+  "living": {
+    "min": 900,
+    "currency": "USD",
+    "per": "month",
+    "note": "Homestay near Buenos Aires with all meals, 2027. Transport and personal costs are extra"
+  }
 }

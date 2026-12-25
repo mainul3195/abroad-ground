@@ -4,7 +4,6 @@
   "summary": "Funded graduate study at KAUST and other universities, and a national application platform.",
   "portal": "https://studyinsaudi.moe.gov.sa/",
   "gaps": [
-    "Living costs",
     "Work rights",
     "Visa details"
   ],
@@ -20,6 +19,12 @@
       "title": "KFUPM undergraduate scholarships",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://admissions.kaust.edu.sa/about-kaust/cost-of-living",
+      "title": "KAUST cost of living",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -32,5 +37,11 @@
         "note": "Bachelor's, students who are not Saudi. Scholarships can lower it"
       }
     }
-  ]
+  ],
+  "living": {
+    "min": 1320,
+    "currency": "USD",
+    "per": "month",
+    "note": "Average from a student survey at KAUST. Many scholarships include housing"
+  }
 }

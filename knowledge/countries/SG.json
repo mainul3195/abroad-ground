@@ -30,6 +30,18 @@
       "title": "Immigration and Checkpoints Authority: Student's Pass",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://lkyspp.nus.edu.sg/graduate-admissions/fees-and-funding",
+      "title": "NUS Lee Kuan Yew School: cost of living",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.ntu.edu.sg/orientation/international-student-resources/readying-yourself",
+      "title": "NTU: costs for international students",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "postStudy": "International students who take the MOE Tuition Grant must work for a Singapore entity for three years after graduating.",
@@ -51,5 +63,12 @@
     "currency": "SGD",
     "per": "once",
     "note": "Student's Pass processing fee; other charges follow when it is issued"
+  },
+  "living": {
+    "min": 2020,
+    "max": 2925,
+    "currency": "SGD",
+    "per": "month",
+    "note": "With off-campus rent. NTU gives 1,300 to 1,600 without housing"
   }
 }

@@ -3,7 +3,6 @@
   "tier": 2,
   "summary": "Low fees, with a growing number of English-taught programmes.",
   "gaps": [
-    "Living costs",
     "Work rights",
     "Visa fee"
   ],
@@ -13,6 +12,12 @@
       "title": "Cost of studying in Thailand, Vietnam and China",
       "kind": "secondary",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.rmit.edu.vn/study-at-rmit/international-students/living-in-vietnam",
+      "title": "RMIT Vietnam: living in Vietnam",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -26,5 +31,12 @@
         "note": "Estimate"
       }
     }
-  ]
+  ],
+  "living": {
+    "min": 600,
+    "max": 1000,
+    "currency": "USD",
+    "per": "month",
+    "note": "Hanoi and Ho Chi Minh City, with rent"
+  }
 }

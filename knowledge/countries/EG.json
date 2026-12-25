@@ -4,7 +4,6 @@
   "summary": "Low public fees, Arabic- and English-taught degrees, and a national application platform.",
   "portal": "https://study-in-egypt.gov.eg/",
   "gaps": [
-    "Living costs",
     "Work rights",
     "Visa details"
   ],
@@ -20,6 +19,12 @@
       "title": "Enterprise: Egypt's higher education exports",
       "kind": "secondary",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.study-abroad.org/blog/eg-costs-guide/",
+      "title": "Cost of studying in Egypt 2026",
+      "kind": "secondary",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -33,5 +38,12 @@
         "note": "Medicine is at the higher end; reported by the press"
       }
     }
-  ]
+  ],
+  "living": {
+    "min": 8000,
+    "max": 15000,
+    "currency": "EGP",
+    "per": "month",
+    "note": "Cairo, from a secondary guide. Prices change fast"
+  }
 }

@@ -14,7 +14,6 @@
     }
   ],
   "gaps": [
-    "Living costs",
     "Visa fee",
     "Work rights"
   ],
@@ -26,5 +25,11 @@
       "checked": "2026-12-24"
     }
   ],
-  "intakes": []
+  "intakes": [],
+  "living": {
+    "min": 393,
+    "currency": "USD",
+    "per": "month",
+    "note": "On campus at Nazarbayev University: dorm, meals and small costs. Our sum"
+  }
 }
