@@ -1355,8 +1355,20 @@
         "title": "University of Innsbruck website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.uibk.ac.at/en/admission-department/admission/tuition-fee-and-financial-support/",
+        "title": "Innsbruck tuition fee",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 726.72,
+      "currency": "EUR",
+      "per": "semester",
+      "note": "Most non-EU students. The small student union fee is extra"
+    },
     "openalex": "I190249584"
   },
   {
@@ -1512,8 +1524,20 @@
         "title": "University of Bergen website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www4.uib.no/en/faculty-of-fine-art-music-and-design/studies-at-the-faculty-of-fine-art-music-and-design/admissions-masters-programme-in-design",
+        "title": "Bergen design and music admissions",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 401704,
+      "currency": "NOK",
+      "per": "year",
+      "note": "Music master's, non-EU, 2027/28. Other programmes set their own fee"
+    },
     "openalex": "I4432739"
   },
   {
@@ -1923,8 +1947,27 @@
         "title": "Autonomous University of Madrid website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.uam.es/uam/media/doc/1606965874673/precios-para-estudiantes-extranjeros---ea.pdf",
+        "title": "UAM prices for foreign students",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.uam.es/uam/en/master-universitario-relaciones-internacionales-estudios-africanos",
+        "title": "UAM International Relations and African Studies master's",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 6822.6,
+      "max": 8186.4,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Bachelor's, first enrolment, non-EU students without residence. Sciences are highest"
+    },
     "openalex": "I63634437"
   },
   {
@@ -2012,8 +2055,21 @@
         "title": "University of Coimbra website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.uc.pt/en/academic-services/tuition-fee/international/26-27-tuition-fee/",
+        "title": "Coimbra tuition for international students 2026/27",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 7000,
+      "max": 18000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Bachelor's and integrated master's, international students, 2026/27. Medicine is 18,000"
+    },
     "openalex": "I76903346"
   },
   {
@@ -2157,8 +2213,20 @@
         "title": "Tallinn University of Technology website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://taltech.ee/en/masters-programmes/e-governance-technologies-and-services",
+        "title": "TalTech E-Governance master's",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 7000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "E-Governance master's, non-EU"
+    },
     "openalex": "I111112146"
   },
   {
@@ -2224,8 +2292,27 @@
         "title": "National and Kapodistrian University of Athens website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://baag.uoa.gr/",
+        "title": "Athens BA in Ancient Greece",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://medicen.uoa.gr/tuition-fees/",
+        "title": "Athens medicine in English: fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 6000,
+      "max": 17000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "In English: archaeology bachelor's, non-EU only, and medicine for 2027-28"
+    },
     "openalex": "I200777214"
   },
   {
@@ -2256,8 +2343,27 @@
         "title": "Comenius University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.fm.uniba.sk/en/study/",
+        "title": "Comenius Faculty of Management: study",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.flaw.uniba.sk/en/study/study-programmes/masters-programmes/law-in-english/masters-degree-programme-in-english/",
+        "title": "Comenius law master's in English",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 1990,
+      "max": 4999,
+      "currency": "EUR",
+      "per": "year",
+      "note": "In English: management bachelor's and law master's"
+    },
     "openalex": "I74788687"
   },
   {
@@ -2272,8 +2378,27 @@
         "title": "University of Ljubljana website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.ef.uni-lj.si/en/study/bachelors-programmes/solnina-in-cenik",
+        "title": "Ljubljana School of Economics fees",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.fri.uni-lj.si/en/study-programme/computer-and-information-science-0",
+        "title": "Ljubljana Computer and Information Science",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 3400,
+      "max": 11000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Economics bachelor's to computer science. Students from some countries, such as Serbia, are exempt"
+    },
     "openalex": "I153976015"
   },
   {
@@ -2788,8 +2913,21 @@
         "title": "Universiti Putra Malaysia website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+        "title": "UPM international tuition fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 10000,
+      "max": 14000,
+      "currency": "MYR",
+      "per": "semester",
+      "note": "Most bachelor's, international students. Physics costs less, veterinary medicine 20,100"
+    },
     "openalex": "I130343225"
   },
   {
@@ -2896,8 +3034,20 @@
         "title": "Asian Institute of Technology website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://ait.ac.th/tuition-and-fees/",
+        "title": "AIT tuition and fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 768000,
+      "currency": "THB",
+      "per": "programme",
+      "note": "Two-year master's, 48 credits. Registration and other fees are extra"
+    },
     "openalex": "I38538140"
   },
   {
@@ -2973,8 +3123,26 @@
         "title": "Indian Institute of Science website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://oir.iisc.ac.in/index.php/bachelor-of-technology-b-tech-program-2026-2027/",
+        "title": "IISc BTech for international students",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://btech-ug.iisc.ac.in/admissions/fee-structure",
+        "title": "IISc BTech fee structure",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 200000,
+      "currency": "INR",
+      "per": "year",
+      "note": "BTech. International students pay the general rate. Other fees are extra"
+    },
     "openalex": "I59270414"
   },
   {
@@ -3077,7 +3245,7 @@
       "min": 1557200,
       "currency": "PKR",
       "per": "year",
-      "note": "Computer science, first year, 2026-27. Other fees are extra"
+      "note": "Computer science, first year, 2026-27. Other fees are extra. The page gives no separate rate for international students"
     },
     "openalex": "I207789805"
   },
@@ -3138,8 +3306,21 @@
         "title": "Boğaziçi University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://mediastore.cc.bogazici.edu.tr/web/userfiles/files/T121621-tuition_fees_for_international_undergraduate_and_graduate_students_2026-2027_intake(1).pdf",
+        "title": "Boğaziçi tuition fees 2026-2027",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 4000,
+      "max": 5000,
+      "currency": "USD",
+      "per": "semester",
+      "note": "International students starting in 2026-2027. Engineering and science are at the top"
+    },
     "openalex": "I4405392"
   },
   {
@@ -3186,8 +3367,20 @@
         "title": "King Fahd University of Petroleum and Minerals website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://ses.kfupm.edu.sa/scholarships",
+        "title": "KFUPM undergraduate scholarships",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 20000,
+      "currency": "SAR",
+      "per": "year",
+      "note": "Bachelor's, students who are not Saudi. Scholarships can lower it"
+    },
     "openalex": "I134085113"
   },
   {
@@ -3262,8 +3455,20 @@
         "title": "United Arab Emirates University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.uaeu.ac.ae/en/dvcsae/student_account_office/program-and-housing-rates-international-students-undergraduate-students.shtml",
+        "title": "UAEU undergraduate programme rates",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 79830,
+      "currency": "AED",
+      "per": "year",
+      "note": "Bachelor's, 2026/27. Our sum for 30 credits at AED 2,661"
+    },
     "openalex": "I201726411"
   },
   {
@@ -3463,8 +3668,21 @@
         "title": "University of Cape Town website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.uct.ac.za/sites/default/files/media/documents/uct_ac_za/49/2026-fees-booklet.pdf",
+        "title": "UCT fees booklet 2026",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 142380,
+      "max": 193910,
+      "currency": "ZAR",
+      "per": "year",
+      "note": "First-year bachelor's, 2026. Our sum with the R80,400 term fee for students from outside Africa. SADC students pay less"
+    },
     "openalex": "I157614274"
   },
   {
@@ -3620,8 +3838,26 @@
         "title": "University of São Paulo website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www5.usp.br/english/education/undergraduate/",
+        "title": "USP undergraduate courses",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://en.esalq.usp.br/graduate/international-students",
+        "title": "USP ESALQ: international graduate students",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 0,
+      "currency": "BRL",
+      "per": "year",
+      "note": "No tuition for degree courses. Most teaching is in Portuguese"
+    },
     "openalex": "I17974374"
   },
   {
@@ -3728,8 +3964,21 @@
         "title": "University of Chile website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://uchile.cl/admision-y-matriculas/aranceles-y-credito/aranceles/estudiantes-nuevos",
+        "title": "Universidad de Chile fees 2027",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 3875100,
+      "max": 10604500,
+      "currency": "CLP",
+      "per": "year",
+      "note": "Bachelor's, new students, 2027. A yearly enrolment charge of 227,400 is extra"
+    },
     "openalex": "I69737025"
   },
   {
@@ -3817,8 +4066,20 @@
         "title": "ADA University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.ada.edu.az/en/admission/tuition-costs",
+        "title": "ADA University tuition and costs",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 6500,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, students who are not citizens. It includes a 1,500 student fee"
+    },
     "openalex": "I308136634"
   },
   {
@@ -3833,8 +4094,27 @@
         "title": "Lomonosov Moscow State University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://fgp.msu.ru/admission/eng",
+        "title": "Moscow State: global studies admission",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://soil.msu.ru/eng/admissions",
+        "title": "Moscow State: soil science admission",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 586130,
+      "max": 623920,
+      "currency": "RUB",
+      "per": "year",
+      "note": "Bachelor's, 2026/27, in global studies and soil science. Each faculty sets its own fee"
+    },
     "openalex": "I19880235"
   },
   {
@@ -3951,8 +4231,27 @@
         "title": "University of Zagreb website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.fer.unizg.hr/en/studies",
+        "title": "Zagreb Electrical Engineering and Computing: studies",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.unizg.hr/fileadmin/rektorat/Studiji_studiranje/Studiji/Studiranje/studiji_na_engleskom/2025_26__Study_in_english_e_izdanje.pdf",
+        "title": "Zagreb study programmes in English 2025/26",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 5574,
+      "max": 12000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "In English. Engineering bachelor's, our sum for 60 credits, and medicine at the 2025/26 rate"
+    },
     "openalex": "I181343428"
   },
   {
@@ -4040,8 +4339,20 @@
         "title": "University of the South Pacific website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.usp.ac.fj/handbookandcalendar2026/2026-fees-schedule/international-student-tuition-fees-2026/",
+        "title": "USP international student fees 2026",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 18000,
+      "currency": "FJD",
+      "per": "year",
+      "note": "Bachelor's, 2026, students from outside the member countries"
+    },
     "openalex": "I44666525"
   },
   {
@@ -5153,8 +5464,20 @@
         "title": "Université de Montréal website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://admission.umontreal.ca/programmes/baccalaureat-en-etudes-internationales/",
+        "title": "Université de Montréal: International Studies bachelor's",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 15386.4,
+      "currency": "CAD",
+      "per": "semester",
+      "note": "International Studies bachelor's, 15 credits, 2025-26. French citizens and French-speaking Belgians pay less"
+    },
     "openalex": "I70931966"
   },
   {
@@ -5864,8 +6187,20 @@
         "title": "University of Liège website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.enseignement.uliege.be/cms/c_17654509/en/registration-fees",
+        "title": "Liège registration fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 5369,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Full fee for non-EU students. Some countries are exempt from the extra part"
+    },
     "openalex": "I157674565"
   },
   {
@@ -5880,8 +6215,20 @@
         "title": "University of Lausanne website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.unil.ch/files/live/sites/unil/files/02-universite/0212-cadres-legal-reglementaire/textes-leg/3-ens/dir3-2-taxes-delais.pdf",
+        "title": "Lausanne directive on fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 580,
+      "currency": "CHF",
+      "per": "semester",
+      "note": "Bachelor's and master's: 500 course fee plus 80 semester fee"
+    },
     "openalex": "I97565354"
   },
   {
@@ -5896,8 +6243,20 @@
         "title": "University of Graz website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://studienabteilung.uni-graz.at/en/tuition-fee/degree-programme-students/international-degree-students/",
+        "title": "Graz tuition for international degree students",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 726.72,
+      "currency": "EUR",
+      "per": "semester",
+      "note": "Most non-EU students. The small student union fee is extra"
+    },
     "openalex": "I15766117"
   },
   {
@@ -5969,8 +6328,27 @@
         "title": "University of Trento website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://corsi.unitn.it/sites/cds/files/2025-12/call-admission-dicam-dii-26-27_eng.pdf",
+        "title": "Trento engineering master's call 2026/27",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-glam-26-27.pdf",
+        "title": "Trento GLAM master's call 2026/27",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 3000,
+      "max": 10000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Highest fee for non-EU students abroad, by master's, 2026/27. A good application score lowers it"
+    },
     "openalex": "I193223587"
   },
   {
@@ -6137,8 +6515,20 @@
         "title": "Umeå University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.umu.se/en/umea-institute-of-design/education/programmes/tuition-fees/",
+        "title": "Umeå Institute of Design tuition fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 321300,
+      "currency": "SEK",
+      "per": "year",
+      "note": "Design master's, non-EU. Other programmes set their own fee"
+    },
     "openalex": "I90267481"
   },
   {
@@ -6304,8 +6694,21 @@
         "title": "AGH University of Krakow website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.international.agh.edu.pl/en/studies/fees",
+        "title": "AGH fees for international students",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 1250,
+      "max": 3000,
+      "currency": "EUR",
+      "per": "semester",
+      "note": "Bachelor's in English, 2026/27. Master's go up to 3,500"
+    },
     "openalex": "I686019"
   },
   {
@@ -6676,8 +7079,21 @@
         "title": "University of Science and Technology of China website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://en.ustc.edu.cn/info/1058/1129.htm",
+        "title": "USTC tuition and fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 30000,
+      "max": 35000,
+      "currency": "CNY",
+      "per": "year",
+      "note": "Master's and PhD. The page dates from 2020, so check before you apply"
+    },
     "openalex": "I126520041"
   },
   {
@@ -6810,8 +7226,21 @@
         "title": "Bandung Institute of Technology website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://stei.itb.ac.id/en/program-sarjana-internasional/",
+        "title": "ITB international undergraduate programme",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 29000000,
+      "max": 30000000,
+      "currency": "IDR",
+      "per": "semester",
+      "note": "International bachelor's in electrical engineering and computing. A development fee is extra"
+    },
     "openalex": "I134635517"
   },
   {
@@ -6871,8 +7300,20 @@
         "title": "Ateneo de Manila University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.ateneo.edu/college/tuition-fees",
+        "title": "Ateneo undergraduate tuition and fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 110691,
+      "currency": "PHP",
+      "per": "semester",
+      "note": "Bachelor's estimate for 20 units, 2027-28. Other fees and an international student fee are extra"
+    },
     "openalex": "I19722"
   },
   {
@@ -6887,8 +7328,21 @@
         "title": "Indian Institute of Technology Madras website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://research.iitm.ac.in/documents/JUL---NOV-2026-Scholars.pdf",
+        "title": "IIT Madras fees for research scholars 2026",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 75000,
+      "max": 150000,
+      "currency": "INR",
+      "per": "semester",
+      "note": "MS and PhD, foreign students, 2026-27. SAARC countries pay the lower rate. Other fees are extra"
+    },
     "openalex": "I24676775"
   },
   {
@@ -6903,8 +7357,20 @@
         "title": "National University of Sciences and Technology website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://nust.edu.pk/admissions/fee-structure/undergraduate-financial-matters/",
+        "title": "NUST undergraduate fees",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 5400,
+      "currency": "USD",
+      "per": "year",
+      "note": "All bachelor's programmes, international students"
+    },
     "openalex": "I929597975"
   },
   {
@@ -7157,8 +7623,21 @@
         "title": "Kenyatta University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.ku.ac.ke/bachelors-programmes-list/",
+        "title": "Kenyatta University bachelor's programmes",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 180606,
+      "max": 279072,
+      "currency": "KES",
+      "per": "year",
+      "note": "Arts education and most science bachelor's, for students from outside East Africa"
+    },
     "openalex": "I153975220"
   },
   {
@@ -7173,8 +7652,21 @@
         "title": "Kwame Nkrumah University of Science and Technology website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.knust.edu.gh/sites/default/files/2026-09/UNDERGRADUATES%20-%20INTERNATIONAL%20FRESHERS.pdf",
+        "title": "KNUST fees for international freshers 2026/27",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 2975,
+      "max": 5950,
+      "currency": "USD",
+      "per": "year",
+      "note": "Bachelor's, international, first year, 2026/27, provisional. Other charges of about 1,455 are extra"
+    },
     "openalex": "I28046988"
   },
   {
@@ -7189,8 +7681,21 @@
         "title": "University of Dar es Salaam website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.udsm.ac.tz/sites/default/files/2026-08/Admission_booklet_2026_undergraduate.pdf",
+        "title": "UDSM undergraduate admission booklet 2026/27",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 5565000,
+      "max": 15030000,
+      "currency": "TZS",
+      "per": "year",
+      "note": "Bachelor's, students who are not Tanzanian, 2026/27. Medicine is highest"
+    },
     "openalex": "I182078086"
   },
   {
@@ -7477,8 +7982,27 @@
         "title": "University of Novi Sad website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.pmf.uns.ac.rs/wp-content/uploads/upis/konkurs-oi-en-2-rok.pdf",
+        "title": "Novi Sad Faculty of Sciences enrolment 2026/27",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www3.mf.uns.ac.rs/En/Admission.php",
+        "title": "Novi Sad Faculty of Medicine admission",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
+    "tuition": {
+      "min": 2000,
+      "max": 7000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "2026/27. Many science bachelor's are 2,000, medicine is 7,000"
+    },
     "openalex": "I170726198"
   },
   {

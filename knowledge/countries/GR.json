@@ -3,7 +3,18 @@
   "tier": 2,
   "summary": "A national portal lists the English-taught degrees at Greek public universities.",
   "portal": "https://studyingreece.edu.gr/",
-  "tuition": [],
+  "tuition": [
+    {
+      "label": "University of Athens, archaeology and medicine in English",
+      "amount": {
+        "min": 6000,
+        "max": 17000,
+        "currency": "EUR",
+        "per": "year",
+        "note": "In English: archaeology bachelor's, non-EU only, and medicine for 2027-28"
+      }
+    }
+  ],
   "visaFee": {
     "min": 90,
     "currency": "EUR",
@@ -11,7 +22,6 @@
     "note": "Long-stay study visa"
   },
   "gaps": [
-    "Tuition",
     "Funds you must show: official pages disagree"
   ],
   "sources": [
@@ -30,6 +40,18 @@
     {
       "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/greece",
       "title": "European Commission: Study in Greece",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://baag.uoa.gr/",
+      "title": "Athens BA in Ancient Greece",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://medicen.uoa.gr/tuition-fees/",
+      "title": "Athens medicine in English: fees",
       "kind": "official",
       "checked": "2026-12-25"
     }

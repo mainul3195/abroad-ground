@@ -99,6 +99,13 @@
    "amount 90574"
   ]
  },
+ "https://admission.umontreal.ca/programmes/baccalaureat-en-etudes-internationales/": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "universite-de-montreal"
+  ]
+ },
  "https://admission.usm.my/images/00uginternational/fee_2025/UNDERGRADUATE_INTERNATIONAL_TUITION_FEES_PER_SEMESTER.pdf": {
   "last": null,
   "kind": "country",
@@ -230,6 +237,13 @@
   ],
   "state": "by hand"
  },
+ "https://ait.ac.th/tuition-and-fees/": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "asian-institute-of-technology"
+  ]
+ },
  "https://ajuntament.barcelona.cat/novaciutadania/sites/default/files/documents/altres-permisos-residencia-faqs-es.pdf": {
   "last": null,
   "kind": "country",
@@ -349,6 +363,14 @@
   ],
   "state": "read"
  },
+ "https://baag.uoa.gr/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "GR",
+   "national-and-kapodistrian-university-of-athens"
+  ]
+ },
  "https://bg.ac.rs/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -389,6 +411,20 @@
   ],
   "state": "read",
   "facts": []
+ },
+ "https://btech-ug.iisc.ac.in/admissions/fee-structure": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "indian-institute-of-science"
+  ]
+ },
+ "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "universiti-putra-malaysia"
+  ]
  },
  "https://calendar.ucalgary.ca/pages/b15b7e973a234197aded0daf61f34b9a": {
   "last": null,
@@ -528,6 +564,20 @@
   ],
   "state": "read",
   "facts": []
+ },
+ "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-glam-26-27.pdf": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-trento"
+  ]
+ },
+ "https://corsi.unitn.it/sites/cds/files/2025-12/call-admission-dicam-dii-26-27_eng.pdf": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-trento"
+  ]
  },
  "https://costofliving.studyaustralia.gov.au/": {
   "last": null,
@@ -867,6 +917,13 @@
    "MY"
   ]
  },
+ "https://en.esalq.usp.br/graduate/international-students": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-sao-paulo"
+  ]
+ },
  "https://en.huji.ac.il/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -993,6 +1050,13 @@
   ],
   "state": "read"
  },
+ "https://en.ustc.edu.cn/info/1058/1129.htm": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-science-and-technology-of-china"
+  ]
+ },
  "https://en.uw.edu.pl/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -1083,6 +1147,13 @@
   "facts": [
    "amount 12000",
    "amount 13500"
+  ]
+ },
+ "https://fgp.msu.ru/admission/eng": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "lomonosov-moscow-state-university"
   ]
  },
  "https://financialaid.nd.edu/apply-or-renew/international-students/": {
@@ -2081,6 +2152,21 @@
   ],
   "state": "read"
  },
+ "https://mediastore.cc.bogazici.edu.tr/web/userfiles/files/T121621-tuition_fees_for_international_undergraduate_and_graduate_students_2026-2027_intake(1).pdf": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "bogazici-university"
+  ]
+ },
+ "https://medicen.uoa.gr/tuition-fees/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "GR",
+   "national-and-kapodistrian-university-of-athens"
+  ]
+ },
  "https://mofa.gov.bs/government-of-indonesia-knb-scholarship-2026-2027-applications-open/": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -2221,6 +2307,13 @@
   ],
   "state": "read"
  },
+ "https://nust.edu.pk/admissions/fee-structure/undergraduate-financial-matters/": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "national-university-of-sciences-and-technology"
+  ]
+ },
  "https://nuu.uz/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -2297,6 +2390,13 @@
   "state": "read",
   "facts": [
    "amount 3580000"
+  ]
+ },
+ "https://oir.iisc.ac.in/index.php/bachelor-of-technology-b-tech-program-2026-2027/": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "indian-institute-of-science"
   ]
  },
  "https://open.leidenranking.com/ranking/2026/list": {
@@ -2616,6 +2716,13 @@
    "amount 38900"
   ]
  },
+ "https://research.iitm.ac.in/documents/JUL---NOV-2026-Scholars.pdf": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "indian-institute-of-technology-madras"
+  ]
+ },
  "https://robertsonscholars.org/domestic-students/": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -2736,6 +2843,14 @@
    "amount 75187"
   ]
  },
+ "https://ses.kfupm.edu.sa/scholarships": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "SA",
+   "king-fahd-university-of-petroleum-and-minerals"
+  ]
+ },
  "https://sgs.upm.edu.my/financial_assistance_scholarships/scholarship_financial_assistance_upm/international_graduate_student_scholarship_igss-1402": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -2788,6 +2903,13 @@
   ],
   "state": "by hand"
  },
+ "https://soil.msu.ru/eng/admissions": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "lomonosov-moscow-state-university"
+  ]
+ },
  "https://sta.uwi.edu/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -2795,6 +2917,20 @@
    "university-of-the-west-indies-st-augustine"
   ],
   "state": "read"
+ },
+ "https://stei.itb.ac.id/en/program-sarjana-internasional/": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "bandung-institute-of-technology"
+  ]
+ },
+ "https://studienabteilung.uni-graz.at/en/tuition-fee/degree-programme-students/international-degree-students/": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-graz"
+  ]
  },
  "https://studies.ku.dk/masters/tuition-fees--scholarships/scholarships--loans-at-ucph/danish-government-scholarships/": {
   "last": "2026-12-24",
@@ -3039,6 +3175,13 @@
   ],
   "state": "read"
  },
+ "https://taltech.ee/en/masters-programmes/e-governance-technologies-and-services": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "tallinn-university-of-technology"
+  ]
+ },
  "https://tbsgraduates.net/?p=30255": {
   "last": "2026-12-24",
   "kind": "comment",
@@ -3188,6 +3331,13 @@
    "university-of-chile"
   ],
   "state": "read"
+ },
+ "https://uchile.cl/admision-y-matriculas/aranceles-y-credito/aranceles/estudiantes-nuevos": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-chile"
+  ]
  },
  "https://uclouvain.be/en/enrolment/registration-fee-amount": {
   "last": null,
@@ -3827,6 +3977,13 @@
   ],
   "state": "read"
  },
+ "https://www.ada.edu.az/en/admission/tuition-costs": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "ada-university"
+  ]
+ },
  "https://www.ada.edu.az/en/admission/undergraduate": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -3959,6 +4116,13 @@
    "ateneo-de-manila-university"
   ],
   "state": "read"
+ },
+ "https://www.ateneo.edu/college/tuition-fees": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "ateneo-de-manila-university"
+  ]
  },
  "https://www.au.dk/": {
   "last": "2026-12-24",
@@ -5012,6 +5176,13 @@
   "state": "read",
   "facts": []
  },
+ "https://www.ef.uni-lj.si/en/study/bachelors-programmes/solnina-in-cenik": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-ljubljana"
+  ]
+ },
  "https://www.elte.hu/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -5108,6 +5279,13 @@
    "2027-12-15"
   ]
  },
+ "https://www.enseignement.uliege.be/cms/c_17654509/en/registration-fees": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-liege"
+  ]
+ },
  "https://www.enseignementsup-recherche.gouv.fr/fr/faq-droits-d-inscription-differencies-pour-les-etudiants-extra-communautaires-103043": {
   "last": null,
   "kind": "country",
@@ -5176,6 +5354,27 @@
   ],
   "state": "by hand"
  },
+ "https://www.fer.unizg.hr/en/studies": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-zagreb"
+  ]
+ },
+ "https://www.flaw.uniba.sk/en/study/study-programmes/masters-programmes/law-in-english/masters-degree-programme-in-english/": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "comenius-university"
+  ]
+ },
+ "https://www.fm.uniba.sk/en/study/": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "comenius-university"
+  ]
+ },
  "https://www.freiheit.org/scholarships": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -5193,6 +5392,13 @@
    "amount 603",
    "amount 7236",
    "amount 992"
+  ]
+ },
+ "https://www.fri.uni-lj.si/en/study-programme/computer-and-information-science-0": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-ljubljana"
   ]
  },
  "https://www.fs.cvut.cz/en/prospective-students/application-process/basic-information/": {
@@ -5720,6 +5926,13 @@
    "amount 900000"
   ]
  },
+ "https://www.international.agh.edu.pl/en/studies/fees": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "agh-university-of-krakow"
+  ]
+ },
  "https://www.ip-paris.fr/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -5945,6 +6158,13 @@
   ],
   "state": "read"
  },
+ "https://www.knust.edu.gh/sites/default/files/2026-09/UNDERGRADUATES%20-%20INTERNATIONAL%20FRESHERS.pdf": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "kwame-nkrumah-university-of-science-and-technology"
+  ]
+ },
  "https://www.korea.ac.kr/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -6021,6 +6241,13 @@
    "kenyatta-university"
   ],
   "state": "read"
+ },
+ "https://www.ku.ac.ke/bachelors-programmes-list/": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "kenyatta-university"
+  ]
  },
  "https://www.ku.dk/": {
   "last": "2026-12-24",
@@ -7282,6 +7509,13 @@
    "university-of-peradeniya"
   ],
   "state": "read"
+ },
+ "https://www.pmf.uns.ac.rs/wp-content/uploads/upis/konkurs-oi-en-2-rok.pdf": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-novi-sad"
+  ]
  },
  "https://www.polimi.it/": {
   "last": "2026-12-24",
@@ -9060,6 +9294,13 @@
   ],
   "state": "read"
  },
+ "https://www.uaeu.ac.ae/en/dvcsae/student_account_office/program-and-housing-rates-international-students-undergraduate-students.shtml": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "united-arab-emirates-university"
+  ]
+ },
  "https://www.ualberta.ca/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -9129,6 +9370,20 @@
   ],
   "state": "read"
  },
+ "https://www.uam.es/uam/en/master-universitario-relaciones-internacionales-estudios-africanos": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "autonomous-university-of-madrid"
+  ]
+ },
+ "https://www.uam.es/uam/media/doc/1606965874673/precios-para-estudiantes-extranjeros---ea.pdf": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "autonomous-university-of-madrid"
+  ]
+ },
  "https://www.ub.bw/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -9187,6 +9442,13 @@
    "university-of-coimbra"
   ],
   "state": "by hand"
+ },
+ "https://www.uc.pt/en/academic-services/tuition-fee/international/26-27-tuition-fee/": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-coimbra"
+  ]
  },
  "https://www.ucad.sn/": {
   "last": "2026-12-24",
@@ -9395,6 +9657,14 @@
   ],
   "state": "read"
  },
+ "https://www.uct.ac.za/sites/default/files/media/documents/uct_ac_za/49/2026-fees-booklet.pdf": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "ZA",
+   "university-of-cape-town"
+  ]
+ },
  "https://www.ucy.ac.cy/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -9440,6 +9710,13 @@
    "university-of-dar-es-salaam"
   ],
   "state": "read"
+ },
+ "https://www.udsm.ac.tz/sites/default/files/2026-08/Admission_booklet_2026_undergraduate.pdf": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-dar-es-salaam"
+  ]
  },
  "https://www.ug.edu.gh/": {
   "last": "2026-12-24",
@@ -9529,6 +9806,13 @@
    "university-of-innsbruck"
   ],
   "state": "read"
+ },
+ "https://www.uibk.ac.at/en/admission-department/admission/tuition-fee-and-financial-support/": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-innsbruck"
+  ]
  },
  "https://www.uio.no/": {
   "last": "2026-12-24",
@@ -9651,6 +9935,13 @@
   "facts": [
    "amount 12000",
    "amount 15000"
+  ]
+ },
+ "https://www.umu.se/en/umea-institute-of-design/education/programmes/tuition-fees/": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "umea-university"
   ]
  },
  "https://www.unam.edu.na/": {
@@ -9935,6 +10226,13 @@
    "university-of-lausanne"
   ],
   "state": "read"
+ },
+ "https://www.unil.ch/files/live/sites/unil/files/02-universite/0212-cadres-legal-reglementaire/textes-leg/3-ens/dir3-2-taxes-delais.pdf": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-lausanne"
+  ]
  },
  "https://www.unil.ch/unil/en/home/menuinst/etudier/mobilite-et-echange/etudiantes-et-etudiants-internationaux/etudiantes-internationaux-reguliers/bourse-de-master.html": {
   "last": "2026-12-24",
@@ -10261,6 +10559,13 @@
   ],
   "state": "read"
  },
+ "https://www.unizg.hr/fileadmin/rektorat/Studiji_studiranje/Studiji/Studiranje/studiji_na_engleskom/2025_26__Study_in_english_e_izdanje.pdf": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-zagreb"
+  ]
+ },
  "https://www.unl.pt/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -10441,6 +10746,13 @@
    "university-of-the-south-pacific"
   ],
   "state": "read"
+ },
+ "https://www.usp.ac.fj/handbookandcalendar2026/2026-fees-schedule/international-student-tuition-fees-2026/": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-the-south-pacific"
+  ]
  },
  "https://www.usp.ac.fj/research/pg-affairs/post-graduate-scholarships/pacific-scholarship-for-excellence-in-research-innovation-pseri/": {
   "last": "2026-12-24",
@@ -10981,6 +11293,13 @@
   ],
   "state": "by hand"
  },
+ "https://www3.mf.uns.ac.rs/En/Admission.php": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-novi-sad"
+  ]
+ },
  "https://www4.gsid.nagoya-u.ac.jp/_wp/wp-content/uploads/2026/02/ADB_JSP_information2027-1.pdf": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -10992,6 +11311,13 @@
    "2027-04-01",
    "amount 25000",
    "amount 50000"
+  ]
+ },
+ "https://www4.uib.no/en/faculty-of-fine-art-music-and-design/studies-at-the-faculty-of-fine-art-music-and-design/admissions-masters-programme-in-design": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-bergen"
   ]
  },
  "https://www4.uib.no/en/studies/admission-and-application/tuition-fee-for-international-students": {
@@ -11013,6 +11339,13 @@
    "university-of-sao-paulo"
   ],
   "state": "read"
+ },
+ "https://www5.usp.br/english/education/undergraduate/": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "university-of-sao-paulo"
+  ]
  },
  "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm": {
   "last": "2026-12-24",

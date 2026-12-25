@@ -4,7 +4,6 @@
   "summary": "Leading research universities in Africa, taught in English.",
   "portal": "https://www.dha.gov.za/",
   "gaps": [
-    "Tuition range",
     "Visa fee"
   ],
   "sources": [
@@ -25,6 +24,12 @@
       "title": "University of Cape Town: indicative costs",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.uct.ac.za/sites/default/files/media/documents/uct_ac_za/49/2026-fees-booklet.pdf",
+      "title": "UCT fees booklet 2026",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "proofOfFunds": {
@@ -39,5 +44,17 @@
     "currency": "ZAR",
     "per": "month",
     "note": "Cape Town, added up from rent, food, transport and spending money"
-  }
+  },
+  "tuition": [
+    {
+      "label": "University of Cape Town, bachelor's",
+      "amount": {
+        "min": 142380,
+        "max": 193910,
+        "currency": "ZAR",
+        "per": "year",
+        "note": "First-year bachelor's, 2026. Our sum with the R80,400 term fee for students from outside Africa. SADC students pay less"
+      }
+    }
+  ]
 }

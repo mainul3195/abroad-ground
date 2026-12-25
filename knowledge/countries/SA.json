@@ -4,7 +4,6 @@
   "summary": "Funded graduate study at KAUST and other universities, and a national application platform.",
   "portal": "https://studyinsaudi.moe.gov.sa/",
   "gaps": [
-    "Tuition range",
     "Living costs",
     "Work rights",
     "Visa details"
@@ -15,6 +14,23 @@
       "title": "KAUST admissions",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://ses.kfupm.edu.sa/scholarships",
+      "title": "KFUPM undergraduate scholarships",
+      "kind": "official",
+      "checked": "2026-12-25"
+    }
+  ],
+  "tuition": [
+    {
+      "label": "KFUPM, bachelor's",
+      "amount": {
+        "min": 20000,
+        "currency": "SAR",
+        "per": "year",
+        "note": "Bachelor's, students who are not Saudi. Scholarships can lower it"
+      }
     }
   ]
 }
