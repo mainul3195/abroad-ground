@@ -24,6 +24,12 @@
       "title": "Chalmers tuition fees",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.kau.se/en/education/study-us/living-sweden/living-costs",
+      "title": "Karlstad University: living costs",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "proofOfFunds": {
@@ -61,5 +67,11 @@
     "currency": "SEK",
     "per": "once",
     "note": "Residence permit; some scholarship holders pay nothing"
+  },
+  "living": {
+    "min": 10728,
+    "currency": "SEK",
+    "per": "month",
+    "note": "Average student budget for 2027. Stockholm universities advise SEK 12,000"
   }
 }

@@ -20,7 +20,7 @@ export function CostSlider({ costs }: { costs: MonthlyCost[] }) {
     .map((c) => ({ ...c, lo: convert(c.min, c.currency, "USD", rates) ?? 0, hi: convert(c.max, c.currency, "USD", rates) ?? 0 }))
     .sort((a, b) => a.lo - b.lo);
   const [all, setAll] = useState(false);
-  const top = 2200;
+  const top = 2400;
   const show = (usd: number) => {
     const n = convert(usd, "USD", currency, rates) ?? usd;
     const step = 10 ** Math.max(0, Math.floor(Math.log10(Math.max(1, n))) - 2);

@@ -38,6 +38,12 @@
       "title": "Government of Canada: fee list",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.educanada.ca/live-work-vivre-travailler/prepare-budget-preparer.aspx?lang=eng",
+      "title": "EduCanada: prepare your budget",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "postStudy": "A post-graduation work permit is valid from 8 months to 3 years, depending on your programme.",
@@ -46,5 +52,12 @@
     "currency": "CAD",
     "per": "once",
     "note": "Study permit; fingerprints and photo cost CAD 85 more"
+  },
+  "living": {
+    "min": 1225,
+    "max": 3135,
+    "currency": "CAD",
+    "per": "month",
+    "note": "Added up from the official list of housing, food, transport, phone, insurance and fun"
   }
 }

@@ -4,7 +4,6 @@
   "summary": "A small digital-first system with many English-taught degrees.",
   "portal": "https://www.studyinestonia.ee/",
   "gaps": [
-    "Living costs",
     "Funds you must show"
   ],
   "sources": [
@@ -13,6 +12,12 @@
       "title": "European Commission: study in Estonia",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/estonia",
+      "title": "European Commission: Study in Estonia",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -26,5 +31,11 @@
       }
     }
   ],
-  "workRights": "Students can work without a separate work permit as long as it does not interfere with their studies."
+  "workRights": "Students can work without a separate work permit as long as it does not interfere with their studies.",
+  "living": {
+    "min": 300,
+    "max": 500,
+    "currency": "EUR",
+    "per": "month"
+  }
 }

@@ -464,6 +464,13 @@
   "state": "read",
   "facts": []
  },
+ "https://costofliving.studyaustralia.gov.au/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "AU"
+  ]
+ },
  "https://courses.leeds.ac.uk/a753/international-relations-ba": {
   "last": "2026-12-25",
   "kind": "tuition",
@@ -609,6 +616,139 @@
    "amount 15000",
    "amount 300",
    "amount 500"
+  ]
+ },
+ "https://education.ec.europa.eu/study-in-europe/country-profiles/austria": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "AT"
+  ]
+ },
+ "https://education.ec.europa.eu/study-in-europe/country-profiles/bulgaria": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "BG"
+  ]
+ },
+ "https://education.ec.europa.eu/study-in-europe/country-profiles/czechia": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "CZ"
+  ]
+ },
+ "https://education.ec.europa.eu/study-in-europe/country-profiles/estonia": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "EE"
+  ]
+ },
+ "https://education.ec.europa.eu/study-in-europe/country-profiles/france": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "FR"
+  ]
+ },
+ "https://education.ec.europa.eu/study-in-europe/country-profiles/germany": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "DE"
+  ]
+ },
+ "https://education.ec.europa.eu/study-in-europe/country-profiles/greece": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "GR"
+  ]
+ },
+ "https://education.ec.europa.eu/study-in-europe/country-profiles/hungary": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "HU"
+  ]
+ },
+ "https://education.ec.europa.eu/study-in-europe/country-profiles/iceland": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "IS"
+  ]
+ },
+ "https://education.ec.europa.eu/study-in-europe/country-profiles/italy": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "IT"
+  ]
+ },
+ "https://education.ec.europa.eu/study-in-europe/country-profiles/lithuania": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "LT"
+  ]
+ },
+ "https://education.ec.europa.eu/study-in-europe/country-profiles/luxembourg": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "LU"
+  ]
+ },
+ "https://education.ec.europa.eu/study-in-europe/country-profiles/malta": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "MT"
+  ]
+ },
+ "https://education.ec.europa.eu/study-in-europe/country-profiles/norway": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "NO"
+  ]
+ },
+ "https://education.ec.europa.eu/study-in-europe/country-profiles/serbia": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "RS"
+  ]
+ },
+ "https://education.ec.europa.eu/study-in-europe/country-profiles/slovakia": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "SK"
+  ]
+ },
+ "https://education.ec.europa.eu/study-in-europe/country-profiles/slovenia": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "SI"
+  ]
+ },
+ "https://education.ec.europa.eu/study-in-europe/country-profiles/spain": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "ES"
+  ]
+ },
+ "https://education.ec.europa.eu/study-in-europe/country-profiles/the-netherlands": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "NL"
   ]
  },
  "https://education.ec.europa.eu/study-in-europe/country-profiles/turkiye": {
@@ -1197,6 +1337,13 @@
   "state": "read",
   "facts": [
    "amount 750"
+  ]
+ },
+ "https://highered.collegeboard.org/financial-aid/policies-research/budgets/12-month": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "US"
   ]
  },
  "https://historia.uw.edu.pl/en/hamc_en/": {
@@ -2478,6 +2625,13 @@
    "amount 150"
   ]
  },
+ "https://study-uk.britishcouncil.org/moving-uk/cost-studying": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "GB"
+  ]
+ },
  "https://study.anu.edu.au/scholarships/find-scholarship/anu-chancellors-international-scholarship": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -2540,6 +2694,13 @@
    "amount 592"
   ]
  },
+ "https://studyinaustria.at/en/live-and-work/living-costs": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "AT"
+  ]
+ },
  "https://studyinbulgaria.bg/fees-and-costs.html": {
   "last": "2026-12-25",
   "kind": "country",
@@ -2587,6 +2748,20 @@
   ],
   "state": "read",
   "facts": []
+ },
+ "https://studyinkorea.go.kr/ko/life/livingExpense.do": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "KR"
+  ]
+ },
+ "https://studyinkorea.go.kr/ko/life/residenceAndStayInfo.do": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "KR"
+  ]
  },
  "https://studyinlatvia.lv/latvia/live": {
   "last": "2026-12-25",
@@ -2649,6 +2824,13 @@
   ],
   "state": "read",
   "facts": []
+ },
+ "https://studymalaysia.com/education/why-study-in-malaysia/a-university-students-cost-of-living-in-malaysia": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "MY"
+  ]
  },
  "https://taltech.ee/": {
   "last": "2026-12-24",
@@ -2824,6 +3006,13 @@
   ],
   "state": "read",
   "facts": []
+ },
+ "https://uct.ac.za/node/8411": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "ZA"
+  ]
  },
  "https://udelar.edu.uy/": {
   "last": "2026-12-24",
@@ -3281,6 +3470,13 @@
    "university-of-barcelona"
   ],
   "state": "by hand"
+ },
+ "https://welcome.uw.edu.pl/?p=48": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "PL"
+  ]
  },
  "https://wentchina.com/china-student-visa-requirements-2026-x1-and-x2-visa-process-document-checklist-fees-and-step-by-step-application-guide-updated-july/": {
   "last": "2026-12-24",
@@ -3752,6 +3948,13 @@
    "university-of-birmingham"
   ],
   "state": "read"
+ },
+ "https://www.birmingham.ac.uk/dubai/welcome/before/what-to-expect/cost-of-living": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "AE"
+  ]
  },
  "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-bsc?location=India": {
   "last": "2026-12-25",
@@ -4272,6 +4475,13 @@
   ],
   "state": "read"
  },
+ "https://www.dcu.ie/students/financial-survival-university": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "IE"
+  ]
+ },
  "https://www.deakin.edu.au/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -4491,6 +4701,13 @@
    "amount 40000",
    "amount 800",
    "amount 80000"
+  ]
+ },
+ "https://www.educanada.ca/live-work-vivre-travailler/prepare-budget-preparer.aspx?lang=eng": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "CA"
   ]
  },
  "https://www.educanada.ca/scholarships-bourses/can/ccsep-peucc.aspx": {
@@ -5339,6 +5556,13 @@
    "amount 276",
    "amount 750",
    "amount 992"
+  ]
+ },
+ "https://www.kau.se/en/education/study-us/living-sweden/living-costs": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "SE"
   ]
  },
  "https://www.kaust.edu.sa/": {
@@ -7814,6 +8038,13 @@
   "state": "read",
   "facts": []
  },
+ "https://www.studywithnewzealand.govt.nz/en/why-nz/cost-of-living": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "NZ"
+  ]
+ },
  "https://www.su.ac.za/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -10197,6 +10428,13 @@
    "amount 3402",
    "amount 41400",
    "amount 51969"
+  ]
+ },
+ "https://www.xjtlu.edu.cn/en/campus-life/suzhou-life/living-costs": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "CN"
   ]
  },
  "https://www.yale.edu/": {

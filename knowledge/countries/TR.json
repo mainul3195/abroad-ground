@@ -3,9 +3,7 @@
   "tier": 1,
   "summary": "State universities with low fees and a full government scholarship open to all nationalities.",
   "portal": "https://www.studyinturkiye.gov.tr/",
-  "gaps": [
-    "Living costs"
-  ],
+  "gaps": [],
   "sources": [
     {
       "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/turkiye",
@@ -42,5 +40,12 @@
     }
   ],
   "workRights": "You need a work permit, and the employer applies for it. Bachelor's students can get one after their first year, for part-time jobs only. Graduate students can apply from their first year.",
-  "postStudy": "Graduates can apply within six months for a one-year residence permit to look for work."
+  "postStudy": "Graduates can apply within six months for a one-year residence permit to look for work.",
+  "living": {
+    "min": 400,
+    "max": 800,
+    "currency": "EUR",
+    "per": "month",
+    "note": "Istanbul costs more than other cities"
+  }
 }

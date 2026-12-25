@@ -24,6 +24,12 @@
       "title": "Department of Home Affairs: Student visa (subclass 500)",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://costofliving.studyaustralia.gov.au/",
+      "title": "Study Australia: cost of living calculator",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "visaFee": {
@@ -39,5 +45,12 @@
     "currency": "AUD",
     "per": "year",
     "note": "One student, plus travel and 12 months of course fees"
+  },
+  "living": {
+    "min": 1580,
+    "max": 2420,
+    "currency": "AUD",
+    "per": "month",
+    "note": "Room in a suburban share house, food and public transport. Adelaide is AUD 365 a week and Sydney AUD 559"
   }
 }

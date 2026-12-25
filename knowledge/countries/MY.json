@@ -18,8 +18,20 @@
       "title": "Education Malaysia: FAQ",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://studymalaysia.com/education/why-study-in-malaysia/a-university-students-cost-of-living-in-malaysia",
+      "title": "StudyMalaysia: student cost of living",
+      "kind": "secondary",
+      "checked": "2026-12-25"
     }
   ],
   "postStudy": "A Graduate Pass gives 12 more months to work without an employer sponsor. Check which nationalities qualify.",
-  "workRights": "Up to 20 hours a week, only in semester breaks or holidays longer than 7 days, at approved places, and with permission from the Immigration Department."
+  "workRights": "Up to 20 hours a week, only in semester breaks or holidays longer than 7 days, at approved places, and with permission from the Immigration Department.",
+  "living": {
+    "min": 2000,
+    "currency": "MYR",
+    "per": "month",
+    "note": "A comfortable student budget, from an education guide"
+  }
 }

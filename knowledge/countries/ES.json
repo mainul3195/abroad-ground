@@ -4,7 +4,6 @@
   "summary": "Large public universities with regional fee levels, mostly taught in Spanish.",
   "portal": "https://www.universidades.gob.es/",
   "gaps": [
-    "Living costs",
     "Funds you must show"
   ],
   "sources": [
@@ -25,6 +24,12 @@
       "title": "Barcelona City Council: work on a study permit (in Spanish)",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/spain",
+      "title": "European Commission: Study in Spain",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -41,5 +46,12 @@
   ],
   "language": "Spanish, with regional languages and some degrees in English",
   "workRights": "Up to 30 hours a week for students in higher education, if it does not stop your studies.",
-  "postStudy": "You can apply for a 12-month permit to look for a job after your studies."
+  "postStudy": "You can apply for a 12-month permit to look for a job after your studies.",
+  "living": {
+    "min": 700,
+    "max": 1200,
+    "currency": "EUR",
+    "per": "month",
+    "note": "€1,000 to €1,200 in Madrid and Barcelona"
+  }
 }

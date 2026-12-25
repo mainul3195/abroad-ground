@@ -27,7 +27,20 @@
       "title": "ICE: I-901 SEVIS fee",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://highered.collegeboard.org/financial-aid/policies-research/budgets/12-month",
+      "title": "College Board: living expenses for 12 months",
+      "kind": "secondary",
+      "checked": "2026-12-25"
     }
   ],
-  "postStudy": "Optional Practical Training: up to 12 months of work related to your degree. Graduates in listed science and technology fields can apply for 24 more."
+  "postStudy": "Optional Practical Training: up to 12 months of work related to your degree. Graduates in listed science and technology fields can apply for 24 more.",
+  "living": {
+    "min": 28170,
+    "max": 42040,
+    "currency": "USD",
+    "per": "year",
+    "note": "Low and moderate budgets for 12 months, 2027-28. Large cities cost more"
+  }
 }

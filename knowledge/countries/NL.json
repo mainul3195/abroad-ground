@@ -28,6 +28,12 @@
       "title": "IND: International students and the IND",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/the-netherlands",
+      "title": "European Commission: Study in the Netherlands",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -63,5 +69,11 @@
     "note": "University level, 1 July to 31 December 2026; new amounts follow"
   },
   "postStudy": "An orientation year permit lets graduates look for work. The application fee is €254.",
-  "workRights": "Up to 16 hours a week, or full-time in the summer months only."
+  "workRights": "Up to 16 hours a week, or full-time in the summer months only.",
+  "living": {
+    "min": 1000,
+    "max": 1500,
+    "currency": "EUR",
+    "per": "month"
+  }
 }

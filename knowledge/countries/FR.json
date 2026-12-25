@@ -33,7 +33,6 @@
     }
   ],
   "gaps": [
-    "Living costs",
     "Visa fee"
   ],
   "sources": [
@@ -72,6 +71,12 @@
       "title": "French ministry: questions about fees for non-EU students",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/france",
+      "title": "European Commission: Study in France",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "proofOfFunds": {
@@ -81,5 +86,12 @@
     "note": "€877.50 for visa applications from 1 August 2026. It was €615 before, and many sites still show that"
   },
   "workRights": "Up to 964 hours a year, which is 60% of a full-time year.",
-  "postStudy": "A residence card for job search or starting a business lets graduates of eligible degrees stay for one year."
+  "postStudy": "A residence card for job search or starting a business lets graduates of eligible degrees stay for one year.",
+  "living": {
+    "min": 800,
+    "max": 1200,
+    "currency": "EUR",
+    "per": "month",
+    "note": "Paris costs more than other cities"
+  }
 }

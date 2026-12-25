@@ -4,7 +4,6 @@
   "summary": "International branch campuses and well-funded research universities.",
   "portal": "https://u.ae/en/information-and-services/education/higher-education",
   "gaps": [
-    "Living costs",
     "Visa fee: sources disagree"
   ],
   "sources": [
@@ -13,6 +12,12 @@
       "title": "Cost of studying in the UAE 2026",
       "kind": "secondary",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.birmingham.ac.uk/dubai/welcome/before/what-to-expect/cost-of-living",
+      "title": "University of Birmingham Dubai: cost of living",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -27,5 +32,11 @@
       }
     }
   ],
-  "workRights": "You need work authorisation before taking a job. Ask your university first."
+  "workRights": "You need work authorisation before taking a job. Ask your university first.",
+  "living": {
+    "min": 6860,
+    "currency": "AED",
+    "per": "month",
+    "note": "Dubai with a single room, from the University of Birmingham. A shared room costs less"
+  }
 }

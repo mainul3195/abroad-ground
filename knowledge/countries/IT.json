@@ -5,7 +5,6 @@
   "portal": "https://www.universitaly.it/",
   "gaps": [
     "National tuition range",
-    "Living costs",
     "Visa fee"
   ],
   "sources": [
@@ -38,6 +37,12 @@
       "title": "EU Immigration Portal: student in Italy",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/italy",
+      "title": "European Commission: Study in Italy",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "proofOfFunds": {
@@ -68,5 +73,11 @@
       }
     }
   ],
-  "postStudy": "After a bachelor's or master's degree, a study permit can become a one-year permit to look for work."
+  "postStudy": "After a bachelor's or master's degree, a study permit can become a one-year permit to look for work.",
+  "living": {
+    "min": 700,
+    "max": 1100,
+    "currency": "EUR",
+    "per": "month"
+  }
 }

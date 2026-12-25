@@ -22,8 +22,7 @@
     }
   ],
   "gaps": [
-    "Funds you must show",
-    "Living costs"
+    "Funds you must show"
   ],
   "sources": [
     {
@@ -37,9 +36,21 @@
       "title": "Study in Lithuania: Work in Lithuania",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/lithuania",
+      "title": "European Commission: Study in Lithuania",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "intakes": [],
   "workRights": "Bachelor's students from outside the EU: up to 20 hours a week in years one and two, then up to 40. Master's and PhD students: up to 40.",
-  "postStudy": "You can stay 15 months to look for a job: 3 months after your studies end, then a 12-month permit."
+  "postStudy": "You can stay 15 months to look for a job: 3 months after your studies end, then a 12-month permit.",
+  "living": {
+    "min": 500,
+    "max": 800,
+    "currency": "EUR",
+    "per": "month"
+  }
 }

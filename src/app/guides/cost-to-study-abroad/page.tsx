@@ -6,7 +6,7 @@ import { countryFacts } from "@/lib/data";
 import { flag, PLACES } from "@/lib/places";
 import { pageTitle, sharePicture } from "@/lib/seo";
 
-export const metadata: Metadata = { title: pageTitle("How much money do you need to study abroad?"), description: "Student visa proof of funds by country: the amount you must show for Germany, France, the UK, Canada, Australia and more, and where tuition is free or low.", ...sharePicture("guide-cost-to-study-abroad", "How much money do you need to study abroad?") };
+export const metadata: Metadata = { title: pageTitle("How much money do you need to study abroad?"), description: "Living costs for students by country, the money you must show for a visa in Germany, the UK, Canada, Australia and more, and where tuition is free or low.", ...sharePicture("guide-cost-to-study-abroad", "How much money do you need to study abroad?") };
 
 const FREE = ["DE", "CZ", "SK", "BR"];
 const COSTS = [
@@ -19,6 +19,7 @@ const COSTS = [
 
 export default function CostGuidePage() {
   const known = PLACES.filter((p) => countryFacts.get(p.code)?.proofOfFunds);
+  const living = PLACES.filter((p) => countryFacts.get(p.code)?.living);
   return (
     <Guide id="cost-to-study-abroad" answer={<p>Plan for tuition plus one year of living costs. For the visa, most countries want proof that you already have the living part. Germany asks for EUR 11,904 a year, France EUR 877.50 a month and Australia AUD 29,710 a year.</p>}>
       <section className="wide">
@@ -32,6 +33,23 @@ export default function CostGuidePage() {
                 <tr key={p.code} className="border-t-[1.5px] border-line align-top">
                   <th scope="row" className="w-36 py-3 pr-4 sm:w-52 font-semibold"><Link className="link" href={`/country/${p.slug}`}><span aria-hidden>{flag(p.code)}</span> {p.name}</Link></th>
                   <td className="py-3 pr-5"><MoneyText money={countryFacts.get(p.code)!.proofOfFunds!} /></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section className="wide">
+        <h2 className="text-2xl">What students spend on living, by country</h2>
+        <p className="mt-2 max-w-[65ch]">Rent, food, transport and daily costs for one student, without tuition, in {living.length} countries. Most figures come from governments and universities. The visa amount above can be lower than what you really spend.</p>
+        <div className="mt-4 overflow-x-auto pb-2" tabIndex={0} role="region" aria-label="Student living costs by country">
+          <table className="w-full border-collapse text-left">
+            <thead className="text-sm text-muted"><tr>{["Country", "Living costs"].map((h) => <th key={h} scope="col" className="py-2 pr-5 font-semibold">{h}</th>)}</tr></thead>
+            <tbody>
+              {living.map((p) => (
+                <tr key={p.code} className="border-t-[1.5px] border-line align-top">
+                  <th scope="row" className="w-36 py-3 pr-4 sm:w-52 font-semibold"><Link className="link" href={`/country/${p.slug}`}><span aria-hidden>{flag(p.code)}</span> {p.name}</Link></th>
+                  <td className="py-3 pr-5"><MoneyText money={countryFacts.get(p.code)!.living!} /></td>
                 </tr>
               ))}
             </tbody>

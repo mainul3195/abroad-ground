@@ -18,6 +18,18 @@
       "title": "Austria student permit guide",
       "kind": "secondary",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://studyinaustria.at/en/live-and-work/living-costs",
+      "title": "Study in Austria: living costs",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/austria",
+      "title": "European Commission: Study in Austria",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -39,5 +51,12 @@
     "note": "2026: €722.58 under 24, €1,308.39 from age 24"
   },
   "workRights": "Up to 20 hours a week with a work permit.",
-  "postStudy": "Graduates can renew the student permit for 12 months to look for a job or start a business."
+  "postStudy": "Graduates can renew the student permit for 12 months to look for a job or start a business.",
+  "living": {
+    "min": 950,
+    "max": 1300,
+    "currency": "EUR",
+    "per": "month",
+    "note": "Vienna is at the higher end"
+  }
 }

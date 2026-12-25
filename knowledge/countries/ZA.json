@@ -5,7 +5,6 @@
   "portal": "https://www.dha.gov.za/",
   "gaps": [
     "Tuition range",
-    "Living costs",
     "Visa fee"
   ],
   "sources": [
@@ -20,6 +19,12 @@
       "title": "South Africa study visa guide 2026",
       "kind": "secondary",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://uct.ac.za/node/8411",
+      "title": "University of Cape Town: indicative costs",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "proofOfFunds": {
@@ -28,5 +33,11 @@
     "per": "year",
     "note": "From a secondary guide; confirm with the mission"
   },
-  "workRights": "Part-time work up to 20 hours a week."
+  "workRights": "Part-time work up to 20 hours a week.",
+  "living": {
+    "min": 20500,
+    "currency": "ZAR",
+    "per": "month",
+    "note": "Cape Town, added up from rent, food, transport and spending money"
+  }
 }

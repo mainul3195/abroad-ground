@@ -4,11 +4,10 @@
   "summary": "Low living costs outside the EU, with fees set by each faculty.",
   "tuition": [],
   "living": {
-    "min": 600,
-    "max": 800,
+    "min": 750,
+    "max": 2000,
     "currency": "EUR",
-    "per": "month",
-    "note": "Belgrade, 2024 guide"
+    "per": "month"
   },
   "gaps": [
     "National tuition range",
@@ -22,6 +21,12 @@
       "title": "University of Belgrade welcome guide 2024",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/serbia",
+      "title": "European Commission: Study in Serbia",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "intakes": []

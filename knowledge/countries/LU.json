@@ -12,7 +12,6 @@
   },
   "gaps": [
     "Tuition",
-    "Living costs",
     "Visa fee"
   ],
   "sources": [
@@ -27,9 +26,21 @@
       "title": "EU Immigration Portal: student in Luxembourg",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/luxembourg",
+      "title": "European Commission: Study in Luxembourg",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "intakes": [],
   "workRights": "Up to 15 hours a week in term and 40 in the holidays. Bachelor's students must wait until they finish two semesters.",
-  "postStudy": "You can apply to stay and look for a job or start a business before your student permit ends."
+  "postStudy": "You can apply to stay and look for a job or start a business before your student permit ends.",
+  "living": {
+    "min": 1500,
+    "currency": "EUR",
+    "per": "month",
+    "note": "Estimated minimum"
+  }
 }

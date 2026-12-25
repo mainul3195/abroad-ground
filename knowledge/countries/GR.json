@@ -12,8 +12,7 @@
   },
   "gaps": [
     "Tuition",
-    "Funds you must show: official pages disagree",
-    "Living costs"
+    "Funds you must show: official pages disagree"
   ],
   "sources": [
     {
@@ -27,8 +26,20 @@
       "title": "EU Immigration Portal: student in Greece",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/greece",
+      "title": "European Commission: Study in Greece",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "intakes": [],
-  "workRights": "Part-time work is allowed. The EU portal gives no hour limit."
+  "workRights": "Part-time work is allowed. The EU portal gives no hour limit.",
+  "living": {
+    "min": 700,
+    "max": 1200,
+    "currency": "EUR",
+    "per": "month"
+  }
 }

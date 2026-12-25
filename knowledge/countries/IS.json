@@ -15,7 +15,6 @@
     }
   ],
   "gaps": [
-    "Living costs",
     "Funds you must show",
     "Work rights"
   ],
@@ -25,7 +24,19 @@
       "title": "University of Iceland: tuition from 2027-28",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/iceland",
+      "title": "European Commission: Study in Iceland",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
-  "intakes": []
+  "intakes": [],
+  "living": {
+    "min": 1300,
+    "max": 1900,
+    "currency": "EUR",
+    "per": "month"
+  }
 }

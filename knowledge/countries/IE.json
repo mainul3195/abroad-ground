@@ -42,6 +42,12 @@
       "title": "University College Dublin: Stamp 1G",
       "kind": "secondary",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.dcu.ie/students/financial-survival-university",
+      "title": "Dublin City University: living costs",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "workRights": "Stamp 2 students: 20 hours a week in term. 40 hours a week from June to September and 15 December to 15 January.",
@@ -73,5 +79,12 @@
     "per": "year",
     "note": "Courses of one year or longer, plus course fees. €833 a month for stays of 6 to 8 months"
   },
-  "postStudy": "One year after a bachelor's with honours. Up to two years after a master's or PhD. You can work 40 hours a week."
+  "postStudy": "One year after a bachelor's with honours. Up to two years after a master's or PhD. You can work 40 hours a week.",
+  "living": {
+    "min": 1500,
+    "max": 1800,
+    "currency": "EUR",
+    "per": "month",
+    "note": "Dublin, from Dublin City University. Other cities cost less"
+  }
 }

@@ -4,8 +4,7 @@
   "summary": "Embassy and university scholarship routes, with degrees in Korean and English.",
   "portal": "https://www.studyinkorea.go.kr/",
   "gaps": [
-    "National tuition range",
-    "Work-hour limit: sources differ (20 or 30 hours a week)"
+    "National tuition range"
   ],
   "sources": [
     {
@@ -25,6 +24,18 @@
       "title": "KAIST cost of attendance",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://studyinkorea.go.kr/ko/life/livingExpense.do",
+      "title": "Study in Korea: living expenses",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://studyinkorea.go.kr/ko/life/residenceAndStayInfo.do",
+      "title": "Study in Korea: part-time work for students",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "proofOfFunds": {
@@ -60,5 +71,13 @@
         "note": "Bachelor's. A KAIST scholarship covers it for four years once admitted"
       }
     }
-  ]
+  ],
+  "living": {
+    "min": 750000,
+    "max": 1000000,
+    "currency": "KRW",
+    "per": "month",
+    "note": "Official average. Rent outside a dormitory in Seoul costs more"
+  },
+  "workRights": "Get permission from immigration first. With the Korean level for your year: 25 hours a week for a bachelor's and 30 for a master's or PhD, or 5 more at an accredited university, with no limit at weekends and in vacations. Without that level: 10 to 15 hours."
 }

@@ -34,6 +34,12 @@
       "title": "UDI: job seekers",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/norway",
+      "title": "European Commission: Study in Norway",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -61,5 +67,11 @@
     "per": "once",
     "note": "Study permit for people over 18"
   },
-  "postStudy": "You can apply for a permit of up to one year to look for skilled work. Apply at least a month before your study permit ends."
+  "postStudy": "You can apply for a permit of up to one year to look for skilled work. Apply at least a month before your study permit ends.",
+  "living": {
+    "min": 170368,
+    "currency": "NOK",
+    "per": "year",
+    "note": "National estimate for 2026-2027"
+  }
 }

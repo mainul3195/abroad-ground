@@ -12,9 +12,7 @@
   },
   "gaps": [
     "National tuition range",
-    "Living costs",
-    "Funds you must show",
-    "Work rights"
+    "Funds you must show"
   ],
   "sources": [
     {
@@ -22,7 +20,20 @@
       "title": "Study in Bulgaria: fees and costs",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/bulgaria",
+      "title": "European Commission: Study in Bulgaria",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
-  "intakes": []
+  "intakes": [],
+  "living": {
+    "min": 500,
+    "max": 900,
+    "currency": "EUR",
+    "per": "month"
+  },
+  "workRights": "Up to 20 hours a week in the academic year, and in official holidays, without a work permit."
 }

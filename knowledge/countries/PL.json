@@ -4,7 +4,6 @@
   "summary": "Many English-taught degrees at moderate fees, and a government master's award for developing countries.",
   "portal": "https://study.gov.pl/",
   "gaps": [
-    "Living costs",
     "Funds you must show"
   ],
   "sources": [
@@ -19,6 +18,12 @@
       "title": "EU Immigration Portal: student in Poland",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://welcome.uw.edu.pl/?p=48",
+      "title": "University of Warsaw: cost of living",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -39,5 +44,12 @@
     "currency": "EUR",
     "per": "once",
     "note": "National visa. A residence permit in Poland costs PLN 440 in total"
+  },
+  "living": {
+    "min": 1600,
+    "max": 5000,
+    "currency": "PLN",
+    "per": "month",
+    "note": "Warsaw. PLN 1,600 to 2,500 is for a dormitory or shared flat"
   }
 }

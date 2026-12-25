@@ -19,7 +19,6 @@
   "postStudy": "Residence can be extended by nine months to look for work.",
   "gaps": [
     "Funds you must show",
-    "Living costs",
     "Visa fee"
   ],
   "sources": [
@@ -34,7 +33,20 @@
       "title": "Study in Slovakia: working while studying",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/slovakia",
+      "title": "European Commission: Study in Slovakia",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
-  "intakes": []
+  "intakes": [],
+  "living": {
+    "min": 350,
+    "max": 700,
+    "currency": "EUR",
+    "per": "month",
+    "note": "€500 to €700 is a comfortable budget"
+  }
 }

@@ -24,6 +24,12 @@
       "title": "Szeged business fees and scholarships",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/hungary",
+      "title": "European Commission: Study in Hungary",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "proofOfFunds": {
@@ -44,5 +50,11 @@
       }
     }
   ],
-  "postStudy": "You can apply for a permit to look for a job or start a business."
+  "postStudy": "You can apply for a permit to look for a job or start a business.",
+  "living": {
+    "min": 500,
+    "max": 600,
+    "currency": "EUR",
+    "per": "month"
+  }
 }

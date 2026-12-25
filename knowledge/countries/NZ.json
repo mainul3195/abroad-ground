@@ -37,6 +37,12 @@
       "title": "Immigration New Zealand: Post-Study Work Visa",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.studywithnewzealand.govt.nz/en/why-nz/cost-of-living",
+      "title": "Study with New Zealand: cost of living",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -51,5 +57,12 @@
       }
     }
   ],
-  "postStudy": "Post-Study Work Visa for up to 3 years, depending on what you studied."
+  "postStudy": "Post-Study Work Visa for up to 3 years, depending on what you studied.",
+  "living": {
+    "min": 18000,
+    "max": 27000,
+    "currency": "NZD",
+    "per": "year",
+    "note": "Estimates from universities in Dunedin, Wellington and Auckland"
+  }
 }

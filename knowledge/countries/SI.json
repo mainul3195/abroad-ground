@@ -25,8 +25,7 @@
   ],
   "workRights": "International students can work through student job centres on the same terms as Slovenian students.",
   "gaps": [
-    "Funds you must show: the official figure is dated",
-    "Living costs"
+    "Funds you must show: the official figure is dated"
   ],
   "sources": [
     {
@@ -40,6 +39,12 @@
       "title": "EU Immigration Portal: student in Slovenia",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/slovenia",
+      "title": "European Commission: Study in Slovenia",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "intakes": [],
@@ -49,5 +54,11 @@
     "per": "once",
     "note": "First residence permit through an embassy; the card is extra"
   },
-  "postStudy": "Your future employer can start a work permit application while you are still in Slovenia."
+  "postStudy": "Your future employer can start a work permit application while you are still in Slovenia.",
+  "living": {
+    "min": 400,
+    "max": 800,
+    "currency": "EUR",
+    "per": "month"
+  }
 }

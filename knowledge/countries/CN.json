@@ -5,8 +5,7 @@
   "portal": "https://www.campuschina.org/",
   "gaps": [
     "National tuition range",
-    "Work rights: sources differ",
-    "Living costs"
+    "Work rights: sources differ"
   ],
   "sources": [
     {
@@ -26,6 +25,12 @@
       "title": "Peking University undergraduate notice",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.xjtlu.edu.cn/en/campus-life/suzhou-life/living-costs",
+      "title": "Xi'an Jiaotong-Liverpool University: living costs",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "workRights": "A student visa does not give a general right to work. Ask your university and the local police bureau first.",
@@ -40,5 +45,12 @@
         "note": "Bachelor's. Humanities to science"
       }
     }
-  ]
+  ],
+  "living": {
+    "min": 3700,
+    "max": 9600,
+    "currency": "CNY",
+    "per": "month",
+    "note": "Suzhou, from Xi'an Jiaotong-Liverpool University. The low end is a dormitory"
+  }
 }
