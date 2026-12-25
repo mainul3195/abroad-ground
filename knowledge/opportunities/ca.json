@@ -187,7 +187,11 @@
       "short"
     ],
     "funding": "partial",
-    "covers": [],
+    "covers": [
+      "CAD 8,600 for four months or one term",
+      "CAD 12,400 for five to six months, graduate level",
+      "Tuition waived by the Canadian institution"
+    ],
     "eligibility": {
       "mode": "listed",
       "countries": [
@@ -229,6 +233,16 @@
         "kind": "official",
         "checked": "2026-12-25"
       }
+    ],
+    "stipend": {
+      "min": 8600,
+      "currency": "CAD",
+      "per": "once",
+      "max": 12400
+    },
+    "requirements": [
+      "Full-time student at an institution in your own country, and still paying its fees",
+      "No Canadian citizenship or permanent residence, and no pending application for them"
     ]
   },
   {
@@ -428,7 +442,7 @@
         "url": "https://futurestudents.yorku.ca/scholarships-incoming-students",
         "title": "York University: scholarships for incoming students",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "universityId": "york-university",
@@ -436,7 +450,16 @@
       "min": 45000,
       "currency": "CAD",
       "per": "year"
-    }
+    },
+    "requirements": [
+      "Under 21 at the end of the year you start",
+      "Left high school less than two years ago, with no college or university study",
+      "Excellent grades, and leadership in community service, arts or sport"
+    ],
+    "steps": [
+      "Apply to York early. You need your York number, which takes up to five business days.",
+      "Send the international scholarship form by 26 January 2027."
+    ]
   },
   {
     "id": "quebec-pbeee",

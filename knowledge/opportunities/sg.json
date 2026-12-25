@@ -29,14 +29,23 @@
         "url": "https://www.moe.gov.sg/financial-matters/tuition-grant-scheme",
         "title": "Tuition Grant Scheme",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       },
       {
         "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees",
         "title": "NTU tuition fees and grants",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
+    ],
+    "requirements": [
+      "A full-time diploma or bachelor's at a public university, polytechnic or arts institution",
+      "No earlier Singapore government grant or subsidy at the same level or above",
+      "Work for three years in Singapore after graduation"
+    ],
+    "steps": [
+      "Accept your place.",
+      "Find your guarantors and sign the agreement online."
     ]
   },
   {

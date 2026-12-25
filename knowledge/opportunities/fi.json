@@ -37,8 +37,16 @@
         "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
         "title": "Aalto University: scholarships and fees",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
+    ],
+    "requirements": [
+      "Pay tuition as a student from outside the EU and EEA",
+      "Among the highest-scoring applicants to your programme"
+    ],
+    "steps": [
+      "Choose the scholarship option in Aalto's admission form.",
+      "There is no separate form."
     ]
   },
   {

@@ -273,8 +273,8 @@
     ],
     "funding": "varies",
     "covers": [
-      "Tuition support",
-      "Living support for some students"
+      "Full or partial scholarship for some master's students",
+      "PhD package from the institute: CHF 20,000 a year and lower fees"
     ],
     "eligibility": {
       "mode": "open",
@@ -292,7 +292,7 @@
         "url": "https://www.graduateinstitute.ch/fees-financial-aid",
         "title": "Geneva Graduate Institute: financing your studies",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "fields": [
@@ -300,6 +300,24 @@
       "Development",
       "Economics",
       "International law"
+    ],
+    "stipend": {
+      "min": 20000,
+      "currency": "CHF",
+      "per": "year",
+      "note": "PhD package"
+    },
+    "requirements": [
+      "Strong grades",
+      "Financial need, for master's aid"
+    ],
+    "documents": [
+      "For master's aid: proof of income, tax and bank statements",
+      "Any scholarship offers you already have"
+    ],
+    "steps": [
+      "Ask for aid in the same online form as your master's application.",
+      "Apply by 14 January 2027."
     ]
   }
 ]

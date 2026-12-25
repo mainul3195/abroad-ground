@@ -15,8 +15,9 @@
     ],
     "funding": "full",
     "covers": [
-      "Monthly allowance",
-      "International flights",
+      "MXN 14,265 a month for a master's or exchange, MXN 17,831 for research stays",
+      "Enrolment and tuition, as each institution agrees",
+      "International flights for some countries",
       "Health insurance from the seventh month",
       "Mexican visa fee"
     ],
@@ -39,8 +40,38 @@
         "url": "https://www.gob.mx/amexcid/acciones-y-programas/becas-para-extranjeros-29785",
         "title": "AMEXCID: Becas de Excelencia 2026",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.gob.mx/cms/uploads/attachment/file/1080055/ING_Convocatoria_Beca_de_Excelencia_2026.pdf",
+        "title": "AMEXCID: 2026 call for scholarships",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
+    ],
+    "stipend": {
+      "min": 14265,
+      "currency": "MXN",
+      "per": "month",
+      "max": 17831,
+      "note": "2026 rates"
+    },
+    "requirements": [
+      "An acceptance letter from a Mexican institution on the official list",
+      "An average of at least 85 out of 100 for a master's or exchange",
+      "Spanish at B2, if it is not your first language",
+      "18 or older, living in your own country"
+    ],
+    "documents": [
+      "Passport",
+      "Declaration letter and CV on the official forms",
+      "Medical certificate from the last three months",
+      "Degree and transcript",
+      "Spanish translations of other documents"
+    ],
+    "steps": [
+      "Get the acceptance letter first. It must be no more than 60 days old.",
+      "Fill in the application in Spanish on the SIGCA system while the call is open."
     ]
   }
 ]

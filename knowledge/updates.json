@@ -195,6 +195,13 @@
   ],
   "state": "read"
  },
+ "https://ambaddisabeba.esteri.it/en/?p=4403": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "maeci-italy"
+  ]
+ },
  "https://ambbucarest.esteri.it/wp-content/uploads/2026/07/University-Sudy.doc": {
   "last": "2026-12-24",
   "kind": "country",
@@ -847,6 +854,13 @@
   ],
   "state": "read"
  },
+ "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "sjtu-shanghai-government"
+  ]
+ },
  "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/387": {
   "last": null,
   "kind": "tuition",
@@ -854,11 +868,25 @@
    "shanghai-jiao-tong-university"
   ]
  },
- "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/846": {
-  "last": "2026-12-24",
+ "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/61": {
+  "last": null,
   "kind": "opportunity",
   "for": [
    "sjtu-shanghai-government"
+  ]
+ },
+ "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/62": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "sjtu-shanghai-government"
+  ]
+ },
+ "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/846": {
+  "last": "2026-12-24",
+  "kind": "soon",
+  "for": [
+   "sjtu-youth-of-excellence"
   ],
   "state": "read",
   "facts": [
@@ -1896,6 +1924,13 @@
    "DK"
   ]
  },
+ "https://math.uoc.gr/wp-content/uploads/2026/02/1.Annex-2_Information-scholarship-grants_EU.pdf": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "romania-mfa"
+  ]
+ },
  "https://mbzuai.ac.ae/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -2194,6 +2229,13 @@
   ],
   "state": "read",
   "facts": []
+ },
+ "https://pau-au.africa/fileadmin/Calls_for_Scholarships/2026_call_eng.pdf": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "pan-african-university"
+  ]
  },
  "https://phd.ista.ac.at/phd-application-admission/": {
   "last": "2026-12-24",
@@ -4120,6 +4162,13 @@
    "amount 630"
   ]
  },
+ "https://www.campusfrance.org/system/files/medias/documents/2026-10/reglementation_bourse_eiffel_2027_EN.pdf": {
+  "last": null,
+  "kind": "soon",
+  "for": [
+   "eiffel"
+  ]
+ },
  "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html": {
   "last": "2026-12-24",
   "kind": "country",
@@ -5085,6 +5134,13 @@
   ],
   "state": "read",
   "facts": []
+ },
+ "https://www.gob.mx/cms/uploads/attachment/file/1080055/ING_Convocatoria_Beca_de_Excelencia_2026.pdf": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "mexico-excellence"
+  ]
  },
  "https://www.gov.br/mre/en/subjects/culture-and-education/educational-themes/study-opportunities-for-international-applicants/pec-pg-graduate/about-the-program": {
   "last": "2026-12-24",
@@ -6218,6 +6274,13 @@
    "amount 300"
   ]
  },
+ "https://www.mof.gov.jm/wp-content/uploads/H.Aliyev_IEG_CALL.pdf": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "heydar-aliyev-grant"
+  ]
+ },
  "https://www.mom.gov.sg/passes-and-permits/work-pass-exemption-for-foreign-students": {
   "last": null,
   "kind": "country",
@@ -7139,6 +7202,13 @@
   ],
   "state": "read",
   "facts": []
+ },
+ "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "rhodes"
+  ]
  },
  "https://www.rice.edu/": {
   "last": "2026-12-24",
@@ -8487,6 +8557,13 @@
   "state": "read",
   "facts": [
    "2027-01-01"
+  ]
+ },
+ "https://www.tue.nl/en/education/become-a-tue-student/scholarships-and-grants/tue-scholarship-for-excellence-shaping-the-future-of-microchip-innovation": {
+  "last": null,
+  "kind": "soon",
+  "for": [
+   "tue-excellence"
   ]
  },
  "https://www.tue.nl/en/education/become-a-tue-student/tuition-fees-living-expenses": {
@@ -10202,6 +10279,13 @@
   "state": "read",
   "facts": []
  },
+ "https://www.uva.nl/en/masters/masters-programmes/accountancy-and-control/amsterdam-merit-scholarship": {
+  "last": null,
+  "kind": "soon",
+  "for": [
+   "amsterdam-merit"
+  ]
+ },
  "https://www.uwa.edu.au/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -10312,6 +10396,13 @@
    "amount 3000",
    "amount 4500",
    "amount 5000"
+  ]
+ },
+ "https://www.westminster.ac.uk/study/fees-and-funding/scholarships/great-scholarships": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "westminster-great"
   ]
  },
  "https://www.wgtn.ac.nz/": {

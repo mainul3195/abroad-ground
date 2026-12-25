@@ -11,7 +11,13 @@
       "master"
     ],
     "funding": "full",
-    "covers": [],
+    "covers": [
+      "Full tuition",
+      "Living allowance of GBP 1,712 a month, or GBP 2,000 in London",
+      "Return flights",
+      "Study travel grant",
+      "Child allowance for single parents"
+    ],
     "eligibility": {
       "mode": "listed",
       "countries": [
@@ -77,8 +83,25 @@
         "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
         "title": "Commonwealth Master's Scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
+    ],
+    "stipend": {
+      "min": 1712,
+      "currency": "GBP",
+      "per": "month",
+      "max": 2000,
+      "note": "Higher rate in London"
+    },
+    "documents": [
+      "Passport or national ID",
+      "Transcripts for all higher education, with certified translations if not in English",
+      "Two signed references, on letterhead or as an email that shows the sender"
+    ],
+    "steps": [
+      "Check that your country is on the list and find its nominating agency or charity.",
+      "Follow that agency's own rules and dates.",
+      "Fill in the Commission's online application too, with every document, before it closes."
     ]
   },
   {
@@ -93,7 +116,13 @@
       "master"
     ],
     "funding": "full",
-    "covers": [],
+    "covers": [
+      "Full tuition",
+      "Living allowance of GBP 1,712 a month, or GBP 2,000 in London",
+      "Return flights",
+      "Study travel and thesis grants",
+      "Child allowance for single parents"
+    ],
     "eligibility": {
       "mode": "listed",
       "countries": [
@@ -144,8 +173,9 @@
       "note": "You must also live in an eligible Commonwealth country and must not have studied in person in a high income country."
     },
     "requirements": [
-      "References uploaded before the deadline",
-      "Full transcripts",
+      "At least a 2:1 degree, or a lower second and a relevant master's",
+      "No more than one year of study or work in a high income country",
+      "Unable to afford study in the UK without the award",
       "Available to start in the UK in September"
     ],
     "deadline": {
@@ -159,8 +189,24 @@
         "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
         "title": "Commonwealth Shared Scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
+    ],
+    "stipend": {
+      "min": 1712,
+      "currency": "GBP",
+      "per": "month",
+      "max": 2000,
+      "note": "Higher rate in London"
+    },
+    "documents": [
+      "Passport or national ID",
+      "Transcripts for all higher education, with certified translations if not in English",
+      "Two signed references, on letterhead or as an email that shows the sender"
+    ],
+    "steps": [
+      "Pick from the Commission's list of approved master's courses and UK universities.",
+      "Apply on the Commission's online system before it closes. You can choose more than one course."
     ]
   },
   {
@@ -356,14 +402,20 @@
       "phd"
     ],
     "funding": "full",
-    "covers": [],
+    "covers": [
+      "Oxford course fees and application fee",
+      "GBP 20,400 a year for living costs in 2025-26",
+      "Student visa and health surcharge",
+      "Two economy flights",
+      "Settling-in allowance"
+    ],
     "eligibility": {
       "mode": "open",
       "note": "You apply through your country's constituency. The Global award, for countries without one, is suspended. Each constituency has its own age and residence rules."
     },
     "deadline": {
       "status": "varies",
-      "text": "Each constituency sets its own date. Most open around June."
+      "text": "Closed now. Applications reopen in 2027 for entry in 2028. Each constituency sets its own date, and most open around June."
     },
     "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/apply/",
     "summary": "Postgraduate study at the University of Oxford.",
@@ -379,12 +431,24 @@
         "title": "Rhodes Trust: Global Scholarship notice",
         "kind": "official",
         "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
+        "title": "The Rhodes Scholarship: what it covers",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
     "steps": [
       "Check on the Rhodes site that your country has a constituency.",
       "Follow that constituency's own dates and rules."
-    ]
+    ],
+    "stipend": {
+      "min": 20400,
+      "currency": "GBP",
+      "per": "year",
+      "note": "2025-26 rate"
+    }
   },
   {
     "id": "edinburgh-maths",
@@ -399,7 +463,9 @@
       "bachelor"
     ],
     "funding": "partial",
-    "covers": [],
+    "covers": [
+      "GBP 5,000 for living costs"
+    ],
     "eligibility": {
       "mode": "check",
       "exclude": [
@@ -429,6 +495,17 @@
         "kind": "official",
         "checked": "2026-12-25"
       }
+    ],
+    "stipend": {
+      "min": 5000,
+      "currency": "GBP",
+      "per": "once",
+      "note": "The page does not say whether it repeats each year"
+    },
+    "requirements": [
+      "International fee status",
+      "A full-time degree run by the School of Mathematics. Joint degrees run by other schools do not count",
+      "New students only"
     ]
   },
   {
@@ -444,7 +521,11 @@
       "phd"
     ],
     "funding": "full",
-    "covers": [],
+    "covers": [
+      "Tuition",
+      "Living allowance at the UK research council rate, GBP 21,805 in 2026-27",
+      "Up to three and a half years"
+    ],
     "eligibility": {
       "mode": "open"
     },
@@ -471,7 +552,13 @@
         "kind": "official",
         "checked": "2026-12-25"
       }
-    ]
+    ],
+    "stipend": {
+      "min": 21805,
+      "currency": "GBP",
+      "per": "year",
+      "note": "2026-27 rate"
+    }
   },
   {
     "id": "weidenfeld-hoffmann",
@@ -741,12 +828,20 @@
         "url": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-support/reach-oxford-scholarship",
         "title": "University of Oxford: Reach Oxford",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "universityId": "university-of-oxford",
     "requirements": [
-      "An offer to study a first undergraduate degree at Oxford"
+      "An offer for a first undergraduate degree at Oxford. Medicine is not included",
+      "Very high grades and financial need",
+      "A political, financial or other reason why you cannot study for a degree at home",
+      "A plan to return home after the degree"
+    ],
+    "steps": [
+      "Get an offer from Oxford first.",
+      "Look for the form on the official page in January 2027.",
+      "Apply by 26 January 2027. Results come by the end of May."
     ]
   },
   {
@@ -1306,10 +1401,26 @@
         "url": "https://www.westminster.ac.uk/study/fees-and-funding/scholarships",
         "title": "Westminster: scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.westminster.ac.uk/study/fees-and-funding/scholarships/great-scholarships",
+        "title": "University of Westminster: GREAT Scholarships",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "universityId": "university-of-westminster"
+    "universityId": "university-of-westminster",
+    "requirements": [
+      "Live in India or Vietnam and be a citizen",
+      "A degree equal to a UK 2:1",
+      "An offer for a full-time master's from September 2027. From India, only computer science and engineering",
+      "No master's degree already"
+    ],
+    "steps": [
+      "Get an offer from Westminster.",
+      "Email the form on the official page by 28 June 2027. There is one award for each country."
+    ]
   },
   {
     "id": "westminster-sanctuary",
@@ -1447,7 +1558,7 @@
     "deadline": {
       "status": "confirmed",
       "date": "2027-05-14",
-      "text": "14 May 2027 for Southeast Asia. Other regions close between 11 March and 20 May 2027, so check your country's page."
+      "text": "For Southeast Asia: 23 April 2027 for a bachelor's, 14 May 2027 for a master's. Other regions close between 11 March and 20 May 2027, so check your country's page."
     },
     "url": "https://www.manchester.ac.uk/study/international/country-specific-information/indonesia/scholarships/",
     "summary": "More than 350 awards for international students starting in September 2027.",
@@ -1456,10 +1567,20 @@
         "url": "https://www.manchester.ac.uk/study/international/country-specific-information/indonesia/scholarships/",
         "title": "University of Manchester: scholarships for Indonesia",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
-    "universityId": "university-of-manchester"
+    "universityId": "university-of-manchester",
+    "requirements": [
+      "Lived mainly in an eligible country for the last three years",
+      "An offer from Manchester",
+      "Pay for yourself, with no sponsor"
+    ],
+    "steps": [
+      "Apply for your course and wait for an offer.",
+      "The university then sends or opens the scholarship form.",
+      "Send it by your region's date. For Southeast Asia that is 23 April 2027 for a bachelor's and 14 May 2027 for a master's."
+    ]
   },
   {
     "id": "british-council-women-stem",
@@ -1477,7 +1598,8 @@
       "Tuition",
       "Living allowance",
       "Travel",
-      "Visa and health cover"
+      "Visa and health cover",
+      "English support"
     ],
     "eligibility": {
       "mode": "listed",
@@ -1518,7 +1640,7 @@
         "url": "https://www.britishcouncil.org/study-work-abroad/in-uk/scholarship-women-stem",
         "title": "British Council: Women in STEM",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "fields": [
@@ -1526,6 +1648,10 @@
       "Technology",
       "Engineering",
       "Mathematics"
+    ],
+    "steps": [
+      "Wait for the list of UK universities on the official page.",
+      "Apply to the university itself. It picks the scholars."
     ]
   },
   {
@@ -1605,7 +1731,7 @@
         "url": "https://www.lse.ac.uk/study-at-lse/Assets/PDF/Prospectus-and-Brochures/pg-funding-guide.pdf",
         "title": "LSE Graduate Student Funding Guide 2027/28",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "stipend": {
@@ -1620,6 +1746,15 @@
       "Law",
       "Politics"
     ],
-    "universityId": "london-school-of-economics-and-political-science"
+    "universityId": "london-school-of-economics-and-political-science",
+    "requirements": [
+      "An application for a taught master's at LSE",
+      "Some funding already, but not enough"
+    ],
+    "steps": [
+      "Apply for your master's. LSE then sends a link to its applicant portal.",
+      "Fill in the financial support form there.",
+      "Do it early. Awards start in January and the money is limited."
+    ]
   }
 ]

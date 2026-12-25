@@ -12,8 +12,14 @@
       "master",
       "phd"
     ],
-    "funding": "varies",
-    "covers": [],
+    "funding": "full",
+    "covers": [
+      "Tuition and enrolment",
+      "RON 925 a month",
+      "A place in a student dormitory, up to the state subsidy",
+      "Emergency medical care",
+      "Romanian language year"
+    ],
     "eligibility": {
       "mode": "open",
       "excludeRegions": [
@@ -33,7 +39,36 @@
         "title": "Romanian scholarship guide",
         "kind": "secondary",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://math.uoc.gr/wp-content/uploads/2026/02/1.Annex-2_Information-scholarship-grants_EU.pdf",
+        "title": "Romanian scholarships 2026-2027: information annex, on the University of Crete site",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
+    ],
+    "stipend": {
+      "min": 925,
+      "currency": "RON",
+      "per": "month",
+      "note": "2026-2027 rate"
+    },
+    "requirements": [
+      "A nomination through your country's authorities or embassy",
+      "No earlier Romanian scholarship at the same level",
+      "Bachelor's and master's are taught in Romanian. A PhD can be in English or French"
+    ],
+    "documents": [
+      "Application form",
+      "Birth certificate and passport",
+      "Diplomas and transcripts, authenticated in your country",
+      "Medical certificate",
+      "CV of up to three pages",
+      "Letter of intent of about 250 words"
+    ],
+    "steps": [
+      "Ask the Romanian embassy for your country about the next call.",
+      "Send the file to the embassy in electronic form."
     ]
   }
 ]

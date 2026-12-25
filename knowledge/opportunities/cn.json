@@ -305,7 +305,10 @@
       "phd"
     ],
     "funding": "varies",
-    "covers": [],
+    "covers": [
+      "Best bachelor's award: tuition, CNY 2,500 a month, housing money and insurance",
+      "Master's and PhD: a monthly allowance, tuition, housing money and insurance, depending on the award"
+    ],
     "eligibility": {
       "mode": "open",
       "exclude": [
@@ -318,16 +321,98 @@
       "date": "2027-03-31",
       "text": "31 March 2027. The Chinese Government Scholarship round at SJTU closes on 15 February 2027."
     },
-    "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/846",
+    "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/61",
     "summary": "City and university funding for international students in Shanghai.",
     "sources": [
       {
-        "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/846",
-        "title": "SJTU: scholarships",
+        "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/61",
+        "title": "SJTU: Shanghai Government Scholarship",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/62",
+        "title": "SJTU Scholarship: classes and amounts",
+        "kind": "official",
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270",
+        "title": "SJTU: 2027 graduate admissions guide",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
-    "universityId": "shanghai-jiao-tong-university"
+    "universityId": "shanghai-jiao-tong-university",
+    "requirements": [
+      "35 or younger for a master's, 40 or younger for a PhD",
+      "No other scholarship at the same time"
+    ],
+    "steps": [
+      "Apply on SJTU's online system.",
+      "Choose the option to apply for scholarships through SJTU. There is no extra form."
+    ]
+  },
+  {
+    "id": "sjtu-youth-of-excellence",
+    "name": "Youth of Excellence Scheme of China at SJTU",
+    "provider": "China Scholarship Council and Shanghai Jiao Tong University",
+    "type": "government",
+    "hosts": [
+      "CN"
+    ],
+    "universityId": "shanghai-jiao-tong-university",
+    "levels": [
+      "master"
+    ],
+    "fields": [
+      "Business",
+      "Law",
+      "Politics"
+    ],
+    "funding": "full",
+    "covers": [
+      "A full scholarship. The Council sets the amounts"
+    ],
+    "eligibility": {
+      "mode": "open",
+      "exclude": [
+        "CN"
+      ],
+      "note": "For people aged 45 or under with work experience, such as government officials, senior managers and university administrators."
+    },
+    "requirements": [
+      "A bachelor's degree and at least three years of work",
+      "A post as a division chief or above in government, a senior manager, a university or research administrator, or work or an internship at an international organisation",
+      "Admission to the business, Chinese law, or politics and economy master's, all in English"
+    ],
+    "documents": [
+      "Degree certificate and transcripts",
+      "Proof of English",
+      "Passport page and photo",
+      "Personal statement and research proposal",
+      "Two recommendation letters",
+      "Proof of your work experience"
+    ],
+    "steps": [
+      "Apply to SJTU by 15 February 2027 and wait for the pre-admission letter.",
+      "Then apply on the Chinese Government Scholarship site by 29 March 2027, with agency number 1563.",
+      "Results are expected in June."
+    ],
+    "deadline": {
+      "status": "confirmed",
+      "date": "2027-02-15",
+      "text": "SJTU by 15 February 2027, then the scholarship by 29 March 2027."
+    },
+    "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/846",
+    "summary": "A one-year master's in Shanghai, taught in English, for people who already lead or manage. Some programmes add a second year at home.",
+    "sources": [
+      {
+        "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/846",
+        "title": "SJTU: Youth of Excellence Scheme of China",
+        "kind": "official",
+        "checked": "2026-12-25"
+      }
+    ]
   }
 ]

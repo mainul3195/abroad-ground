@@ -16,8 +16,13 @@
       "master",
       "phd"
     ],
-    "funding": "varies",
-    "covers": [],
+    "funding": "full",
+    "covers": [
+      "Tuition, general and health service fees",
+      "Living allowance of FJD 21,600 a year for a master's and FJD 24,000 for a PhD",
+      "Books, up to FJD 750 a year",
+      "One return flight if you move to a campus in another country"
+    ],
     "eligibility": {
       "mode": "listed",
       "countries": [
@@ -48,13 +53,36 @@
         "url": "https://www.usp.ac.fj/research/pg-affairs/post-graduate-scholarships/pacific-scholarship-for-excellence-in-research-innovation-pseri/",
         "title": "University of the South Pacific: PSERI",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "requirements": [
       "35 or younger for a master's, 45 or younger for a PhD",
-      "GPA of at least 3.5 for a master's"
+      "A GPA of at least 3.5 for a master's",
+      "A master's by thesis for a PhD",
+      "Full-time research, with no paid job"
     ],
-    "universityId": "university-of-the-south-pacific"
+    "universityId": "university-of-the-south-pacific",
+    "stipend": {
+      "min": 21600,
+      "currency": "FJD",
+      "per": "year",
+      "max": 24000,
+      "note": "Master's to PhD"
+    },
+    "documents": [
+      "Applicant detail form and checklist",
+      "Cover letter",
+      "Outline of your research topic",
+      "CV",
+      "Contacts of three referees",
+      "Certified transcripts and certificates",
+      "Proof of citizenship"
+    ],
+    "steps": [
+      "Discuss your topic with a possible supervisor.",
+      "Fill in the forms on the official page.",
+      "Email everything to the address on that page by 5 January 2027."
+    ]
   }
 ]

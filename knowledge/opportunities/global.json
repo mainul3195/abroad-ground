@@ -384,7 +384,8 @@
       "Tuition",
       "Living allowance",
       "Return flights",
-      "Arrival allowance"
+      "Arrival allowance",
+      "Research support grant, on request"
     ],
     "eligibility": {
       "mode": "check",
@@ -394,9 +395,9 @@
       "note": "For citizens of Commonwealth countries, studying in a different Commonwealth country. Hosts change each round."
     },
     "deadline": {
-      "status": "estimated",
-      "text": "Wits University in South Africa gives 13 January 2027 for this scheme. Check the page for your host.",
-      "date": "2027-01-13"
+      "status": "confirmed",
+      "date": "2027-01-13",
+      "text": "13 January 2027, 15:00 UTC. A second round opens each year in March or April."
     },
     "url": "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships/",
     "summary": "A two-year master's at a university in a low or middle-income Commonwealth country.",
@@ -405,8 +406,17 @@
         "url": "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships/",
         "title": "ACU: Queen Elizabeth Commonwealth Scholarships",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
+    ],
+    "requirements": [
+      "At least a 2:1 bachelor's degree or equal",
+      "A course on the official list for this round"
+    ],
+    "steps": [
+      "Pick a listed course on the official page.",
+      "Apply for the scholarship with a myACU account.",
+      "Apply to the university for the same course at the same time."
     ]
   },
   {

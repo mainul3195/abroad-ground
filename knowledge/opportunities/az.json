@@ -13,7 +13,13 @@
       "phd"
     ],
     "funding": "full",
-    "covers": [],
+    "covers": [
+      "Tuition and a language course",
+      "AZN 800 a month for ten months a year",
+      "One return flight a year",
+      "AZN 200 a year for medical care",
+      "Visa and residence permit"
+    ],
     "eligibility": {
       "mode": "check",
       "regions": [
@@ -35,8 +41,37 @@
         "url": "https://brussels.mfa.gov.az/en/news/heydar-aliyev-international-education-grant-program",
         "title": "Embassy of Azerbaijan in Brussels",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.mof.gov.jm/wp-content/uploads/H.Aliyev_IEG_CALL.pdf",
+        "title": "Call for nominations 2025-2026, on Jamaica's finance ministry site",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
+    ],
+    "stipend": {
+      "min": 800,
+      "currency": "AZN",
+      "per": "month",
+      "note": "2025-2026 rate"
+    },
+    "requirements": [
+      "Average grade of at least 70 out of 100",
+      "A nomination from your government",
+      "For English-taught study: IELTS 5 for a bachelor's, 5.5 above that"
+    ],
+    "documents": [
+      "Nomination form",
+      "Diplomas and transcripts, notarised",
+      "Medical certificate",
+      "Passport",
+      "CV and motivation letter",
+      "Proof of language level"
+    ],
+    "steps": [
+      "Send your file to the ministry or embassy named for your country.",
+      "If you are nominated, apply on the Study in Azerbaijan portal and choose up to three programmes."
     ]
   },
   {

@@ -15,7 +15,10 @@
       "phd"
     ],
     "funding": "full",
-    "covers": [],
+    "covers": [
+      "Tuition",
+      "Living costs"
+    ],
     "eligibility": {
       "mode": "check",
       "regions": [
@@ -34,12 +37,30 @@
         "url": "https://au.int/en/announcements/20251115/pan-african-university-call-scholarships-applications-academic-year-2026-2027",
         "title": "African Union call 2026-2027",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://pau-au.africa/fileadmin/Calls_for_Scholarships/2026_call_eng.pdf",
+        "title": "Pan African University: call for 2026-2027",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
     "requirements": [
-      "Master's: up to 25 for men and 28 for women",
-      "At least a second-class upper degree or equivalent"
+      "Master's: up to 25 for men and 28 for women, with at least a second-class upper degree",
+      "PhD: up to 28 for men and 30 for women, with a master's in the field"
+    ],
+    "documents": [
+      "Certified degrees and transcripts",
+      "Passport or national ID",
+      "Photo and CV",
+      "One recommendation letter for a master's, two for a PhD",
+      "Names of three referees",
+      "A research note of 3 to 4 pages for a PhD"
+    ],
+    "steps": [
+      "Wait for the call on the official site.",
+      "Apply online on the African Union's form."
     ]
   },
   {

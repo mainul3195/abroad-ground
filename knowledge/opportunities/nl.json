@@ -103,7 +103,12 @@
       "master"
     ],
     "funding": "full",
-    "covers": [],
+    "covers": [
+      "Tuition",
+      "EUR 20,150 for 13 months, or EUR 38,750 for 25 months",
+      "Health and liability insurance",
+      "Visa costs"
+    ],
     "eligibility": {
       "mode": "open",
       "excludeRegions": [
@@ -138,6 +143,14 @@
         "kind": "official",
         "checked": "2026-12-25"
       }
+    ],
+    "documents": [
+      "CV of up to two pages",
+      "Motivation letter on Maastricht's template",
+      "Transcript with your average, and a page that explains the grade system",
+      "Personal statement of financial need",
+      "Reference letter dated February 2026 or later",
+      "Contact details of one referee"
     ]
   },
   {
@@ -306,25 +319,33 @@
     "levels": [
       "master"
     ],
-    "funding": "varies",
-    "covers": [],
+    "funding": "partial",
+    "covers": [
+      "EUR 7,500 a year for two years"
+    ],
     "eligibility": {
       "mode": "open",
       "note": "For international students on chip-related master's programmes."
     },
     "deadline": {
-      "status": "estimated",
-      "text": "Reported as an application for admission by 1 January 2027.",
-      "date": "2027-01-01"
+      "status": "confirmed",
+      "date": "2027-01-01",
+      "text": "1 January 2027, 23:59 CET. Results come by the end of March."
     },
-    "url": "https://www.tue.nl/en/education/become-a-tue-student/scholarships-and-grants/",
-    "summary": "Support for talented master's students in microchip fields.",
+    "url": "https://www.tue.nl/en/education/become-a-tue-student/scholarships-and-grants/tue-scholarship-for-excellence-shaping-the-future-of-microchip-innovation",
+    "summary": "About 35 awards for master's students in microchip fields: 20 for students from the EEA and 15 for others.",
     "sources": [
       {
         "url": "https://www.tue.nl/en/education/become-a-tue-student/scholarships-and-grants/",
         "title": "TU/e: scholarships and grants",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.tue.nl/en/education/become-a-tue-student/scholarships-and-grants/tue-scholarship-for-excellence-shaping-the-future-of-microchip-innovation",
+        "title": "TU/e: Scholarship for Excellence 2027-2028",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
     "universityId": "eindhoven-university-of-technology",
@@ -332,6 +353,22 @@
       "Electrical engineering",
       "Semiconductors",
       "Engineering"
+    ],
+    "stipend": {
+      "min": 7500,
+      "currency": "EUR",
+      "per": "year"
+    },
+    "requirements": [
+      "A full-time master's on Eindhoven's list, in physics, electrical or mechanical engineering, mathematics or computer science",
+      "Grades of at least 7.5 out of 10",
+      "A school diploma or bachelor's from outside the Netherlands, and no finished Dutch degree",
+      "No earlier admission to a master's at Eindhoven"
+    ],
+    "steps": [
+      "Apply for one of the listed master's programmes.",
+      "Say in the application that you want the scholarship, and add a short motivation.",
+      "Send the complete application by 1 January 2027."
     ]
   },
   {
@@ -396,8 +433,8 @@
     ],
     "funding": "varies",
     "covers": [
-      "Tuition support",
-      "A living allowance in some faculties"
+      "At Economics and Business: tuition and EUR 5,000",
+      "Other faculties set their own amount"
     ],
     "eligibility": {
       "mode": "open",
@@ -425,6 +462,12 @@
         "title": "University of Amsterdam: Amsterdam Merit Scholarship",
         "kind": "official",
         "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.uva.nl/en/masters/masters-programmes/accountancy-and-control/amsterdam-merit-scholarship",
+        "title": "UvA Economics and Business: Amsterdam Merit Scholarship",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
     "universityId": "university-of-amsterdam",
@@ -432,6 +475,17 @@
       "Apply for your master's at the University of Amsterdam.",
       "Find your faculty's own rules. Each has its own form and deadline.",
       "Send the scholarship application to that graduate school."
+    ],
+    "requirements": [
+      "Among the best students in your year",
+      "No other full scholarship for the same period",
+      "Able to get a Dutch visa"
+    ],
+    "documents": [
+      "For Economics and Business: proof of top grades",
+      "A motivation letter of up to 300 words",
+      "A recommendation that confirms you are in the top 10%",
+      "English test, if you need one"
     ]
   },
   {
@@ -469,16 +523,23 @@
         "url": "https://gsh.uva.nl/fees-funding/scholarships/amsterdam-merit-scholarship/ams-scholarships-for-students-humanities.html",
         "title": "Graduate School of Humanities: LLAMS",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "fields": [
       "Humanities"
     ],
     "requirements": [
-      "No earlier study at a Dutch university"
+      "Your first time as a student at a Dutch university, including exchange and pre-master's",
+      "A one-year, English-taught master's in humanities without selection. Research and dual master's do not count",
+      "No other scholarship at the same time"
     ],
-    "universityId": "university-of-amsterdam"
+    "universityId": "university-of-amsterdam",
+    "steps": [
+      "Apply for the master's by 15 January 2027 and tick that you want this scholarship.",
+      "If you are admitted, you get a form by 15 February.",
+      "Send the form within two weeks. Results come by mid-May."
+    ]
   },
   {
     "id": "vu-fellowship",
@@ -522,6 +583,11 @@
         "kind": "official",
         "checked": "2026-12-25"
       }
+    ],
+    "steps": [
+      "Get admitted, with or without conditions, to a master's that starts in September 2027.",
+      "Fill in the fellowship form by 1 February 2027.",
+      "You are then also considered for the NL Scholarship of EUR 5,000."
     ]
   }
 ]

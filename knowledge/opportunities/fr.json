@@ -12,7 +12,12 @@
       "phd"
     ],
     "funding": "varies",
-    "covers": [],
+    "covers": [
+      "EUR 1,200 a month for a master's, EUR 2,000 for a PhD",
+      "International flights, up to a limit",
+      "Insurance and help to find housing",
+      "No tuition for national degrees at public universities. Other tuition is not paid"
+    ],
     "eligibility": {
       "mode": "open",
       "exclude": [
@@ -38,7 +43,25 @@
         "title": "France Excellence Eiffel scholarship program",
         "kind": "official",
         "checked": "2026-12-25"
+      },
+      {
+        "url": "https://www.campusfrance.org/system/files/medias/documents/2026-10/reglementation_bourse_eiffel_2027_EN.pdf",
+        "title": "Eiffel programme rules, 2027 session",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
+    ],
+    "stipend": {
+      "min": 1200,
+      "currency": "EUR",
+      "per": "month",
+      "max": 2000,
+      "note": "Master's to PhD"
+    },
+    "requirements": [
+      "Up to 29 years old for a master's, up to 35 for a PhD",
+      "A subject in biology and health, ecological transition, mathematics and digital, engineering, French history and language, law and politics, or economics and management",
+      "Start in France between 1 September and 30 November"
     ]
   },
   {
@@ -235,7 +258,7 @@
         "url": "https://www.ens-lyon.fr/en/article/studies/international-students-application-merit-scholarships-2027-2028",
         "title": "ENS de Lyon: Merit Scholarships 2027-2028",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "universityId": "ens-de-lyon",
@@ -243,7 +266,16 @@
       "min": 1000,
       "currency": "EUR",
       "per": "month"
-    }
+    },
+    "requirements": [
+      "An eligible master's in Lyon or Saint-Étienne",
+      "For the quantum award: a master's in physics, advanced mathematics or computer science, and an internship at ENS de Lyon"
+    ],
+    "steps": [
+      "Check on the official page that your master's takes part.",
+      "Send the form by 22 January 2027, 23:59 CET.",
+      "Results come in the week of 22 March 2027."
+    ]
   },
   {
     "id": "ip-paris-excellence",

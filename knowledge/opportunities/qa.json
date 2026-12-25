@@ -33,7 +33,7 @@
         "url": "https://hbku.edu.qa/scholarship",
         "title": "HBKU scholarship guidelines",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "stipend": {
@@ -46,6 +46,10 @@
     "requirements": [
       "Full-time study",
       "10 hours a week as a research assistant if you receive an allowance"
+    ],
+    "steps": [
+      "Apply for admission. There is no separate scholarship form.",
+      "You hear by email if you get a waiver or an allowance."
     ]
   },
   {
