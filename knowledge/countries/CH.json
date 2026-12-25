@@ -24,6 +24,12 @@
       "title": "Switzerland in the US: national visa fees",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.sem.admin.ch/sem/en/home/themen/arbeit/faq.html",
+      "title": "Swiss State Secretariat for Migration: work FAQ",
+      "kind": "official",
+      "checked": "2026-12-26"
     }
   ],
   "living": {
@@ -55,5 +61,6 @@
     "currency": "USD",
     "per": "once",
     "note": "National visa for adults, as charged at Swiss offices in the US. The residence permit costs extra"
-  }
+  },
+  "postStudy": "Six months after your degree to find a job that matches it."
 }

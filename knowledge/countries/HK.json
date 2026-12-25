@@ -40,6 +40,12 @@
       "title": "Hong Kong Immigration Department: fees",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://studentvisaapp.hku.hk/sites/default/files/public-uploads/HKU%20Visa%20Application%20Seminar%202026_20260513.pdf",
+      "title": "University of Hong Kong: visa application seminar 2026",
+      "kind": "secondary",
+      "checked": "2026-12-26"
     }
   ],
   "tuition": [
@@ -68,5 +74,12 @@
     "currency": "HKD",
     "per": "once",
     "note": "Ordinary visa"
+  },
+  "proofOfFunds": {
+    "min": 100000,
+    "max": 150000,
+    "currency": "HKD",
+    "per": "year",
+    "note": "Suggested by the University of Hong Kong for reference only. There is no fixed official sum"
   }
 }

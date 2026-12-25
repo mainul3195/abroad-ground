@@ -109,7 +109,7 @@ Scholarship dates change every year. Review them at least every three months.
 - Many student experiences come from university or scholarship websites, so they lean positive. Reddit is not included, because the browser tool used for research cannot open it.
 - Rankings cover only the universities in the directory. A blank means we found no match, not that the university is unranked.
 - Ranking data belongs to its publishers. QS allows its data to be shown with its notice, for non-commercial use only. THE does not allow copying, so the site shows THE's own page in a frame. Leiden is public domain. Update `rankings.json` by hand each year.
-- Saved items stay in one browser. There are no accounts.
+- Saved items and tracked applications stay in one browser. There are no accounts. `src/lib/tracker.ts` holds the rules, and a backup file moves them to another device. Opening a backup adds to what is there and removes nothing.
 
 ## Support card
 

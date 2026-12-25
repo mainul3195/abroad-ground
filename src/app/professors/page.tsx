@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ProfessorSearch } from "@/components/ProfessorSearch";
 import { Support } from "@/components/Support";
-import { universities } from "@/lib/data";
+import { hasPage, universities } from "@/lib/data";
 
 export const metadata: Metadata = { title: "Find a professor by research interest", description: "Type your research interest or a paper title and see professors who work on it, their recent papers, and how to find their official email." };
 
 export default function ProfessorsPage() {
-  const list = universities.flatMap(({ name, country, url, openalex }) => (openalex ? [{ name, country, url, openalex }] : []));
+  const list = universities.flatMap((u) => (u.openalex ? [{ name: u.name, country: u.country, url: u.url, openalex: u.openalex, page: hasPage(u) ? `/university/${u.id}/` : "" }] : []));
   return (
     <>
       <ProfessorSearch universities={list} />

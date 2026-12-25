@@ -174,6 +174,26 @@ export function documentSheet(c: C, font: Font, title: string, tint: string, k: 
   }
 }
 
+/** The letter to a professor. It names the topic the visitor typed. */
+export function letterFace(c: C, font: Font, topic: string) {
+  c.fillStyle = "#ffffff"; c.fillRect(0, 0, 1000, 700);
+  c.fillStyle = INK; c.font = font(66, 740); c.fillText("Dear Professor,", 64, 118);
+  c.font = font(44, 520); c.fillText("I read your paper on", 64, 208);
+  fit(c, topic, font, 62, 840, 760);
+  c.fillStyle = "#f8d26a"; c.beginPath(); c.roundRect(50, 240, c.measureText(topic).width + 34, 92, 14); c.fill();
+  c.fillStyle = INK; c.fillText(topic, 66, 306);
+  c.font = font(44, 520); c.fillText("and would like to ask about one result.", 64, 398);
+  c.fillStyle = "#d3dae3"; lines(c, 64, 450, [860, 700], 40); signature(c, 66, 610, 1.3);
+}
+
+/** Paper with the red and blue border of airmail. `inner` fills the middle. */
+export function airmail(c: C, w: number, h: number, inner: string) {
+  for (let x = -h; x < w + h; x += 96) [RED, "#ffffff", BLUE, "#ffffff"].forEach((colour, i) => {
+    c.fillStyle = colour; c.beginPath(); const a = x + i * 24; c.moveTo(a, h); c.lineTo(a + 24, h); c.lineTo(a + 24 + h * 0.6, 0); c.lineTo(a + h * 0.6, 0); c.fill();
+  });
+  c.fillStyle = inner; c.fillRect(26, 0, w - 52, h - 26);
+}
+
 export type TicketText = { from: string; to: string; fromCode: string | null; toCode: string | null; name: string; closes: string; days: number | null };
 
 export function ticketFace(c: C, font: Font, t: TicketText) {

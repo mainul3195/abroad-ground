@@ -11,6 +11,7 @@ import { RelatedGuides } from "@/components/RelatedGuides";
 import { ShortAnswer } from "@/components/ShortAnswer";
 import { Sources } from "@/components/Sources";
 import { Support } from "@/components/Support";
+import { TrackButton } from "@/components/tracker/TrackButton";
 import { WeatherStage } from "@/components/weather/WeatherStage";
 import { YearWeather } from "@/components/weather/YearWeather";
 import { universityAnswer } from "@/lib/answers";
@@ -84,6 +85,7 @@ export default async function UniversityPage({ params }: Props) {
             <h1 className="mt-1 max-w-[20ch] text-[clamp(2.1rem,5vw,3.9rem)]">{u.name}</h1>
             <div className="mt-6 flex flex-wrap gap-2">
               <a className="btn btn-main" href={u.url} target="_blank" rel="noreferrer">Official website</a>
+              <TrackButton name={u.name} page={`/university/${u.id}/`} />
               {u.openalex && <Link className="btn btn-quiet" href={`/professors?at=${u.openalex}`}>Find professors here</Link>}
             </div>
           </>

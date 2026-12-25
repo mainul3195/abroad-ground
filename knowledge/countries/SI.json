@@ -24,9 +24,7 @@
     }
   ],
   "workRights": "International students can work through student job centres on the same terms as Slovenian students.",
-  "gaps": [
-    "Funds you must show: the official figure is dated"
-  ],
+  "gaps": [],
   "sources": [
     {
       "url": "https://studyinslovenia.si/study/tuition-and-funding/",
@@ -45,6 +43,12 @@
       "title": "European Commission: Study in Slovenia",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.uni-lj.si/en/study/international-students/temporary-residence-permit/non-eu-citizens/temporary-residence-permit-for-studies",
+      "title": "University of Ljubljana: temporary residence permit for studies",
+      "kind": "official",
+      "checked": "2026-12-26"
     }
   ],
   "intakes": [],
@@ -60,5 +64,11 @@
     "max": 800,
     "currency": "EUR",
     "per": "month"
+  },
+  "proofOfFunds": {
+    "min": 507.43,
+    "currency": "EUR",
+    "per": "month",
+    "note": "Figure for 2026/27"
   }
 }

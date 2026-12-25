@@ -3,9 +3,7 @@
   "tier": 2,
   "summary": "Leading research universities in Africa, taught in English.",
   "portal": "https://www.dha.gov.za/",
-  "gaps": [
-    "Visa fee"
-  ],
+  "gaps": [],
   "sources": [
     {
       "url": "https://www.wits.ac.za/internationalstudents/immigration-information/faqs/",
@@ -30,6 +28,12 @@
       "title": "UCT fees booklet 2026",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.gov.za/sites/default/files/gcis_document/202608/55209rg12036gon7834.pdf",
+      "title": "South African Government Gazette: visa fees, August 2026",
+      "kind": "official",
+      "checked": "2026-12-26"
     }
   ],
   "proofOfFunds": {
@@ -56,5 +60,11 @@
         "note": "First-year bachelor's, 2026. Our sum with the R80,400 term fee for students from outside Africa. SADC students pay less"
       }
     }
-  ]
+  ],
+  "visaFee": {
+    "min": 425,
+    "currency": "ZAR",
+    "per": "once",
+    "note": "The visa centre adds its own service fee, for example R1,750 for renewals inside South Africa"
+  }
 }

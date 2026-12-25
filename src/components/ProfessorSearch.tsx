@@ -4,9 +4,10 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { flag, placeByCode, placeName } from "@/lib/places";
 import { emailSearch, FIELDS, findProfessors, keywords, SearchError, type Match, type Search } from "@/lib/professors";
 import { PlacePicker } from "./PlacePicker";
+import { TrackProfessor } from "./tracker/TrackButton";
 import { WithStartParams, type Params } from "./WithSearchParams";
 
-type Uni = { name: string; country: string; url: string; openalex: string };
+type Uni = { name: string; country: string; url: string; openalex: string; page?: string };
 type Result = { state: "idle" } | { state: "busy" } | { state: "done"; list: Match[] } | { state: "failed"; reason: "limit" | "down" };
 const PAGE = 15;
 
@@ -22,7 +23,7 @@ function View({ universities, params }: Props & { params: Params }) {
   const [shown, setShown] = useState(PAGE);
   const [problem, setProblem] = useState("");
   const running = useRef<AbortController | null>(null);
-  const website = useMemo(() => new Map(universities.map((u) => [u.openalex, u.url])), [universities]);
+  const known = useMemo(() => new Map(universities.map((u) => [u.openalex, u])), [universities]);
   const choices = useMemo(() => universities.filter((u) => !countries.length || countries.includes(u.country)), [universities, countries]);
 
   async function run(search: Search) {
@@ -118,10 +119,11 @@ function View({ universities, params }: Props & { params: Params }) {
                   <p className="text-muted">{m.institution.country_code && <span aria-hidden>{flag(m.institution.country_code)} </span>}{m.institution.display_name}</p>
                   {m.lead && <p className="mt-1 text-sm">Led one of the matching papers</p>}
                   <p className="mt-3 flex flex-wrap gap-x-5 gap-y-1">
-                    <a className="link font-semibold" href={emailSearch(m.name, m.institution.display_name, website.get(at))} target="_blank" rel="noreferrer">Find official email</a>
+                    <a className="link font-semibold" href={emailSearch(m.name, m.institution.display_name, known.get(at)?.url)} target="_blank" rel="noreferrer">Find official email</a>
                     <a className="link" href={m.id} target="_blank" rel="noreferrer">All papers ({m.works})</a>
                     {m.orcid && <a className="link" href={m.orcid} target="_blank" rel="noreferrer">ORCID profile</a>}
                   </p>
+                  <p className="mt-3"><TrackProfessor name={m.name} university={known.get(at)?.name ?? m.institution.display_name} page={known.get(at)?.page} /></p>
                 </div>
                 <div>
                   {m.papers.length > 0 && (

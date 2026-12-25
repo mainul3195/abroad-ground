@@ -29,9 +29,7 @@
     "currency": "EUR",
     "per": "month"
   },
-  "gaps": [
-    "Funds you must show"
-  ],
+  "gaps": [],
   "sources": [
     {
       "url": "https://www.studyincroatia.hr/study-in-croatia/tuition-fees-and-scholarships/",
@@ -56,6 +54,12 @@
       "title": "Croatian foreign ministry: visas",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://mse.mef.unizg.hr/app/uploads/2025/12/Visa-4-12-25.pdf",
+      "title": "University of Zagreb School of Medicine: visa guide",
+      "kind": "secondary",
+      "checked": "2026-12-26"
     }
   ],
   "intakes": [],
@@ -66,5 +70,11 @@
     "currency": "EUR",
     "per": "once",
     "note": "The long-stay visa fee (93) is waived once you have temporary stay for university studies. The stay permit and card have their own fees"
+  },
+  "proofOfFunds": {
+    "min": 362.75,
+    "currency": "EUR",
+    "per": "month",
+    "note": "Plus about 870.60 for travel, from a University of Zagreb guide. Confirm with the embassy"
   }
 }

@@ -5,13 +5,14 @@ import { useEffect, useRef, useState } from "react";
 import { SUPPORT_URL } from "@/lib/seo";
 import { usePrefs } from "@/lib/store";
 
-const LINKS = [["/find", "Find", "Scholarships open to you"], ["/scholarships", "Scholarships", "Lists by level, country and subject"], ["/professors", "Professors", "People in your field"], ["/guides", "Guides", "Letters, money, work and tests"], ["/rankings", "Rankings", "World rankings compared"], ["/compare", "Compare", "Costs and visas by country"], ["/prepare", "Prepare", "Documents and steps, in order"], ["/saved", "Saved", "Your list and deadlines"]] as const;
+const LINKS = [["/find", "Find", "Scholarships open to you"], ["/scholarships", "Scholarships", "Lists by level, country and subject"], ["/professors", "Professors", "People in your field"], ["/guides", "Guides", "Letters, money, work and tests"], ["/rankings", "Rankings", "World rankings compared"], ["/compare", "Compare", "Costs and visas by country"], ["/prepare", "Prepare", "Documents and steps, in order"], ["/tracker", "Tracker", "Your applications and deadlines"]] as const;
 const MORE = [["/help", "Get help with your application"], ["/deadlines", "Deadlines by month"], ["/checklist", "Printable checklist"], ["/data", "Where this data comes from"], ["/about", "About"]] as const;
 
 export function Nav() {
   const path = usePathname().replace(/\/$/, "");
   const { prefs } = usePrefs();
-  const saved = Object.keys(prefs.saved).length;
+  // An award that is both saved and tracked counts once.
+  const saved = prefs.applications.length + Object.keys(prefs.saved).filter((id) => !prefs.applications.some((a) => a.page === `/opportunity/${id}/`)).length;
   // The menu belongs to the page it was opened on, so moving to another page closes it.
   const [openOn, setOpenOn] = useState<string | null>(null);
   const open = openOn === path;
@@ -54,7 +55,7 @@ export function Nav() {
               <li key={href}>
                 <Link href={href} aria-current={path === href ? "page" : undefined} className="flex min-h-10 items-center rounded-full px-2.5 font-medium xl:px-3.5 hover:bg-sunk aria-[current=page]:bg-sunk">
                   {label}
-                  {href === "/saved" && saved > 0 && <span className="ml-1.5">({saved})</span>}
+                  {href === "/tracker" && saved > 0 && <span className="ml-1.5">({saved})</span>}
                 </Link>
               </li>
             ))}
@@ -78,7 +79,7 @@ export function Nav() {
               {LINKS.map(([href, label, hint]) => (
                 <li key={href} className="border-b border-line">
                   <Link href={href} onClick={close} aria-current={path === href ? "page" : undefined} className="flex min-h-15 flex-wrap items-baseline justify-between gap-x-4 py-3 aria-[current=page]:text-accent">
-                    <span className="text-xl font-bold [font-stretch:112%]">{label}{href === "/saved" && saved > 0 && ` (${saved})`}</span>
+                    <span className="text-xl font-bold [font-stretch:112%]">{label}{href === "/tracker" && saved > 0 && ` (${saved})`}</span>
                     <span className="text-[0.9375rem] text-muted">{hint}</span>
                   </Link>
                 </li>

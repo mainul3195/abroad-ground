@@ -50,6 +50,12 @@
       "title": "Japan foreign ministry: visa fees",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.studyinjapan.go.jp/en/work-in-japan/employment/index.html",
+      "title": "Study in Japan: employment in Japan",
+      "kind": "official",
+      "checked": "2026-12-26"
     }
   ],
   "workRights": "Up to 28 hours a week, and up to 8 hours a day in the long school holidays. You need permission first.",
@@ -64,5 +70,6 @@
     "currency": "JPY",
     "per": "once",
     "note": "About, for a single entry from 1 July 2026. Multiple entry is about 30,000. Some nationalities pay less or nothing"
-  }
+  },
+  "postStudy": "Up to one year to keep looking for a job: six months, renewable once. Research students and language school students are not covered."
 }

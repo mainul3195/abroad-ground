@@ -36,6 +36,12 @@
       "title": "Study in Korea: part-time work for students",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.koreajoongangdaily.com/korea/govt-extends-d-10-job-seeker-visa-to-three-years-introduces-another-intern-option/12397151",
+      "title": "Korea JoongAng Daily: D-10 visa extended to three years",
+      "kind": "secondary",
+      "checked": "2026-12-26"
     }
   ],
   "proofOfFunds": {
@@ -79,5 +85,6 @@
     "per": "month",
     "note": "Official average. Rent outside a dormitory in Seoul costs more"
   },
-  "workRights": "Get permission from immigration first. With the Korean level for your year: 25 hours a week for a bachelor's and 30 for a master's or PhD, or 5 more at an accredited university, with no limit at weekends and in vacations. Without that level: 10 to 15 hours."
+  "workRights": "Get permission from immigration first. With the Korean level for your year: 25 hours a week for a bachelor's and 30 for a master's or PhD, or 5 more at an accredited university, with no limit at weekends and in vacations. Without that level: 10 to 15 hours.",
+  "postStudy": "A job-seeker visa (D-10) that can be extended up to three years in total, from 29 October 2025."
 }

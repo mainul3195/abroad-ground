@@ -2327,9 +2327,22 @@
         "title": "Babeș-Bolyai University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.ubbcluj.ro/en/taxe/files/2026-2027/EN%20Regulament%20privind%20taxe%20de%20admitere_scolarizare_finalizare%20a%20studiilor%202026-2027.pdf",
+        "title": "Babeș-Bolyai University: fees 2026-2027",
+        "kind": "official",
+        "checked": "2026-12-26"
       }
     ],
-    "openalex": "I3125347698"
+    "openalex": "I3125347698",
+    "tuition": {
+      "min": 220,
+      "max": 970,
+      "currency": "EUR",
+      "per": "month",
+      "note": "Non-EU, 2026/27, for 9 or 10 months a year. Computer science is 900. Theology is lowest and film is highest"
+    }
   },
   {
     "id": "comenius-university",
@@ -3351,9 +3364,22 @@
         "title": "King Abdullah University of Science and Technology website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://admissions.kaust.edu.sa/fees-funding",
+        "title": "KAUST: fees and funding",
+        "kind": "official",
+        "checked": "2026-12-26"
       }
     ],
-    "openalex": "I71920554"
+    "openalex": "I71920554",
+    "tuition": {
+      "min": 0,
+      "max": 35000,
+      "currency": "USD",
+      "per": "year",
+      "note": "The KAUST Fellowship pays tuition worth up to 35,000 and adds a stipend. Some sponsored students are not eligible"
+    }
   },
   {
     "id": "king-fahd-university-of-petroleum-and-minerals",
@@ -3499,9 +3525,22 @@
         "title": "Hamad Bin Khalifa University website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.hbku.edu.qa/tuition-fees",
+        "title": "HBKU: tuition fees",
+        "kind": "official",
+        "checked": "2026-12-26"
       }
     ],
-    "openalex": "I4210144839"
+    "openalex": "I4210144839",
+    "tuition": {
+      "min": 64000,
+      "max": 294750,
+      "currency": "QAR",
+      "per": "programme",
+      "note": "Whole degree. Most two-year master's are 90,000 or 132,000, a four-year engineering bachelor's about 290,000"
+    }
   },
   {
     "id": "sultan-qaboos-university",
@@ -6435,9 +6474,21 @@
         "title": "NOVA University Lisbon website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.fct.unl.pt/en/international/international-student-admission",
+        "title": "NOVA School of Science and Technology: international admission",
+        "kind": "official",
+        "checked": "2026-12-26"
       }
     ],
-    "openalex": "I83558840"
+    "openalex": "I83558840",
+    "tuition": {
+      "min": 7000,
+      "currency": "EUR",
+      "per": "year",
+      "note": "Bachelor's in science and technology, international students. Other schools set their own fees"
+    }
   },
   {
     "id": "chalmers-university-of-technology",
@@ -7194,9 +7245,22 @@
         "title": "Universiti Kebangsaan Malaysia website",
         "kind": "official",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://shape.ukm.my/storage/lampiran/struktur_yuran/FTSM/pasca/strukturyuran_FTSM_UKMi_pasca_F_int.pdf",
+        "title": "UKM: postgraduate fees for international students",
+        "kind": "official",
+        "checked": "2026-12-26"
       }
     ],
-    "openalex": "I885383172"
+    "openalex": "I885383172",
+    "tuition": {
+      "min": 7075,
+      "max": 8480,
+      "currency": "MYR",
+      "per": "semester",
+      "note": "International research degrees in information technology, 2024/25 schedule: master's 7,075, PhD 8,480"
+    }
   },
   {
     "id": "universiti-teknologi-malaysia",

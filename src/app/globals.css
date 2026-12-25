@@ -84,6 +84,7 @@
 .story-stage { background: var(--paper); transition: background-color 700ms ease; }
 .story-stage[data-stop="passport"] { background: #dfe9f6; }
 .story-stage[data-stop="degree"] { background: #e0f0e4; }
+.story-stage[data-stop="professor"] { background: #fbe7d6; }
 .story-stage[data-stop="documents"] { background: #e6e0f5; }
 .story-stage[data-stop="money"] { background: #fbeec6; }
 .story-stage[data-stop="deadline"] { background: #f9dfdb; }
@@ -163,6 +164,22 @@
 /* The country and opportunity pages arrive as if the globe had stopped on them. */
 .arrive { animation: arrive 480ms var(--ease); }
 @keyframes arrive { from { opacity: 0; transform: translateY(14px); } }
+
+/* An application drawn as a boarding pass. The notches and the dotted line mark where the stub tears off. */
+.pass { display: grid; background: var(--surface); border-radius: 1.25rem; }
+.pass-main { padding: 1.25rem clamp(1.1rem, 3vw, 1.75rem); min-width: 0; }
+.pass-stub { position: relative; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.6rem; padding: 1rem clamp(1.1rem, 3vw, 1.75rem); border-top: 2px dashed var(--line); }
+.pass-stub::before, .pass-stub::after { content: ""; position: absolute; top: -0.65rem; width: 1.25rem; height: 1.25rem; border-radius: 50%; background: var(--paper); }
+.pass-stub::before { left: -0.65rem; }
+.pass-stub::after { right: -0.65rem; }
+.pass-more { min-width: 0; padding: 1.5rem clamp(1.1rem, 3vw, 1.75rem); border-top: 1.5px solid var(--line); }
+@media (min-width: 48rem) {
+  .pass { grid-template-columns: 1fr 12rem; }
+  .pass-stub { flex-direction: column; flex-wrap: nowrap; align-items: center; justify-content: center; text-align: center; border-top: 0; border-left: 2px dashed var(--line); }
+  .pass-stub::before { left: -0.7rem; }
+  .pass-stub::after { left: -0.7rem; right: auto; top: auto; bottom: -0.65rem; }
+  .pass-more { grid-column: 1 / -1; }
+}
 
 /* A university's weather. The scene stays behind the page; the heading stands in it and the rest slides over it on a sheet. */
 .weather { position: relative; isolation: isolate; overflow-x: clip; --word: var(--ink); --glow: 255 255 255; }

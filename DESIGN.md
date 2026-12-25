@@ -25,12 +25,16 @@ The palette of objects, the typeface, the 3D scenes and the components are our o
 Type is Mona Sans. Headings are wide and tight (`.display`), body text is normal width.
 Buttons, tabs and the floating switcher are pills. Panels use a 20 px radius, fields 13 px.
 
+## Tracker
+
+Each application is a boarding pass: a main part, a tear line and a stub that counts the days. Colour shows the state of each document. A pass opens in place. The empty page shows one example pass, which cannot be pressed.
+
 ## Scroll story
 
-The story: unzip an empty case, prepare five things and pack each one, close and zip the case,
+The story: unzip an empty case, prepare six things and pack each one, close and zip the case,
 then load it on a plane that takes off.
 
-- `src/components/home/case-poses.ts` holds the timing and positions of all ten stops, as pure functions of the scroll position.
+- `src/components/home/case-poses.ts` holds the timing and positions of all eleven stops, as pure functions of the scroll position.
 - `CaseScene.tsx` draws the objects. `case-art.ts` paints the passport, stamps, documents and ticket.
 - To add an item, add a stop, an entry in `ITEMS` and a panel in `Story.tsx`.
 - The tests check the order: nothing is packed before the case opens, the lid waits for the last item, and the plane waits for the case.

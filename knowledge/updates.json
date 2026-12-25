@@ -142,6 +142,13 @@
    "SA"
   ]
  },
+ "https://admissions.kaust.edu.sa/fees-funding": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "king-abdullah-university-of-science-and-technology"
+  ]
+ },
  "https://admissions.ktu.edu/bachelor/": {
   "last": null,
   "kind": "tuition",
@@ -2023,7 +2030,21 @@
    "amount 800"
   ]
  },
+ "https://island.is/en/news/new-residence-and-work-permit-rules-take-effect": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "IS"
+  ]
+ },
  "https://island.is/en/o/directorate-of-immigration/fees": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "IS"
+  ]
+ },
+ "https://island.is/en/residence-permit-students/requirements": {
   "last": null,
   "kind": "country",
   "for": [
@@ -2301,6 +2322,13 @@
   ],
   "state": "read",
   "facts": []
+ },
+ "https://mse.mef.unizg.hr/app/uploads/2025/12/Visa-4-12-25.pdf": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "HR"
+  ]
  },
  "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries": {
   "last": "2026-12-24",
@@ -3037,6 +3065,13 @@
    "2026-12-31"
   ]
  },
+ "https://shape.ukm.my/storage/lampiran/struktur_yuran/FTSM/pasca/strukturyuran_FTSM_UKMi_pasca_F_int.pdf": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "universiti-kebangsaan-malaysia"
+  ]
+ },
  "https://sheffield.ac.uk/new-students/tuition-fees/undergraduate-overseas": {
   "last": "2026-12-25",
   "kind": "tuition",
@@ -3107,11 +3142,25 @@
    "bandung-institute-of-technology"
   ]
  },
+ "https://studentvisaapp.hku.hk/sites/default/files/public-uploads/HKU%20Visa%20Application%20Seminar%202026_20260513.pdf": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "HK"
+  ]
+ },
  "https://studienabteilung.uni-graz.at/en/tuition-fee/degree-programme-students/international-degree-students/": {
   "last": null,
   "kind": "tuition",
   "for": [
    "university-of-graz"
+  ]
+ },
+ "https://studies.helsinki.fi/instructions/article/residence-permit-degree-students": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "FI"
   ]
  },
  "https://studies.ku.dk/masters/tuition-fees--scholarships/scholarships--loans-at-ucph/danish-government-scholarships/": {
@@ -5676,6 +5725,13 @@
   ],
   "state": "by hand"
  },
+ "https://www.fct.unl.pt/en/international/international-student-admission": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "nova-university-lisbon"
+  ]
+ },
  "https://www.fer.unizg.hr/en/studies": {
   "last": null,
   "kind": "tuition",
@@ -5990,6 +6046,13 @@
    "amount 558"
   ]
  },
+ "https://www.gov.za/sites/default/files/gcis_document/202608/55209rg12036gon7834.pdf": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "ZA"
+  ]
+ },
  "https://www.graduateinstitute.ch/communications/news/abdullah-all-shakil-bangladesh-master-anthropology-and-sociology": {
   "last": "2026-12-24",
   "kind": "comment",
@@ -6076,6 +6139,13 @@
    "hamad-bin-khalifa-university"
   ],
   "state": "read"
+ },
+ "https://www.hbku.edu.qa/tuition-fees": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "hamad-bin-khalifa-university"
+  ]
  },
  "https://www.helsinki.fi/": {
   "last": "2026-12-24",
@@ -6529,6 +6599,13 @@
    "korea-university"
   ],
   "state": "read"
+ },
+ "https://www.koreajoongangdaily.com/korea/govt-extends-d-10-job-seeker-visa-to-three-years-introduces-another-intern-option/12397151": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "KR"
+  ]
  },
  "https://www.kth.se/": {
   "last": "2026-12-24",
@@ -8516,6 +8593,13 @@
    "2027-05-31"
   ]
  },
+ "https://www.sem.admin.ch/sem/en/home/themen/arbeit/faq.html": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "CH"
+  ]
+ },
  "https://www.service-public.gouv.fr/particuliers/actualites/A18927?lang=en": {
   "last": null,
   "kind": "country",
@@ -9059,6 +9143,13 @@
   "facts": [
    "amount 117000",
    "amount 143000"
+  ]
+ },
+ "https://www.studyinjapan.go.jp/en/work-in-japan/employment/index.html": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "JP"
   ]
  },
  "https://www.studyinjapan.go.jp/en/work-in-japan/part-time-jobs/": {
@@ -9874,6 +9965,13 @@
   ],
   "state": "read"
  },
+ "https://www.ubbcluj.ro/en/taxe/files/2026-2027/EN%20Regulament%20privind%20taxe%20de%20admitere_scolarizare_finalizare%20a%20studiilor%202026-2027.pdf": {
+  "last": null,
+  "kind": "tuition",
+  "for": [
+   "babes-bolyai-university"
+  ]
+ },
  "https://www.ubc.ca/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -10495,6 +10593,13 @@
    "university-of-ljubljana"
   ],
   "state": "read"
+ },
+ "https://www.uni-lj.si/en/study/international-students/temporary-residence-permit/non-eu-citizens/temporary-residence-permit-for-studies": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "SI"
+  ]
  },
  "https://www.uni-sofia.bg/": {
   "last": "2026-12-24",

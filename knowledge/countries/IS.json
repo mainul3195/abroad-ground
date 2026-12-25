@@ -14,9 +14,7 @@
       }
     }
   ],
-  "gaps": [
-    "Funds you must show"
-  ],
+  "gaps": [],
   "sources": [
     {
       "url": "https://english.hi.is/news/students-outside-eeaefta-will-pay-tuition-fees-starting-next-academic-year",
@@ -41,6 +39,18 @@
       "title": "Directorate of Immigration: fees",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://island.is/en/residence-permit-students/requirements",
+      "title": "Iceland Directorate of Immigration: student permit requirements",
+      "kind": "official",
+      "checked": "2026-12-26"
+    },
+    {
+      "url": "https://island.is/en/news/new-residence-and-work-permit-rules-take-effect",
+      "title": "Iceland: new residence and work permit rules",
+      "kind": "official",
+      "checked": "2026-12-26"
     }
   ],
   "intakes": [],
@@ -56,5 +66,12 @@
     "currency": "ISK",
     "per": "once",
     "note": "First student residence permit. A renewal costs 60,000"
-  }
+  },
+  "proofOfFunds": {
+    "min": 259951,
+    "currency": "ISK",
+    "per": "month",
+    "note": "Before tax, for applications from 18 May 2026"
+  },
+  "postStudy": "Up to 18 months to look for work after your degree, under rules from July 2026. It was three years before."
 }

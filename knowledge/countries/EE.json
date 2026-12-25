@@ -3,9 +3,7 @@
   "tier": 2,
   "summary": "A small digital-first system with many English-taught degrees.",
   "portal": "https://www.studyinestonia.ee/",
-  "gaps": [
-    "Funds you must show"
-  ],
+  "gaps": [],
   "sources": [
     {
       "url": "https://education.ec.europa.eu/nl/study-in-europe/countries/estonia",
@@ -23,7 +21,7 @@
       "url": "https://politsei.ee/files/2026-07/student-guide.pdf",
       "title": "Estonian police: student guide 2026",
       "kind": "official",
-      "checked": "2026-12-25"
+      "checked": "2026-12-26"
     }
   ],
   "tuition": [
@@ -49,5 +47,11 @@
     "currency": "EUR",
     "per": "once",
     "note": "Long-stay (D) visa. A residence permit applied for in Estonia costs 225"
+  },
+  "proofOfFunds": {
+    "min": 880,
+    "currency": "EUR",
+    "per": "month",
+    "note": "Figure for 2026"
   }
 }

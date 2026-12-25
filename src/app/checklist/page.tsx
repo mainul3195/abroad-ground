@@ -27,6 +27,7 @@ export default function ChecklistPage() {
       </div>
       <section className="mt-12 print:mt-0 print:break-before-page">
         <h2 className="text-2xl">Your universities</h2>
+        <p className="mt-2 print:hidden">Prefer to keep this on screen? <Link className="link" href="/tracker">Use the application tracker</Link>.</p>
         <p className="mt-2 max-w-[65ch]">{guide.shortlist.mix}. The deadline that counts is the one on the official page.</p>
         <div className="mt-4 overflow-x-auto pb-4" tabIndex={0} role="region" aria-label="Table to track applications">
           <table className="w-full min-w-[52rem] table-fixed border-collapse text-left text-sm print:min-w-0 print:text-xs">

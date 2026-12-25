@@ -21,9 +21,7 @@
       }
     }
   ],
-  "gaps": [
-    "Funds you must show"
-  ],
+  "gaps": [],
   "sources": [
     {
       "url": "https://studyin.lt/how-to-apply/tuition-fees/",
@@ -47,7 +45,7 @@
       "url": "https://www.vu.lt/en/admissions/visa-and-residence-permit",
       "title": "Vilnius University: visa and residence permit",
       "kind": "official",
-      "checked": "2026-12-25"
+      "checked": "2026-12-26"
     }
   ],
   "intakes": [],
@@ -64,5 +62,11 @@
     "currency": "EUR",
     "per": "once",
     "note": "Temporary residence permit, standard speed. The visa centre fee is extra"
+  },
+  "proofOfFunds": {
+    "min": 623,
+    "currency": "EUR",
+    "per": "month",
+    "note": "For appointments from 1 January 2027, plus 1,245 for the journey home. Before that: 577 and 1,153"
   }
 }

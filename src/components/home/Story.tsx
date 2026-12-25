@@ -11,7 +11,7 @@ import { useWebGL } from "@/lib/webgl";
 import guide from "../../../knowledge/guide/preparation.json";
 import { Boundary } from "../Boundary";
 import { PlacePicker } from "../PlacePicker";
-import { FIRST_ITEM, LAST, LAST_ITEM } from "./case-poses";
+import { FIRST_ITEM, LAST, LAST_ITEM, STOPS } from "./case-poses";
 import { findHref, StartSearch } from "./Intro";
 
 const CaseScene = dynamic(() => import("./CaseScene"), { ssr: false });
@@ -21,8 +21,8 @@ const PAPERS = guide.documents.map((d) => d.split(",")[0]);
 const HEADINGS = PAPERS.map((p) => p.replace(" or research proposal", "").replace("Language and admission test", "Test").replace(" in academic style", ""));
 /** Phones see the first stop as a page of its own, so their story starts at the empty case. */
 const firstStop = () => (matchMedia("(min-width: 64rem)").matches ? 0 : 1);
-const PAPER_STOP = 4;
-const ITEMS = ["Passport", "Degree", "Documents", "Money", "Deadline"];
+const PAPER_STOP = STOPS.indexOf("documents");
+const ITEMS = ["Passport", "Degree", "Professor", "Documents", "Money", "Deadline"];
 
 export function Story({ opportunities, universities, countries }: { opportunities: Opportunity[]; universities: number; countries: number }) {
   const { prefs, update } = usePrefs();
@@ -31,12 +31,14 @@ export function Story({ opportunities, universities, countries }: { opportunitie
   const still = useMedia("(prefers-reduced-motion: reduce)", false);
   const webgl = useWebGL();
   const section = useRef<HTMLElement>(null);
+  const steps = useRef<HTMLElement>(null);
   const at = useRef(0);
   const wake = useRef<(() => void) | null>(null);
   const [stop, setStop] = useState(0);
   const [near, setNear] = useState(false);
   const [paper, setPaper] = useState(0);
   const [chosePaper, setChosePaper] = useState(false);
+  const [topic, setTopic] = useState("");
   const pickPaper = (k: number) => { setPaper(k); setChosePaper(true); };
 
   // The stack opens at each document in turn until the visitor picks one.
@@ -66,6 +68,13 @@ export function Story({ opportunities, universities, countries }: { opportunitie
       window.removeEventListener("resize", read);
     };
   }, []);
+
+  // On narrow phones the row of steps is wider than the screen, so it follows the current one.
+  useEffect(() => {
+    const row = steps.current;
+    const now = row?.querySelector<HTMLElement>("[aria-current]");
+    if (row && now) row.scrollTo({ left: now.offsetLeft - (row.clientWidth - now.offsetWidth) / 2, behavior: still ? "auto" : "smooth" });
+  }, [stop, still]);
 
   const go = (to: number) => {
     const el = section.current;
@@ -125,7 +134,7 @@ export function Story({ opportunities, universities, countries }: { opportunitie
       body: (
         <>
           <h2>Start with an empty case</h2>
-          <p className="mx-auto mt-3 max-w-[46ch] text-lg text-muted">Five things go in before you can study abroad. Scroll to pack them one by one.</p>
+          <p className="mx-auto mt-3 max-w-[46ch] text-lg text-muted">Six things go in before you can study abroad. Scroll to pack them one by one.</p>
         </>
       ),
     },
@@ -162,6 +171,23 @@ export function Story({ opportunities, universities, countries }: { opportunitie
           </dl>
           <p className="mt-5"><Link className="link" href="/compare">Compare countries side by side</Link></p>
           <p className="mt-2 text-sm text-muted max-lg:hidden">{universities} universities in {countries} countries are listed here.</p>
+        </>
+      ),
+    },
+    {
+      key: "professor",
+      className: "panel-side",
+      body: (
+        <>
+          <h2>Find the professor who works on your idea</h2>
+          <p className="mt-4 text-lg text-muted">For a PhD or a research master&apos;s, this person can decide the outcome. Search by topic and see who published on it lately.</p>
+          <form action={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/professors/`} className="mt-5 grid max-w-[26rem] gap-3">
+            <label className="font-semibold">Your research interest
+              <input name="q" className="field mt-1.5 font-normal" maxLength={120} autoComplete="off" placeholder="Example: solar cells" value={topic} onChange={(e) => setTopic(e.target.value)} />
+            </label>
+            <button type="submit" className="btn btn-main justify-self-start">Find professors</button>
+          </form>
+          <p className="mt-4 max-lg:hidden"><Link className="link" href="/guides/email-a-professor">What to write in the first email</Link></p>
         </>
       ),
     },
@@ -219,7 +245,7 @@ export function Story({ opportunities, universities, countries }: { opportunitie
           ) : (
             <p className="mt-4 text-lg text-muted">No confirmed date matches your choices yet. Embassies often publish theirs separately.</p>
           )}
-          <p className="mt-5"><Link className="link" href="/saved">Save deadlines and add them to your calendar</Link></p>
+          <p className="mt-5"><Link className="link" href="/tracker">Track your applications in one place</Link></p>
         </>
       ),
     },
@@ -265,7 +291,7 @@ export function Story({ opportunities, universities, countries }: { opportunitie
       <div className="story-stage sticky top-0 h-svh overflow-clip" data-stop={panels[stop].key}>
         <div className="absolute inset-0">
           <Boundary fallback={null}>
-            {near && <CaseScene atRef={at} wakeRef={wake} still={still} traveller={passport ? placeName(passport) : null} places={names} ticket={ticket} papers={HEADINGS} paper={paper} onPaper={pickPaper} onPick={go} />}
+            {near && <CaseScene atRef={at} wakeRef={wake} still={still} traveller={passport ? placeName(passport) : null} places={names} ticket={ticket} topic={topic.trim() || "your topic"} papers={HEADINGS} paper={paper} onPaper={pickPaper} onPick={go} />}
           </Boundary>
         </div>
         <div className="wrap pointer-events-none relative h-full">
@@ -273,7 +299,7 @@ export function Story({ opportunities, universities, countries }: { opportunitie
             <div key={p.key} className={`panel ${p.className}`} data-on={i === stop} data-past={i < stop} inert={i !== stop}>{p.body}</div>
           ))}
         </div>
-        <nav aria-label="What goes in the case" className="case-nav" data-on={stop > 0 && stop <= LAST_ITEM} inert={stop === 0 || stop > LAST_ITEM}>
+        <nav ref={steps} aria-label="What goes in the case" className="case-nav" data-on={stop > 0 && stop <= LAST_ITEM} inert={stop === 0 || stop > LAST_ITEM}>
           {ITEMS.map((label, i) => (
             <button key={label} type="button" aria-current={stop === i + FIRST_ITEM ? "step" : undefined} data-done={stop > i + FIRST_ITEM} onClick={() => go(i + FIRST_ITEM)}>
               {stop > i + FIRST_ITEM && <svg aria-hidden className="max-sm:hidden" width="12" height="10" viewBox="0 0 12 10"><path d="m1.5 5.2 3 3 6-6.7" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" /></svg>}

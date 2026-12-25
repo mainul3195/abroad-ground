@@ -7,8 +7,8 @@ import {
   TubeGeometry, Vector2, Vector3,
 } from "three";
 import { TINTS } from "../map-types";
-import { documentSheet, fit, identityPage, INK, ticketFace, ticketStub, visaPage, type Font, type TicketText } from "./case-art";
-import { airport, arriving, casePose, clamp, climbing, during, GROUND, handleUp, hatchOpen, ITEMS, jetPose, lidOpen, loading, parked, rampAway, showing, stored, zipOpen, type ItemName, type Pose } from "./case-poses";
+import { airmail, documentSheet, fit, identityPage, INK, letterFace, ticketFace, ticketStub, visaPage, type Font, type TicketText } from "./case-art";
+import { airport, arriving, casePose, clamp, climbing, during, GROUND, handleUp, hatchOpen, ITEMS, jetPose, LAST, lidOpen, loading, parked, rampAway, showing, stored, zipOpen, type ItemName, type Pose } from "./case-poses";
 
 const YELLOW = "#f2a900";
 const BLUE = "#0066cc";
@@ -20,6 +20,8 @@ export type CaseProps = {
   traveller: string | null;
   places: string[];
   ticket: TicketText;
+  /** What the visitor wants to research. It is written into the letter. */
+  topic: string;
   /** Headings for the paper stack, back to front, and the one that is open. */
   papers: string[];
   paper: number;
@@ -320,6 +322,42 @@ function Sheet({ title, k }: { title: string; k: number }) {
   );
 }
 
+const ENVELOPE = { w: 2.3, h: 1.5, v: 0.78, flap: 0.92 };
+/** A flat shape whose picture covers it from edge to edge. */
+function cutout(points: [number, number][], w: number, h: number) {
+  const face = new ShapeGeometry(new Shape(points.map(([x, y]) => new Vector2(x, y))));
+  const { position, uv } = face.attributes;
+  for (let i = 0; i < position.count; i++) uv.setXY(i, position.getX(i) / w + 0.5, position.getY(i) / h + 0.5);
+  return face;
+}
+const envelopeFront = (() => { const [x, y] = [ENVELOPE.w / 2, ENVELOPE.h / 2]; return cutout([[-x, -y], [x, -y], [x, y], [0, y - ENVELOPE.v], [-x, y]], ENVELOPE.w, ENVELOPE.h); })();
+const envelopeFlap = cutout([[-ENVELOPE.w / 2, 0], [0, -ENVELOPE.flap], [ENVELOPE.w / 2, 0]], ENVELOPE.w, ENVELOPE.h);
+
+/** An airmail envelope. The flap opens backwards and the letter slides out. */
+function Envelope({ topic, flap, letter }: { topic: string; flap: RefObject<Group | null>; letter: RefObject<Group | null> }) {
+  const front = useArt(1150, 750, "airmail", (c) => airmail(c, 1150, 750, "#fff8ea"));
+  const words = useArt(1000, 700, topic, (c, font) => letterFace(c, font, topic));
+  const seal = useArt(256, 256, "seal", (c, font) => { c.fillStyle = "#ffffff"; c.textAlign = "center"; c.textBaseline = "middle"; c.font = font(170, 700); c.fillText("@", 128, 122); });
+  return (
+    <group>
+      <RoundedBox args={[ENVELOPE.w, ENVELOPE.h, 0.02]} radius={0.009} position-z={-0.04}><meshStandardMaterial color="#8fb4dc" roughness={0.9} /></RoundedBox>
+      <group ref={letter}>
+        <RoundedBox args={[2.06, 1.42, 0.014]} radius={0.006}><meshStandardMaterial color="#ffffff" roughness={0.9} /></RoundedBox>
+        <mesh position-z={0.009}><planeGeometry args={[2.04, 1.4]} /><meshStandardMaterial map={words} roughness={0.9} /></mesh>
+      </group>
+      <mesh geometry={envelopeFront} position-z={0.035}><meshStandardMaterial map={front} side={2} roughness={0.88} /></mesh>
+      <group ref={flap} position={[0, ENVELOPE.h / 2, -0.028]}>
+        <mesh geometry={envelopeFlap}><meshStandardMaterial color="#f3e7cd" side={2} roughness={0.9} /></mesh>
+        <mesh geometry={envelopeFlap} position-z={-0.004} scale={0.94}><meshStandardMaterial color="#8fb4dc" side={BackSide} roughness={0.9} /></mesh>
+        <group position={[0, -0.74, 0.012]}>
+          <mesh rotation-x={Math.PI / 2}><cylinderGeometry args={[0.17, 0.17, 0.03, 40]} /><meshStandardMaterial color="#c2352b" roughness={0.45} /></mesh>
+          <mesh position-z={0.017}><planeGeometry args={[0.24, 0.24]} /><meshStandardMaterial map={seal} transparent alphaTest={0.3} roughness={0.6} /></mesh>
+        </group>
+      </group>
+    </group>
+  );
+}
+
 const COINS = ["$", "€", "£", "¥", "₹", "₩", "₦", "৳"];
 function Coin({ mark, silver }: { mark: string; silver: boolean }) {
   const art = useArt(256, 256, mark, (c, font) => {
@@ -484,7 +522,7 @@ const Cloud = () => (
 );
 
 /** Things the objects remember between frames: time, the toss, the turned page, the torn stub, the swinging tassel. */
-type Life = { time: number; tossed: number; near: boolean; leaf: number; leafGoal: number; tear: number; tearGoal: number; hang: Vector3; swing: Vector3; open: number[] };
+type Life = { time: number; tossed: number; near: boolean; sent: number; leaf: number; leafGoal: number; tear: number; tearGoal: number; hang: Vector3; swing: Vector3; open: number[] };
 const DOWN = new Vector3(0, -1, 0);
 const UP = new Vector3(0, 1, 0);
 /** How the tassel lies when the cap is packed. */
@@ -501,7 +539,7 @@ const work = { box: placed(), lid: placed(), slot: placed(), shown: placed(), je
 const setTo = (g: Object3D, { p, q, s }: Placed) => { g.position.copy(p); g.quaternion.copy(q); g.scale.setScalar(Math.max(0.0001, s)); };
 const NAMES = Object.keys(ITEMS) as ItemName[];
 
-function Scene({ atRef, still, traveller, places, ticket, papers, paper, onPaper, onPick }: CaseProps) {
+function Scene({ atRef, still, traveller, places, ticket, topic, papers, paper, onPaper, onPick }: CaseProps) {
   const rig = useRef<Group>(null);
   const luggage = useRef<Group>(null);
   const lid = useRef<Group>(null);
@@ -510,6 +548,9 @@ function Scene({ atRef, still, traveller, places, ticket, papers, paper, onPaper
   const tab = useRef<Group>(null);
   const items = useRef<Partial<Record<ItemName, Group | null>>>({});
   const cover = useRef<Group>(null);
+  const envelope = useRef<Group>(null);
+  const flap = useRef<Group>(null);
+  const letter = useRef<Group>(null);
   const sheets = useRef<(Group | null)[]>([]);
   const coins = useRef<(Group | null)[]>([]);
   const capBody = useRef<Group>(null);
@@ -524,7 +565,7 @@ function Scene({ atRef, still, traveller, places, ticket, papers, paper, onPaper
   const ramp = useRef<Group>(null);
   const clouds = useRef<(Group | null)[]>([]);
   const shadow = useRef<Group>(null);
-  const life = useRef<Life>({ time: 0, tossed: -9, near: false, leaf: 0, leafGoal: 0, tear: 0, tearGoal: 0, hang: new Vector3(0, -1, 0), swing: new Vector3(), open: [] });
+  const life = useRef<Life>({ time: 0, tossed: -9, near: false, sent: -9, leaf: 0, leafGoal: 0, tear: 0, tearGoal: 0, hang: new Vector3(0, -1, 0), swing: new Vector3(), open: [] });
   const now = useRef<number | null>(null);
   const tilt = useRef({ x: 0, y: 0 });
   const [hot, setHot] = useState(false);
@@ -540,7 +581,7 @@ function Scene({ atRef, still, traveller, places, ticket, papers, paper, onPaper
   useEffect(() => {
     rig.current?.traverse((o) => { o.castShadow = o.receiveShadow = true; });
     invalidate();
-  }, [invalidate, wide, traveller, places, ticket, paper]);
+  }, [invalidate, wide, traveller, places, ticket, topic, paper]);
 
   useEffect(() => {
     PIECES.forEach((_, i) => confetti.current?.setColorAt(i, new Color([...TINTS, "#c2352b", BLUE][i % 7])));
@@ -563,7 +604,7 @@ function Scene({ atRef, still, traveller, places, ticket, papers, paper, onPaper
 
     // Objects on show keep moving gently. Out of view, or with reduced motion on, nothing runs.
     const me = life.current;
-    const live = !still && ((t > 1.5 && t < 6.6) || t > 7.4) && gl.domElement.getBoundingClientRect().bottom > 0;
+    const live = !still && ((t > 1.5 && t < 7.6) || t > 8.4) && gl.domElement.getBoundingClientRect().bottom > 0;
     if (live) me.time += dt;
     const time = me.time;
     const settle = still ? 1 : 1 - Math.exp(-dt * 6);
@@ -633,7 +674,7 @@ function Scene({ atRef, still, traveller, places, ticket, papers, paper, onPaper
       setTo(group, shown);
     }
 
-    const read = showing(t, 2);
+    const read = showing(t, ITEMS.passport.stop);
     if (cover.current) {
       cover.current.rotation.y = -3.02 * read;
       if (read < 0.05) me.leafGoal = 0;
@@ -644,7 +685,7 @@ function Scene({ atRef, still, traveller, places, ticket, papers, paper, onPaper
       bend(leaves[2], 0, read);
     }
 
-    const worn = showing(t, 3);
+    const worn = showing(t, ITEMS.degree.stop);
     const arrived = worn > 0.8;
     if (arrived && !me.near && !still) me.tossed = time;
     me.near = arrived;
@@ -668,7 +709,18 @@ function Scene({ atRef, still, traveller, places, ticket, papers, paper, onPaper
       tassel.current.quaternion.setFromUnitVectors(DOWN, me.hang);
     }
 
-    const fan = showing(t, 4);
+    const written = showing(t, ITEMS.professor.stop);
+    if (envelope.current && flap.current && letter.current) {
+      // The flap opens first, then the letter comes out. A click sends it in and out once more.
+      const lift = clamp((written - 0.45) / 0.55) * (1 - 0.8 * Math.sin(clamp((time - me.sent) / 1.3) * Math.PI));
+      envelope.current.position.y = Math.sin(time * 1.2) * 0.05 * written - 0.38 * written;
+      envelope.current.rotation.z = Math.sin(time * 0.8) * 0.025 * written;
+      flap.current.rotation.x = -0.075 - clamp(written / 0.5) * 3.2;
+      letter.current.position.y = -0.02 + lift * 1.02;
+      letter.current.visible = written > 0.2;
+    }
+
+    const fan = showing(t, ITEMS.documents.stop);
     const count = sheets.current.length;
     let below = 0;
     // Room taken by the open sheet, eased, so the stack stays centred.
@@ -687,15 +739,15 @@ function Scene({ atRef, still, traveller, places, ticket, papers, paper, onPaper
       if (k !== count - 1) below += o * SHEET.gap;
     });
 
-    const scatter = showing(t, 5);
+    const scatter = showing(t, ITEMS.money.stop);
     coins.current.forEach((g, k) => {
       if (!g) return;
-      const angle = (k / COINS.length) * Math.PI * 2 + (t - 5) * 0.9 + time * 0.16;
+      const angle = (k / COINS.length) * Math.PI * 2 + (t - ITEMS.money.stop) * 0.9 + time * 0.16;
       g.position.set(Math.cos(angle) * 1.72 * scatter, Math.sin(angle) * 1.72 * scatter, (k - 3.5) * 0.11 * (1 - scatter));
       g.rotation.set(0, Math.sin(angle * 2) * 0.5 * scatter, 0);
     });
 
-    const torn = showing(t, 6);
+    const torn = showing(t, ITEMS.deadline.stop);
     me.tear += (me.tearGoal - me.tear) * settle;
     if (torn < 0.05) me.tearGoal = 0;
     if (stub.current) {
@@ -727,15 +779,15 @@ function Scene({ atRef, still, traveller, places, ticket, papers, paper, onPaper
       const flying = place(jetPose(t, wide), work.jet);
       flying.p.y += Math.sin(time * 1.1) * 0.05 * up;
       setTo(jet.current, flying);
-      jet.current.visible = t > 7.18;
+      jet.current.visible = t > 8.18;
     }
     if (hatch.current) hatch.current.rotation.x = -2.15 * hatchOpen(t);
-    if (gear.current) { gear.current.scale.y = Math.max(0.001, 1 - during(t, 8.76, 8.92)); gear.current.visible = t < 8.92; }
+    if (gear.current) { gear.current.scale.y = Math.max(0.001, 1 - during(t, 9.76, 9.92)); gear.current.visible = t < 9.92; }
     clouds.current.forEach((g, k) => {
       if (!g) return;
       const [x, y, z, size] = CLOUDS[k];
       const span = wide ? 17 : 9;
-      const drift = (((x * (wide ? 1 : 0.5) - (t - 9) * 7 - time * 0.35 + span / 2) % span) + span) % span - span / 2;
+      const drift = (((x * (wide ? 1 : 0.5) - (t - LAST) * 7 - time * 0.35 + span / 2) % span) + span) % span - span / 2;
       g.visible = up > 0.01;
       g.position.set(drift, y * (wide ? 1 : 0.75) - (1 - up) * 4, z);
       g.scale.setScalar(size * (wide ? 1 : 0.5));
@@ -755,6 +807,7 @@ function Scene({ atRef, still, traveller, places, ticket, papers, paper, onPaper
     const me = life.current;
     if (name === "passport") me.leafGoal = me.leafGoal ? 0 : 1;
     if (name === "degree" && !still && me.time - me.tossed > 1.4) me.tossed = me.time;
+    if (name === "professor" && !still && me.time - me.sent > 1.3) me.sent = me.time;
     if (name === "deadline") me.tearGoal = me.tearGoal ? 0 : 1;
     invalidate();
   };
@@ -810,6 +863,7 @@ function Scene({ atRef, still, traveller, places, ticket, papers, paper, onPaper
         {item("passport", <Passport traveller={traveller} places={places} cover={cover} />)}
         {item("degree", <group ref={capBody}><Cap tassel={tassel} /></group>)}
         {item("diploma", <Diploma />)}
+        {item("professor", <group ref={envelope}><Envelope topic={topic} flap={flap} letter={letter} /></group>)}
         {item("documents", papers.map((title, k) => (
           <group key={title} ref={(g) => { sheets.current[k] = g; }} onClick={(e) => { if (Math.round(atRef.current) !== ITEMS.documents.stop) return; e.stopPropagation(); onPaper(k); }}><Sheet title={title} k={k} /></group>
         )))}

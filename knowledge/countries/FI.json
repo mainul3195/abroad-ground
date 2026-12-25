@@ -40,6 +40,12 @@
       "title": "University of Jyväskylä: residence permit",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://studies.helsinki.fi/instructions/article/residence-permit-degree-students",
+      "title": "University of Helsinki: residence permit for degree students",
+      "kind": "official",
+      "checked": "2026-12-26"
     }
   ],
   "postStudy": "A two-year permit to look for work or start a business.",
@@ -48,5 +54,11 @@
     "currency": "EUR",
     "per": "once",
     "note": "First residence permit for studies, online application"
+  },
+  "proofOfFunds": {
+    "min": 800,
+    "currency": "EUR",
+    "per": "month",
+    "note": "For studies of a year or longer, have EUR 9,600 in your own account"
   }
 }

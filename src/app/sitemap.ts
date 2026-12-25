@@ -11,7 +11,7 @@ export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
   const awards = newestCheck(opportunities.flatMap((o) => o.sources));
   return [
-    ...["/", "/find/", "/scholarships/", "/professors/", "/rankings/", "/compare/", "/prepare/", "/checklist/", "/guides/", "/deadlines/", "/data/", "/about/", "/help/"].map((path) => ({ url: SITE + path, lastModified: awards })),
+    ...["/", "/find/", "/scholarships/", "/professors/", "/rankings/", "/compare/", "/prepare/", "/checklist/", "/tracker/", "/guides/", "/deadlines/", "/data/", "/about/", "/help/"].map((path) => ({ url: SITE + path, lastModified: awards })),
     ...PLACES.filter((p) => hasContent(p.code)).map((p) => ({
       url: `${SITE}/country/${p.slug}/`,
       lastModified: newestCheck([
