@@ -44,6 +44,12 @@
       "title": "Study in Japan: living costs",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.mofa.go.jp/j_info/visit/visa/procedure/pagewe_000001_00391.html",
+      "title": "Japan foreign ministry: visa fees",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "workRights": "Up to 28 hours a week, and up to 8 hours a day in the long school holidays. You need permission first.",
@@ -52,5 +58,11 @@
     "currency": "JPY",
     "per": "month",
     "note": "National average without tuition, from a 2023 survey. Rent is higher in Tokyo"
+  },
+  "visaFee": {
+    "min": 15000,
+    "currency": "JPY",
+    "per": "once",
+    "note": "About, for a single entry from 1 July 2026. Multiple entry is about 30,000. Some nationalities pay less or nothing"
   }
 }

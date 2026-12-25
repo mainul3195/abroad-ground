@@ -3,10 +3,7 @@
   "tier": 2,
   "summary": "Public universities do not charge tuition. Places are competitive and teaching is mostly in Portuguese.",
   "portal": "https://www.gov.br/mre/en/subjects/culture-and-education/educational-themes/study-opportunities-for-international-applicants",
-  "gaps": [
-    "Work rights",
-    "Visa fee"
-  ],
+  "gaps": [],
   "sources": [
     {
       "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/studying-brazil-key-facts",
@@ -18,6 +15,24 @@
       "url": "https://www.fm.usp.br/fmusp/visa-e-outros-documentos-faq/duvidas-frequentes-",
       "title": "USP Faculty of Medicine: frequent questions",
       "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.gov.br/mj/pt-br/acesso-a-informacao/atuacao-internacional/legislacao-traduzida/decreto_n__9-199__de_20_de_novembro_de_2017_ingles_final-docx.pdf",
+      "title": "Decree 9.199 on migration, English translation",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.gov.br/mre/pt-br/embaixada-ancara/study-visa-vitem-iv",
+      "title": "Embassy of Brazil in Ankara: study visa",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.ey.com/en_gl/technical/tax-alerts/brazil-now-allows-qualifying-foreign-students-to-apply-for-residence-authorization-for-work-purposes",
+      "title": "EY: residence for work after study in Brazil",
+      "kind": "secondary",
       "checked": "2026-12-25"
     }
   ],
@@ -37,5 +52,13 @@
     "currency": "BRL",
     "per": "month",
     "note": "One person in São Paulo city. Smaller cities cost less"
-  }
+  },
+  "workRights": "Paid work is allowed on a student visa if the hours fit with your studies.",
+  "visaFee": {
+    "min": 100,
+    "currency": "USD",
+    "per": "once",
+    "note": "Student visa (VITEM IV) at the embassy in Ankara. US citizens pay 160 and UK citizens 465 there. Other embassies may differ"
+  },
+  "postStudy": "Graduates can apply for residence to work if they did more than half of the course at an accredited Brazilian institution and took the final assessment in person."
 }

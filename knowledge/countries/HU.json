@@ -56,5 +56,11 @@
     "max": 600,
     "currency": "EUR",
     "per": "month"
+  },
+  "visaFee": {
+    "min": 110,
+    "currency": "EUR",
+    "per": "once",
+    "note": "Residence permit, when you apply at an embassy or consulate"
   }
 }

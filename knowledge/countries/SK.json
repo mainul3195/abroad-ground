@@ -18,8 +18,7 @@
   "workRights": "University students with a study permit may work up to 80 hours per month.",
   "postStudy": "Residence can be extended by nine months to look for work.",
   "gaps": [
-    "Funds you must show",
-    "Visa fee"
+    "Funds you must show"
   ],
   "sources": [
     {
@@ -39,6 +38,12 @@
       "title": "European Commission: Study in Slovakia",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-slovakia_en",
+      "title": "EU Immigration Portal: student in Slovakia",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "intakes": [],
@@ -48,5 +53,11 @@
     "currency": "EUR",
     "per": "month",
     "note": "€500 to €700 is a comfortable budget"
+  },
+  "visaFee": {
+    "min": 0,
+    "currency": "EUR",
+    "per": "once",
+    "note": "Applying for residence for study is free. The residence card has a small fee"
   }
 }

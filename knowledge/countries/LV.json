@@ -58,6 +58,12 @@
       "title": "Study in Latvia: cost of living",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.mfa.gov.lv/en/visa-application-fees",
+      "title": "Latvian foreign ministry: visa fees",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "intakes": [],
@@ -68,5 +74,11 @@
     "currency": "EUR",
     "per": "month",
     "note": "University of Latvia estimate, with rent. The national study site says 700 to 800"
+  },
+  "visaFee": {
+    "min": 90,
+    "currency": "EUR",
+    "per": "once",
+    "note": "Long-stay visa"
   }
 }

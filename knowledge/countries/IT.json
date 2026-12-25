@@ -4,8 +4,7 @@
   "summary": "Old public universities, English-taught degrees and government awards for foreign students.",
   "portal": "https://www.universitaly.it/",
   "gaps": [
-    "National tuition range",
-    "Visa fee"
+    "National tuition range"
   ],
   "sources": [
     {
@@ -41,6 +40,12 @@
     {
       "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/italy",
       "title": "European Commission: Study in Italy",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://ambsingapore.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/study-in-italy/studiare-in-italia/",
+      "title": "Embassy of Italy in Singapore: study in Italy",
       "kind": "official",
       "checked": "2026-12-25"
     }
@@ -79,5 +84,11 @@
     "max": 1100,
     "currency": "EUR",
     "per": "month"
+  },
+  "visaFee": {
+    "min": 50,
+    "currency": "EUR",
+    "per": "once",
+    "note": "National visa for study"
   }
 }

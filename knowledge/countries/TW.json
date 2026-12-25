@@ -18,6 +18,12 @@
       "title": "Tuition fees and living costs in Taiwan",
       "kind": "secondary",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.boca.gov.tw/cp-160-7204-78395-2.html",
+      "title": "Taiwan Bureau of Consular Affairs: visa fees",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -39,5 +45,11 @@
     "max": 35000
   },
   "workRights": "Up to 20 hours a week in term with a work permit.",
-  "postStudy": "Graduates can apply to extend their residence for up to two years and work without a permit, under rules in force since January 2026."
+  "postStudy": "Graduates can apply to extend their residence for up to two years and work without a permit, under rules in force since January 2026.",
+  "visaFee": {
+    "min": 66,
+    "currency": "USD",
+    "per": "once",
+    "note": "Single-entry resident visa applied for abroad. Multiple entry costs 132"
+  }
 }

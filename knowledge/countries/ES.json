@@ -3,9 +3,7 @@
   "tier": 2,
   "summary": "Large public universities with regional fee levels, mostly taught in Spanish.",
   "portal": "https://www.universidades.gob.es/",
-  "gaps": [
-    "Funds you must show"
-  ],
+  "gaps": [],
   "sources": [
     {
       "url": "https://www.study.eu/article/tuition-fees-in-europe",
@@ -28,6 +26,18 @@
     {
       "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/spain",
       "title": "European Commission: Study in Spain",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.exteriores.gob.es/Embajadas/bangkok/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx",
+      "title": "Embassy of Spain in Bangkok: study visa",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.exteriores.gob.es/Embajadas/nuevadelhi/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx",
+      "title": "Embassy of Spain in New Delhi: study visa",
       "kind": "official",
       "checked": "2026-12-25"
     }
@@ -53,5 +63,17 @@
     "currency": "EUR",
     "per": "month",
     "note": "€1,000 to €1,200 in Madrid and Barcelona"
+  },
+  "visaFee": {
+    "min": 90,
+    "currency": "EUR",
+    "per": "once",
+    "note": "Standard rate. Some nationalities, such as US, UK, Canadian and Bangladeshi, pay a different rate"
+  },
+  "proofOfFunds": {
+    "min": 600,
+    "currency": "EUR",
+    "per": "month",
+    "note": "2026 amount for one person"
   }
 }

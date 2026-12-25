@@ -32,9 +32,7 @@
       }
     }
   ],
-  "gaps": [
-    "Visa fee"
-  ],
+  "gaps": [],
   "sources": [
     {
       "url": "https://www.campusfrance.org/en/tuition-fees-France",
@@ -77,6 +75,12 @@
       "title": "European Commission: Study in France",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.usa.campusfrance.org/guidance-for-student-visa-applicants",
+      "title": "Campus France USA: student visa",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "proofOfFunds": {
@@ -93,5 +97,11 @@
     "currency": "EUR",
     "per": "month",
     "note": "Paris costs more than other cities"
+  },
+  "visaFee": {
+    "min": 50,
+    "currency": "EUR",
+    "per": "once",
+    "note": "Long-stay visa. Campus France and visa centre fees are extra in many countries"
   }
 }

@@ -3,9 +3,7 @@
   "tier": 1,
   "summary": "Low flat tuition at public universities, with clear published funds rules.",
   "portal": "https://oead.at/en/",
-  "gaps": [
-    "Permit fee"
-  ],
+  "gaps": [],
   "sources": [
     {
       "url": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme",
@@ -58,5 +56,11 @@
     "currency": "EUR",
     "per": "month",
     "note": "Vienna is at the higher end"
+  },
+  "visaFee": {
+    "min": 218,
+    "currency": "EUR",
+    "per": "once",
+    "note": "Residence permit application. Not refunded if refused"
   }
 }

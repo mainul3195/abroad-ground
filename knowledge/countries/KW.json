@@ -6,8 +6,6 @@
   "gaps": [
     "Tuition range",
     "Living costs",
-    "Work rights",
-    "Visa details",
     "Scholarship rules"
   ],
   "sources": [
@@ -16,6 +14,25 @@
       "title": "Kuwait Government Scholarship listing",
       "kind": "secondary",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://commoner-law.com/kuwait/immigration-pathways/student-immigration",
+      "title": "Kuwait student immigration guide",
+      "kind": "secondary",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.arabtimesonline.com/news/know-latest-fees-for-kuwait-visas-and-renewals",
+      "title": "Arab Times: Kuwait visa and residency fees",
+      "kind": "secondary",
+      "checked": "2026-12-25"
     }
-  ]
+  ],
+  "workRights": "Generally not allowed. A guide says there is no part-time work permit for students. Check with your university.",
+  "visaFee": {
+    "min": 20,
+    "currency": "KWD",
+    "per": "once",
+    "note": "Student residency (Article 23), from a news report"
+  }
 }

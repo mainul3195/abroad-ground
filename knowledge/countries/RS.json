@@ -23,8 +23,7 @@
   "gaps": [
     "National tuition range",
     "Visa fee",
-    "Funds you must show",
-    "Work rights"
+    "Funds you must show"
   ],
   "sources": [
     {
@@ -44,7 +43,14 @@
       "title": "Belgrade Mechanical Engineering enrolment",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://welcometoserbia.gov.rs/right-to-work-and-income-tax",
+      "title": "Welcome to Serbia: right to work",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
-  "intakes": []
+  "intakes": [],
+  "workRights": "Up to 16 hours a week with residence based on studies."
 }

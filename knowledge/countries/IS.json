@@ -15,8 +15,7 @@
     }
   ],
   "gaps": [
-    "Funds you must show",
-    "Work rights"
+    "Funds you must show"
   ],
   "sources": [
     {
@@ -30,6 +29,18 @@
       "title": "European Commission: Study in Iceland",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://english.hi.is/study/living-iceland/working-iceland",
+      "title": "University of Iceland: working in Iceland",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://island.is/en/o/directorate-of-immigration/fees",
+      "title": "Directorate of Immigration: fees",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "intakes": [],
@@ -38,5 +49,12 @@
     "max": 1900,
     "currency": "EUR",
     "per": "month"
+  },
+  "workRights": "Up to 22.5 hours a week in term. You need a job contract and an approved work permit before you start.",
+  "visaFee": {
+    "min": 70000,
+    "currency": "ISK",
+    "per": "once",
+    "note": "First student residence permit. A renewal costs 60,000"
   }
 }

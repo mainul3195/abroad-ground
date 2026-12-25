@@ -3,16 +3,25 @@
   "tier": 2,
   "summary": "International programmes at public and private universities with modest living costs.",
   "portal": "https://www.studyinthailand.org/",
-  "gaps": [
-    "Work rights",
-    "Visa fee"
-  ],
+  "gaps": [],
   "sources": [
     {
       "url": "https://www.thailandwithmonchai.com/blogs/study-in-thailand-2026-the-complete-guide-to-8-top-universities-with-real-costs-amp-student-life",
       "title": "Study in Thailand 2026 guide",
       "kind": "secondary",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://muic.mahidol.ac.th/en/study-abroad/inbound-exchange/faqs/",
+      "title": "Mahidol University International College: student questions",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://rtehanoi.thaiembassy.org/th/publicservice/non-immigrant-ed-to-study-in-thailand",
+      "title": "Thai embassy in Hanoi: student visa",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -32,5 +41,12 @@
     "currency": "USD",
     "per": "month",
     "max": 800
+  },
+  "workRights": "Not allowed on a student (ED) visa unless you get a work permit first.",
+  "visaFee": {
+    "min": 80,
+    "currency": "USD",
+    "per": "once",
+    "note": "Single entry at the embassy in Hanoi. Other embassies may differ"
   }
 }

@@ -18,8 +18,7 @@
   "workRights": "Up to 20 hours per week, with an e-residence permit.",
   "language": "English is an official language.",
   "gaps": [
-    "Funds you must show",
-    "Visa fee"
+    "Funds you must show"
   ],
   "sources": [
     {
@@ -39,6 +38,12 @@
       "title": "European Commission: Study in Malta",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.vfsglobal.com/one-pager/malta-extended-services/uae/english/pdf/visa-fees-others.pdf",
+      "title": "VFS Global: Malta visa fees",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "intakes": [],
@@ -47,5 +52,11 @@
     "max": 1400,
     "currency": "EUR",
     "per": "month"
+  },
+  "visaFee": {
+    "min": 100,
+    "currency": "EUR",
+    "per": "once",
+    "note": "Long-stay student visa. The visa centre in the UAE adds a 100 service fee"
   }
 }

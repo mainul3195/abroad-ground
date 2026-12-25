@@ -14,9 +14,7 @@
     }
   ],
   "gaps": [
-    "Visa fee",
-    "Funds you must show",
-    "Work rights"
+    "Funds you must show"
   ],
   "sources": [
     {
@@ -36,6 +34,18 @@
       "title": "Iscte fact sheet 2025",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.pbs.up.pt/en/faqs-student-services/",
+      "title": "Porto Business School: student questions",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://vistos.mne.gov.pt/en/national-visas/general-information/fees",
+      "title": "Portuguese visa portal: fees",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "intakes": [],
@@ -46,5 +56,12 @@
     "currency": "EUR",
     "per": "month",
     "note": "Basic costs in Lisbon, with housing at 400 to 600. Smaller cities cost less"
+  },
+  "workRights": "With a residence permit for higher education you may work, employed or self-employed, alongside your studies. Ask the immigration agency AIMA if you must tell them first.",
+  "visaFee": {
+    "min": 110,
+    "currency": "EUR",
+    "per": "once",
+    "note": "National visa"
   }
 }

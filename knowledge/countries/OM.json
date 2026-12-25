@@ -5,7 +5,6 @@
   "portal": "https://www.moheri.gov.om/",
   "gaps": [
     "Tuition range",
-    "Work rights",
     "Visa details"
   ],
   "sources": [
@@ -20,6 +19,12 @@
       "title": "Cost of living in Oman",
       "kind": "secondary",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://commoner-law.com/oman/immigration-pathways/student-immigration",
+      "title": "Oman student immigration guide",
+      "kind": "secondary",
+      "checked": "2026-12-25"
     }
   ],
   "living": {
@@ -28,5 +33,6 @@
     "currency": "OMR",
     "per": "month",
     "note": "With a shared room or hostel, from a secondary guide"
-  }
+  },
+  "workRights": "Generally not allowed, apart from internships or research your university approves. Check with your university."
 }

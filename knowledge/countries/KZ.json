@@ -14,8 +14,7 @@
     }
   ],
   "gaps": [
-    "Visa fee",
-    "Work rights"
+    "Visa fee"
   ],
   "sources": [
     {
@@ -23,6 +22,12 @@
       "title": "Nazarbayev University: international admission",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://invest.gov.kz/invest-guide/doing-business/labor-laws-and-labor-force/",
+      "title": "Kazakh Invest: labour laws",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "intakes": [],
@@ -31,5 +36,6 @@
     "currency": "USD",
     "per": "month",
     "note": "On campus at Nazarbayev University: dorm, meals and small costs. Our sum"
-  }
+  },
+  "workRights": "Full-time students may work in Kazakh educational institutions in their free time without a work permit. Ask your university before taking any other job."
 }

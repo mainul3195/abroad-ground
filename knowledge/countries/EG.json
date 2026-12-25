@@ -4,7 +4,6 @@
   "summary": "Low public fees, Arabic- and English-taught degrees, and a national application platform.",
   "portal": "https://study-in-egypt.gov.eg/",
   "gaps": [
-    "Work rights",
     "Visa details"
   ],
   "sources": [
@@ -23,6 +22,18 @@
     {
       "url": "https://www.study-abroad.org/blog/eg-costs-guide/",
       "title": "Cost of studying in Egypt 2026",
+      "kind": "secondary",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.study-abroad.org/blog/eg-working-guide/",
+      "title": "Working while studying in Egypt 2026",
+      "kind": "secondary",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.mondaq.com/general-immigration/1246732/how-to-obtain-a-student-residence-in-egypt",
+      "title": "Student residence in Egypt",
       "kind": "secondary",
       "checked": "2026-12-25"
     }
@@ -45,5 +56,6 @@
     "currency": "EGP",
     "per": "month",
     "note": "Cairo, from a secondary guide. Prices change fast"
-  }
+  },
+  "workRights": "A student residence permit generally does not allow a job off campus. Ask your university about campus and research work."
 }

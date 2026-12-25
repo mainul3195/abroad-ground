@@ -48,6 +48,7 @@ export function countryAnswer(code: string, facts: Country | undefined, awards: 
   return join(
     facts?.living && `Living costs in ${place} are about ${formatMoney(facts.living)}.`,
     facts?.proofOfFunds && `For a student visa for ${place}, you must show funds of ${formatMoney(facts.proofOfFunds)}.`,
+    facts?.workRights && `Work while studying in ${place}: ${facts.workRights}`,
     awards.length > 0 && `We list ${awards.length} ${awards.length === 1 ? "scholarship" : "scholarships"} for study in ${place}${full ? `, ${full < awards.length ? full : full === 1 ? "" : full === 2 ? "both" : "all"} with full funding`.replace("  ", " ") : ""}.`,
     universities > 0 && `We ${awards.length ? "also " : ""}list ${universities} ${universities === 1 ? "university" : "universities"} ${awards.length ? "there" : `in ${place}`}.`,
   );

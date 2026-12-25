@@ -14,11 +14,7 @@
       }
     }
   ],
-  "gaps": [
-    "Visa fee",
-    "Funds you must show",
-    "Work rights"
-  ],
+  "gaps": [],
   "sources": [
     {
       "url": "https://admissions.ugm.ac.id/v26/international-applicants-foreign/information/tuition-fee/",
@@ -37,6 +33,12 @@
       "title": "BINUS living costs in Jakarta 2026",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://evisa.imigrasi.go.id/front/faq/08cdfd2e-873e-4de7-9eeb-8f485828c155",
+      "title": "Indonesia eVisa: student visa information",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "intakes": [],
@@ -46,5 +48,18 @@
     "currency": "IDR",
     "per": "month",
     "note": "Bandung, with rent. Central Jakarta is about 7,600,000"
+  },
+  "workRights": "Not allowed. The student visa (E30B) bans jobs and pay from people or companies in Indonesia.",
+  "visaFee": {
+    "min": 6000000,
+    "currency": "IDR",
+    "per": "once",
+    "note": "Student visa (E30B) for up to 1 year. 8,500,000 for up to 2 years and 12,000,000 for up to 4 years"
+  },
+  "proofOfFunds": {
+    "min": 2000,
+    "currency": "USD",
+    "per": "once",
+    "note": "Or the same value in another currency"
   }
 }

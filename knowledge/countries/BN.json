@@ -4,7 +4,6 @@
   "summary": "A few government-linked institutions and a full government scholarship.",
   "portal": "https://ubd.edu.bn/",
   "gaps": [
-    "Work rights",
     "Visa details"
   ],
   "sources": [
@@ -17,6 +16,12 @@
     {
       "url": "https://ubd.edu.bn/admission/undergraduate/undergraduate-why-ubd/undergraduate-living-in-brunei",
       "title": "University of Brunei Darussalam: living in Brunei",
+      "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://ubd.edu.bn/faqs/i-am-an-international-student-and-my-scholarship-application-was-unsuccesful-can-i-get-a-part-time-job-in-brunei-to-fund-my-studies/",
+      "title": "University of Brunei Darussalam: working on a student pass",
       "kind": "official",
       "checked": "2026-12-25"
     }
@@ -38,5 +43,6 @@
     "currency": "BND",
     "per": "month",
     "note": "What the University of Brunei Darussalam tells students to set aside"
-  }
+  },
+  "workRights": "Not allowed. Student pass holders may not take any job."
 }

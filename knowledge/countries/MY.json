@@ -30,6 +30,12 @@
       "title": "USM undergraduate fees for non-citizens",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://visa.educationmalaysia.gov.my/media/cms_upload/Schedule_fees_for_student_dependant_pass_app_28.10.2025.pdf",
+      "title": "Education Malaysia: student pass fees",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "postStudy": "A Graduate Pass gives 12 more months to work without an employer sponsor. Check which nationalities qualify.",
@@ -51,5 +57,11 @@
         "note": "Most bachelor's. Medicine is 13,750"
       }
     }
-  ]
+  ],
+  "visaFee": {
+    "min": 1600,
+    "currency": "MYR",
+    "per": "once",
+    "note": "New student processing fee at public universities for stays over 6 months, before 8% tax. The pass, medical check and insurance are extra"
+  }
 }

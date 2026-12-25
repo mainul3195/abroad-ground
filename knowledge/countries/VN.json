@@ -3,7 +3,6 @@
   "tier": 2,
   "summary": "Low fees, with a growing number of English-taught programmes.",
   "gaps": [
-    "Work rights",
     "Visa fee"
   ],
   "sources": [
@@ -17,6 +16,12 @@
       "url": "https://www.rmit.edu.vn/study-at-rmit/international-students/living-in-vietnam",
       "title": "RMIT Vietnam: living in Vietnam",
       "kind": "official",
+      "checked": "2026-12-25"
+    },
+    {
+      "url": "https://vietnamlawmagazine.vn/eighteen-categories-of-foreign-workers-exempt-from-vietnam-work-permits-81047.html",
+      "title": "Vietnam Law Magazine: work permit exemptions",
+      "kind": "secondary",
       "checked": "2026-12-25"
     }
   ],
@@ -38,5 +43,6 @@
     "currency": "USD",
     "per": "month",
     "note": "Hanoi and Ho Chi Minh City, with rent"
-  }
+  },
+  "workRights": "From 5 December 2026, students with an internship agreement or a job invitation letter from an organisation in Vietnam do not need a work permit. No weekly hour limit was found."
 }

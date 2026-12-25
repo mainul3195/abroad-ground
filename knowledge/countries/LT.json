@@ -42,6 +42,12 @@
       "title": "European Commission: Study in Lithuania",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.vu.lt/en/admissions/visa-and-residence-permit",
+      "title": "Vilnius University: visa and residence permit",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "intakes": [],
@@ -52,5 +58,11 @@
     "max": 800,
     "currency": "EUR",
     "per": "month"
+  },
+  "visaFee": {
+    "min": 110,
+    "currency": "EUR",
+    "per": "once",
+    "note": "Temporary residence permit, standard speed. The visa centre fee is extra"
   }
 }

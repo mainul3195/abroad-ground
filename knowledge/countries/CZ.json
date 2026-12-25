@@ -24,6 +24,12 @@
       "title": "European Commission: Study in Czechia",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/visa_fee_schedule/index.html",
+      "title": "Czech foreign ministry: visa fees",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -53,5 +59,11 @@
     "max": 750,
     "currency": "EUR",
     "per": "month"
+  },
+  "visaFee": {
+    "min": 2500,
+    "currency": "CZK",
+    "per": "once",
+    "note": "Long-term visa. A few nationalities pay a different rate"
   }
 }

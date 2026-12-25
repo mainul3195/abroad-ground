@@ -4,8 +4,7 @@
   "summary": "Top technical universities, research scholarships, and high living costs.",
   "portal": "https://www.studyinswitzerland.plus/",
   "gaps": [
-    "National tuition range",
-    "Visa fee"
+    "National tuition range"
   ],
   "sources": [
     {
@@ -19,6 +18,12 @@
       "title": "EPFL tuition fee",
       "kind": "official",
       "checked": "2026-12-24"
+    },
+    {
+      "url": "https://www.schweiz-vereinigtestaatenvonamerika.eda.admin.ch/en/national-visa-fees",
+      "title": "Switzerland in the US: national visa fees",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "living": {
@@ -44,5 +49,11 @@
         "note": "Students who moved to Switzerland to study"
       }
     }
-  ]
+  ],
+  "visaFee": {
+    "min": 98,
+    "currency": "USD",
+    "per": "once",
+    "note": "National visa for adults, as charged at Swiss offices in the US. The residence permit costs extra"
+  }
 }

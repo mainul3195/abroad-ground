@@ -18,6 +18,12 @@
       "title": "European Commission: Study in Estonia",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://politsei.ee/files/2026-07/student-guide.pdf",
+      "title": "Estonian police: student guide 2026",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -37,5 +43,11 @@
     "max": 500,
     "currency": "EUR",
     "per": "month"
+  },
+  "visaFee": {
+    "min": 120,
+    "currency": "EUR",
+    "per": "once",
+    "note": "Long-stay (D) visa. A residence permit applied for in Estonia costs 225"
   }
 }

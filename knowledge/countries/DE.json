@@ -34,6 +34,12 @@
       "title": "European Commission: Study in Germany",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/a_Fachkraefte/PDF-Dateien/3_Visum_u_Aufenthalt/Visagrafik_EN/Visum_Studieren_EN.pdf",
+      "title": "Make it in Germany: visa for studying",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "tuition": [
@@ -59,5 +65,11 @@
     "currency": "EUR",
     "per": "month",
     "note": "Average student spending, European Commission"
+  },
+  "visaFee": {
+    "min": 75,
+    "currency": "EUR",
+    "per": "once",
+    "note": "Paid in local currency. The residence permit costs extra"
   }
 }

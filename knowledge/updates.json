@@ -282,6 +282,13 @@
   "state": "read",
   "facts": []
  },
+ "https://ambsingapore.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/study-in-italy/studiare-in-italia/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "IT"
+  ]
+ },
  "https://anid.cl/concursos/beca-de-doctorado-nacional-ano-academico-2027/": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -569,6 +576,20 @@
   ],
   "state": "read",
   "facts": []
+ },
+ "https://commoner-law.com/kuwait/immigration-pathways/student-immigration": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "KW"
+  ]
+ },
+ "https://commoner-law.com/oman/immigration-pathways/student-immigration": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "OM"
+  ]
  },
  "https://conshochiminh.esteri.it/en/news/dal_consolato/2026/03/bando-per-lassegnazione-di-borse-di-studio-offerte-dal-governo-italiano-a-studenti-stranieri-per-la-a-2026-2027/": {
   "last": "2026-12-24",
@@ -1097,6 +1118,13 @@
   "state": "read",
   "facts": []
  },
+ "https://english.hi.is/study/living-iceland/working-iceland": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "IS"
+  ]
+ },
  "https://english.pku.edu.cn/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -1161,6 +1189,13 @@
   "facts": [
    "amount 12000",
    "amount 13500"
+  ]
+ },
+ "https://evisa.imigrasi.go.id/front/faq/08cdfd2e-873e-4de7-9eeb-8f485828c155": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "ID"
   ]
  },
  "https://fgp.msu.ru/admission/eng": {
@@ -1656,6 +1691,13 @@
    "PT"
   ]
  },
+ "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-slovakia_en": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "SK"
+  ]
+ },
  "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-slovenia_en": {
   "last": null,
   "kind": "country",
@@ -1900,6 +1942,13 @@
    "tel-aviv-university"
   ]
  },
+ "https://invest.gov.kz/invest-guide/doing-business/labor-laws-and-labor-force/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "KZ"
+  ]
+ },
  "https://investyourtalent.esteri.it/": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -1951,6 +2000,13 @@
    "amount 26000",
    "amount 30000",
    "amount 800"
+  ]
+ },
+ "https://island.is/en/o/directorate-of-immigration/fees": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "IS"
   ]
  },
  "https://iso.metu.edu.tr/en/node/261": {
@@ -2236,6 +2292,20 @@
   "state": "read",
   "facts": []
  },
+ "https://muic.mahidol.ac.th/en/study-abroad/inbound-exchange/faqs/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "TH"
+  ]
+ },
+ "https://mvep.gov.hr/consular-informaton/visas-86726/86726": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "HR"
+  ]
+ },
  "https://my.rotary.org/en/peace-fellowship-application": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -2243,6 +2313,13 @@
    "rotary-peace"
   ],
   "state": "by hand"
+ },
+ "https://mzv.gov.cz/jnp/en/information_for_aliens/visa_fee_schedule/index.html": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "CZ"
+  ]
  },
  "https://nairametrics.com/2023/09/08/egypt-unveils-egyaid-an-international-student-visa-program/": {
   "last": "2026-12-24",
@@ -2670,6 +2747,13 @@
    "amount 1806"
   ]
  },
+ "https://politsei.ee/files/2026-07/student-guide.pdf": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "EE"
+  ]
+ },
  "https://pple.uva.nl/how-to-apply/fees-and-costs/tuition-fees-and-costs.html": {
   "last": "2026-12-25",
   "kind": "tuition",
@@ -2793,6 +2877,13 @@
   "facts": [
    "amount 18000",
    "amount 20000"
+  ]
+ },
+ "https://rtehanoi.thaiembassy.org/th/publicservice/non-immigrant-ed-to-study-in-thailand": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "TH"
   ]
  },
  "https://scholarships.portalvs.sk/": {
@@ -2957,6 +3048,13 @@
   "kind": "tuition",
   "for": [
    "lomonosov-moscow-state-university"
+  ]
+ },
+ "https://southafrica.diplomatie.belgium.be/en/travel-belgium/visa-belgium/long-stay-visas-belgium": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "BE"
   ]
  },
  "https://sta.uwi.edu/": {
@@ -3387,6 +3485,13 @@
    "BN"
   ]
  },
+ "https://ubd.edu.bn/faqs/i-am-an-international-student-and-my-scholarship-application-was-unsuccesful-can-i-get-a-part-time-job-in-brunei-to-fund-my-studies/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "BN"
+  ]
+ },
  "https://uchile.cl/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -3772,6 +3877,13 @@
   ],
   "state": "read"
  },
+ "https://vietnamlawmagazine.vn/eighteen-categories-of-foreign-workers-exempt-from-vietnam-work-permits-81047.html": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "VN"
+  ]
+ },
  "https://vinuni.edu.vn/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -3779,6 +3891,20 @@
    "vinuniversity"
   ],
   "state": "read"
+ },
+ "https://visa.educationmalaysia.gov.my/media/cms_upload/Schedule_fees_for_student_dependant_pass_app_28.10.2025.pdf": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "MY"
+  ]
+ },
+ "https://vistos.mne.gov.pt/en/national-visas/general-information/fees": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "PT"
+  ]
  },
  "https://vnu.edu.vn/": {
   "last": "2026-12-24",
@@ -3902,6 +4028,13 @@
   "kind": "country",
   "for": [
    "PL"
+  ]
+ },
+ "https://welcometoserbia.gov.rs/right-to-work-and-income-tax": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "RS"
   ]
  },
  "https://wentchina.com/china-student-visa-requirements-2026-x1-and-x2-visa-process-document-checklist-fees-and-step-by-step-application-guide-updated-july/": {
@@ -4129,6 +4262,13 @@
   ],
   "state": "read"
  },
+ "https://www.arabtimesonline.com/news/know-latest-fees-for-kuwait-visas-and-renewals": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "KW"
+  ]
+ },
  "https://www.ares-ac.be/en/international-training-scholarships-2027-2028": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -4137,6 +4277,13 @@
   ],
   "state": "read",
   "facts": []
+ },
+ "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "AR"
+  ]
  },
  "https://www.arnastofnun.is/en/about-scholarship": {
   "last": "2026-12-24",
@@ -4432,6 +4579,13 @@
    "chulalongkorn-university"
   ]
  },
+ "https://www.boca.gov.tw/cp-160-7204-78395-2.html": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "TW"
+  ]
+ },
  "https://www.boell.de/en/scholarships": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -4523,6 +4677,13 @@
    "boston-university"
   ],
   "state": "read"
+ },
+ "https://www.bu.edu/isso/2026/05/19/visa-integrity-fee/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "US"
+  ]
  },
  "https://www.buet.ac.bd/": {
   "last": "2026-12-24",
@@ -5409,6 +5570,27 @@
    "amount 4466"
   ]
  },
+ "https://www.exteriores.gob.es/Embajadas/bangkok/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "ES"
+  ]
+ },
+ "https://www.exteriores.gob.es/Embajadas/nuevadelhi/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "ES"
+  ]
+ },
+ "https://www.ey.com/en_gl/technical/tax-alerts/brazil-now-allows-qualifying-foreign-students-to-apply-for-residence-authorization-for-work-purposes": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "BR"
+  ]
+ },
  "https://www.facultyforthefuture.net/apply-now/": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -5647,6 +5829,13 @@
    "mexico-excellence"
   ]
  },
+ "https://www.gov.br/mj/pt-br/acesso-a-informacao/atuacao-internacional/legislacao-traduzida/decreto_n__9-199__de_20_de_novembro_de_2017_ingles_final-docx.pdf": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "BR"
+  ]
+ },
  "https://www.gov.br/mre/en/subjects/culture-and-education/educational-themes/study-opportunities-for-international-applicants/pec-pg-graduate/about-the-program": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -5655,6 +5844,13 @@
   ],
   "state": "read",
   "facts": []
+ },
+ "https://www.gov.br/mre/pt-br/embaixada-ancara/study-visa-vitem-iv": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "BR"
+  ]
  },
  "https://www.gov.il/en/service/scholarships_application_for_academic_studies_in_israel": {
   "last": "2026-12-24",
@@ -5914,6 +6110,13 @@
   ],
   "state": "read"
  },
+ "https://www.immd.gov.hk/eng/services/fee-tables/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "HK"
+  ]
+ },
  "https://www.immd.gov.hk/eng/services/visas/IANG.html": {
   "last": null,
   "kind": "country",
@@ -6074,6 +6277,13 @@
    "johns-hopkins-university"
   ],
   "state": "read"
+ },
+ "https://www.jyu.fi/en/for-students/instructions-for-bachelors-and-masters-students/new-student-handbook/apply-for-residence-permitright-of-residence-degree-students": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "FI"
+  ]
  },
  "https://www.k.u-tokyo.ac.jp/en/exam/master/foreign_research_students/tokyo_fellowship/": {
   "last": "2026-12-24",
@@ -6605,6 +6815,13 @@
    "DE"
   ]
  },
+ "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/a_Fachkraefte/PDF-Dateien/3_Visum_u_Aufenthalt/Visagrafik_EN/Visum_Studieren_EN.pdf": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "DE"
+  ]
+ },
  "https://www.manchester.ac.uk/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -6784,6 +7001,13 @@
    "guide-mext"
   ]
  },
+ "https://www.mfa.gov.lv/en/visa-application-fees": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "LV"
+  ]
+ },
  "https://www.mff.cuni.cz/en/admissions/costs-and-dates": {
   "last": "2026-12-25",
   "kind": "tuition",
@@ -6857,6 +7081,13 @@
    "heydar-aliyev-grant"
   ]
  },
+ "https://www.mofa.go.jp/j_info/visit/visa/procedure/pagewe_000001_00391.html": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "JP"
+  ]
+ },
  "https://www.mom.gov.sg/passes-and-permits/work-pass-exemption-for-foreign-students": {
   "last": null,
   "kind": "country",
@@ -6925,6 +7156,13 @@
   "state": "read",
   "facts": [
    "amount 41100"
+  ]
+ },
+ "https://www.mondaq.com/general-immigration/1246732/how-to-obtain-a-student-residence-in-egypt": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "EG"
   ]
  },
  "https://www.mq.edu.au/": {
@@ -7586,6 +7824,13 @@
   ],
   "state": "by hand"
  },
+ "https://www.pbs.up.pt/en/faqs-student-services/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "PT"
+  ]
+ },
  "https://www.pdn.ac.lk/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -8106,6 +8351,13 @@
    "2028-08-01"
   ]
  },
+ "https://www.schweiz-vereinigtestaatenvonamerika.eda.admin.ch/en/national-visa-fees": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "CH"
+  ]
+ },
  "https://www.sciencespo.fr/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -8415,6 +8667,13 @@
    "EG"
   ]
  },
+ "https://www.study-abroad.org/blog/eg-working-guide/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "EG"
+  ]
+ },
  "https://www.study-abroad.org/blog/hu-student-visa-guide/": {
   "last": "2026-12-24",
   "kind": "country",
@@ -8472,6 +8731,13 @@
    "amount 800000",
    "amount 870",
    "amount 9500"
+  ]
+ },
+ "https://www.study-abroad.org/blog/sa-working-guide/": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "SA"
   ]
  },
  "https://www.study-abroad.org/blog/uae-costs-guide/": {
@@ -10806,6 +11072,13 @@
   ],
   "state": "by hand"
  },
+ "https://www.usa.campusfrance.org/guidance-for-student-visa-applicants": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "FR"
+  ]
+ },
  "https://www.usc.edu/": {
   "last": "2026-12-24",
   "kind": "homepage",
@@ -11118,6 +11391,13 @@
   ],
   "state": "read"
  },
+ "https://www.vfsglobal.com/one-pager/malta-extended-services/uae/english/pdf/visa-fees-others.pdf": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "MT"
+  ]
+ },
  "https://www.viaa.gov.lv/en/latvian-state-scholarships": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -11143,6 +11423,13 @@
    "vilnius-university"
   ],
   "state": "read"
+ },
+ "https://www.vu.lt/en/admissions/visa-and-residence-permit": {
+  "last": null,
+  "kind": "country",
+  "for": [
+   "LT"
+  ]
  },
  "https://www.vub.be/sites/default/files/2025-12/2.General%20Requirements%20of%202026-2027%20Chinese%20Government%20Scholarship%20Application.pdf": {
   "last": null,

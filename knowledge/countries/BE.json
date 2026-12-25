@@ -30,6 +30,12 @@
       "title": "Study in Flanders: cost of living",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://southafrica.diplomatie.belgium.be/en/travel-belgium/visa-belgium/long-stay-visas-belgium",
+      "title": "Belgium in South Africa: long-stay visas",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "proofOfFunds": {
@@ -57,5 +63,11 @@
     "currency": "EUR",
     "per": "month",
     "note": "Flanders and Brussels, with a room"
+  },
+  "visaFee": {
+    "min": 250,
+    "currency": "EUR",
+    "per": "once",
+    "note": "Handling fee from 1 July 2026. A separate contribution to the Immigration Office may also apply"
   }
 }

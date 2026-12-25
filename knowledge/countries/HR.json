@@ -50,9 +50,21 @@
       "title": "EU Immigration Portal: student in Croatia",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://mvep.gov.hr/consular-informaton/visas-86726/86726",
+      "title": "Croatian foreign ministry: visas",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "intakes": [],
   "workRights": "Up to 20 hours a week outside study time.",
-  "postStudy": "One year to look for a job or start a business. It can be renewed for one more year."
+  "postStudy": "One year to look for a job or start a business. It can be renewed for one more year.",
+  "visaFee": {
+    "min": 0,
+    "currency": "EUR",
+    "per": "once",
+    "note": "The long-stay visa fee (93) is waived once you have temporary stay for university studies. The stay permit and card have their own fees"
+  }
 }

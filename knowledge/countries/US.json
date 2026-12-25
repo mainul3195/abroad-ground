@@ -6,8 +6,7 @@
   "workRights": "F-1 students may work on campus up to 20 hours a week in term. Off-campus work needs approval after one academic year.",
   "language": "English",
   "gaps": [
-    "Typical tuition range",
-    "Visa fee: official pages did not load. The separate SEVIS fee is USD 350"
+    "Typical tuition range"
   ],
   "sources": [
     {
@@ -33,6 +32,12 @@
       "title": "College Board: living expenses for 12 months",
       "kind": "secondary",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.bu.edu/isso/2026/05/19/visa-integrity-fee/",
+      "title": "Boston University: visa integrity fee",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "postStudy": "Optional Practical Training: up to 12 months of work related to your degree. Graduates in listed science and technology fields can apply for 24 more.",
@@ -42,5 +47,11 @@
     "currency": "USD",
     "per": "year",
     "note": "Low and moderate budgets for 12 months, 2027-28. Large cities cost more"
+  },
+  "visaFee": {
+    "min": 185,
+    "currency": "USD",
+    "per": "once",
+    "note": "Visa application. The SEVIS fee is another 350, and some embassies have begun charging a 250 visa integrity fee"
   }
 }

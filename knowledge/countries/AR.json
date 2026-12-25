@@ -4,8 +4,7 @@
   "summary": "Public undergraduate study is free for citizens and permanent residents. Universities may now charge other foreigners.",
   "portal": "https://www.argentina.gob.ar/educacion",
   "gaps": [
-    "Tuition for non-residents: ask the university",
-    "Work rights"
+    "Tuition for non-residents: ask the university"
   ],
   "sources": [
     {
@@ -19,6 +18,12 @@
       "title": "Universidad Austral fact sheet 2027",
       "kind": "official",
       "checked": "2026-12-25"
+    },
+    {
+      "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+      "title": "Migration Law 25.871, updated text",
+      "kind": "official",
+      "checked": "2026-12-25"
     }
   ],
   "language": "Spanish",
@@ -27,5 +32,6 @@
     "currency": "USD",
     "per": "month",
     "note": "Homestay near Buenos Aires with all meals, 2027. Transport and personal costs are extra"
-  }
+  },
+  "workRights": "With temporary student residence you may work during your authorised stay. Working without legal residence is not allowed."
 }
