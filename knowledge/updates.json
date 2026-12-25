@@ -7160,6 +7160,13 @@
    "science-leuven"
   ]
  },
+ "https://www.scholarships.sk/en/main/tips-for-applicants": {
+  "last": null,
+  "kind": "opportunity",
+  "for": [
+   "slovakia-nsp"
+  ]
+ },
  "https://www.scholarships.unsw.edu.au/international-student-award": {
   "last": "2026-12-24",
   "kind": "opportunity",
@@ -9103,13 +9110,12 @@
   ],
   "state": "by hand"
  },
- "https://www.uni.lu/life-en/financial-support/scholarships/guillaume-dupaix-international-masters-scholarship/": {
-  "last": "2026-12-24",
+ "https://www.uni.lu/life-en/scholarships/the-guillaume-dupaix-international-excellence-scholarship/": {
+  "last": null,
   "kind": "opportunity",
   "for": [
    "guillaume-dupaix"
-  ],
-  "state": "by hand"
+  ]
  },
  "https://www.uni2study.com/articles/cost-studying-thailand-vietnam-china-mekong-students": {
   "last": "2026-12-24",

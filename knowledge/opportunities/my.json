@@ -70,7 +70,7 @@
     },
     "deadline": {
       "status": "varies",
-      "text": "The 2027 intake is open. You must enrol by 31 December 2027."
+      "text": "Open for 2027 until all places are filled. You must enrol by 31 December 2027."
     },
     "url": "https://www.monash.edu.my/research/support-and-scholarships/gems-scholarship",
     "summary": "Fifteen PhD awards a year, with time in Australia, Indonesia or India.",
@@ -79,7 +79,7 @@
         "url": "https://www.monash.edu.my/research/support-and-scholarships/gems-scholarship",
         "title": "Monash University Malaysia: GEMS",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "stipend": {
@@ -87,7 +87,26 @@
       "currency": "MYR",
       "per": "month",
       "note": "In Malaysia. MYR 8,500 a month while in Australia"
-    }
+    },
+    "requirements": [
+      "First class honours or an equal result",
+      "A research proposal for one of the listed GEMS topics",
+      "English at the level Monash asks for",
+      "Up to 240 hours a year of teaching or research support"
+    ],
+    "documents": [
+      "Certified transcripts and certificates with grading scales",
+      "CV",
+      "Personal statement of 300 words",
+      "Research proposal",
+      "Proof of English",
+      "Publications, if you have any"
+    ],
+    "steps": [
+      "Choose one topic from the list on the page.",
+      "Write to its main supervisor first, with your background and results.",
+      "Apply through the GEMS link with all documents. Incomplete applications are not accepted."
+    ]
   },
   {
     "id": "upm-igss",

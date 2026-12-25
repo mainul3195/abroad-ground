@@ -84,6 +84,12 @@
         "title": "University of Zurich: Slovak programme",
         "kind": "secondary",
         "checked": "2026-12-24"
+      },
+      {
+        "url": "https://www.scholarships.sk/en/main/tips-for-applicants",
+        "title": "National Scholarship Programme: tips for applicants",
+        "kind": "official",
+        "checked": "2026-12-25"
       }
     ],
     "stipend": {
@@ -91,6 +97,11 @@
       "currency": "EUR",
       "per": "month",
       "note": "Bachelor's and master's level, 2026/27"
-    }
+    },
+    "steps": [
+      "Get an invitation letter from a Slovak university or institute.",
+      "For a stay from September, apply by 30 April. For a stay from February, apply by 31 October.",
+      "Send your CV, motivation letter, programme of the stay and recommendation letters."
+    ]
   }
 ]

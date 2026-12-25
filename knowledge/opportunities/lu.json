@@ -1,7 +1,7 @@
 [
   {
     "id": "guillaume-dupaix",
-    "name": "Guillaume Dupaix International Master's Scholarship",
+    "name": "Guillaume Dupaix International Excellence Scholarship",
     "provider": "University of Luxembourg",
     "type": "university",
     "hosts": [
@@ -12,32 +12,46 @@
     ],
     "funding": "partial",
     "covers": [
-      "About EUR 11,000 a year for up to two years"
+      "EUR 11,814 a year for up to two years, for rent and living costs",
+      "Priority for a university room"
     ],
     "eligibility": {
       "mode": "open",
-      "note": "For EU and non-EU students."
+      "note": "15 awards are for any country. Another 15 are for the Western Balkans, Ibero-American countries, Thailand, Vietnam, Belarus, Egypt, India, Moldova, Russia, the United Kingdom, Turkey and Ukraine."
     },
     "deadline": {
-      "status": "estimated",
-      "text": "The last deadline was 31 March 2026. Expect a similar date in 2027.",
-      "date": "2027-03-31"
+      "status": "confirmed",
+      "date": "2027-03-24",
+      "text": "Apply for the master's by 24 March 2027. Invited applicants then have from 12 to 16 April for the scholarship form."
     },
-    "url": "https://www.uni.lu/life-en/financial-support/scholarships/guillaume-dupaix-international-masters-scholarship/",
-    "summary": "Living support for strong students starting a master's in Luxembourg.",
+    "url": "https://www.uni.lu/life-en/scholarships/the-guillaume-dupaix-international-excellence-scholarship/",
+    "summary": "Living support for 30 strong master's students a year in Luxembourg. It does not cover tuition.",
     "sources": [
       {
-        "url": "https://www.uni.lu/life-en/financial-support/scholarships/guillaume-dupaix-international-masters-scholarship/",
-        "title": "University of Luxembourg: Guillaume Dupaix",
+        "url": "https://www.uni.lu/life-en/scholarships/the-guillaume-dupaix-international-excellence-scholarship/",
+        "title": "University of Luxembourg: Guillaume Dupaix scholarship 2027",
         "kind": "official",
-        "checked": "2026-12-24"
+        "checked": "2026-12-25"
       }
     ],
     "universityId": "university-of-luxembourg",
     "stipend": {
-      "min": 11000,
+      "min": 11814,
       "currency": "EUR",
       "per": "year"
-    }
+    },
+    "requirements": [
+      "Full-time master's in Luxembourg, without a semester or year abroad in the programme",
+      "No Luxembourg state financial aid"
+    ],
+    "documents": [
+      "Two reference letters, at least one of them academic",
+      "A cover letter"
+    ],
+    "steps": [
+      "Apply for the master's online by 24 March 2027.",
+      "Prepare your three letters early, because the form is open for only five days.",
+      "If you get the email, apply between 12 and 16 April. Results come on 5 May."
+    ]
   }
 ]
